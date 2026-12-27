@@ -280,6 +280,7 @@ Don Juan de Austria quiere saber si puede creer a un agente. El embajador lo ha 
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Juan_de_Z%C3%BA%C3%B1iga.jpg"><img src="docs/img/retratos/1573_juan_de_zuniga.jpg" width="110" alt="Retrato de Juan de Zúñiga"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Z%C3%BA%C3%B1iga_y_Reques%C3%A9ns">Juan de Zúñiga</a></b><br>escribe</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
 </tr>
 </table>
@@ -721,6 +722,7 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 - **Francisco I de Francia:** Jean Clouet, hacia 1527-1530. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg)
 - **Don Juan de Austria:** Alonso Sánchez Coello, 1567. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
 - **El nuncio Facchinetti:** anónimo, según Hieronymus Wierix, principios del siglo XVII; Museo del Duomo de Fidenza. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Innocent_IX_%28Fidenza_Cathedral_Museum_-_Museo_del_Duomo_di_Fidenza,_Fidenza%29.jpg)
+- **Juan de Zúñiga:** grabado anónimo del libro de Parrino sobre los virreyes de Nápoles, hacia 1692-1694, más de un siglo posterior a la carta; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Juan_de_Z%C3%BA%C3%B1iga.jpg)
 - **Catalina de Médicis:** atribuido a Germain Le Mannier, 1547-1559. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg)
 - **Enrique III:** atribuido a Étienne Dumonstier, hacia 1580-1586. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg)
 - **El duque de Alençon:** anónimo, 1572. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg)

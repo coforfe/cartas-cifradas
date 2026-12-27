@@ -18,7 +18,7 @@ RETRATOS = {
   ("Carlos III de Saboya", "Carlos III de Saboya", "el atacado", "Charles III of Savoy", "under attack"),
   ("Francisco I", "Francisco I de Francia", "el atacante", "Francis I of France", "the attacker")],
  "1572": [J, ("Nuncio Facchinetti", "El nuncio Facchinetti", "aquí, ya papa, Inocencio IX", "The nuncio, Facchinetti", "here, already Pope Innocent IX")],
- "1573": [J],
+ "1573": [("Juan de Zúñiga", "Juan de Zúñiga", "escribe", "Juan de Zúñiga", "writer"), J],
  "1575-paris": [J,
   ("Catalina de Médicis", "Catalina de Médicis", "la reina madre, años antes", "Catherine de' Medici", "the queen mother, years earlier"),
   ("Enrique III", "Enrique III", "rey de Francia", "Henry III", "King of France"),
@@ -44,6 +44,7 @@ RETRATOS = {
  "1687": [("Pedro Ronquillo", "Pedro Ronquillo", "escribe", "Pedro Ronquillo", "writer"), ("María de Módena", "María de Módena", "reina de Inglaterra", "Mary of Modena", "Queen of England")],
 }
 CREDITOS = {
+ "Juan de Zúñiga": ("grabado anónimo del libro de Parrino sobre los virreyes de Nápoles, hacia 1692-1694, más de un siglo posterior a la carta; Biblioteca Nacional de España", "anonymous print from Parrino's book on the viceroys of Naples, about 1692-1694, more than a century later than the letter; Biblioteca Nacional de España"),
  "Felipe IV": ("Diego Velázquez, 1644; Frick Collection", "Diego Velázquez, 1644; Frick Collection"), "Marqués de Aytona": ("Anton van Dyck, hacia 1633-1634; Kunsthistorisches Museum de Viena", "Anthony van Dyck, about 1633-1634; Kunsthistorisches Museum, Vienna"),
  "Isabel Clara Eugenia": ("taller de Rubens, hacia 1615; National Gallery de Londres", "workshop of Rubens, about 1615; National Gallery, London"), "Fernando III": ("Frans Luycx, hacia 1637-1638; Kunsthistorisches Museum de Viena", "Frans Luycx, about 1637-1638; Kunsthistorisches Museum, Vienna"),
  "Wallenstein": ("copia de Julius Schnorr von Carolsfeld, 1823, de un original de Van Dyck de 1629", "copy by Julius Schnorr von Carolsfeld, 1823, of an original by Van Dyck of 1629"),

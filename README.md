@@ -280,6 +280,7 @@ Don John of Austria wants to know whether he can believe an agent. The ambassado
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Juan_de_Z%C3%BA%C3%B1iga.jpg"><img src="docs/img/retratos/1573_juan_de_zuniga.jpg" width="110" alt="Portrait of Juan de Zúñiga"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Juan_de_Z%C3%BA%C3%B1iga_y_Requesens">Juan de Zúñiga</a></b><br>writer</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>recipient</sub></td>
 </tr>
 </table>
@@ -721,6 +722,7 @@ The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cro
 - **Francis I of France:** Jean Clouet, about 1527-1530. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg)
 - **Don John of Austria:** Alonso Sánchez Coello, 1567. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
 - **The nuncio, Facchinetti:** anonymous, after Hieronymus Wierix, early 17th century; Fidenza Cathedral Museum. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Innocent_IX_%28Fidenza_Cathedral_Museum_-_Museo_del_Duomo_di_Fidenza,_Fidenza%29.jpg)
+- **Juan de Zúñiga:** anonymous print from Parrino's book on the viceroys of Naples, about 1692-1694, more than a century later than the letter; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Juan_de_Z%C3%BA%C3%B1iga.jpg)
 - **Catherine de' Medici:** attributed to Germain Le Mannier, 1547-1559. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg)
 - **Henry III:** attributed to Étienne Dumonstier, about 1580-1586. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg)
 - **The Duke of Alençon:** anonymous, 1572. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg)

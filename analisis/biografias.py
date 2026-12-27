@@ -95,6 +95,7 @@ CARTAS = {
 }
 
 RETRATOS = {
+ 'Juan de Zúñiga': 'Q6301354',
  'Felipe IV': 'felipe4',
  'Marqués de Aytona': 'aytona3',
  'Isabel Clara Eugenia': 'isabelclara',

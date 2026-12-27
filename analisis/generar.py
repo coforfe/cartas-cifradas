@@ -47,6 +47,7 @@ def galeria(lista, L):
 T = {
  "es": dict(
   titulo="# Cartas en clave, 1524-1687", idioma="[English](README.md) · **Español**",
+  video="""<p align="center"><a href="https://github.com/coforfe/cartas-cifradas/blob/main/docs/video/cartas_en_clave_es.mp4"><img src="docs/img/video_es.jpg" width="640" alt="Ver el vídeo: cómo se lee una carta en clave, un minuto, con subtítulos"></a><br><sub>Pulsa la imagen para ver el vídeo. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada. La voz del vídeo es sintética.</sub></p>""",
   portada="![Portada: cinco renglones de cartas en cifra de 1536, 1573, 1575, 1632 y 1687](docs/img/portada_es.jpg)",
   entrada="Un rescate real, un papel que había que quemar, un espía del que nadie se fía, un papa que agoniza. Reyes, embajadores y cardenales escribían en cifra lo que nadie más debía leer, y muchas de esas cartas siguen en los archivos sin que se sepa qué dicen.\n\nAquí están reunidas las que ya hemos leído, por orden histórico. De cada una se cuenta **por qué se escribió**, **qué preocupaba en la Corte**, **quién es quién** y **con qué técnica se ocultó**, con un enlace a la lectura completa.",
   intro="""## Qué es una carta en cifra
@@ -106,6 +107,7 @@ Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da 
 - Esta página se genera con `python3 -I analisis/generar.py .` a partir de [`analisis/cartas.py`](analisis/cartas.py). Se añadirán cartas a medida que se lean."""),
  "en": dict(
   titulo="# Letters in cipher, 1524-1687", idioma="**English** · [Español](README.es.md)",
+  video="""<p align="center"><a href="https://github.com/coforfe/cartas-cifradas/blob/main/docs/video/cartas_en_clave_es.mp4"><img src="docs/img/video_en.jpg" width="640" alt="Watch the video: how a letter in cipher is read, one minute, in Spanish with Spanish subtitles"></a><br><sub>Click the image to watch the video. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped. The voice in the video is synthetic.</sub></p>""",
   portada="![Cover: five lines from letters in cipher of 1536, 1573, 1575, 1632 and 1687](docs/img/portada_en.jpg)",
   entrada="A royal ransom, a paper that should have been burned, a spy nobody trusts, a dying pope. Kings, ambassadors and cardinals wrote in cipher what nobody else was meant to read, and many of those letters are still in the archives without anyone knowing what they say.\n\nThis page gathers the ones we have read so far, in historical order. For each one we tell **why it was written**, **what was worrying the Court**, **who is who** and **which technique was used to hide it**, with a link to the full reading.",
   intro="""## What a letter in cipher is
@@ -181,7 +183,7 @@ for t in m.TEMAS:
 
 for L, t in T.items():
     por_id = {c["id"]: c[L] for c in m.CARTAS}
-    o = [t["titulo"], "", t["idioma"], "", t["portada"], "", t["entrada"], "", t["ir"], "", t["aviso"], "", t["intro"], "", t["indice"], ""]
+    o = [t["titulo"], "", t["idioma"], "", t["portada"], "", t["video"], "", t["entrada"], "", t["ir"], "", t["aviso"], "", t["intro"], "", t["indice"], ""]
     o += ["| " + " | ".join(t["cab"]) + " |", "|:---:|:---|:---|:---|:---:|:---:|"]
     for c in m.CARTAS:
         d = c[L]

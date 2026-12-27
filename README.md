@@ -1,4 +1,4 @@
-# Letters in cipher, 1530-1687
+# Letters in cipher, 1524-1687
 
 **English** · [Español](README.es.md)
 
@@ -32,8 +32,8 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 | Date | Letter | From and to | Subject | How much can be read | Solution on Cyphersolver |
 |:---:|:---|:---|:---|:---:|:---:|
+| 1524 | [Venice, a reluctant ally](#carta-1524) | Alonso Sánchez, ambassador in Venice → Charles V | Asking Venice for money and men to defend Italy against France | All of one; a third of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522) |
 | 1530 | [Two princes in exchange for a treasure](#carta-1530) | Charles V → the Constable of Castile | How to exchange the King of France's sons for their ransom | Almost all | [See entry](https://cyphersolver.com/carlosv1530.html) |
-| 1524 | [Venice, a reluctant ally](#carta-1524) | Alonso Sánchez, ambassador in Venice → Charles V | Asking Venice for money and men to defend Italy against France | A third, and one whole | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522) |
 | 1536 | [The paper that should have been burned](#carta-1536) | The Count of Nieva → the Constable of Castile (probable) | A bribe of a hundred thousand ducats and the start of a war | All | [See entry](https://cyphersolver.com/nieva1536.html) |
 | 1572 | [Venice distrusts Don John](#carta-1572) | Diego Guzmán de Silva, ambassador in Venice → Don John of Austria | The allies suspect that Don John does not want to go on with the war | Almost all | [See entry](https://cyphersolver.com/solve/11982.html) |
 | 1573 | [Can the spy be trusted?](#carta-1573) | Juan de Zúñiga, ambassador in Rome → Don John of Austria | A report on a knight of Malta who promises too much | All | [See entry](https://cyphersolver.com/zuniga1573.html) |
@@ -50,7 +50,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 - **Spies and secret couriers:** [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
 - **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [Plotting around a fourteen-year-old king](#carta-1675)
 - **Rome and the popes:** [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
-- **The rivalry with France:** [Two princes in exchange for a treasure](#carta-1530) · [Venice, a reluctant ally](#carta-1524) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [The secret post from Constantinople](#carta-1632)
+- **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [The secret post from Constantinople](#carta-1632)
 - **England seen from the embassy:** [An ambassador at a hostile court](#carta-1624) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
@@ -63,7 +63,7 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 |:---|:---|:---|:---:|
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
-| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1530](#carta-1530) · [1524](#carta-1524) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1675](#carta-1675) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1675](#carta-1675) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
 | **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
 | **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
@@ -73,6 +73,49 @@ The technique does not simply improve over the years: the cipher of 1632 is almo
 ## One by one
 
 *Under “Who is who”, each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<a id="carta-1524"></a>
+
+### 1524 · Venice, a reluctant ally
+
+**Alonso Sánchez, ambassador in Venice** → **Charles V**  
+*Venice, 6 May and 1 September 1524. Mss/20214/42.*
+
+Two letters from Charles V's ambassador in Venice. In May he reports that the Venetian *provveditore*, the commissioner of its troops, would not advance with the imperial army. In September, that Venice was stalling when asked to help with the Swiss.
+
+[![Four lines in Spanish and, below, lines of letter groups such as “ho”, “xig” and “pac”](docs/img/1524_venecia.jpg)](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.md#what-the-letters-say-in-spanish-and-english)
+
+*The beginning of the September letter. Above, in clear: “Haviendo me escrito el embaxador de V. Md. que esta en Genova…” (the ambassador of Your Majesty in Genoa having written to me…). The cipher starts below. Photo: Biblioteca Nacional de España, Mss/20214/42, CC BY 4.0; cropped.*
+
+**Why it was written.** Venice had allied with Charles V in 1523 to drive the French out of the Duchy of Milan. In the spring of 1524 the imperial army expelled them from Lombardy. In the summer the Duke of Bourbon, who had gone over to the Emperor, invaded Provence, and Francis I was preparing his answer.
+
+**What was worrying them.** That Venice should keep its side of the bargain. In May its *provveditore*, the commissioner who went with its troops, would not go beyond what the alliance required; Sánchez got him to go on “until the whole State of Milan had been recovered”, though not into France. In September he asked the Signoria, on the Emperor's behalf, to contribute with the Swiss “for the preservation of Italy”. It answered that it had consulted its confederates, and did not commit. A few weeks later Francis I crossed the Alps, and in 1526 Venice changed sides.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Alonso Sánchez**, Charles V's ambassador in Venice.
+- *Recipient:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**, Emperor and King of Spain.
+- *Mentioned:* the Signoria, the government of Venice; the **[Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)**, Constable of France gone over to the Emperor; Queen **[Claude of France](https://en.wikipedia.org/wiki/Claude_of_France)**, whose death the French ambassador announced in mourning; the Infante **[Ferdinand](https://en.wikipedia.org/wiki/Ferdinand_I,_Holy_Roman_Emperor)**, the Emperor's brother, to whom Venice owed a “restitution”; and “un Balbus, obispo de Gurça”, his envoy, probably Girolamo Balbi (inferred).
+
+**How it was enciphered.** *A nomenclator of letter groups, with an alphabet for spelling.* Groups of three Latin letters, such as “xig” or “vum”, stand for a word or a syllable (“de”, “esta”), and are in alphabetical order. Whatever has no group is spelled out with an alphabet of single signs, and some passages open with null signs. The key was reconstructed by Cyphersolver from another letter by Sánchez, of 1522, and is used here untouched. In the May letter it agrees with the decipherment of the time in 64 % of the groups; the best shuffled key stays at 36 %.
+
+![A line of letter groups and, below in red, what each one stands for](docs/img/1524_ejemplo.jpg)
+
+*The cipher of the May letter, at the start: “el proveedor de los de esta [república]” (the commissioner of those of this republic). Photo: Biblioteca Nacional de España, Mss/20214/42, CC BY 4.0; cropped, with the values added.*
+
+> **One letter with its solution of the time and one without.** The May letter keeps its decipherment of the time on a separate leaf, so we are not the first to read that part; it served to test the key. The September letter has no decipherment and we have found no earlier reading: a third of its cipher reads with reasonable confidence. The key is not ours: it is the 1522 key reconstructed by Cyphersolver, used unchanged. The archive dated the September letter to 1523; it is from 1524.
+
+➜ **[Read the letters](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.md#what-the-letters-say-in-spanish-and-english)** · [See the key](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.md#recent-changes-and-conclusions) · [The key on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4437#issuecomment-8118230847)
+
+[↑ All the letters](#all-the-letters)
+
+---
 
 <a id="carta-1530"></a>
 
@@ -114,49 +157,6 @@ Two letters with instructions for a very delicate operation: handing over the Ki
 *Above, two lines of cipher. Below, what they say: “… and that the exchange should be made on the sandbank on the side of Fuen[terrabía]”. Photo: Biblioteca Nacional de España, Mss/991, CC BY 4.0; cropped, with the values added.*
 
 ➜ **[Read the letter](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.en.md)** · [See the key](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/carlosv1530.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4158)
-
-[↑ All the letters](#all-the-letters)
-
----
-
-<a id="carta-1524"></a>
-
-### 1524 · Venice, a reluctant ally
-
-**Alonso Sánchez, ambassador in Venice** → **Charles V**  
-*Venice, 6 May and 1 September 1524. MSS/20214/42.*
-
-Two letters from Charles V's ambassador in Venice. In May he reports that the Venetian *provveditore*, the commissioner of its troops, would not advance with the imperial army. In September, that Venice was stalling when asked to help with the Swiss.
-
-[![Four lines in Spanish and, below, lines of letter groups such as “ho”, “xig” and “pac”](docs/img/1524_venecia.jpg)](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.md#what-the-letters-say-in-spanish-and-english)
-
-*The beginning of the September letter. Above, in clear: “Haviendo me escrito el embaxador de V. Md. que esta en Genova…” (the ambassador of Your Majesty in Genoa having written to me…). The cipher starts below. Photo: Biblioteca Nacional de España, MSS/20214/42, CC BY 4.0; cropped.*
-
-**Why it was written.** Venice had allied with Charles V in 1523 to drive the French out of the Duchy of Milan. In the spring of 1524 the imperial army expelled them from Lombardy. In the summer the Duke of Bourbon, who had gone over to the Emperor, invaded Provence, and Francis I was preparing his answer.
-
-**What was worrying them.** That Venice should keep its side of the bargain. In May its *provveditore*, the commissioner who went with its troops, would not go beyond what the alliance required; Sánchez got him to go on “until the whole State of Milan had been recovered”, though not into France. In September he asked the Signoria, on the Emperor's behalf, to contribute with the Swiss “for the preservation of Italy”. It answered that it had consulted its confederates, and did not commit. A few weeks later Francis I crossed the Alps, and in 1526 Venice changed sides.
-
-**Who is who**
-
-<table align="center">
-<tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>recipient</sub></td>
-</tr>
-</table>
-
-- *Writer:* **Alonso Sánchez**, Charles V's ambassador in Venice.
-- *Recipient:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**, Emperor and King of Spain.
-- *Mentioned:* the Signoria, the government of Venice; the **[Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)**, Constable of France gone over to the Emperor; Queen **[Claude of France](https://en.wikipedia.org/wiki/Claude_of_France)**, whose death the French ambassador announced in mourning; the Infante **[Ferdinand](https://en.wikipedia.org/wiki/Ferdinand_I,_Holy_Roman_Emperor)**, the Emperor's brother, to whom Venice owed a “restitution”; and “un Balbus, obispo de Gurça”, his envoy, probably Girolamo Balbi (inferred).
-
-**How it was enciphered.** *A nomenclator of letter groups, with an alphabet for spelling.* Groups of three Latin letters, such as “xig” or “vum”, stand for a word or a syllable (“de”, “esta”), and are in alphabetical order. Whatever has no group is spelled out with an alphabet of single signs, and some passages open with null signs. The key was reconstructed by Cyphersolver from another letter by Sánchez, of 1522, and is used here untouched. In the May letter it agrees with the decipherment of the time in 64 % of the groups; the best shuffled key stays at 36 %.
-
-![A line of letter groups and, below in red, what each one stands for](docs/img/1524_ejemplo.jpg)
-
-*The beginning of the cipher of the May letter. Photo: Biblioteca Nacional de España, MSS/20214/42, CC BY 4.0; cropped, with the values added.*
-
-> **One letter with its solution of the time and one without.** The May letter keeps its decipherment of the time on a separate leaf, so we are not the first to read that part; it served to test the key. The September letter has no decipherment and we have found no earlier reading: a third of its cipher reads with reasonable confidence. The key is not ours: it is the 1522 key reconstructed by Cyphersolver, used unchanged. The archive dated the September letter to 1523; it is from 1524.
-
-➜ **[Read the letters](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.md#what-the-letters-say-in-spanish-and-english)** · [See the key](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.md#recent-changes-and-conclusions) · [The key on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4437#issuecomment-8118230847)
 
 [↑ All the letters](#all-the-letters)
 
@@ -633,8 +633,8 @@ Their count is stricter than ours: a word only counts if the key gives it whole 
 
 What each letter says comes from its own study. The context is our summary, from general knowledge of the period and these supporting pages. What is inferred is marked as such.
 
-- **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1524:** [Italian War of 1521-1526](https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526) · [Charles III, Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)
+- **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1536:** [Italian War of 1536-1538](https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538) · [Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)
 - **1572:** [Siege of Navarino (1572)](https://en.wikipedia.org/wiki/Siege_of_Navarino_(1572)) · [Innocenzo IX, DBI](https://www.treccani.it/enciclopedia/papa-innocenzo-ix_(Dizionario-Biografico)/)
 - **1573:** [Holy League (1571)](https://en.wikipedia.org/wiki/Holy_League_(1571)) · [G. De Caro, «Barelli, Giovanni», DBI](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/)

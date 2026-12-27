@@ -1,4 +1,4 @@
-# Cartas en clave, 1530-1687
+# Cartas en clave, 1524-1687
 
 [English](README.md) · **Español**
 
@@ -32,8 +32,8 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 | Fecha | Carta | De quién a quién | Asunto | Qué se lee | Solución en Cyphersolver |
 |:---:|:---|:---|:---|:---:|:---:|
+| 1524 | [Venecia, aliada a regañadientes](#carta-1524) | Alonso Sánchez, embajador en Venecia → Carlos V | Pedir a Venecia dinero y gente para defender Italia de Francia | Una entera; de la otra, un tercio | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522) |
 | 1530 | [Dos príncipes a cambio de un tesoro](#carta-1530) | Carlos V → el condestable de Castilla | Cómo cambiar a los hijos del rey de Francia por su rescate | Casi entera | [Ver ficha](https://cyphersolver.com/carlosv1530.html) |
-| 1524 | [Venecia, aliada a regañadientes](#carta-1524) | Alonso Sánchez, embajador en Venecia → Carlos V | Pedir a Venecia dinero y gente para defender Italia de Francia | Un tercio y una entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522) |
 | 1536 | [El papel que había que quemar](#carta-1536) | El conde de Nieva → el condestable de Castilla (probable) | Un soborno de cien mil ducados y una guerra que empieza | Entera | [Ver ficha](https://cyphersolver.com/nieva1536.html) |
 | 1572 | [Venecia desconfía de don Juan](#carta-1572) | Diego Guzmán de Silva, embajador en Venecia → don Juan de Austria | Los aliados sospechan que don Juan no quiere seguir la guerra | Casi entera | [Ver ficha](https://cyphersolver.com/solve/11982.html) |
 | 1573 | [¿Es de fiar el espía?](#carta-1573) | Juan de Zúñiga, embajador en Roma → don Juan de Austria | Informe sobre un caballero de Malta que promete demasiado | Entera | [Ver ficha](https://cyphersolver.com/zuniga1573.html) |
@@ -50,7 +50,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 - **Espías y correos secretos:** [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
 - **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675)
 - **Roma y los papas:** [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
-- **La rivalidad con Francia:** [Dos príncipes a cambio de un tesoro](#carta-1530) · [Venecia, aliada a regañadientes](#carta-1524) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [El correo secreto de Constantinopla](#carta-1632)
+- **La rivalidad con Francia:** [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [El correo secreto de Constantinopla](#carta-1632)
 - **Inglaterra vista desde la embajada:** [Un embajador en una corte enemiga](#carta-1624) · [La rebelión que se veía venir](#carta-1687)
 - **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
@@ -63,7 +63,7 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 |:---|:---|:---|:---:|
 | **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
-| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1530](#carta-1530) · [1524](#carta-1524) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1675](#carta-1675) |
+| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1675](#carta-1675) |
 | **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
 | **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
 | **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
@@ -73,6 +73,49 @@ La técnica no mejora sin más con los años: la cifra de 1632 es casi tan senci
 ## Una a una
 
 *En «Quién es quién», cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<a id="carta-1524"></a>
+
+### 1524 · Venecia, aliada a regañadientes
+
+**Alonso Sánchez, embajador en Venecia** → **Carlos V**  
+*Venecia, 6 de mayo y 1 de septiembre de 1524. Mss/20214/42.*
+
+Dos cartas del embajador de Carlos V en Venecia. En la de mayo cuenta que el proveedor veneciano, el comisario de sus tropas, no quería avanzar con el ejército imperial. En la de septiembre, que Venecia daba largas cuando se le pedía ayuda para los suizos.
+
+[![Cuatro renglones en castellano y, debajo, renglones de grupos de letras como «ho», «xig» y «pac»](docs/img/1524_venecia.jpg)](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.es.md#qué-dicen-las-cartas-en-español-y-en-inglés)
+
+*El principio de la carta de septiembre. Arriba, en claro: «Haviendo me escrito el embaxador de V. Md. que esta en Genova…». Debajo empieza la cifra. Foto: Biblioteca Nacional de España, Mss/20214/42, CC BY 4.0; recortada.*
+
+**Por qué se escribió.** Venecia se había aliado con Carlos V en 1523 para echar a los franceses del ducado de Milán. En la primavera de 1524 el ejército imperial los expulsó de Lombardía. En verano el duque de Borbón, que se había pasado al Emperador, invadió Provenza, y Francisco I preparaba la respuesta.
+
+**Qué preocupaba.** Que Venecia cumpliera lo pactado. En mayo su proveedor, el comisario que acompañaba a sus tropas, no quería pasar de lo que obligaba la alianza; Sánchez consiguió que siguiera adelante «hasta haver enteramente cobrado todas las tierras del estado de Milán», aunque sin entrar en Francia. En septiembre le pidió, de parte del Emperador, que contribuyera con los suizos «para la conservación de Italia». La Señoría contestó que lo había consultado con sus confederados, y no se comprometió. Pocas semanas después Francisco I cruzó los Alpes, y en 1526 Venecia se pasó a su bando.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe las cartas</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Alonso Sánchez**, embajador de Carlos V en Venecia.
+- *Recibe:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**, emperador y rey de España.
+- *Se menciona a:* la Señoría, el gobierno de Venecia; el **[duque de Borbón](https://es.wikipedia.org/wiki/Carlos_III_de_Borb%C3%B3n)**, condestable de Francia pasado al Emperador; la reina **[Claudia de Francia](https://es.wikipedia.org/wiki/Claudia_de_Francia)**, cuya muerte anunció de luto el embajador francés; el infante **[don Fernando](https://es.wikipedia.org/wiki/Fernando_I_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**, hermano del Emperador, a quien Venecia debía una «restitución»; y «un Balbus, obispo de Gurça», su enviado, probablemente Girolamo Balbi (inferido).
+
+**Cómo se cifró.** *Un nomenclátor de grupos de letras, con un alfabeto para deletrear.* Grupos de tres letras latinas, como «xig» o «vum», valen por una palabra o una sílaba («de», «esta»), y están en orden alfabético. Lo que no tiene grupo se deletrea con un alfabeto de signos sueltos, y algunos tramos empiezan con signos nulos. La clave la reconstruyó Cyphersolver con otra carta de Sánchez, de 1522, y aquí se ha usado sin tocarla. En la carta de mayo coincide en el 64 % de los grupos con el descifrado de la época; la mejor clave barajada se queda en el 36 %.
+
+![Un renglón de grupos de letras y, debajo en rojo, lo que vale cada uno](docs/img/1524_ejemplo.jpg)
+
+*La cifra de la carta de mayo, al principio: «el proveedor de los de esta [república]». Foto: Biblioteca Nacional de España, Mss/20214/42, CC BY 4.0; recortada y con los valores añadidos.*
+
+> **Una carta con solución de la época y otra sin ella.** La de mayo trae en una hoja aparte su descifrado de la época, así que esa parte no la hemos leído nosotros por primera vez; sirvió para comprobar la clave. La de septiembre no tiene descifrado y no hemos encontrado ninguna lectura anterior: se lee un tercio de su cifra con seguridad razonable. La clave no es nuestra: es la de 1522 que reconstruyó Cyphersolver, usada sin cambios. El archivo fechaba la de septiembre en 1523; es de 1524.
+
+➜ **[Leer las cartas](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.es.md#qué-dicen-las-cartas-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [La clave en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4437#issuecomment-8118230847)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
 
 <a id="carta-1530"></a>
 
@@ -114,49 +157,6 @@ Dos cartas con instrucciones para una operación muy delicada: entregar en la fr
 *Arriba, dos líneas de la cifra. Debajo, lo que valen: «… y que el trueque se hiziese en el arenal de la parte de Fuen[terrabía]». Foto: Biblioteca Nacional de España, Mss/991, CC BY 4.0; recortada y con los valores añadidos.*
 
 ➜ **[Leer la carta](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.md)** · [Ver la clave](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/carlosv1530.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4158)
-
-[↑ Todas las cartas](#todas-las-cartas)
-
----
-
-<a id="carta-1524"></a>
-
-### 1524 · Venecia, aliada a regañadientes
-
-**Alonso Sánchez, embajador en Venecia** → **Carlos V**  
-*Venecia, 6 de mayo y 1 de septiembre de 1524. MSS/20214/42.*
-
-Dos cartas del embajador de Carlos V en Venecia. En la de mayo cuenta que el proveedor veneciano, el comisario de sus tropas, no quería avanzar con el ejército imperial. En la de septiembre, que Venecia daba largas cuando se le pedía ayuda para los suizos.
-
-[![Cuatro renglones en castellano y, debajo, renglones de grupos de letras como «ho», «xig» y «pac»](docs/img/1524_venecia.jpg)](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.es.md#qué-dicen-las-cartas-en-español-y-en-inglés)
-
-*El principio de la carta de septiembre. Arriba, en claro: «Haviendo me escrito el embaxador de V. Md. que esta en Genova…». Debajo empieza la cifra. Foto: Biblioteca Nacional de España, MSS/20214/42, CC BY 4.0; recortada.*
-
-**Por qué se escribió.** Venecia se había aliado con Carlos V en 1523 para echar a los franceses del ducado de Milán. En la primavera de 1524 el ejército imperial los expulsó de Lombardía. En verano el duque de Borbón, que se había pasado al Emperador, invadió Provenza, y Francisco I preparaba la respuesta.
-
-**Qué preocupaba.** Que Venecia cumpliera lo pactado. En mayo su proveedor, el comisario que acompañaba a sus tropas, no quería pasar de lo que obligaba la alianza; Sánchez consiguió que siguiera adelante «hasta haver enteramente cobrado todas las tierras del estado de Milán», aunque sin entrar en Francia. En septiembre le pidió, de parte del Emperador, que contribuyera con los suizos «para la conservación de Italia». La Señoría contestó que lo había consultado con sus confederados, y no se comprometió. Pocas semanas después Francisco I cruzó los Alpes, y en 1526 Venecia se pasó a su bando.
-
-**Quién es quién**
-
-<table align="center">
-<tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe las cartas</sub></td>
-</tr>
-</table>
-
-- *Escribe:* **Alonso Sánchez**, embajador de Carlos V en Venecia.
-- *Recibe:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**, emperador y rey de España.
-- *Se menciona a:* la Señoría, el gobierno de Venecia; el **[duque de Borbón](https://es.wikipedia.org/wiki/Carlos_III_de_Borb%C3%B3n)**, condestable de Francia pasado al Emperador; la reina **[Claudia de Francia](https://es.wikipedia.org/wiki/Claudia_de_Francia)**, cuya muerte anunció de luto el embajador francés; el infante **[don Fernando](https://es.wikipedia.org/wiki/Fernando_I_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**, hermano del Emperador, a quien Venecia debía una «restitución»; y «un Balbus, obispo de Gurça», su enviado, probablemente Girolamo Balbi (inferido).
-
-**Cómo se cifró.** *Un nomenclátor de grupos de letras, con un alfabeto para deletrear.* Grupos de tres letras latinas, como «xig» o «vum», valen por una palabra o una sílaba («de», «esta»), y están en orden alfabético. Lo que no tiene grupo se deletrea con un alfabeto de signos sueltos, y algunos tramos empiezan con signos nulos. La clave la reconstruyó Cyphersolver con otra carta de Sánchez, de 1522, y aquí se ha usado sin tocarla. En la carta de mayo coincide en el 64 % de los grupos con el descifrado de la época; la mejor clave barajada se queda en el 36 %.
-
-![Un renglón de grupos de letras y, debajo en rojo, lo que vale cada uno](docs/img/1524_ejemplo.jpg)
-
-*El principio de la cifra de la carta de mayo. Foto: Biblioteca Nacional de España, MSS/20214/42, CC BY 4.0; recortada y con los valores añadidos.*
-
-> **Una carta con solución de la época y otra sin ella.** La de mayo trae en una hoja aparte su descifrado de la época, así que esa parte no la hemos leído nosotros por primera vez; sirvió para comprobar la clave. La de septiembre no tiene descifrado y no hemos encontrado ninguna lectura anterior: se lee un tercio de su cifra con seguridad razonable. La clave no es nuestra: es la de 1522 que reconstruyó Cyphersolver, usada sin cambios. El archivo fechaba la de septiembre en 1523; es de 1524.
-
-➜ **[Leer las cartas](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.es.md#qué-dicen-las-cartas-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-venecia-1524/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [La clave en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4437#issuecomment-8118230847)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -633,8 +633,8 @@ Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da 
 
 Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nuestro, con datos generales de la época y estas páginas de apoyo. Lo inferido va señalado.
 
-- **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1524:** [Italian War of 1521-1526](https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526) · [Charles III, Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)
+- **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1536:** [Italian War of 1536-1538](https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538) · [Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)
 - **1572:** [Siege of Navarino (1572)](https://en.wikipedia.org/wiki/Siege_of_Navarino_(1572)) · [Innocenzo IX, DBI](https://www.treccani.it/enciclopedia/papa-innocenzo-ix_(Dizionario-Biografico)/)
 - **1573:** [Holy League (1571)](https://en.wikipedia.org/wiki/Holy_League_(1571)) · [G. De Caro, «Barelli, Giovanni», DBI](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/)

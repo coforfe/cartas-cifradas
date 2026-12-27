@@ -35,6 +35,40 @@ CARTAS = [
     ("Mentioned", "the princes **Francis**, the Dauphin, and **Henry**, the future Henry II; **Eleanor of Austria**, the Emperor's sister and new Queen of France; **Anne de Montmorency**, Grand Master of France; **Álvaro de Lugo**, who receives the money; and the **Count of Alcaudete**, who watches the border from Pamplona."),
    ])),
  dict(
+  id="1524", repo="cartas-venecia-1524", lectura=None, img="1524_venecia.jpg", mss="MSS/20214/42", mss_en="MSS/20214/42",
+  es=dict(
+   fecha="1524", titulo="Venecia, aliada a regañadientes", de="Alonso Sánchez, embajador en Venecia", a="Carlos V",
+   corto="Pedir a Venecia dinero y gente para defender Italia de Francia", estado="Un tercio y una entera",
+   leer="Leer las cartas", ficha_cy="La clave en Cyphersolver", lect="README.es.md#qué-dicen-las-cartas-en-español-y-en-inglés", apartado="cambios-recientes-y-conclusiones",
+   datos="Venecia, 6 de mayo y 1 de septiembre de 1524",
+   alt="Cuatro renglones en castellano y, debajo, renglones de grupos de letras como «ho», «xig» y «pac»",
+   pie="El principio de la carta de septiembre. Arriba, en claro: «Haviendo me escrito el embaxador de V. Md. que esta en Genova…». Debajo empieza la cifra.",
+   intro="Dos cartas del embajador de Carlos V en Venecia. En la de mayo cuenta que el proveedor veneciano, el comisario de sus tropas, no quería avanzar con el ejército imperial. En la de septiembre, que Venecia daba largas cuando se le pedía ayuda para los suizos.",
+   contexto="Venecia se había aliado con Carlos V en 1523 para echar a los franceses del ducado de Milán. En la primavera de 1524 el ejército imperial los expulsó de Lombardía. En verano el duque de Borbón, que se había pasado al Emperador, invadió Provenza, y Francisco I preparaba la respuesta.",
+   problema="Que Venecia cumpliera lo pactado. En mayo su proveedor, el comisario que acompañaba a sus tropas, no quería pasar de lo que obligaba la alianza; Sánchez consiguió que siguiera adelante «hasta haver enteramente cobrado todas las tierras del estado de Milán», aunque sin entrar en Francia. En septiembre le pidió, de parte del Emperador, que contribuyera con los suizos «para la conservación de Italia». La Señoría contestó que lo había consultado con sus confederados, y no se comprometió. Pocas semanas después Francisco I cruzó los Alpes, y en 1526 Venecia se pasó a su bando.",
+   personas=[
+    ("Escribe", "**Alonso Sánchez**, embajador de Carlos V en Venecia."),
+    ("Recibe", "**Carlos V**, emperador y rey de España."),
+    ("Se menciona a", "la Señoría, el gobierno de Venecia; el **duque de Borbón**, condestable de Francia pasado al Emperador; la reina **Claudia de Francia**, cuya muerte anunció de luto el embajador francés; el infante **don Fernando**, hermano del Emperador, a quien Venecia debía una «restitución»; y «un Balbus, obispo de Gurça», su enviado, probablemente Girolamo Balbi (inferido)."),
+   ],
+   nota="**Una carta con solución de la época y otra sin ella.** La de mayo trae en una hoja aparte su descifrado de la época, así que esa parte no la hemos leído nosotros por primera vez; sirvió para comprobar la clave. La de septiembre no tiene descifrado y no hemos encontrado ninguna lectura anterior: se lee un tercio de su cifra con seguridad razonable. La clave no es nuestra: es la de 1522 que reconstruyó Cyphersolver, usada sin cambios. El archivo fechaba la de septiembre en 1523; es de 1524."),
+  en=dict(
+   fecha="1524", titulo="Venice, a reluctant ally", de="Alonso Sánchez, ambassador in Venice", a="Charles V",
+   corto="Asking Venice for money and men to defend Italy against France", estado="A third, and one whole",
+   leer="Read the letters", ficha_cy="The key on Cyphersolver", lect="README.md#what-the-letters-say-in-spanish-and-english", apartado="recent-changes-and-conclusions",
+   datos="Venice, 6 May and 1 September 1524",
+   alt="Four lines in Spanish and, below, lines of letter groups such as “ho”, “xig” and “pac”",
+   pie="The beginning of the September letter. Above, in clear: “Haviendo me escrito el embaxador de V. Md. que esta en Genova…” (the ambassador of Your Majesty in Genoa having written to me…). The cipher starts below.",
+   intro="Two letters from Charles V's ambassador in Venice. In May he reports that the Venetian *provveditore*, the commissioner of its troops, would not advance with the imperial army. In September, that Venice was stalling when asked to help with the Swiss.",
+   contexto="Venice had allied with Charles V in 1523 to drive the French out of the Duchy of Milan. In the spring of 1524 the imperial army expelled them from Lombardy. In the summer the Duke of Bourbon, who had gone over to the Emperor, invaded Provence, and Francis I was preparing his answer.",
+   problema="That Venice should keep its side of the bargain. In May its *provveditore*, the commissioner who went with its troops, would not go beyond what the alliance required; Sánchez got him to go on “until the whole State of Milan had been recovered”, though not into France. In September he asked the Signoria, on the Emperor's behalf, to contribute with the Swiss “for the preservation of Italy”. It answered that it had consulted its confederates, and did not commit. A few weeks later Francis I crossed the Alps, and in 1526 Venice changed sides.",
+   personas=[
+    ("Writer", "**Alonso Sánchez**, Charles V's ambassador in Venice."),
+    ("Recipient", "**Charles V**, Emperor and King of Spain."),
+    ("Mentioned", "the Signoria, the government of Venice; the **Duke of Bourbon**, Constable of France gone over to the Emperor; Queen **Claude of France**, whose death the French ambassador announced in mourning; the Infante **Ferdinand**, the Emperor's brother, to whom Venice owed a “restitution”; and “un Balbus, obispo de Gurça”, his envoy, probably Girolamo Balbi (inferred)."),
+   ],
+   nota="**One letter with its solution of the time and one without.** The May letter keeps its decipherment of the time on a separate leaf, so we are not the first to read that part; it served to test the key. The September letter has no decipherment and we have found no earlier reading: a third of its cipher reads with reasonable confidence. The key is not ours: it is the 1522 key reconstructed by Cyphersolver, used unchanged. The archive dated the September letter to 1523; it is from 1524.")),
+ dict(
   id="1536", repo="carta-nieva-1536", lectura="lectura_carta_nieva_1536", img="1536_nieva.jpg", mss="Mss/1757, f. 36", mss_en="Mss/1757, f. 36",
   es=dict(
    fecha="1536", titulo="El papel que había que quemar", de="El conde de Nieva", a="El condestable de Castilla (probable)",
@@ -346,7 +380,7 @@ TEMAS = [
  dict(es="Espías y correos secretos", en="Spies and secret couriers", ids=["1573", "1632"]),
  dict(es="Intrigas en la corte española", en="Intrigue at the Spanish court", ids=["1536", "1675"]),
  dict(es="Roma y los papas", en="Rome and the popes", ids=["1605", "1573", "1632"]),
- dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1530", "1536", "1575-paris", "1632"]),
+ dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1530", "1524", "1536", "1575-paris", "1632"]),
  dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1624", "1687"]),
  dict(es="Las cartas a don Juan de Austria, tras Lepanto", en="The letters to Don John of Austria, after Lepanto", ids=["1572", "1573", "1575-paris", "1575-genova"]),
  dict(es="Para empezar: la más corta y completa", en="To begin with: the shortest and most complete", ids=["1536"]),
@@ -355,6 +389,7 @@ TEMAS = [
 W = "https://en.wikipedia.org/wiki/"
 FUENTES = [
  (dict(es="1530", en="1530"), [("Treaty of Cambrai", W + "Treaty_of_Cambrai"), ("The Ladies' Peace", "https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded")]),
+ (dict(es="1524", en="1524"), [("Italian War of 1521-1526", W + "Italian_War_of_1521%E2%80%931526"), ("Charles III, Duke of Bourbon", W + "Charles_III,_Duke_of_Bourbon")]),
  (dict(es="1536", en="1536"), [("Italian War of 1536-1538", W + "Italian_War_of_1536%E2%80%931538"), ("Francesco II Sforza", W + "Francesco_II_Sforza")]),
  (dict(es="1572", en="1572"), [("Siege of Navarino (1572)", W + "Siege_of_Navarino_(1572)"), ("Innocenzo IX, DBI", "https://www.treccani.it/enciclopedia/papa-innocenzo-ix_(Dizionario-Biografico)/")]),
  (dict(es="1573", en="1573"), [("Holy League (1571)", W + "Holy_League_(1571)"), ("G. De Caro, «Barelli, Giovanni», DBI", "https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/")]),

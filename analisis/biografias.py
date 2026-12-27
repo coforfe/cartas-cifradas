@@ -3,6 +3,9 @@ CARTAS: carta -> biografía de cada nombre en negrita de «Quién es quién», e
 RETRATOS: persona de registro.json -> biografía."""
 
 BIO = {
+ 'borbon': {'es': 'Carlos III de Borbón', 'en': 'Charles III, Duke of Bourbon'},
+ 'claudia': {'es': 'Claudia de Francia', 'en': 'Claude of France'},
+ 'fernando1': {'es': 'Fernando I del Sacro Imperio Romano Germánico', 'en': 'Ferdinand I, Holy Roman Emperor'},
  'Q5274688': {'es': 'Diego Guzmán de Silva', 'en': 'Diego Guzmán de Silva'},
  'inocencio': {'es': 'Inocencio IX', 'en': 'Pope Innocent IX'},
  'Q110859558': {'es': 'Condado de Nieva', 'titulo': True},
@@ -72,6 +75,7 @@ BIO = {
 
 CARTAS = {
  '1530': ['Q32500', 'Q6068802', 'Q936744', 'Q378825', 'Q132545', 'Q156045', 'Q356952', None, 'Q6777759'],
+ '1524': [None, 'Q32500', 'borbon', 'claudia', 'fernando1'],
  '1536': ['Q110859558', 'Q6068802', 'Q80847', 'Q546413', 'Q1355746', 'Q555015', 'Q5392148', 'Q444189', 'Q129857'],
  '1572': ['Q5274688', 'Q157107', 'inocencio'],
  '1573': ['Q6301354', 'Q157107', 'barelli', None],

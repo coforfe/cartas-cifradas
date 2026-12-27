@@ -8,6 +8,7 @@ RETRATOS = {
   ("Enrique II", "Enrique, futuro Enrique II", "rehén; aquí, ya rey", "Henry, the future Henry II", "hostage; here, already king"),
   ("Leonor de Austria", "Leonor de Austria", "reina de Francia", "Eleanor of Austria", "Queen of France"),
   ("Anne de Montmorency", "Anne de Montmorency", "gran maestre de Francia", "Anne de Montmorency", "Grand Master of France")],
+ "1524": [("Carlos V", "Carlos V", "recibe las cartas", "Charles V", "recipient")],
  "1536": [("Duque de Alba", "El duque de Alba", "ofrece el dinero, según el rumor", "The Duke of Alba", "offers the money, rumour has it"),
   ("Francisco de los Cobos", "Francisco de los Cobos", "ministro del Emperador", "Francisco de los Cobos", "the Emperor's minister"),
   ("Granvela", "Granvela", "ministro del Emperador", "Granvelle", "the Emperor's minister"),

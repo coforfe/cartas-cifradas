@@ -4,7 +4,7 @@
 
 ![Cover: five lines from letters in cipher of 1536, 1573, 1575, 1632 and 1687](docs/img/portada_en.jpg)
 
-<p align="center"><a href="https://github.com/coforfe/cartas-cifradas/blob/main/docs/video/cartas_en_clave_es.mp4"><img src="docs/img/video_en.jpg" width="640" alt="Watch the video: how a letter in cipher is read, one minute, in Spanish with Spanish subtitles"></a><br><sub>Click the image to watch the video. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped. The voice in the video is synthetic.</sub></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/coforfe/cartas-cifradas@92fae60/docs/video/cartas_en_clave_es.mp4"><img src="docs/img/video_en.jpg" width="640" alt="Watch the video: how a letter in cipher is read, one minute, in Spanish with Spanish subtitles"></a><br><sub>Click the image to watch the video. Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped. The voice in the video is synthetic.</sub></p>
 
 A royal ransom, a paper that should have been burned, a spy nobody trusts, a dying pope. Kings, ambassadors and cardinals wrote in cipher what nobody else was meant to read, and many of those letters are still in the archives without anyone knowing what they say.
 

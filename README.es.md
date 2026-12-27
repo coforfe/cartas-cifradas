@@ -4,7 +4,7 @@
 
 ![Portada: cinco renglones de cartas en cifra de 1536, 1573, 1575, 1632 y 1687](docs/img/portada_es.jpg)
 
-<p align="center"><a href="https://github.com/coforfe/cartas-cifradas/blob/main/docs/video/cartas_en_clave_es.mp4"><img src="docs/img/video_es.jpg" width="640" alt="Ver el vídeo: cómo se lee una carta en clave, un minuto, con subtítulos"></a><br><sub>Pulsa la imagen para ver el vídeo. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada. La voz del vídeo es sintética.</sub></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/coforfe/cartas-cifradas@92fae60/docs/video/cartas_en_clave_es.mp4"><img src="docs/img/video_es.jpg" width="640" alt="Ver el vídeo: cómo se lee una carta en clave, un minuto, con subtítulos"></a><br><sub>Pulsa la imagen para ver el vídeo. Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada. La voz del vídeo es sintética.</sub></p>
 
 Un rescate real, un papel que había que quemar, un espía del que nadie se fía, un papa que agoniza. Reyes, embajadores y cardenales escribían en cifra lo que nadie más debía leer, y muchas de esas cartas siguen en los archivos sin que se sepa qué dicen.
 

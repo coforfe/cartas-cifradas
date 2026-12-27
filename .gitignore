@@ -1,0 +1,14 @@
+# Solo se publica lo que está en esta lista blanca
+/*
+!/.gitignore
+!/README.md
+!/README.es.md
+!/LICENSE
+!/LICENSE-CC-BY-4.0.md
+!/analisis/
+!/docs/
+
+__pycache__/
+*.pyc
+.DS_Store
+._*

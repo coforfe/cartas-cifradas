@@ -24,10 +24,17 @@ ANTES = {"1605": {
 OTRA = {"1573": "1572"}
 OTRA_H = {"es": "### La otra carta de esta página", "en": "### The other letter on this page"}
 
+def propios(j):
+    """Retratos de la otra carta que no están ya en la principal."""
+    ya = {r[0] for i, k in OTRA.items() if k == j for r in G.g.RETRATOS[i]}
+    return [r for r in G.g.RETRATOS[j] if r[0] not in ya]
+
+def todos(i): return G.g.RETRATOS[i] + (propios(OTRA[i]) if i in OTRA else [])
+
 def otra(c, L):
     t, d = G.T[L], c[L]; cola = list(G.b.CARTAS[c["id"]]); indice = f"{G.m.G}cartas-cifradas/blob/main/{t['readme']}#carta-{c['id']}"
     ver = f"[Su ficha en la serie]({indice}) · [Cómo se comprobó la clave en ella](#{d['apartado']})" if L == "es" else f"[Its entry in the series]({indice}) · [How the key was tested on it](#{d['apartado']})"
-    return [OTRA_H[L], "", f"**{d['de']} → {d['a']}.** *{d['datos']}. {c['mss'] if L == 'es' else c['mss_en']}.* {d['intro']}", "", f"{t['porque']} {d['contexto']}", "", f"{t['preocupa']} {d['problema']}", ""] + [
+    return [OTRA_H[L], "", f"**{d['de']} → {d['a']}.** *{d['datos']}. {c['mss'] if L == 'es' else c['mss_en']}.* {d['intro']}", "", f"{t['porque']} {d['contexto']}", "", f"{t['preocupa']} {d['problema']}", ""] + (G.galeria(propios(c["id"]), L) + [""] if propios(c["id"]) else []) + [
         f"- *{r}:* {G.enlazar(x, cola, L)}" for r, x in d["personas"]] + ["", ver, ""]
 
 def seccion(c, L):
@@ -40,7 +47,7 @@ def seccion(c, L):
     if i in OTRA: o += otra(next(y for y in G.m.CARTAS if y["id"] == OTRA[i]), L)
     o += [x["bio"], ""]
     o += [f"<details><summary><b>{t['creditos'][0]}</b></summary>", "", x["cred"], ""]
-    for r in lista:
+    for r in todos(i):
         reg = G.REG[r[0]]; u = reg["page"].replace("(", "%28").replace(")", "%29")
         o.append(f"- **{r[1] if L == 'es' else r[3]}:** {G.g.CREDITOS[r[0]][k]}. {lic[reg['LicenseShortName']]}. [Wikimedia Commons]({u})")
     return "\n".join(o + ["", "</details>"])
@@ -50,7 +57,7 @@ def main():
     for i, carpeta in CARPETAS.items():
         if pedidas and i not in pedidas: continue
         R = raiz.parent / carpeta; dest = R / "docs/img/retratos"; dest.mkdir(parents=True, exist_ok=True)
-        for r in G.g.RETRATOS[i]: shutil.copyfile(raiz / G.fichero(r[0]), R / G.fichero(r[0]))
+        for r in todos(i): shutil.copyfile(raiz / G.fichero(r[0]), R / G.fichero(r[0]))
         for L, f in (("es", "README.es.md"), ("en", "README.md")):
             p = R / f; s = p.read_text(encoding="utf-8"); a, z = "<!-- contexto -->", "<!-- /contexto -->"; cuerpo = f"{a}\n{seccion(cartas[i], L)}\n\n{z}"
             if a in s:
@@ -62,5 +69,5 @@ def main():
                 s = s.replace("\n" + ir[0], "\n" + ir[0] + X[L]["ir"] + " · ", 1)
                 assert re.search(r"^## Licen", s, re.M) and s.rstrip().splitlines()[-1].startswith("- **"); s = s.rstrip() + "\n" + X[L]["lic"] + "\n"
             p.write_text(s, encoding="utf-8")
-        print(i, carpeta, len(G.g.RETRATOS[i]), "retratos")
+        print(i, carpeta, len(todos(i)), "retratos")
 main()

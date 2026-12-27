@@ -85,6 +85,7 @@ CARTAS = {
 }
 
 RETRATOS = {
+ 'Nuncio Facchinetti': 'inocencio',
  'Carlos V': 'Q32500',
  'Delfín Francisco': 'Q378825',
  'Enrique II': 'Q132545',

@@ -31,6 +31,7 @@ RETRATOS = {
   ("Agostino Valier", "Agostino Valier, «Verona»", "contrario, según el duque", "Agostino Valier, “Verona”", "hostile, says the duke"),
   ("Baronio", "Baronio", "contrario, según el duque", "Baronius", "hostile, says the duke"), ("Pietro Aldobrandini", "Pietro Aldobrandini", "jefe de un gran grupo", "Pietro Aldobrandini", "leader of a large group")],
  "1624": [("Carlos Coloma", "Carlos Coloma", "escribe", "Carlos Coloma", "writer"), ("Olivares", "El conde-duque de Olivares", "recibe", "The Count-Duke of Olivares", "recipient")],
+ "1629": [("Fernando II", "Fernando II", "el Emperador, «mi tío»", "Ferdinand II", "the Emperor, “my uncle”")],
  "1632": [("Cardenal Borja", "El cardenal Borja", "recibe", "Cardinal Borja", "recipient"), ("Fernando II", "Fernando II", "emperador", "Ferdinand II", "Emperor"),
   ("Urbano VIII", "Urbano VIII", "el papa", "Urban VIII", "the pope"), ("Luis XIII", "Luis XIII", "rey de Francia", "Louis XIII", "King of France")],
  "1675": [("Pascual de Aragón", "Pascual de Aragón", "escribe y recibe", "Pascual de Aragón", "writer and recipient"), ("Carlos II", "Carlos II", "el rey de catorce años; aquí, mayor", "Charles II", "the fourteen-year-old king; here, older"),

@@ -26,7 +26,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Four of the ten keys we worked out ourselves came from a letter like that; the eleventh, that of 1524, was reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Four of the ten keys we worked out ourselves came from a letter like that; two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -43,6 +43,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Half | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
+| 1629 | [The Palatinate as a bargaining chip](#carta-1629) | Philip IV → the Marquis of Aytona, ambassador in Flanders | Thanks to the Emperor for his help, and what to get for the Palatinate | All of one; two thirds of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630) |
 | 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
 | About 1675 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín | Who will rule when Charles II comes of age | Almost all | [See entry](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all | [See entry](https://cyphersolver.com/ronquillo1687.html) |
@@ -52,7 +53,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 - **Spies and secret couriers:** [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
 - **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [Plotting around a fourteen-year-old king](#carta-1675)
 - **Rome and the popes:** [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
-- **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [The secret post from Constantinople](#carta-1632)
+- **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632)
 - **England seen from the embassy:** [An ambassador at a hostile court](#carta-1624) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
@@ -64,11 +65,11 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | Technique | How it works | Example | Letters |
 |:---|:---|:---|:---:|
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
-| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
-| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1675](#carta-1675) |
+| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
-| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
+| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
@@ -484,6 +485,49 @@ The Spanish ambassador complains of the insolence with which people write in Lon
 
 ---
 
+<a id="carta-1629"></a>
+
+### 1629 · The Palatinate as a bargaining chip
+
+**Philip IV** → **The Marquis of Aytona, ambassador in Flanders**  
+*Madrid, 26 July 1629: two letters of the same day. Mss/2361, ff. 378r-379r and 384r-v.*
+
+Two letters of the same day from the king to his ambassador. In one he asks him to thank the Emperor for relieving Bois-le-Duc, in Flanders. In the other he explains that nothing can be done in Italy unless the Emperor breaks with France, and asks him to press for something in exchange for the Palatinate.
+
+[![Lines in Spanish and, below, eight lines of numbers and syllables such as “fan”, “pon”, “xer” and “ven 128”](docs/img/1629_aytona.jpg)](https://github.com/coforfe/cartas-aytona-1629/blob/main/lectura_carta_aytona_1629.en.md)
+
+*The first letter. The clear text ends, “del estado de Milán para aquellas materias” (from the State of Milan for those matters), and the cipher begins. Photo: Biblioteca Nacional de España, Mss/2361, CC BY 4.0; cropped.*
+
+**Why it was written.** It was the Thirty Years' War. In 1629 the Dutch besieged Bois-le-Duc ('s-Hertogenbosch), and the Emperor, Philip IV's ally, sent troops to relieve it. In Italy, Spain was fighting France over the succession of Mantua. The Palatinate, conquered in the 1620s, was still held by Spanish and imperial troops.
+
+**What was worrying them.** How to make the Emperor commit himself. The king wanted him to break with France and, in return for giving back the Palatinate, a perpetual offensive and defensive league of the Empire with Spain. Bois-le-Duc surrendered in September 1629.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Portrait of Ferdinand II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor">Ferdinand II</a></b><br>the Emperor, “my uncle”</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Philip IV](https://en.wikipedia.org/wiki/Philip_IV_of_Spain)**, King of Spain.
+- *Recipient:* the **[Marquis of Aytona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona)**, Francisco de Moncada, ambassador extraordinary in Flanders.
+- *Mentioned:* the **[Emperor Ferdinand II](https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor)**, “my uncle”; his son the **[King of Hungary](https://en.wikipedia.org/wiki/Ferdinand_III,_Holy_Roman_Emperor)**, the future Ferdinand III; the Infanta **[Isabella Clara Eugenia](https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia)**, governor of Flanders, “my aunt”; **[Wallenstein](https://en.wikipedia.org/wiki/Albrecht_von_Wallenstein)**, “the Duke of Fritland”; and a “Bruneau” who makes a proposal about the Palatinate (inferred reading).
+
+**How it was enciphered.** *Numbers and swapped syllables, with many words as numbers.* This is Philip IV's “cipher A”. Numbers 1 to 99 stand for letters or syllables, several for each one (9 is “n”, 65 is “la”), and numbers 100 to 260 for whole words: 128 is “Emperador” and 222 “Italia”. There are also letter groups that stand for another syllable (“fan” is “que”, “ven” is “el”) and single signs, some of them nulls. Brice Dudout reconstructed the key on Cyphersolver from fourteen letters of the same years. Here it has been tested unchanged.
+
+![Two lines of numbers and syllables and, below in red, their values](docs/img/1629_ejemplo.jpg)
+
+*“ven 128” is “el Emperador” (the Emperor); below, “gente de guerra para el socorro de…” (troops for the relief of…). Photo: Biblioteca Nacional de España, Mss/2361, CC BY 4.0; cropped, with the values added.*
+
+> **One letter with its solution of the time and one without.** The letter about Bois-le-Duc carries its decipherment of the time below it, so we are not the first to read that part; it served to test the key. The other has no decipherment and we have found no earlier reading: about two thirds of its cipher reads with reasonable confidence. The key is not ours: it is Brice Dudout's K6A, on Cyphersolver, used unchanged.
+
+➜ **[Read the letters](https://github.com/coforfe/cartas-aytona-1629/blob/main/lectura_carta_aytona_1629.en.md)** · [See the key](https://github.com/coforfe/cartas-aytona-1629/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-aytona-1629/blob/main/README.md#recent-changes-and-conclusions) · [The key on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4441)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1632"></a>
 
 ### 1632 · The secret post from Constantinople
@@ -623,7 +667,7 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Ten of these twelve letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524 to them. When each one is finished we send the key and the reading there, so that others can check them. Ten are now recorded, and the Venice letters of 1572 and 1524 have been notified. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Eleven of these thirteen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524 to them. When each one is finished we send the key and the reading there, so that others can check them. Ten are now recorded, and the Venice letters of 1572 and 1524 and the Aytona letters of 1629 have been notified. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
@@ -646,6 +690,7 @@ What each letter says comes from its own study. The context is our summary, from
 - **1575, Genoa:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
+- **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
@@ -686,8 +731,8 @@ The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cro
 - **Pietro Aldobrandini:** anonymous engraving, before 1621. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg)
 - **Carlos Coloma:** engraving by Paulus Pontius after Van Dyck, before 1658. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg)
 - **The Count-Duke of Olivares:** Diego Velázquez, 1638. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg)
-- **Cardinal Borja:** after Velázquez, about 1643. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG)
 - **Ferdinand II:** anonymous, 1614. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+- **Cardinal Borja:** after Velázquez, about 1643. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG)
 - **Urban VIII:** Pietro da Cortona, about 1624-1627. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_%28ca._1624-1627%29_-_Google_Art_Project_-_edited.jpg)
 - **Louis XIII:** Philippe de Champaigne, between 1622 and 1639. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LouisXIII.jpg)
 - **Pascual de Aragón:** anonymous, 18th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg)

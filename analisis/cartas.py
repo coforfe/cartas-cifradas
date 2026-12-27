@@ -8,7 +8,7 @@ CARTAS = [
   es=dict(
    fecha="1524", titulo="Venecia, aliada a regañadientes", de="Alonso Sánchez, embajador en Venecia", a="Carlos V",
    corto="Pedir a Venecia dinero y gente para defender Italia de Francia", estado="Una entera; de la otra, un tercio",
-   leer="Leer las cartas", ficha_cy="La clave en Cyphersolver", lect="README.es.md#qué-dicen-las-cartas-en-español-y-en-inglés", apartado="cambios-recientes-y-conclusiones",
+   leer="Leer las cartas", ficha_cy="Ficha en Cyphersolver", lect="README.es.md#qué-dicen-las-cartas-en-español-y-en-inglés", apartado="cambios-recientes-y-conclusiones",
    datos="Venecia, 6 de mayo y 1 de septiembre de 1524",
    alt="Cuatro renglones en castellano y, debajo, renglones de grupos de letras como «ho», «xig» y «pac»",
    pie="El principio de la carta de septiembre. Arriba, en claro: «Haviendo me escrito el embaxador de V. Md. que esta en Genova…». Debajo empieza la cifra.",
@@ -24,7 +24,7 @@ CARTAS = [
   en=dict(
    fecha="1524", titulo="Venice, a reluctant ally", de="Alonso Sánchez, ambassador in Venice", a="Charles V",
    corto="Asking Venice for money and men to defend Italy against France", estado="All of one; a third of the other",
-   leer="Read the letters", ficha_cy="The key on Cyphersolver", lect="README.md#what-the-letters-say-in-spanish-and-english", apartado="recent-changes-and-conclusions",
+   leer="Read the letters", ficha_cy="Entry on Cyphersolver", lect="README.md#what-the-letters-say-in-spanish-and-english", apartado="recent-changes-and-conclusions",
    datos="Venice, 6 May and 1 September 1524",
    alt="Four lines in Spanish and, below, lines of letter groups such as “ho”, “xig” and “pac”",
    pie="The beginning of the September letter. Above, in clear: “Haviendo me escrito el embaxador de V. Md. que esta en Genova…” (the ambassador of Your Majesty in Genoa having written to me…). The cipher starts below.",
@@ -103,7 +103,7 @@ CARTAS = [
   es=dict(
    fecha="1572", titulo="Venecia desconfía de don Juan", de="Diego Guzmán de Silva, embajador en Venecia", a="Don Juan de Austria",
    corto="Los aliados sospechan que don Juan no quiere seguir la guerra", estado="Casi entera",
-   leer="Ver el descifrado de la época", ficha_cy="Ficha en Cyphersolver, aún sin actualizar", lect="resultados/entrelineas_f259.txt", apartado="la-clave-de-1573-lee-una-carta-de-1572--27-de-diciembre-de-2026",
+   leer="Ver el descifrado de la época", ficha_cy="Ficha en Cyphersolver", lect="resultados/entrelineas_f259.txt", apartado="la-clave-de-1573-lee-una-carta-de-1572--27-de-diciembre-de-2026",
    datos="Venecia, 12 de septiembre de 1572",
    alt="Renglones de números y, encima de cada uno, su descifrado en letra pequeña; un recuadro rojo marca el primero",
    pie="Los números son la cifra. Encima, en letra pequeña, el descifrado que se escribió al recibirla. El recuadro dice «y con sospecha de que V. Ex.ª tenía pensamiento de no…», y sigue «passar adelante».",
@@ -119,7 +119,7 @@ CARTAS = [
   en=dict(
    fecha="1572", titulo="Venice distrusts Don John", de="Diego Guzmán de Silva, ambassador in Venice", a="Don John of Austria",
    corto="The allies suspect that Don John does not want to go on with the war", estado="Almost all",
-   leer="See the decipherment of the time (in Spanish)", ficha_cy="Entry on Cyphersolver, not yet updated", lect="resultados/entrelineas_f259.txt", apartado="the-1573-key-reads-a-letter-of-1572--27-december-2026",
+   leer="See the decipherment of the time (in Spanish)", ficha_cy="Entry on Cyphersolver", lect="resultados/entrelineas_f259.txt", apartado="the-1573-key-reads-a-letter-of-1572--27-december-2026",
    datos="Venice, 12 September 1572",
    alt="Lines of numbers and, above each one, its decipherment in small writing; a red box marks the first",
    pie="The numbers are the cipher. Above, in small writing, the decipherment added when it was received. The box reads “and with suspicion that Your Excellency was thinking of not…”, and it goes on “going forward”.",
@@ -325,7 +325,7 @@ CARTAS = [
   es=dict(
    fecha="1629", titulo="El Palatinado como moneda de cambio", de="Felipe IV", a="El marqués de Aytona, embajador en Flandes",
    corto="Gracias al Emperador por su ayuda, y qué sacar del Palatinado", estado="Una entera; de la otra, dos tercios",
-   leer="Leer las cartas", ficha_cy="La clave en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
+   leer="Leer las cartas", ficha_cy="Ficha en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
    datos="Madrid, 26 de julio de 1629: dos cartas del mismo día",
    alt="Renglones en castellano y, debajo, ocho renglones de números y sílabas como «fan», «pon», «xer» y «ven 128»",
    pie="La primera carta. Acaba el texto en claro, «del estado de Milán para aquellas materias», y empieza la cifra.",
@@ -341,7 +341,7 @@ CARTAS = [
   en=dict(
    fecha="1629", titulo="The Palatinate as a bargaining chip", de="Philip IV", a="The Marquis of Aytona, ambassador in Flanders",
    corto="Thanks to the Emperor for his help, and what to get for the Palatinate", estado="All of one; two thirds of the other",
-   leer="Read the letters", ficha_cy="The key on Cyphersolver", apartado="recent-changes-and-conclusions",
+   leer="Read the letters", ficha_cy="Entry on Cyphersolver", apartado="recent-changes-and-conclusions",
    datos="Madrid, 26 July 1629: two letters of the same day",
    alt="Lines in Spanish and, below, eight lines of numbers and syllables such as “fan”, “pon”, “xer” and “ven 128”",
    pie="The first letter. The clear text ends, “del estado de Milán para aquellas materias” (from the State of Milan for those matters), and the cipher begins.",

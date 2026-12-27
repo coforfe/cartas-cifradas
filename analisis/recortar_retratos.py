@@ -3,7 +3,7 @@ Cada recorte: centro horizontal, borde de arriba y ancho, en fracción de la ima
 import json, pathlib, sys, unicodedata
 from PIL import Image
 raiz = pathlib.Path(sys.argv[1]).resolve(); R = {r["persona"]: r for r in json.loads((raiz / "docs/img/retratos/registro.json").read_text())}
-C = {"Carlos V": (.34,.19,.46), "Delfín Francisco": (.46,.06,.72), "Enrique II": (.50,.04,.80), "Leonor de Austria": (.44,0,.72), "Anne de Montmorency": (.50,0,.76),
+C = {"Duque de Borbón": (.47,.13,.68), "Fernando de Austria": (.53,.01,.76), "Carlos V": (.34,.19,.46), "Delfín Francisco": (.46,.06,.72), "Enrique II": (.50,.04,.80), "Leonor de Austria": (.44,0,.72), "Anne de Montmorency": (.50,0,.76),
  "Duque de Alba": (.49,.02,.52), "Francisco de los Cobos": (.46,.04,.72), "Granvela": (.51,.06,.50), "Duque de Urbino": (.49,.13,.46), "Carlos III de Saboya": (.52,0,.95), "Francisco I": (.52,0,.66),
  "Nuncio Facchinetti": (.48,.055,.72), "Don Juan de Austria": (.49,.02,.50), "Catalina de Médicis": (.59,.06,.48), "Duque de Alençon": (.52,.03,.85), "Enrique III": (.46,.02,.50), "Mariscal de Montmorency": (.50,.02,.86),
  "Birague": (.48,.06,.66), "Retz": (.48,.04,.72), "Cheverny": (.56,.09,.72), "Cardenal Morone": (.51,.12,.60), "Felipe II": (.48,.02,.55), "Carlos Manuel I": (.54,.07,.72), "Felipe III": (.51,.10,.40),

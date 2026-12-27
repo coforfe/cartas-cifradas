@@ -96,6 +96,8 @@ Dos cartas del embajador de Carlos V en Venecia. En la de mayo cuenta que el pro
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe las cartas</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Beauregard_-_Charles_of_Bourbon.jpg"><img src="docs/img/retratos/1524_duque_de_borbon.jpg" width="110" alt="Retrato de Duque de Borbón"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_III_de_Borb%C3%B3n">Duque de Borbón</a></b><br>pasado al Emperador</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Hans_Bocksberger_(I)_-_Emperor_Ferdinand_I_-_WGA02326.jpg"><img src="docs/img/retratos/1524_fernando_de_austria.jpg" width="110" alt="Retrato de Don Fernando"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_I_del_Sacro_Imperio_Romano_Germ%C3%A1nico">Don Fernando</a></b><br>hermano del Emperador</sub></td>
 </tr>
 </table>
 
@@ -655,6 +657,8 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 - **Enrique, futuro Enrique II:** taller de François Clouet, 1559. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_%28altered%29.jpg)
 - **Leonor de Austria:** Joos van Cleve, hacia 1530. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg)
 - **Anne de Montmorency:** Corneille de Lyon, hacia 1533-1536. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg)
+- **Duque de Borbón:** anónimo francés, siglo XVI; castillo de Beauregard. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Beauregard_-_Charles_of_Bourbon.jpg)
+- **Don Fernando:** Hans Bocksberger el Viejo, siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hans_Bocksberger_%28I%29_-_Emperor_Ferdinand_I_-_WGA02326.jpg)
 - **El duque de Alba:** Antonio Moro, 1557. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg)
 - **Francisco de los Cobos:** Jan Gossaert, hacia 1530-1532. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Gossaert_%28called_Mabuse%29_%28Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg)
 - **Granvela:** atribuido a Tiziano, 1548. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Titien_%28attribu%C3%A9_%C3%A0%29_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg)

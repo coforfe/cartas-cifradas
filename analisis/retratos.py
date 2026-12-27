@@ -8,7 +8,9 @@ RETRATOS = {
   ("Enrique II", "Enrique, futuro Enrique II", "rehén; aquí, ya rey", "Henry, the future Henry II", "hostage; here, already king"),
   ("Leonor de Austria", "Leonor de Austria", "reina de Francia", "Eleanor of Austria", "Queen of France"),
   ("Anne de Montmorency", "Anne de Montmorency", "gran maestre de Francia", "Anne de Montmorency", "Grand Master of France")],
- "1524": [("Carlos V", "Carlos V", "recibe las cartas", "Charles V", "recipient")],
+ "1524": [("Carlos V", "Carlos V", "recibe las cartas", "Charles V", "recipient"),
+  ("Duque de Borbón", "Duque de Borbón", "pasado al Emperador", "Duke of Bourbon", "gone over to the Emperor"),
+  ("Fernando de Austria", "Don Fernando", "hermano del Emperador", "Ferdinand of Austria", "the Emperor's brother")],
  "1536": [("Duque de Alba", "El duque de Alba", "ofrece el dinero, según el rumor", "The Duke of Alba", "offers the money, rumour has it"),
   ("Francisco de los Cobos", "Francisco de los Cobos", "ministro del Emperador", "Francisco de los Cobos", "the Emperor's minister"),
   ("Granvela", "Granvela", "ministro del Emperador", "Granvelle", "the Emperor's minister"),
@@ -38,6 +40,7 @@ RETRATOS = {
  "1687": [("Pedro Ronquillo", "Pedro Ronquillo", "escribe", "Pedro Ronquillo", "writer"), ("María de Módena", "María de Módena", "reina de Inglaterra", "Mary of Modena", "Queen of England")],
 }
 CREDITOS = {
+ "Duque de Borbón": ("anónimo francés, siglo XVI; castillo de Beauregard", "anonymous French painter, 16th century; Château de Beauregard"), "Fernando de Austria": ("Hans Bocksberger el Viejo, siglo XVI", "Hans Bocksberger the Elder, 16th century"),
  "Carlos V": ("atribuido a Tiziano, 1548", "attributed to Titian, 1548"), "Delfín Francisco": ("a la manera de Corneille de Lyon, siglo XVI", "manner of Corneille de Lyon, 16th century"),
  "Enrique II": ("taller de François Clouet, 1559", "workshop of François Clouet, 1559"), "Leonor de Austria": ("Joos van Cleve, hacia 1530", "Joos van Cleve, about 1530"),
  "Anne de Montmorency": ("Corneille de Lyon, hacia 1533-1536", "Corneille de Lyon, about 1533-1536"), "Duque de Alba": ("Antonio Moro, 1557", "Antonis Mor, 1557"),

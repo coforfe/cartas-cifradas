@@ -89,6 +89,8 @@ CARTAS = {
 }
 
 RETRATOS = {
+ 'Duque de Borbón': 'borbon',
+ 'Fernando de Austria': 'fernando1',
  'Nuncio Facchinetti': 'inocencio',
  'Carlos V': 'Q32500',
  'Delfín Francisco': 'Q378825',

@@ -96,6 +96,8 @@ Two letters from Charles V's ambassador in Venice. In May he reports that the Ve
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Beauregard_-_Charles_of_Bourbon.jpg"><img src="docs/img/retratos/1524_duque_de_borbon.jpg" width="110" alt="Portrait of Duke of Bourbon"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon">Duke of Bourbon</a></b><br>gone over to the Emperor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Hans_Bocksberger_(I)_-_Emperor_Ferdinand_I_-_WGA02326.jpg"><img src="docs/img/retratos/1524_fernando_de_austria.jpg" width="110" alt="Portrait of Ferdinand of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferdinand_I,_Holy_Roman_Emperor">Ferdinand of Austria</a></b><br>the Emperor's brother</sub></td>
 </tr>
 </table>
 
@@ -655,6 +657,8 @@ The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cro
 - **Henry, the future Henry II:** workshop of François Clouet, 1559. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_%28altered%29.jpg)
 - **Eleanor of Austria:** Joos van Cleve, about 1530. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg)
 - **Anne de Montmorency:** Corneille de Lyon, about 1533-1536. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg)
+- **Duke of Bourbon:** anonymous French painter, 16th century; Château de Beauregard. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Beauregard_-_Charles_of_Bourbon.jpg)
+- **Ferdinand of Austria:** Hans Bocksberger the Elder, 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hans_Bocksberger_%28I%29_-_Emperor_Ferdinand_I_-_WGA02326.jpg)
 - **The Duke of Alba:** Antonis Mor, 1557. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg)
 - **Francisco de los Cobos:** Jan Gossaert, about 1530-1532. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Gossaert_%28called_Mabuse%29_%28Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg)
 - **Granvelle:** attributed to Titian, 1548. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Titien_%28attribu%C3%A9_%C3%A0%29_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg)

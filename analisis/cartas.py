@@ -259,7 +259,7 @@ CARTAS = [
   es=dict(
    fecha="1610", titulo="Carlos Roca, bajo la protección del rey", de="Felipe III", a="Carlos Roca",
    corto="El rey promete protección a Carlos Roca y lo manda al gobernador de Milán", estado="Una entera; la otra, en parte",
-   leer="Leer las cartas", ficha_cy="Avisada; aún sin ficha", apartado="cambios-recientes-y-conclusiones",
+   leer="Leer las cartas", ficha_cy="Ficha en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
    datos="Valladolid, 10 de abril de 1610: dos cartas sobre el mismo asunto",
    alt="A la izquierda, una copia en letra corriente; a la derecha, la misma carta en números y sílabas",
    pie="La segunda carta. A la izquierda, su copia en claro de la época; a la derecha, la cifra. Las dos empiezan «La copia de la carta de Su Magestad para Carlos Roca».",
@@ -276,7 +276,7 @@ CARTAS = [
   en=dict(
    fecha="1610", titulo="Carlos Roca, under the king's protection", de="Philip III", a="Carlos Roca",
    corto="The king promises Carlos Roca protection and sends him to the governor of Milan", estado="All of one; the other in part",
-   leer="Read the letters", ficha_cy="Notified; no entry yet", apartado="recent-changes-and-conclusions",
+   leer="Read the letters", ficha_cy="Entry on Cyphersolver", apartado="recent-changes-and-conclusions",
    datos="Valladolid, 10 April 1610: two letters on the same matter",
    alt="Left, a copy in ordinary handwriting; right, the same letter in numbers and syllables",
    pie="The second letter. Left, its clear copy of the time; right, the cipher. Both begin “La copia de la carta de Su Magestad para Carlos Roca” (Copy of His Majesty's letter to Carlos Roca).",

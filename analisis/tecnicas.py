@@ -85,7 +85,7 @@ TECNICAS = {
       "One syllable is written and another with the same vowel is read: “san, sen, sin, son, sun” are “la, le, li, lo, lu”. At first sight it almost looks like a language. Single letters are written as numbers, several for the commonest ones, and many words have a number of their own. Since those words occur only once, 49 signs remain unread, and that is why only separate phrases can be understood.",
       "A line of syllables and, below in red, the syllable each one stands for",
       "“Sin medios para defenderse, y no…” (Without means to defend themselves, and not…). “Para” is written “xar al”.")),
- "1610": dict(ficha="https://github.com/dbourdeau/cyphersolver/issues/4479", aviso=[4479],
+ "1610": dict(ficha="https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610", aviso=[4479],
   es=("Sílabas cambiadas por otras con la misma vocal, números y lista de palabras",
       "Los números de una y dos cifras valen letras o sílabas (15 es «a», 54 es «de»), y los de tres, palabras enteras: 230 es «Su Magestad». Los grupos de letras conservan la vocal y cambian la consonante por marcos fijos: «fal, fel, fol» son «la, le, lo», y «Ja, Je» son «sa, se». Algunos grupos valen una palabra: «bus» es «carta» y «pan», «rey». Es la cifra de Felipe III de 1610 que ya había reconstruido [Alberto Garvía García](https://doi.org/10.5281/zenodo.24174363) (Zenodo, 2026; en Cyphersolver, [`anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610)). Nosotros la reconstruimos aparte, sin saberlo, con otra carta del rey a Fuentes que trae su texto en claro, y pasó dos pruebas con la predicción sellada.",
       "Un renglón de números y sílabas y, debajo en rojo, lo que vale cada uno",

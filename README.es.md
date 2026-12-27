@@ -498,7 +498,7 @@ Dos cartas del rey a su embajador del mismo día. En una le encarga dar las grac
 
 *La primera carta. Acaba el texto en claro, «del estado de Milán para aquellas materias», y empieza la cifra. Foto: Biblioteca Nacional de España, Mss/2361, CC BY 4.0; recortada.*
 
-**Por qué se escribió.** Era la guerra de los Treinta Años. En 1629 los holandeses sitiaban Bolduque ('s-Hertogenbosch), y el Emperador, aliado de Felipe IV, mandó tropas para socorrerla. En Italia, España luchaba con Francia por la sucesión de Mantua. El Palatinado, conquistado en los años veinte, seguía en manos españolas e imperiales.
+**Por qué se escribió.** Era la guerra de los Treinta Años. En 1629 los holandeses sitiaban Bolduque ('s-Hertogenbosch), y el Emperador, aliado de Felipe IV, mandó tropas para socorrerla. En Italia, España luchaba con Francia por la sucesión de Mantua. El Palatinado, conquistado unos años antes, seguía en manos españolas e imperiales.
 
 **Qué preocupaba.** Cómo obligar al Emperador a comprometerse. El rey quería que rompiera con Francia y, a cambio de devolver el Palatinado, una liga perpetua, ofensiva y defensiva, del Imperio con España. Bolduque se rindió en septiembre de 1629.
 

@@ -498,7 +498,7 @@ Two letters of the same day from the king to his ambassador. In one he asks him 
 
 *The first letter. The clear text ends, “del estado de Milán para aquellas materias” (from the State of Milan for those matters), and the cipher begins. Photo: Biblioteca Nacional de España, Mss/2361, CC BY 4.0; cropped.*
 
-**Why it was written.** It was the Thirty Years' War. In 1629 the Dutch besieged Bois-le-Duc ('s-Hertogenbosch), and the Emperor, Philip IV's ally, sent troops to relieve it. In Italy, Spain was fighting France over the succession of Mantua. The Palatinate, conquered in the 1620s, was still held by Spanish and imperial troops.
+**Why it was written.** It was the Thirty Years' War. In 1629 the Dutch besieged Bois-le-Duc ('s-Hertogenbosch), and the Emperor, Philip IV's ally, sent troops to relieve it. In Italy, Spain was fighting France over the succession of Mantua. The Palatinate, conquered a few years earlier, was still held by Spanish and imperial troops.
 
 **What was worrying them.** How to make the Emperor commit himself. The king wanted him to break with France and, in return for giving back the Palatinate, a perpetual offensive and defensive league of the Empire with Spain. Bois-le-Duc surrendered in September 1629.
 

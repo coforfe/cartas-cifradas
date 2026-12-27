@@ -294,7 +294,7 @@ CARTAS = [
    alt="Renglones en castellano y, debajo, ocho renglones de números y sílabas como «fan», «pon», «xer» y «ven 128»",
    pie="La primera carta. Acaba el texto en claro, «del estado de Milán para aquellas materias», y empieza la cifra.",
    intro="Dos cartas del rey a su embajador del mismo día. En una le encarga dar las gracias al Emperador por el socorro de Bolduque, en Flandes. En la otra explica que en Italia no se puede hacer nada si el Emperador no rompe con Francia, y le pide insistir en sacar algo del Palatinado.",
-   contexto="Era la guerra de los Treinta Años. En 1629 los holandeses sitiaban Bolduque ('s-Hertogenbosch), y el Emperador, aliado de Felipe IV, mandó tropas para socorrerla. En Italia, España luchaba con Francia por la sucesión de Mantua. El Palatinado, conquistado en los años veinte, seguía en manos españolas e imperiales.",
+   contexto="Era la guerra de los Treinta Años. En 1629 los holandeses sitiaban Bolduque ('s-Hertogenbosch), y el Emperador, aliado de Felipe IV, mandó tropas para socorrerla. En Italia, España luchaba con Francia por la sucesión de Mantua. El Palatinado, conquistado unos años antes, seguía en manos españolas e imperiales.",
    problema="Cómo obligar al Emperador a comprometerse. El rey quería que rompiera con Francia y, a cambio de devolver el Palatinado, una liga perpetua, ofensiva y defensiva, del Imperio con España. Bolduque se rindió en septiembre de 1629.",
    personas=[
     ("Escribe", "**Felipe IV**, rey de España."),
@@ -310,7 +310,7 @@ CARTAS = [
    alt="Lines in Spanish and, below, eight lines of numbers and syllables such as “fan”, “pon”, “xer” and “ven 128”",
    pie="The first letter. The clear text ends, “del estado de Milán para aquellas materias” (from the State of Milan for those matters), and the cipher begins.",
    intro="Two letters of the same day from the king to his ambassador. In one he asks him to thank the Emperor for relieving Bois-le-Duc, in Flanders. In the other he explains that nothing can be done in Italy unless the Emperor breaks with France, and asks him to press for something in exchange for the Palatinate.",
-   contexto="It was the Thirty Years' War. In 1629 the Dutch besieged Bois-le-Duc ('s-Hertogenbosch), and the Emperor, Philip IV's ally, sent troops to relieve it. In Italy, Spain was fighting France over the succession of Mantua. The Palatinate, conquered in the 1620s, was still held by Spanish and imperial troops.",
+   contexto="It was the Thirty Years' War. In 1629 the Dutch besieged Bois-le-Duc ('s-Hertogenbosch), and the Emperor, Philip IV's ally, sent troops to relieve it. In Italy, Spain was fighting France over the succession of Mantua. The Palatinate, conquered a few years earlier, was still held by Spanish and imperial troops.",
    problema="How to make the Emperor commit himself. The king wanted him to break with France and, in return for giving back the Palatinate, a perpetual offensive and defensive league of the Empire with Spain. Bois-le-Duc surrendered in September 1629.",
    personas=[
     ("Writer", "**Philip IV**, King of Spain."),

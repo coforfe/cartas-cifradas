@@ -272,7 +272,7 @@ CARTAS = [
     ("Se menciona a", "el **conde de Fuentes**, Pedro Enríquez de Acevedo, gobernador de Milán, que murió en julio de 1610; y el Emperador, «mi señor, que haya gloria», a quien sirvieron los antepasados de Roca."),
     ("Firma la nota", "**Andrés de Prada**, secretario de Estado."),
    ],
-   nota="**Una copia de la época que lo confirma.** La clave no estaba en ninguna parte: la reconstruimos con otra carta del mismo año que trae su texto en claro, en otro tomo de la Biblioteca. Después apareció, dos hojas antes de la cifra, la copia en claro de la segunda carta. La clave, cerrada antes de mirarla, reproduce el 67 % de sus letras; la mejor de 200 claves barajadas, el 25 %."),
+   nota="**Una copia de la época que lo confirma.** Reconstruimos la clave con otra carta del mismo año que trae su texto en claro, en otro tomo de la Biblioteca; luego supimos que Alberto Garvía García ya la había publicado (Zenodo, 2026) y que Cyphersolver la tenía, y las dos coinciden en lo principal. Después apareció, dos hojas antes de la cifra, la copia en claro de la segunda carta. La clave, cerrada antes de mirarla, reproduce el 67 % de sus letras; la mejor de 200 claves barajadas, el 25 %."),
   en=dict(
    fecha="1610", titulo="Carlos Roca, under the king's protection", de="Philip III", a="Carlos Roca",
    corto="The king promises Carlos Roca protection and sends him to the governor of Milan", estado="All of one; the other in part",
@@ -289,7 +289,7 @@ CARTAS = [
     ("Mentioned", "the **Count of Fuentes**, Pedro Enríquez de Acevedo, governor of Milan, who died in July 1610; and the Emperor, “my lord, may he be in glory”, whom Roca's forebears served."),
     ("Signs the note", "**Andrés de Prada**, secretary of state."),
    ],
-   nota="**A copy of the time that confirms it.** The key was nowhere to be found: we rebuilt it from another letter of the same year that carries its clear text, in another volume of the Library. Later, two leaves before the cipher, the clear copy of the second letter turned up. The key, closed before looking at it, reproduces 67% of its letters; the best of 200 shuffled keys, 25%.")),
+   nota="**A copy of the time that confirms it.** We rebuilt the key from another letter of the same year that carries its clear text, in another volume of the Library; we later learnt that Alberto Garvía García had already published it (Zenodo, 2026) and that Cyphersolver held it, and the two agree on the main values. Later, two leaves before the cipher, the clear copy of the second letter turned up. The key, closed before looking at it, reproduces 67% of its letters; the best of 200 shuffled keys, 25%.")),
  dict(
   id="1624", repo="carta-londres-1624", lectura="lectura_carta_1624", img="1624_londres.jpg", mss="Mss/9373, ff. 235-236v", mss_en="Mss/9373, ff. 235-236v",
   es=dict(

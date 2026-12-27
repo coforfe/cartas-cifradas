@@ -61,7 +61,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Cuatro de estas diez claves salieron de una carta así.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Cuatro de las diez claves reunidas aquí salieron de una carta así.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.""",
   aviso="> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España.",
@@ -81,14 +81,14 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 | **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
 | **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1675](#carta-1675) |
-| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
+| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
 | **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.""",
   destino="""## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Nueve de estas diez entradas estaban en su catálogo como pendientes; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Las diez están ya registradas, con su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Diez de estas once cartas estaban en su catálogo, sin leer o con algo pendiente; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Diez están ya registradas y la de Venecia de 1572 está avisada. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
@@ -120,7 +120,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Four of these ten keys came from a letter like that.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Four of the ten keys gathered here came from a letter like that.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.""",
   aviso="> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain.",
@@ -140,14 +140,14 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
 | **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1675](#carta-1675) |
-| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
+| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
 | **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.""",
   destino="""## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Nine of these ten entries were pending in its catalogue; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. All ten are now recorded, with a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Ten of these eleven letters were in its catalogue, unread or with something pending; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. Ten are now recorded, and the 1572 letter from Venice has been notified. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
@@ -195,7 +195,7 @@ for L, t in T.items():
     o += ["", t["cifra"], "", t["una"], "", t["nota_bio"], ""]
     for c in m.CARTAS:
         d, url = c[L], m.G + c["repo"]
-        lect = f"{url}/blob/main/{c['lectura']}{t['sufijo']}"
+        lect = f"{url}/blob/main/" + (d.get("lect") or f"{c['lectura']}{t['sufijo']}")
         est = f"{url}/blob/main/{t['readme']}"
         mss = c["mss"] if L == "es" else c["mss_en"]
         o += [f"<a id=\"carta-{c['id']}\"></a>", "", f"### {d['fecha']} · {d['titulo']}", "",
@@ -213,7 +213,7 @@ for L, t in T.items():
               f"*{pie} {t['foto'].format(mss.split(',')[0], t['valores'])}*", ""]
         if d.get("nota"):
             o += ["> " + d["nota"], ""]
-        o += [f"➜ **[{t['leer']}]({lect})** · [{t['clave']}]({est}#{t['ancla']}) · [{t['estudio']}]({est}) · [{t['ficha_cy']}]({q.TECNICAS[c['id']]['ficha']}) · {avisos}", "", t["volver"], "", "---", ""]
+        o += [f"➜ **[{d.get('leer', t['leer'])}]({lect})** · [{t['clave']}]({est}#{t['ancla']}) · [{t['estudio']}]({est}{'#' + d['apartado'] if d.get('apartado') else ''}) · [{d.get('ficha_cy', t['ficha_cy'])}]({q.TECNICAS[c['id']]['ficha']}) · {avisos}", "", t["volver"], "", "---", ""]
     o += [t["destino"], "", t["fuentes"], ""]
     o += [f"- **{f[L]}:** " + " · ".join(f"[{n}]({u})" for n, u in v) for f, v in m.FUENTES]
     cr = t["creditos"]; k = 0 if L == "es" else 1

@@ -65,6 +65,40 @@ CARTAS = [
     ("Mentioned", "the **Duke of Alba**; **Francisco de los Cobos** and **Nicolas Perrenot de Granvelle**, the Emperor's ministers; the **Duke of Urbino**, a candidate for captain general; **Pedro de la Cueva**, who is losing favour; the **Duke of Savoy** and the **King of France**."),
    ])),
  dict(
+  id="1572", repo="carta-roma-1573", lectura=None, img="1572_venecia.jpg", mss="Mss/783, f. 259r-v", mss_en="Mss/783, f. 259r-v",
+  es=dict(
+   fecha="1572", titulo="Venecia desconfía de don Juan", de="Diego Guzmán de Silva, embajador en Venecia", a="Don Juan de Austria",
+   corto="Los aliados sospechan que don Juan no quiere seguir la guerra", estado="Casi entera",
+   leer="Ver el descifrado de la época", ficha_cy="Ficha en Cyphersolver, aún sin actualizar", lect="resultados/entrelineas_f259.txt", apartado="la-clave-de-1573-lee-una-carta-de-1572--27-de-diciembre-de-2026",
+   datos="Venecia, 12 de septiembre de 1572",
+   alt="Renglones de números y, encima de cada uno, su descifrado en letra pequeña; un recuadro rojo marca el primero",
+   pie="Los números son la cifra. Encima, en letra pequeña, el descifrado que se escribió al recibirla. El recuadro dice «y con sospecha de que V. Ex.ª tenía pensamiento de no…», y sigue «passar adelante».",
+   intro="Venecia cree que don Juan de Austria no quiere seguir la campaña contra los turcos. El embajador español se lo cuenta en cifra y busca la manera de tranquilizar a los venecianos.",
+   contexto="Era el verano siguiente a Lepanto y los aliados, España, el papa y Venecia, volvían a salir contra los turcos. Una parte de la flota se había adelantado sin don Juan. Él llegó a Corfú, no la encontró y le ordenó volver. En Venecia lo supieron por cartas del 28 de agosto y se alarmaron.",
+   problema="Que la alianza se rompiera por la desconfianza. Algunos venecianos pensaban que a don Juan no lo detenía el mal tiempo, sino el enfado porque no lo habían esperado en Corfú. «Como son muchos y sospechosos, qualquiera cosa les mue[ve]», escribe Guzmán. Como nadie se lo había dicho a él abiertamente, prefirió no dar explicaciones y se lo contó al nuncio, que habló con ellos y los calmó. La flota había salido por fin de Corfú el 8 de septiembre, cuatro días antes de esta carta. La campaña fracasó ante Navarino, y en marzo Venecia firmó la paz por su cuenta.",
+   personas=[
+    ("Escribe", "**Diego Guzmán de Silva**, embajador de Felipe II en Venecia."),
+    ("Recibe", "**don Juan de Austria**, hermanastro de Felipe II y jefe de la flota aliada."),
+    ("Se menciona a", "«estos señores», el gobierno de Venecia; y el **nuncio**, el embajador del papa en Venecia, Giovanni Antonio Facchinetti, que años después fue el papa Inocencio IX."),
+   ],
+   nota="**Una carta que ya traía casi toda la solución.** El descifrado de la época está escrito entre los renglones, así que esa parte no la hemos leído nosotros por primera vez. Faltaba en los dos últimos renglones, que hemos leído con la clave de la carta de Roma de 1573: «es menester llevar todas este[…], porque son naturales en las repúblicas». Una palabra queda sin leer entera. La carta sirvió además para comprobar esa clave."),
+  en=dict(
+   fecha="1572", titulo="Venice distrusts Don John", de="Diego Guzmán de Silva, ambassador in Venice", a="Don John of Austria",
+   corto="The allies suspect that Don John does not want to go on with the war", estado="Almost all",
+   leer="See the decipherment of the time (in Spanish)", ficha_cy="Entry on Cyphersolver, not yet updated", lect="resultados/entrelineas_f259.txt", apartado="the-1573-key-reads-a-letter-of-1572--27-december-2026",
+   datos="Venice, 12 September 1572",
+   alt="Lines of numbers and, above each one, its decipherment in small writing; a red box marks the first",
+   pie="The numbers are the cipher. Above, in small writing, the decipherment added when it was received. The box reads “and with suspicion that Your Excellency was thinking of not…”, and it goes on “going forward”.",
+   intro="Venice believes that Don John of Austria does not want to go on with the campaign against the Turks. The Spanish ambassador tells him so in cipher and looks for a way to calm the Venetians.",
+   contexto="It was the summer after Lepanto, and the allies, Spain, the pope and Venice, were setting out against the Turks again. Part of the fleet had gone ahead without Don John. He reached Corfu, did not find it and ordered it to come back. Venice learned of this from letters of 28 August and took alarm.",
+   problema="That distrust might break the alliance. Some Venetians thought that what held Don John back was not bad weather but anger that they had not waited for him at Corfu. “As they are many and suspicious, anything moves them”, Guzmán writes. As nobody had said it to him openly, he chose not to offer explanations and told the nuncio, who spoke to them and calmed them. The fleet had at last left Corfu on 8 September, four days before this letter. The campaign failed at Navarino, and in March Venice signed a separate peace.",
+   personas=[
+    ("Writer", "**Diego Guzmán de Silva**, Philip II's ambassador in Venice."),
+    ("Recipient", "**Don John of Austria**, Philip II's half-brother and commander of the allied fleet."),
+    ("Mentioned", "“these lords”, the government of Venice; and the **nuncio**, the pope's ambassador in Venice, Giovanni Antonio Facchinetti, who years later became Pope Innocent IX."),
+   ],
+   nota="**A letter that already carried almost all of its solution.** The decipherment of the time is written between the lines, so we are not the first to read that part. It was missing from the last two lines, which we have read with the key of the 1573 letter from Rome: “es menester llevar todas este[…], porque son naturales en las repúblicas” (all these […] must be borne, for they are natural in republics). One word is not read in full. The letter also served to test that key.")),
+ dict(
   id="1573", repo="carta-roma-1573", lectura="lectura_carta_roma_1573", img="1573_roma.jpg", mss="Mss/783, f. 324r", mss_en="Mss/783, f. 324r",
   es=dict(
    fecha="1573", titulo="¿Es de fiar el espía?", de="Juan de Zúñiga, embajador en Roma", a="Don Juan de Austria",
@@ -314,7 +348,7 @@ TEMAS = [
  dict(es="Roma y los papas", en="Rome and the popes", ids=["1605", "1573", "1632"]),
  dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1530", "1536", "1575-paris", "1632"]),
  dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1624", "1687"]),
- dict(es="Las cartas a don Juan de Austria, tras Lepanto", en="The letters to Don John of Austria, after Lepanto", ids=["1573", "1575-paris", "1575-genova"]),
+ dict(es="Las cartas a don Juan de Austria, tras Lepanto", en="The letters to Don John of Austria, after Lepanto", ids=["1572", "1573", "1575-paris", "1575-genova"]),
  dict(es="Para empezar: la más corta y completa", en="To begin with: the shortest and most complete", ids=["1536"]),
 ]
 
@@ -322,6 +356,7 @@ W = "https://en.wikipedia.org/wiki/"
 FUENTES = [
  (dict(es="1530", en="1530"), [("Treaty of Cambrai", W + "Treaty_of_Cambrai"), ("The Ladies' Peace", "https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded")]),
  (dict(es="1536", en="1536"), [("Italian War of 1536-1538", W + "Italian_War_of_1536%E2%80%931538"), ("Francesco II Sforza", W + "Francesco_II_Sforza")]),
+ (dict(es="1572", en="1572"), [("Siege of Navarino (1572)", W + "Siege_of_Navarino_(1572)"), ("Innocenzo IX, DBI", "https://www.treccani.it/enciclopedia/papa-innocenzo-ix_(Dizionario-Biografico)/")]),
  (dict(es="1573", en="1573"), [("Holy League (1571)", W + "Holy_League_(1571)"), ("G. De Caro, «Barelli, Giovanni», DBI", "https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/")]),
  (dict(es="1575, París", en="1575, Paris"), [("Fifth War of Religion", "https://www.historyofwar.org/articles/wars_fifth_war_religion.html"), ("Truce of Champigny", "https://www.historyofwar.org/articles/truce_champigny.html")]),
  (dict(es="1575, Génova", en="1575, Genoa"), [("A. Pacini, Hispania 65/219, 2005", "https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159")]),

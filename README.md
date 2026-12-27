@@ -24,7 +24,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Four of these ten keys came from a letter like that.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Four of the ten keys gathered here came from a letter like that.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -34,6 +34,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 |:---:|:---|:---|:---|:---:|:---:|
 | 1530 | [Two princes in exchange for a treasure](#carta-1530) | Charles V → the Constable of Castile | How to exchange the King of France's sons for their ransom | Almost all | [See entry](https://cyphersolver.com/carlosv1530.html) |
 | 1536 | [The paper that should have been burned](#carta-1536) | The Count of Nieva → the Constable of Castile (probable) | A bribe of a hundred thousand ducats and the start of a war | All | [See entry](https://cyphersolver.com/nieva1536.html) |
+| 1572 | [Venice distrusts Don John](#carta-1572) | Diego Guzmán de Silva, ambassador in Venice → Don John of Austria | The allies suspect that Don John does not want to go on with the war | Almost all | [See entry](https://cyphersolver.com/solve/11982.html) |
 | 1573 | [Can the spy be trusted?](#carta-1573) | Juan de Zúñiga, ambassador in Rome → Don John of Austria | A report on a knight of Malta who promises too much | All | [See entry](https://cyphersolver.com/zuniga1573.html) |
 | 1575, October | [The French peace that frightened Spain](#carta-1575-paris) | Diego de Zúñiga, ambassador in France → Don John of Austria | Catherine de' Medici negotiates with her rebel son | Almost all | [See entry](https://cyphersolver.com/zuniga1575.html) |
 | 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
@@ -50,7 +51,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 - **Rome and the popes:** [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
 - **The rivalry with France:** [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [The secret post from Constantinople](#carta-1632)
 - **England seen from the embassy:** [An ambassador at a hostile court](#carta-1624) · [The rebellion he saw coming](#carta-1687)
-- **The letters to Don John of Austria, after Lepanto:** [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
+- **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
 
 ## The techniques at a glance
@@ -62,9 +63,9 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
 | **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1675](#carta-1675) |
-| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
+| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
 | **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
@@ -160,6 +161,49 @@ A single sheet of dangerous court rumours. The writer asks for it to be burned a
 *“Mucha duda se pone en que iremos…” (There is much doubt that we shall go…). In red, the letter each sign stands for. Photo: Biblioteca Nacional de España, Mss/1757, CC BY 4.0; cropped, with the values added.*
 
 ➜ **[Read the letter](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.en.md)** · [See the key](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/nieva1536.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4272)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1572"></a>
+
+### 1572 · Venice distrusts Don John
+
+**Diego Guzmán de Silva, ambassador in Venice** → **Don John of Austria**  
+*Venice, 12 September 1572. Mss/783, f. 259r-v.*
+
+Venice believes that Don John of Austria does not want to go on with the campaign against the Turks. The Spanish ambassador tells him so in cipher and looks for a way to calm the Venetians.
+
+[![Lines of numbers and, above each one, its decipherment in small writing; a red box marks the first](docs/img/1572_venecia.jpg)](https://github.com/coforfe/carta-roma-1573/blob/main/resultados/entrelineas_f259.txt)
+
+*The numbers are the cipher. Above, in small writing, the decipherment added when it was received. The box reads “and with suspicion that Your Excellency was thinking of not…”, and it goes on “going forward”. Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the mark added.*
+
+**Why it was written.** It was the summer after Lepanto, and the allies, Spain, the pope and Venice, were setting out against the Turks again. Part of the fleet had gone ahead without Don John. He reached Corfu, did not find it and ordered it to come back. Venice learned of this from letters of 28 August and took alarm.
+
+**What was worrying them.** That distrust might break the alliance. Some Venetians thought that what held Don John back was not bad weather but anger that they had not waited for him at Corfu. “As they are many and suspicious, anything moves them”, Guzmán writes. As nobody had said it to him openly, he chose not to offer explanations and told the nuncio, who spoke to them and calmed them. The fleet had at last left Corfu on 8 September, four days before this letter. The campaign failed at Navarino, and in March Venice signed a separate peace.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Diego Guzmán de Silva](https://en.wikipedia.org/wiki/Diego_Guzm%C3%A1n_de_Silva)**, Philip II's ambassador in Venice.
+- *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**, Philip II's half-brother and commander of the allied fleet.
+- *Mentioned:* “these lords”, the government of Venice; and the **[nuncio](https://en.wikipedia.org/wiki/Pope_Innocent_IX)**, the pope's ambassador in Venice, Giovanni Antonio Facchinetti, who years later became Pope Innocent IX.
+
+**How it was enciphered.** *The same table as the 1573 letter from Rome.* A number gives the consonant and a mark gives the vowel, as in the letter that follows. The table taken from papers of 1573, left untouched, gives 70 % of the letters of the decipherment of the time; the enlarged table gives 89 %. Shuffled tables never go above 12 %. This shows that Philip II's ambassadors and Don John were already using this key in 1572. One doubt remains: the sign that stands for “Corfu” here seems to stand for “money” in a letter of 1573.
+
+![A line of numbers with crosses and tails and, below in red, the letter or syllable each one stands for](docs/img/1572_ejemplo.jpg)
+
+*A line left undeciphered at the time: “es menester llevar todas este…” (all these […] must be borne). Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
+
+> **A letter that already carried almost all of its solution.** The decipherment of the time is written between the lines, so we are not the first to read that part. It was missing from the last two lines, which we have read with the key of the 1573 letter from Rome: “es menester llevar todas este[…], porque son naturales en las repúblicas” (all these […] must be borne, for they are natural in republics). One word is not read in full. The letter also served to test that key.
+
+➜ **[See the decipherment of the time (in Spanish)](https://github.com/coforfe/carta-roma-1573/blob/main/resultados/entrelineas_f259.txt)** · [See the key](https://github.com/coforfe/carta-roma-1573/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1573/blob/main/README.md#the-1573-key-reads-a-letter-of-1572--27-december-2026) · [Entry on Cyphersolver, not yet updated](https://cyphersolver.com/solve/11982.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4196#issuecomment-8117390043)
 
 [↑ All the letters](#all-the-letters)
 
@@ -530,7 +574,7 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Nine of these ten entries were pending in its catalogue; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. All ten are now recorded, with a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Ten of these eleven letters were in its catalogue, unread or with something pending; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. Ten are now recorded, and the 1572 letter from Venice has been notified. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
@@ -546,6 +590,7 @@ What each letter says comes from its own study. The context is our summary, from
 
 - **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1536:** [Italian War of 1536-1538](https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538) · [Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)
+- **1572:** [Siege of Navarino (1572)](https://en.wikipedia.org/wiki/Siege_of_Navarino_(1572)) · [Innocenzo IX, DBI](https://www.treccani.it/enciclopedia/papa-innocenzo-ix_(Dizionario-Biografico)/)
 - **1573:** [Holy League (1571)](https://en.wikipedia.org/wiki/Holy_League_(1571)) · [G. De Caro, «Barelli, Giovanni», DBI](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/)
 - **1575, Paris:** [Fifth War of Religion](https://www.historyofwar.org/articles/wars_fifth_war_religion.html) · [Truce of Champigny](https://www.historyofwar.org/articles/truce_champigny.html)
 - **1575, Genoa:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)

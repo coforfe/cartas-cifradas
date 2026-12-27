@@ -24,7 +24,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Cuatro de estas diez claves salieron de una carta así.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Cuatro de las diez claves reunidas aquí salieron de una carta así.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -34,6 +34,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 |:---:|:---|:---|:---|:---:|:---:|
 | 1530 | [Dos príncipes a cambio de un tesoro](#carta-1530) | Carlos V → el condestable de Castilla | Cómo cambiar a los hijos del rey de Francia por su rescate | Casi entera | [Ver ficha](https://cyphersolver.com/carlosv1530.html) |
 | 1536 | [El papel que había que quemar](#carta-1536) | El conde de Nieva → el condestable de Castilla (probable) | Un soborno de cien mil ducados y una guerra que empieza | Entera | [Ver ficha](https://cyphersolver.com/nieva1536.html) |
+| 1572 | [Venecia desconfía de don Juan](#carta-1572) | Diego Guzmán de Silva, embajador en Venecia → don Juan de Austria | Los aliados sospechan que don Juan no quiere seguir la guerra | Casi entera | [Ver ficha](https://cyphersolver.com/solve/11982.html) |
 | 1573 | [¿Es de fiar el espía?](#carta-1573) | Juan de Zúñiga, embajador en Roma → don Juan de Austria | Informe sobre un caballero de Malta que promete demasiado | Entera | [Ver ficha](https://cyphersolver.com/zuniga1573.html) |
 | 1575, octubre | [La paz de los franceses que asustaba a España](#carta-1575-paris) | Diego de Zúñiga, embajador en Francia → don Juan de Austria | Catalina de Médicis negocia con su hijo rebelde | Casi entera | [Ver ficha](https://cyphersolver.com/zuniga1575.html) |
 | 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera | [Ver ficha](https://cyphersolver.com/gandia1575.html) |
@@ -50,7 +51,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 - **Roma y los papas:** [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
 - **La rivalidad con Francia:** [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [El correo secreto de Constantinopla](#carta-1632)
 - **Inglaterra vista desde la embajada:** [Un embajador en una corte enemiga](#carta-1624) · [La rebelión que se veía venir](#carta-1687)
-- **Las cartas a don Juan de Austria, tras Lepanto:** [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
+- **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
 
 ## Las técnicas, de un vistazo
@@ -62,9 +63,9 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 | **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
 | **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1675](#carta-1675) |
-| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
+| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
 | **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
@@ -160,6 +161,49 @@ Una sola hoja con rumores peligrosos de la corte. Quien la escribe pide que la q
 *«Mucha duda se pone en que iremos…». En rojo, la letra que vale cada signo. Foto: Biblioteca Nacional de España, Mss/1757, CC BY 4.0; recortada y con los valores añadidos.*
 
 ➜ **[Leer la carta](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.md)** · [Ver la clave](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/nieva1536.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4272)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1572"></a>
+
+### 1572 · Venecia desconfía de don Juan
+
+**Diego Guzmán de Silva, embajador en Venecia** → **Don Juan de Austria**  
+*Venecia, 12 de septiembre de 1572. Mss/783, f. 259r-v.*
+
+Venecia cree que don Juan de Austria no quiere seguir la campaña contra los turcos. El embajador español se lo cuenta en cifra y busca la manera de tranquilizar a los venecianos.
+
+[![Renglones de números y, encima de cada uno, su descifrado en letra pequeña; un recuadro rojo marca el primero](docs/img/1572_venecia.jpg)](https://github.com/coforfe/carta-roma-1573/blob/main/resultados/entrelineas_f259.txt)
+
+*Los números son la cifra. Encima, en letra pequeña, el descifrado que se escribió al recibirla. El recuadro dice «y con sospecha de que V. Ex.ª tenía pensamiento de no…», y sigue «passar adelante». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con la marca añadida.*
+
+**Por qué se escribió.** Era el verano siguiente a Lepanto y los aliados, España, el papa y Venecia, volvían a salir contra los turcos. Una parte de la flota se había adelantado sin don Juan. Él llegó a Corfú, no la encontró y le ordenó volver. En Venecia lo supieron por cartas del 28 de agosto y se alarmaron.
+
+**Qué preocupaba.** Que la alianza se rompiera por la desconfianza. Algunos venecianos pensaban que a don Juan no lo detenía el mal tiempo, sino el enfado porque no lo habían esperado en Corfú. «Como son muchos y sospechosos, qualquiera cosa les mue[ve]», escribe Guzmán. Como nadie se lo había dicho a él abiertamente, prefirió no dar explicaciones y se lo contó al nuncio, que habló con ellos y los calmó. La flota había salido por fin de Corfú el 8 de septiembre, cuatro días antes de esta carta. La campaña fracasó ante Navarino, y en marzo Venecia firmó la paz por su cuenta.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Diego Guzmán de Silva](https://es.wikipedia.org/wiki/Diego_Guzm%C3%A1n_de_Silva)**, embajador de Felipe II en Venecia.
+- *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**, hermanastro de Felipe II y jefe de la flota aliada.
+- *Se menciona a:* «estos señores», el gobierno de Venecia; y el **[nuncio](https://es.wikipedia.org/wiki/Inocencio_IX)**, el embajador del papa en Venecia, Giovanni Antonio Facchinetti, que años después fue el papa Inocencio IX.
+
+**Cómo se cifró.** *La misma tabla que la carta de Roma de 1573.* Un número da la consonante y una marca da la vocal, como en la carta que sigue. Con la tabla sacada de papeles de 1573, sin tocarla, sale el 70 % de las letras del descifrado de la época; con la tabla ampliada, el 89 %. Con tablas barajadas no se pasa del 12 %. Así se sabe que los embajadores de Felipe II y don Juan ya usaban esta clave en 1572. Hay una duda: el signo que aquí vale «Corfú» parece valer «dinero» en una carta de 1573.
+
+![Un renglón de números con cruces y colas y, debajo en rojo, la letra o sílaba que vale cada uno](docs/img/1572_ejemplo.jpg)
+
+*Un renglón que se quedó sin descifrar en la época: «es menester llevar todas este…». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
+
+> **Una carta que ya traía casi toda la solución.** El descifrado de la época está escrito entre los renglones, así que esa parte no la hemos leído nosotros por primera vez. Faltaba en los dos últimos renglones, que hemos leído con la clave de la carta de Roma de 1573: «es menester llevar todas este[…], porque son naturales en las repúblicas». Una palabra queda sin leer entera. La carta sirvió además para comprobar esa clave.
+
+➜ **[Ver el descifrado de la época](https://github.com/coforfe/carta-roma-1573/blob/main/resultados/entrelineas_f259.txt)** · [Ver la clave](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md#la-clave-de-1573-lee-una-carta-de-1572--27-de-diciembre-de-2026) · [Ficha en Cyphersolver, aún sin actualizar](https://cyphersolver.com/solve/11982.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4196#issuecomment-8117390043)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -530,7 +574,7 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Nueve de estas diez entradas estaban en su catálogo como pendientes; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Las diez están ya registradas, con su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Diez de estas once cartas estaban en su catálogo, sin leer o con algo pendiente; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Diez están ya registradas y la de Venecia de 1572 está avisada. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
@@ -546,6 +590,7 @@ Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nues
 
 - **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1536:** [Italian War of 1536-1538](https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538) · [Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)
+- **1572:** [Siege of Navarino (1572)](https://en.wikipedia.org/wiki/Siege_of_Navarino_(1572)) · [Innocenzo IX, DBI](https://www.treccani.it/enciclopedia/papa-innocenzo-ix_(Dizionario-Biografico)/)
 - **1573:** [Holy League (1571)](https://en.wikipedia.org/wiki/Holy_League_(1571)) · [G. De Caro, «Barelli, Giovanni», DBI](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/)
 - **1575, París:** [Fifth War of Religion](https://www.historyofwar.org/articles/wars_fifth_war_religion.html) · [Truce of Champigny](https://www.historyofwar.org/articles/truce_champigny.html)
 - **1575, Génova:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)

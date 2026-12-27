@@ -20,13 +20,25 @@ ANTES = {"1605": {
  "es": "**Sobre el año.** Esta página fecha la carta en 1607, como parece leerse al final de la copia. El contexto que sigue supone que es de 1605, que nos parece más probable (inferido): el encabezado de la misma copia parece decir 1605; la carta habla del «postrer cónclave»; el cardenal Valier murió en mayo de 1606, y Villena dejó la embajada de Roma ese mismo año.",
  "en": "**On the year.** This page dates the letter 1607, as the end of the copy seems to read. The context below assumes it is from 1605, which we think more likely (inferred): the heading of the same copy seems to say 1605; the letter speaks of the “last conclave”; Cardinal Valier died in May 1606, and Villena left the embassy in Rome that same year."}}
 
+# Cartas sin página propia: van en la página de otra, dentro de su mismo apartado.
+OTRA = {"1573": "1572"}
+OTRA_H = {"es": "### La otra carta de esta página", "en": "### The other letter on this page"}
+
+def otra(c, L):
+    t, d = G.T[L], c[L]; cola = list(G.b.CARTAS[c["id"]]); indice = f"{G.m.G}cartas-cifradas/blob/main/{t['readme']}#carta-{c['id']}"
+    ver = f"[Su ficha en la serie]({indice}) · [Cómo se comprobó la clave en ella](#{d['apartado']})" if L == "es" else f"[Its entry in the series]({indice}) · [How the key was tested on it](#{d['apartado']})"
+    return [OTRA_H[L], "", f"**{d['de']} → {d['a']}.** *{d['datos']}. {c['mss'] if L == 'es' else c['mss_en']}.* {d['intro']}", "", f"{t['porque']} {d['contexto']}", "", f"{t['preocupa']} {d['problema']}", ""] + [
+        f"- *{r}:* {G.enlazar(x, cola, L)}" for r, x in d["personas"]] + ["", ver, ""]
+
 def seccion(c, L):
     t, x, d, i = G.T[L], X[L], c[L], c["id"]; k = 0 if L == "es" else 1; lista = G.g.RETRATOS[i]
     lic = {"Public domain": t["creditos"][3], "CC BY 2.0": "[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)", "CC BY-SA 4.0": "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)", "CC0": "CC0"}
     cola = list(G.b.CARTAS[i]); o = [f"## {x['h']}", ""]
     if i in ANTES: o += [ANTES[i][L], ""]
     o += [f"{t['porque']} {d['contexto']}", "", f"{t['preocupa']} {d['problema']}", "", t["quien"], ""] + G.galeria(lista, L) + [""]
-    o += [f"- *{r}:* {G.enlazar(txt, cola, L)}" for r, txt in d["personas"]] + ["", x["bio"], ""]; assert not cola, i
+    o += [f"- *{r}:* {G.enlazar(txt, cola, L)}" for r, txt in d["personas"]] + [""]; assert not cola, i
+    if i in OTRA: o += otra(next(y for y in G.m.CARTAS if y["id"] == OTRA[i]), L)
+    o += [x["bio"], ""]
     o += [f"<details><summary><b>{t['creditos'][0]}</b></summary>", "", x["cred"], ""]
     for r in lista:
         reg = G.REG[r[0]]; u = reg["page"].replace("(", "%28").replace(")", "%29")
@@ -34,7 +46,7 @@ def seccion(c, L):
     return "\n".join(o + ["", "</details>"])
 
 def main():
-    cartas = {c["id"]: c for c in G.m.CARTAS}; assert set(cartas) == set(CARPETAS)
+    cartas = {c["id"]: c for c in G.m.CARTAS}; assert set(cartas) == set(CARPETAS) | set(OTRA.values())
     for i, carpeta in CARPETAS.items():
         if pedidas and i not in pedidas: continue
         R = raiz.parent / carpeta; dest = R / "docs/img/retratos"; dest.mkdir(parents=True, exist_ok=True)

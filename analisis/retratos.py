@@ -14,6 +14,7 @@ RETRATOS = {
   ("Duque de Urbino", "El duque de Urbino", "candidato a capitán general", "The Duke of Urbino", "candidate for captain general"),
   ("Carlos III de Saboya", "Carlos III de Saboya", "el atacado", "Charles III of Savoy", "under attack"),
   ("Francisco I", "Francisco I de Francia", "el atacante", "Francis I of France", "the attacker")],
+ "1572": [J],
  "1573": [J],
  "1575-paris": [J,
   ("Catalina de Médicis", "Catalina de Médicis", "la reina madre, años antes", "Catherine de' Medici", "the queen mother, years earlier"),

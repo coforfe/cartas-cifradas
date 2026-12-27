@@ -2,11 +2,31 @@
 
 **English** · [Español](README.es.md)
 
-Kings, ambassadors, a cardinal and the odd conspirator wrote in cipher what nobody else was meant to read. This page gathers the letters of this series that we have read so far, in historical order. Each one has a short introduction, the moment when it was written, who is who, and a link to its full reading.
+![Cover: five lines from letters in cipher of 1536, 1573, 1575, 1632 and 1687](docs/img/portada_en.jpg)
+
+A royal ransom, a paper that should have been burned, a spy nobody trusts, a dying pope. Kings, ambassadors and cardinals wrote in cipher what nobody else was meant to read, and many of those letters are still in the archives without anyone knowing what they say.
+
+This page gathers the ones we have read so far, in historical order. For each one we tell **why it was written**, **what was worrying the Court**, **who is who** and **which technique was used to hide it**, with a link to the full reading.
+
+**Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)
 
 > **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain.
 
-**Go to:** [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [One by one](#one-by-one) · [How people wrote in cipher](#how-people-wrote-in-cipher) · [Sources](#sources-for-the-historical-context)
+## What a letter in cipher is
+
+In the sixteenth and seventeenth centuries a letter from London or Rome to Madrid spent days or weeks in the hands of a courier, and on the way it could be stolen, opened or copied. So the delicate parts were written in signs. Sender and recipient had the same **table of equivalents**, the *key*: this sign is a letter, that one is a syllable, this number is “the King of France”. One secretary enciphered, and another deciphered on arrival.
+
+Often only part of the letter is in cipher, and the rest is in ordinary Spanish. That shows what they were afraid might become known.
+
+Today's problem is that **the letter has survived and the table has not**, or nobody knows where it is. We have a page full of signs, we know more or less who is writing and when, and the table has to be rebuilt before the letter can be read again.
+
+## How it is read again
+
+1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
+2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Four of these ten keys came from a letter like that.
+4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
+5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
 ## All the letters
 
@@ -33,6 +53,21 @@ Kings, ambassadors, a cardinal and the odd conspirator wrote in cipher what nobo
 - **The letters to Don John of Austria, after Lepanto:** [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
 
+## The techniques at a glance
+
+From the simplest to the most elaborate. Almost every letter mixes several, and each letter's page gives its full table.
+
+| Technique | How it works | Example | Letters |
+|:---|:---|:---|:---:|
+| **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
+| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1675](#carta-1675) |
+| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
+| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
+
+The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
+
 ## One by one
 
 <a id="carta-1530"></a>
@@ -58,7 +93,13 @@ Two letters with instructions for a very delicate operation: handing over the Ki
 - *Recipient:* **Pedro Fernández de Velasco**, Constable of Castile, charged with guarding and handing over the princes. The first letter is also addressed to **Louis de Praet**, the Emperor's Flemish counsellor.
 - *Mentioned:* the princes **Francis**, the Dauphin, and **Henry**, the future Henry II; **Eleanor of Austria**, the Emperor's sister and new Queen of France; **Anne de Montmorency**, Grand Master of France; **Álvaro de Lugo**, who receives the money; and the **Count of Alcaudete**, who watches the border from Pamplona.
 
-➜ **[Read the letter](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.en.md)** · [See the key](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md)
+**How it was enciphered.** *One sign per letter, with several signs for the commonest letters.* Each sign stands for one letter, but the commonest ones (a, e, o, r, u) have two or three different signs, so that counting helps less. There are also six signs that mean nothing, almost always placed at the start or end of a passage, and the spaces between words are not marked. The key was worked out from the April letter and tested on the July one.
+
+![Two lines of signs and, below in red, the letters they stand for and the sentence as read](docs/img/1530_ejemplo.jpg)
+
+*Above, two lines of cipher. Below, what they say: “… and that the exchange should be made on the sandbank on the side of Fuen[terrabía]”. Photo: Biblioteca Nacional de España, Mss/991, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read the letter](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.en.md)** · [See the key](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4158)
 
 [↑ All the letters](#all-the-letters)
 
@@ -87,7 +128,13 @@ A single sheet of dangerous court rumours. The writer asks for it to be burned a
 - *Recipient:* “Your lordship”, probably the **Constable of Castile**, to whom Nieva's other letters are addressed.
 - *Mentioned:* the **Duke of Alba**; **Francisco de los Cobos** and **Nicolas Perrenot de Granvelle**, the Emperor's ministers; the **Duke of Urbino**, a candidate for captain general; **Pedro de la Cueva**, who is losing favour; the **Duke of Savoy** and the **King of France**.
 
-➜ **[Read the letter](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.en.md)** · [See the key](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md)
+**How it was enciphered.** *One sign per letter, always the same.* This is the simplest technique: each letter is replaced by another letter or by a number, and the words are kept apart. “Duda” (doubt) is written “r2rq”. The table is not even shuffled: most of it is the alphabet shifted in blocks, and the letters from m to s are written a to g. For a paper that was meant to be burned, it was very little protection.
+
+![A line of letters and numbers and, below each sign, its letter in red](docs/img/1536_ejemplo.jpg)
+
+*“Mucha duda se pone en que iremos…” (There is much doubt that we shall go…). In red, the letter each sign stands for. Photo: Biblioteca Nacional de España, Mss/1757, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read the letter](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.en.md)** · [See the key](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4272)
 
 [↑ All the letters](#all-the-letters)
 
@@ -116,7 +163,13 @@ Don John of Austria wants to know whether he can believe an agent. The ambassado
 - *Recipient:* **Don John of Austria**, Philip II's half-brother and the victor of Lepanto.
 - *Mentioned:* **Fray Juan Vareli**, very probably Giovanni Barelli, a knight of Malta and spy; and **Francisco Acida**, who calls himself Don John's agent and speaks ill of Vareli.
 
-➜ **[Read the letter](https://github.com/coforfe/carta-roma-1573/blob/main/lectura_carta_roma_1573.en.md)** · [See the key](https://github.com/coforfe/carta-roma-1573/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1573/blob/main/README.md)
+**How it was enciphered.** *Syllables by rule: a number and a mark.* The number gives the consonant and an added mark gives the vowel. 21 is t: with a cross it is “te”, with a short stroke “ti” and with a long tail “ta”. The numbers of the consonants follow the alphabet, and many words have a sign of their own, also in order: 161 is “Turk” and 183, “your excellency”. The key was found thanks to another letter of the same year that survives with its plain text.
+
+![A line of numbers with crosses and tails and, below in red, the syllable each one stands for](docs/img/1573_ejemplo.jpg)
+
+*A line from Sancho de Padilla's letter, which gave the key: “[mane]ra que sea necesario hazerse tal de[mostración]” (…that it be necessary to make such a show). Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read the letter](https://github.com/coforfe/carta-roma-1573/blob/main/lectura_carta_roma_1573.en.md)** · [See the key](https://github.com/coforfe/carta-roma-1573/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1573/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4196)
 
 [↑ All the letters](#all-the-letters)
 
@@ -145,7 +198,13 @@ News of a France at war with itself, told by an ambassador whose greatest fear i
 - *Recipient:* **Don John of Austria**.
 - *Mentioned:* **Catherine de' Medici**, the Queen Mother; the **Duke of Alençon**; **Henry III**; **Marshal Montmorency**, imprisoned on Alençon's account; and the counsellors Alençon wants removed: **Birague**, **Retz** and **Cheverny**.
 
-➜ **[Read the letter](https://github.com/coforfe/carta-paris-1575/blob/main/lectura_carta_1575.en.md)** · [See the key](https://github.com/coforfe/carta-paris-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-paris-1575/blob/main/README.md)
+**How it was enciphered.** *Syllables by rule, empty signs and a list of words.* It works like the one of 1573, but with another table: here an accent adds a, a cross e and a dot i. A stroke across the sign inserts an r, so “be” becomes “bre”. Signs with two dots above mean nothing, and some words are written as a number in alphabetical order: 12 “como” (as), 58 “dicho” (said), 72 “duque” (duke). The key came from another letter of his, written the next day, which survives with a transcription of the time.
+
+![Twelve signs and, below in red, the syllable each one stands for](docs/img/1575_paris_ejemplo.jpg)
+
+*A line from the letter of 3 October, which gave the key: “que sobre esto particularmente” (that on this in particular). Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read the letter](https://github.com/coforfe/carta-paris-1575/blob/main/lectura_carta_1575.en.md)** · [See the key](https://github.com/coforfe/carta-paris-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-paris-1575/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3978)
 
 [↑ All the letters](#all-the-letters)
 
@@ -174,7 +233,13 @@ Philip II's envoys have at last left Genoa and brought the pope's legate away wi
 - *Recipient:* **Don John of Austria**.
 - *Mentioned:* **Cardinal Giovanni Morone**, the pope's legate; **Philip II**; “those inside”, the new nobles, and “those outside”, the old ones.
 
-➜ **[Read the letter](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.en.md)** · [See the key](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md)
+**How it was enciphered.** *Syllables by rule, empty signs and a list of words.* The idea is the same as in the Paris letter, and the month too, but the table is different: whoever had one key could not read the other. Here the b-shaped tail is a, the short stroke e and the cross o. Titles and offices have signs of their own: 45 is “cardenal” (cardinal) and 142, “España” (Spain). The key came from a letter of the ambassador in Paris to Don John that survives with its plain copy.
+
+![A line of signs and, below in red, the syllable each one stands for](docs/img/1575_genova_ejemplo.jpg)
+
+*A line from the letter of 9 October 1575 that gave the key: “quiso bolver a verse mas con su madre” (wished to meet his mother again). Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read the letter](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.en.md)** · [See the key](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4171)
 
 [↑ All the letters](#all-the-letters)
 
@@ -203,9 +268,15 @@ The pope has been gravely ill. The Duke of Savoy advises his brother-in-law, the
 - *Recipient:* **Philip III**.
 - *Mentioned:* the cardinals **Serafino** (Olivier-Razali), **Verona** (Agostino Valier) and **Baronio**, whom the duke sees as opponents; **Pietro Aldobrandini**, head of a large group of cardinals; **Domenico Ginnasi**, the one he proposes; and the **Marquis of Villena**, ambassador in Rome. *Jusepe* seems to be a code name for the king.
 
+**How it was enciphered.** *One sign per letter, with several signs for the commonest ones, and false names.* Eight letters have two or three signs each, and the words run on without spaces. Among the signs there are single words in Spanish that do not fit the sentence. Several look like false names: “Jusepe” would be the King (inferred). What survives is a chronicler's copy, and he may not have understood what he was copying, which explains part of what cannot be read.
+
+![A line of small signs and, below in red, the sentence as read](docs/img/1605_ejemplo.jpg)
+
+*“[E]stá en la cama con calentura continua y mu[y]…” (He is in bed with a constant fever and very…). Photo: Biblioteca Nacional de España, Mss/1492, CC BY 4.0; cropped, with the values added.*
+
 > **On the year.** The linked study dates it 1607, as the end of the copy seems to read. We believe it is from 1605 (inferred): the heading of the same copy seems to say 1605; the letter speaks of the “last conclave”; Cardinal Valier died in May 1606, and Villena left the embassy in Rome that same year.
 
-➜ **[Read the letter](https://github.com/coforfe/carta-saboya-1607/blob/main/lectura_carta_saboya_1607.en.md)** · [See the key](https://github.com/coforfe/carta-saboya-1607/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-saboya-1607/blob/main/README.md)
+➜ **[Read the letter](https://github.com/coforfe/carta-saboya-1607/blob/main/lectura_carta_saboya_1607.en.md)** · [See the key](https://github.com/coforfe/carta-saboya-1607/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-saboya-1607/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4274)
 
 [↑ All the letters](#all-the-letters)
 
@@ -234,7 +305,13 @@ The Spanish ambassador complains of the insolence with which people write in Lon
 - *Recipient:* the **Count-Duke of Olivares**, Philip IV's chief minister.
 - *Mentioned:* **Francis Cottington**, an English diplomat who knew Spain well (doubtful reading).
 
-➜ **[Read the letter](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.en.md)** · [See the key](https://github.com/coforfe/carta-londres-1624/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-londres-1624/blob/main/README.md)
+**How it was enciphered.** *Syllables swapped for other syllables, and a list of words.* One syllable is written and another with the same vowel is read: “san, sen, sin, son, sun” are “la, le, li, lo, lu”. At first sight it almost looks like a language. Single letters are written as numbers, several for the commonest ones, and many words have a number of their own. Since those words occur only once, 49 signs remain unread, and that is why only separate phrases can be understood.
+
+![A line of syllables and, below in red, the syllable each one stands for](docs/img/1624_ejemplo.jpg)
+
+*“Sin medios para defenderse, y no…” (Without means to defend themselves, and not…). “Para” is written “xar al”. Photo: Biblioteca Nacional de España, Mss/9373, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read the letter](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.en.md)** · [See the key](https://github.com/coforfe/carta-londres-1624/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-londres-1624/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3963)
 
 [↑ All the letters](#all-the-letters)
 
@@ -263,7 +340,13 @@ A Frenchman just arrived from Constantinople is organising secret boats and cour
 - *Recipient:* **Cardinal Gaspar de Borja**, Spain's ambassador to the pope.
 - *Mentioned:* “**Monsieur Seches**”, the Frenchman, unidentified; two brothers from Ragusa (today Dubrovnik), one in Ancona, whom another letter calls **Juan Sturani**, and one in Vienna; **Emperor Ferdinand II**; the **Count of Monterrey**, Viceroy of Naples; the **pope** and the **King of France**, Louis XIII.
 
-➜ **[Read the letter](https://github.com/coforfe/carta-laxenburg-1632/blob/main/lectura_carta_laxenburg_1632.en.md)** · [See the key](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.md)
+**How it was enciphered.** *One sign per letter, always the same.* Each letter has a single sign: a cross is a and two strokes are n. The words are almost always kept apart and numbers are left in clear. A small raised mark changes the sign and turns it into “que”, “ll”, “ñ” or “rr”. Siruela himself calls it a “zifrilla”, a little cipher. The key was worked out from the short words that keep coming back.
+
+![A line of signs and, below each one, its letter in red](docs/img/1632_ejemplo.jpg)
+
+*“El frances quanto pudiere” (The Frenchman, as much as he can). Photo: Biblioteca Nacional de España, Mss/2364, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read the letter](https://github.com/coforfe/carta-laxenburg-1632/blob/main/lectura_carta_laxenburg_1632.en.md)** · [See the key](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4251)
 
 [↑ All the letters](#all-the-letters)
 
@@ -291,9 +374,15 @@ Papers exchanged by two men of the court. In the first ones they are preparing t
 - *Writers and recipients:* **Pascual de Aragón**, cardinal and Archbishop of Toledo, and the **Count of Medellín**, who attends the king in the palace.
 - *Mentioned:* **Charles II**; **Don Juan José of Austria**, not the Don John of Austria of Lepanto; **Fernando de Valenzuela**; the king's tutor, **Francisco Ramos del Manzano**; the confessor; “don **Pedro Fernández**”, perhaps the secretary Fernández del Campo; and the dukes of **Medinaceli**, **Osuna** and **Alburquerque**.
 
+**How it was enciphered.** *A table of syllables in rows, with empty numbers.* The numbers go in fives, with the vowels in order: 21 to 25 are “pa, pe, pi, po, pu”; 26 to 30, “sa, se, si, so, su”. Other syllables are written with a different consonant: “ta” is written and “da” is read. “Your excellency” is 281, and several three-figure numbers mean nothing. The key came from a letter in the same volume that has its solution in the margin.
+
+![A line of numbers and letters and, below in red, what each sign stands for](docs/img/1675_ejemplo.jpg)
+
+*“He visto lo que V. E. me dice, y yo h[e]…” (I have seen what Your Excellency tells me, and I have…). Photo: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; cropped, with the values added.*
+
 > **Earlier work.** Brice Dudout published a partial key to this cipher before us. The volume itself keeps copies in clear, made at the time, of almost all these papers.
 
-➜ **[Read the letter](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.en.md)** · [See the key](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md)
+➜ **[Read the letter](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.en.md)** · [See the key](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md) · [Notice on Cyphersolver (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Notice on Cyphersolver (2)](https://github.com/dbourdeau/cyphersolver/issues/4392)
 
 [↑ All the letters](#all-the-letters)
 
@@ -322,20 +411,27 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 - *Recipient:* the **Count of Oropesa**, who led the government in Madrid.
 - *Mentioned:* **James II** and Queen **Mary of Modena**; the **Marquis Cataneo**, who has influence over her; the **Marquis of Albeville**, English envoy at The Hague; the **Marquis of Lavardin**, the French ambassador who entered Rome with armed men; and “the **Dauphine**” of France.
 
-➜ **[Read the letter](https://github.com/coforfe/carta-londres-1687/blob/main/lectura_carta_1687.en.md)** · [See the key](https://github.com/coforfe/carta-londres-1687/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-londres-1687/blob/main/README.md)
+**How it was enciphered.** *Syllables with the consonant changed, several signs per letter and a list of words.* This is one of the most complete in the series. The syllable keeps its vowel and changes its consonant, often to the previous one in the alphabet: “ca” is written “ba”, and “de”, “ce”. A stroke across the sign gives it another value, letters use low numbers and words use three-figure numbers in alphabetical order: 122 “Francia” (France), 200 “marqués” (marquis). The key was settled on the first passage and worked on the second.
+
+![A line of syllables and numbers and, below in red, what each sign stands for](docs/img/1687_ejemplo.jpg)
+
+*“[He comenza]do a tener algunas sospechas de” ([I have begun] to have some suspicions of). Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read the letter](https://github.com/coforfe/carta-londres-1687/blob/main/lectura_carta_1687.en.md)** · [See the key](https://github.com/coforfe/carta-londres-1687/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-londres-1687/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3943)
 
 [↑ All the letters](#all-the-letters)
 
 ---
 
-## How people wrote in cipher
+## Where they come from and where they go
 
-These letters show two ways of writing in cipher, and many mixtures of the two:
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Nine of these ten entries were pending in its catalogue; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. The link is at the foot of each letter.
 
-- **One sign per letter.** This is the simplest. In some letters the commonest letters of the alphabet have several signs, to mislead. The letters of 1530, 1536, 1605 and 1632 work like this.
-- **Signs for syllables and whole words.** “San” may stand for “la”, and a number may stand for “cardinal” or “France”. The letters of 1573, 1575, 1624, 1675 and 1687 work like this, with variations.
+**The Biblioteca Nacional de España, which keeps the letters.** All of them are in the manuscript collection of the national library of Spain. When one has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
 
-Often only the delicate part is in cipher, and the rest of the letter is in ordinary Spanish. Each letter's page gives its full key and explains how it was found.
+**None of this would have been possible without digitisation.** The library offers these manuscripts in the [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), in good resolution, free of charge and under an open licence. Thanks to that, anyone can enlarge a sign from 1530 at home, check whether the reading is right and correct it. It is quiet and very valuable work, and it deserves recognition: every volume digitised opens the door to letters that nobody had been able to read for centuries.
+
+**Have you spotted an error, or do you know more about a letter?** We would be very grateful. You can open an issue on the letter's own page.
 
 ## Sources for the historical context
 

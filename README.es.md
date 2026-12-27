@@ -2,11 +2,31 @@
 
 [English](README.md) · **Español**
 
-Reyes, embajadores, un cardenal y algún conspirador escribían en cifra lo que nadie más debía leer. Aquí están reunidas las cartas de esta serie que ya hemos leído, por orden histórico. Cada una tiene una breve introducción, el momento en que se escribió, quién es quién y un enlace a su lectura completa.
+![Portada: cinco renglones de cartas en cifra de 1536, 1573, 1575, 1632 y 1687](docs/img/portada_es.jpg)
+
+Un rescate real, un papel que había que quemar, un espía del que nadie se fía, un papa que agoniza. Reyes, embajadores y cardenales escribían en cifra lo que nadie más debía leer, y muchas de esas cartas siguen en los archivos sin que se sepa qué dicen.
+
+Aquí están reunidas las que ya hemos leído, por orden histórico. De cada una se cuenta **por qué se escribió**, **qué preocupaba en la Corte**, **quién es quién** y **con qué técnica se ocultó**, con un enlace a la lectura completa.
+
+**Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)
 
 > **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España.
 
-**Ir a:** [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Una a una](#una-a-una) · [Cómo se escribía en cifra](#cómo-se-escribía-en-cifra) · [Fuentes](#fuentes-del-contexto-histórico)
+## Qué es una carta en cifra
+
+En los siglos XVI y XVII una carta de Londres o de Roma a Madrid viajaba durante días o semanas en manos de un correo, y por el camino la podían robar, abrir o copiar. Por eso lo delicado se escribía con signos. Quien enviaba y quien recibía tenían la misma **tabla de equivalencias**, la *clave*: este signo es una letra, aquel es una sílaba, este número es «el rey de Francia». Un secretario cifraba, y otro descifraba al llegar.
+
+A menudo solo va en cifra una parte, y el resto está en castellano corriente. Eso deja ver qué temían que se supiera.
+
+El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie sabe dónde está. Tenemos la página llena de signos, sabemos más o menos quién escribe y cuándo, y hay que reconstruir la tabla para volver a leerla.
+
+## Cómo se vuelve a leer
+
+1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
+2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Cuatro de estas diez claves salieron de una carta así.
+4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
+5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
 ## Todas las cartas
 
@@ -33,6 +53,21 @@ Reyes, embajadores, un cardenal y algún conspirador escribían en cifra lo que 
 - **Las cartas a don Juan de Austria, tras Lepanto:** [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
 
+## Las técnicas, de un vistazo
+
+De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y la página de cada una trae su tabla completa.
+
+| Técnica | En qué consiste | Ejemplo | Cartas |
+|:---|:---|:---|:---:|
+| **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
+| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1687](#carta-1687) |
+| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1675](#carta-1675) |
+| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
+| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1624](#carta-1624) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1687](#carta-1687) |
+
+La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
+
 ## Una a una
 
 <a id="carta-1530"></a>
@@ -58,7 +93,13 @@ Dos cartas con instrucciones para una operación muy delicada: entregar en la fr
 - *Recibe:* **Pedro Fernández de Velasco**, condestable de Castilla, encargado de guardar y entregar a los príncipes. La primera carta va también a **Luis de Praet**, consejero flamenco del Emperador.
 - *Se menciona a:* los príncipes **Francisco**, el delfín, y **Enrique**, futuro Enrique II; **Leonor de Austria**, hermana del Emperador y nueva reina de Francia; **Anne de Montmorency**, gran maestre de Francia; **Álvaro de Lugo**, que recibe el dinero; y el **conde de Alcaudete**, que vigila la frontera desde Pamplona.
 
-➜ **[Leer la carta](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.md)** · [Ver la clave](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md)
+**Cómo se cifró.** *Un signo por letra, con varios signos para las letras más usadas.* Cada signo vale una letra, pero las más corrientes (a, e, o, r, u) tienen dos o tres signos distintos, para que contar no ayude tanto. Hay además seis signos que no valen nada, puestos casi siempre al principio o al final de un pasaje, y no se marcan los espacios entre palabras. La clave se sacó de la carta de abril y se comprobó en la de julio.
+
+![Dos líneas de signos y, debajo en rojo, las letras que valen y la frase leída](docs/img/1530_ejemplo.jpg)
+
+*Arriba, dos líneas de la cifra. Debajo, lo que valen: «… y que el trueque se hiziese en el arenal de la parte de Fuen[terrabía]». Foto: Biblioteca Nacional de España, Mss/991, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer la carta](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.md)** · [Ver la clave](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4158)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -87,7 +128,13 @@ Una sola hoja con rumores peligrosos de la corte. Quien la escribe pide que la q
 - *Recibe:* «Vuestra señoría», probablemente el **condestable de Castilla**, a quien van las otras cartas de Nieva.
 - *Se menciona a:* el **duque de Alba**; **Francisco de los Cobos** y **Nicolás Perrenot de Granvela**, ministros del Emperador; el **duque de Urbino**, candidato a capitán general; **Pedro de la Cueva**, que pierde favor; el **duque de Saboya** y el **rey de Francia**.
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.md)** · [Ver la clave](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md)
+**Cómo se cifró.** *Un signo por letra, siempre el mismo.* Es la técnica más sencilla: cada letra se cambia por otra letra o por un número, y las palabras van separadas. «Duda» se escribe «r2rq». La tabla ni siquiera está desordenada: casi toda es el abecedario corrido por tramos, y las letras de la m a la s se escriben de la a a la g. Para un papel que había que quemar, la protección era muy poca.
+
+![Un renglón de letras y números y, debajo de cada signo, su letra en rojo](docs/img/1536_ejemplo.jpg)
+
+*«Mucha duda se pone en que iremos…». En rojo, la letra que vale cada signo. Foto: Biblioteca Nacional de España, Mss/1757, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.md)** · [Ver la clave](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4272)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -116,7 +163,13 @@ Don Juan de Austria quiere saber si puede creer a un agente. El embajador lo ha 
 - *Recibe:* **don Juan de Austria**, hermanastro de Felipe II y vencedor de Lepanto.
 - *Se menciona a:* **fray Juan Vareli**, muy probablemente Giovanni Barelli, caballero de Malta y espía; y **Francisco Acida**, que se dice agente de don Juan y habla mal de Vareli.
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-roma-1573/blob/main/lectura_carta_roma_1573.md)** · [Ver la clave](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md)
+**Cómo se cifró.** *Sílabas con regla: un número y una marca.* El número da la consonante y una marca añadida da la vocal. El 21 es la t: con una cruz es «te», con un palito es «ti» y con una cola larga es «ta». Los números de las consonantes siguen el abecedario, y muchas palabras tienen signo propio, también por orden: 161 es «turco» y 183, «vuestra excelencia». La clave se encontró gracias a otra carta del mismo año que conserva su texto en claro.
+
+![Una línea de números con cruces y colas y, debajo en rojo, la sílaba que vale cada uno](docs/img/1573_ejemplo.jpg)
+
+*Línea de la carta de Sancho de Padilla que dio la clave: «[mane]ra que sea necesario hazerse tal de[mostración]». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-roma-1573/blob/main/lectura_carta_roma_1573.md)** · [Ver la clave](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4196)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -145,7 +198,13 @@ Noticias de una Francia en guerra consigo misma, contadas por un embajador que t
 - *Recibe:* **don Juan de Austria**.
 - *Se menciona a:* **Catalina de Médicis**, la reina madre; el **duque de Alençon**; **Enrique III**; el **mariscal de Montmorency**, preso por apoyar a Alençon; y los consejeros que Alençon quiere echar: **Birague**, **Retz** y **Cheverny**.
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-paris-1575/blob/main/lectura_carta_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-paris-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-paris-1575/blob/main/README.es.md)
+**Cómo se cifró.** *Sílabas con regla, signos vacíos y lista de palabras.* Funciona como la de 1573, pero con otra tabla: aquí un acento añade la a, una cruz la e y un punto la i. Una raya que cruza el signo mete una r: así «be» pasa a «bre». Hay signos con dos puntos encima que no valen nada, y palabras escritas con un número por orden alfabético: 12 «como», 58 «dicho», 72 «duque». La clave salió de otra carta suya, del día siguiente, que conserva la transcripción de la época.
+
+![Doce signos y, debajo en rojo, la sílaba que vale cada uno](docs/img/1575_paris_ejemplo.jpg)
+
+*Línea de la carta del 3 de octubre, que dio la clave: «que sobre esto particularmente». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-paris-1575/blob/main/lectura_carta_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-paris-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-paris-1575/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3978)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -174,7 +233,13 @@ Los enviados de Felipe II han salido por fin de Génova y se han llevado al lega
 - *Recibe:* **don Juan de Austria**.
 - *Se menciona a:* el **cardenal Giovanni Morone**, legado del papa; **Felipe II**; «los de dentro», los nobles nuevos, y «los de fuera», los viejos.
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md)
+**Cómo se cifró.** *Sílabas con regla, signos vacíos y lista de palabras.* Es la misma idea que en la carta de París, y del mismo mes, pero con otra tabla: quien tuviera una clave no podía leer la otra. Aquí la cola en forma de b es la a, el palito es la e y la cruz es la o. Los tratamientos y los cargos tienen signo propio: 45 es «cardenal» y 142, «España». La clave salió de una carta del embajador en París a don Juan, que conserva su copia en claro.
+
+![Una línea de signos y, debajo en rojo, la sílaba que vale cada uno](docs/img/1575_genova_ejemplo.jpg)
+
+*Línea de la carta del 9 de octubre de 1575 que dio la clave: «quiso bolver a verse mas con su madre». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4171)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -203,9 +268,15 @@ El papa ha estado muy grave. El duque de Saboya aconseja a su cuñado, el rey de
 - *Recibe:* **Felipe III**.
 - *Se menciona a:* los cardenales **Serafino** (Olivier-Razali), **Verona** (Agostino Valier) y **Baronio**, a quienes el duque ve como contrarios; **Pietro Aldobrandini**, jefe de un gran grupo de cardenales; **Domenico Ginnasi**, el que propone; y el **marqués de Villena**, embajador en Roma. *Jusepe* parece ser un nombre en clave del rey.
 
+**Cómo se cifró.** *Un signo por letra, con varios signos para las más usadas y nombres fingidos.* Ocho letras tienen dos o tres signos cada una, y las palabras van seguidas, sin separar. Entre los signos aparecen palabras sueltas en castellano que no encajan en la frase. Varias parecen nombres fingidos: «Jusepe» sería el rey (inferido). Lo que se conserva es la copia de un cronista, que quizá no entendía lo que copiaba, y eso explica parte de lo que no se lee.
+
+![Un renglón de signos pequeños y, debajo en rojo, la frase leída](docs/img/1605_ejemplo.jpg)
+
+*«[E]stá en la cama con calentura continua y mu[y]…». Foto: Biblioteca Nacional de España, Mss/1492, CC BY 4.0; recortada y con los valores añadidos.*
+
 > **Sobre el año.** El estudio enlazado la fecha en 1607, como parece leerse al final de la copia. Creemos que es de 1605 (inferido): el encabezado de la misma copia parece decir 1605; la carta habla del «postrer cónclave»; el cardenal Valier murió en mayo de 1606, y Villena dejó la embajada de Roma ese mismo año.
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-saboya-1607/blob/main/lectura_carta_saboya_1607.md)** · [Ver la clave](https://github.com/coforfe/carta-saboya-1607/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-saboya-1607/blob/main/README.es.md)
+➜ **[Leer la carta](https://github.com/coforfe/carta-saboya-1607/blob/main/lectura_carta_saboya_1607.md)** · [Ver la clave](https://github.com/coforfe/carta-saboya-1607/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-saboya-1607/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4274)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -234,7 +305,13 @@ El embajador español se queja de la insolencia con que se escribe en Londres y 
 - *Recibe:* el **conde-duque de Olivares**, ministro principal de Felipe IV.
 - *Se menciona a:* **Francis Cottington**, diplomático inglés que conocía bien España (lectura dudosa).
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.md)** · [Ver la clave](https://github.com/coforfe/carta-londres-1624/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-londres-1624/blob/main/README.es.md)
+**Cómo se cifró.** *Sílabas cambiadas por otras sílabas, y lista de palabras.* Se escribe una sílaba y se lee otra con la misma vocal: «san, sen, sin, son, sun» son «la, le, li, lo, lu». A primera vista casi parece un idioma. Las letras sueltas van con números, varios para las más usadas, y muchas palabras tienen número propio. Como esas palabras salen una sola vez, 49 signos siguen sin leer, y por eso solo se entienden frases sueltas.
+
+![Una línea de sílabas y, debajo en rojo, la sílaba que vale cada una](docs/img/1624_ejemplo.jpg)
+
+*«Sin medios para defenderse, y no…». «Para» se escribe «xar al». Foto: Biblioteca Nacional de España, Mss/9373, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.md)** · [Ver la clave](https://github.com/coforfe/carta-londres-1624/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-londres-1624/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3963)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -263,7 +340,13 @@ Un francés recién llegado de Constantinopla organiza en Ancona barcas y correo
 - *Recibe:* el **cardenal Gaspar de Borja**, embajador de España ante el papa.
 - *Se menciona a:* «**mosiur Seches**», el francés, sin identificar; dos hermanos de Ragusa (hoy Dubrovnik), uno en Ancona, que otra carta llama **Juan Sturani**, y otro en Viena; el **emperador Fernando II**; el **conde de Monterrey**, virrey de Nápoles; el **papa** y el **rey de Francia**, Luis XIII.
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-laxenburg-1632/blob/main/lectura_carta_laxenburg_1632.md)** · [Ver la clave](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.es.md)
+**Cómo se cifró.** *Un signo por letra, siempre el mismo.* Cada letra tiene un único signo: una cruz es la a y dos rayas son la n. Las palabras van casi siempre separadas y los números se dejan en claro. Una pequeña marca alta cambia el signo y lo convierte en «que», «ll», «ñ» o «rr». El propio Siruela la llama «zifrilla», cifra pequeña. La clave se sacó por las palabras cortas que se repiten.
+
+![Una línea de signos y, debajo de cada uno, su letra en rojo](docs/img/1632_ejemplo.jpg)
+
+*«El frances quanto pudiere». Foto: Biblioteca Nacional de España, Mss/2364, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-laxenburg-1632/blob/main/lectura_carta_laxenburg_1632.md)** · [Ver la clave](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4251)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -291,9 +374,15 @@ Papeles cruzados entre dos hombres de la corte. En los primeros preparan la lleg
 - *Escriben y reciben:* **Pascual de Aragón**, cardenal y arzobispo de Toledo, y el **conde de Medellín**, que atiende al rey en palacio.
 - *Se menciona a:* **Carlos II**; **don Juan José de Austria**, distinto del don Juan de Austria de Lepanto; **Fernando de Valenzuela**; el maestro del rey, **Francisco Ramos del Manzano**; el confesor; «don **Pedro Fernández**», quizá el secretario Fernández del Campo; y los duques de **Medinaceli**, **Osuna** y **Alburquerque**.
 
+**Cómo se cifró.** *Tabla de sílabas en filas, con números vacíos.* Los números van de cinco en cinco, con las vocales en orden: del 21 al 25, «pa, pe, pi, po, pu»; del 26 al 30, «sa, se, si, so, su». Otras sílabas se escriben cambiando la consonante: se pone «ta» y se lee «da». «Vuestra excelencia» es el 281, y varios números de tres cifras no valen nada. La clave salió de una carta del mismo tomo que lleva la solución al margen.
+
+![Una línea de números y letras y, debajo en rojo, lo que vale cada signo](docs/img/1675_ejemplo.jpg)
+
+*«He visto lo que V. E. me dice, y yo h[e]…». Foto: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; recortada y con los valores añadidos.*
+
 > **Trabajo anterior.** Brice Dudout publicó antes una clave parcial de esta cifra. El propio tomo guarda copias en claro de la época de casi todos estos papeles.
 
-➜ **[Leer la carta](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.md)** · [Ver la clave](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md)
+➜ **[Leer la carta](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.md)** · [Ver la clave](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md) · [Aviso en Cyphersolver (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Aviso en Cyphersolver (2)](https://github.com/dbourdeau/cyphersolver/issues/4392)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -322,20 +411,27 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 - *Recibe:* el **conde de Oropesa**, que dirigía el gobierno en Madrid.
 - *Se menciona a:* **Jacobo II** y la reina **María de Módena**; el **marqués Cataneo**, que influye en ella; el **marqués de Albeville**, enviado inglés en La Haya; el **marqués de Lavardin**, embajador francés que entró en Roma con gente armada; y «la **Delfina**» de Francia.
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-londres-1687/blob/main/lectura_carta_1687.md)** · [Ver la clave](https://github.com/coforfe/carta-londres-1687/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-londres-1687/blob/main/README.es.md)
+**Cómo se cifró.** *Sílabas cambiadas de consonante, varios signos por letra y lista de palabras.* Es una de las más completas de la serie. La sílaba conserva la vocal y cambia la consonante, muchas veces por la anterior del abecedario: para «ca» se escribe «ba», y para «de», «ce». Una raya que cruza el signo le da otro valor, las letras usan números bajos y las palabras, números de tres cifras por orden alfabético: 122 «Francia», 200 «marqués». La clave se cerró con el primer pasaje y funcionó en el segundo.
+
+![Una línea de sílabas y números y, debajo en rojo, lo que vale cada signo](docs/img/1687_ejemplo.jpg)
+
+*«[He comenza]do a tener algunas sospechas de». Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-londres-1687/blob/main/lectura_carta_1687.md)** · [Ver la clave](https://github.com/coforfe/carta-londres-1687/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-londres-1687/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3943)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
 ---
 
-## Cómo se escribía en cifra
+## De dónde vienen y adónde van
 
-En estas cartas se ven dos maneras de escribir en cifra, y muchas mezclas de ambas:
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Nueve de estas diez entradas estaban en su catálogo como pendientes; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. El enlace está al pie de cada carta.
 
-- **Un signo por letra.** Es lo más sencillo. En algunas cartas, las letras más usadas tienen varios signos, para despistar. Así son las cartas de 1530, 1536, 1605 y 1632.
-- **Signos para sílabas y palabras enteras.** «San» puede valer «la», y un número puede valer «cardenal» o «Francia». Así son, con variantes, las de 1573, 1575, 1624, 1675 y 1687.
+**La Biblioteca Nacional de España, que guarda las cartas.** Todas están en su colección de manuscritos. Cuando una queda leída, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
 
-A menudo solo va en cifra lo delicado, y el resto de la carta está en castellano corriente. La página de cada carta trae su clave completa y explica cómo se encontró.
+**Nada de esto habría sido posible sin la digitalización.** La Biblioteca Nacional ofrece estos manuscritos en la [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), en buena resolución, gratis y con licencia abierta. Gracias a eso, cualquiera puede ampliar desde su casa un signo de 1530, comprobar si la lectura es correcta y corregirla. Es un trabajo discreto y muy valioso, y merece reconocimiento: cada tomo digitalizado abre la puerta a leer cartas que nadie había podido leer en siglos.
+
+**¿Ves un error, o sabes algo más de una carta?** Se agradece mucho. Se puede abrir un aviso (*issue*) en la página de la carta.
 
 ## Fuentes del contexto histórico
 

@@ -30,6 +30,7 @@ RETRATOS = {
   ("Serafino", "Serafino Olivier-Razali", "contrario, según el duque", "Séraphin Olivier-Razali", "hostile, says the duke"),
   ("Agostino Valier", "Agostino Valier, «Verona»", "contrario, según el duque", "Agostino Valier, “Verona”", "hostile, says the duke"),
   ("Baronio", "Baronio", "contrario, según el duque", "Baronius", "hostile, says the duke"), ("Pietro Aldobrandini", "Pietro Aldobrandini", "jefe de un gran grupo", "Pietro Aldobrandini", "leader of a large group")],
+ "1610": [("Felipe III", "Felipe III", "escribe", "Philip III", "writer")],
  "1624": [("Carlos Coloma", "Carlos Coloma", "escribe", "Carlos Coloma", "writer"), ("Olivares", "El conde-duque de Olivares", "recibe", "The Count-Duke of Olivares", "recipient")],
  "1629": [("Felipe IV", "Felipe IV", "escribe", "Philip IV", "writer"), ("Marqués de Aytona", "El marqués de Aytona", "recibe", "The Marquis of Aytona", "recipient"),
   ("Isabel Clara Eugenia", "Isabel Clara Eugenia", "gobernadora de Flandes, «mi tía»", "Isabella Clara Eugenia", "governor of Flanders, “my aunt”"),

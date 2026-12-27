@@ -6,7 +6,7 @@ raiz = pathlib.Path(sys.argv[1]).resolve(); pedidas = sys.argv[2:]
 spec = importlib.util.spec_from_file_location("generar", raiz / "analisis/generar.py"); G = importlib.util.module_from_spec(spec); spec.loader.exec_module(G)
 
 CARPETAS = {"1524": "CartaVenecia1523", "1530": "CartaCarlosV1530", "1536": "CartaNieva1536", "1573": "CartaRoma1573", "1575-paris": "CartaParis1575", "1575-genova": "CartaGandia1575",
-            "1605": "CartaSaboya1607", "1624": "CartaLondres1624", "1629": "CartaAytona1629", "1632": "CartaLaxenburg1632", "1675": "CartaAragon1675", "1687": "CartaLondres1687"}
+            "1605": "CartaSaboya1607", "1610": "CartaMilan1610", "1624": "CartaLondres1624", "1629": "CartaAytona1629", "1632": "CartaLaxenburg1632", "1675": "CartaAragon1675", "1687": "CartaLondres1687"}
 X = {"es": dict(h="Contexto histórico y personajes", ir="[Contexto y personajes](#contexto-histórico-y-personajes)", ir_a="**Ir a:** ",
         bio="*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*",
         cred="Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.",

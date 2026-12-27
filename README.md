@@ -26,7 +26,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Four of the ten keys we worked out ourselves came from a letter like that; two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Five of the eleven keys we worked out ourselves came from a letter like that; two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -42,6 +42,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1575, October | [The French peace that frightened Spain](#carta-1575-paris) | Diego de Zúñiga, ambassador in France → Don John of Austria | Catherine de' Medici negotiates with her rebel son | Almost all | [See entry](https://cyphersolver.com/zuniga1575.html) |
 | 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Half | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
+| 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other in part | [See entry](https://github.com/dbourdeau/cyphersolver/issues/4479) |
 | 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [The Palatinate as a bargaining chip](#carta-1629) | Philip IV → the Marquis of Aytona, ambassador in Flanders | Thanks to the Emperor for his help, and what to get for the Palatinate | All of one; two thirds of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630) |
 | 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
@@ -50,10 +51,10 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 ## Choose by theme
 
-- **Spies and secret couriers:** [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
+- **Spies and secret couriers:** [Can the spy be trusted?](#carta-1573) · [Carlos Roca, under the king's protection](#carta-1610) · [The secret post from Constantinople](#carta-1632)
 - **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [Plotting around a fourteen-year-old king](#carta-1675)
 - **Rome and the popes:** [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
-- **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632)
+- **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632)
 - **England seen from the embassy:** [An ambassador at a hostile court](#carta-1624) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
@@ -68,8 +69,8 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 | **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
-| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1610](#carta-1610) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
@@ -444,6 +445,50 @@ The pope has been gravely ill. The Duke of Savoy advises his brother-in-law, the
 
 ---
 
+<a id="carta-1610"></a>
+
+### 1610 · Carlos Roca, under the king's protection
+
+**Philip III** → **Carlos Roca**  
+*Valladolid, 10 April 1610: two letters on the same matter. Mss/775, ff. 294r-v and 296r-298v.*
+
+One Carlos Roca has sent a man to court with a message. The king thanks him and tells him to go to the Count of Fuentes, governor of Milan, and tell him everything. Another letter explains how to receive him: he will have the king's protection and will not be handed over.
+
+[![Left, a copy in ordinary handwriting; right, the same letter in numbers and syllables](docs/img/1610_milan.jpg)](https://github.com/coforfe/cartas-milan-1610/blob/main/lectura_carta_milan_1610.en.md)
+
+*The second letter. Left, its clear copy of the time; right, the cipher. Both begin “La copia de la carta de Su Magestad para Carlos Roca” (Copy of His Majesty's letter to Carlos Roca). Photo: Biblioteca Nacional de España, Mss/775, CC BY 4.0; cropped.*
+
+**Why it was written.** In the spring of 1610 Henry IV of France was preparing for war, and in April he signed the Treaty of Brussol with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing.
+
+**What was worrying them.** The letters do not say what Carlos Roca was offering. Judging by what he is promised, he feared being handed over, perhaps to France, and being called to account by the Inquisition (inferred). The signed original stayed at court, for fear that it might be seized.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Portrait of Philip III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_III_of_Spain">Philip III</a></b><br>writer</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**, King of Spain.
+- *Recipient:* **Carlos Roca** (“Carles Roca” in the other letter), for whom we have found no biography.
+- *Mentioned:* the **[Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes)**, Pedro Enríquez de Acevedo, governor of Milan, who died in July 1610; and the Emperor, “my lord, may he be in glory”, whom Roca's forebears served.
+- *Signs the note:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)** (in Spanish), secretary of state.
+
+**How it was enciphered.** *Syllables swapped for others with the same vowel, numbers and a list of words.* One- and two-digit numbers stand for letters or syllables (15 is “a”, 54 is “de”), and three-digit ones for whole words: 230 is “Su Magestad”. Letter groups keep the vowel and change the consonant through fixed frames: “fal, fel, fol” are “la, le, lo”, and “Ja, Je” are “sa, se”. Some groups stand for a word: “bus” is “carta” and “pan” “rey”. We rebuilt the key from another letter of the king to Fuentes of the same year that carries its clear text, and it passed two tests with the prediction sealed before looking.
+
+![A line of numbers and syllables and, below in red, what each one stands for](docs/img/1610_ejemplo.jpg)
+
+*The heading of the second letter: “la copia de la carta de Su Magestad para Carlos Roca” (copy of His Majesty's letter to Carlos Roca). Photo: Biblioteca Nacional de España, Mss/775, CC BY 4.0; cropped, with the values added.*
+
+> **A copy of the time that confirms it.** The key was nowhere to be found: we rebuilt it from another letter of the same year that carries its clear text, in another volume of the Library. Later, two leaves before the cipher, the clear copy of the second letter turned up. The key, closed before looking at it, reproduces 67% of its letters; the best of 200 shuffled keys, 25%.
+
+➜ **[Read the letters](https://github.com/coforfe/cartas-milan-1610/blob/main/lectura_carta_milan_1610.en.md)** · [See the key](https://github.com/coforfe/cartas-milan-1610/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-milan-1610/blob/main/README.md#recent-changes-and-conclusions) · [Notified; no entry yet](https://github.com/dbourdeau/cyphersolver/issues/4479) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4479)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1624"></a>
 
 ### 1624 · An ambassador at a hostile court
@@ -675,7 +720,7 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Eleven of these thirteen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524 to them. When each one is finished we send the key and the reading there, so that others can check them. Ten are now recorded, and the Venice letters of 1572 and 1524 and the Aytona letters of 1629 have been notified. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Eleven of these fourteen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524 and the Milan letters of 1610 to them. When each one is finished we send the key and the reading there, so that others can check them. Ten are now recorded, and the Venice letters of 1572 and 1524, the Aytona letters of 1629 and the Milan letters of 1610 have been notified. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
@@ -697,6 +742,7 @@ What each letter says comes from its own study. The context is our summary, from
 - **1575, Paris:** [Fifth War of Religion](https://www.historyofwar.org/articles/wars_fifth_war_religion.html) · [Truce of Champigny](https://www.historyofwar.org/articles/truce_champigny.html)
 - **1575, Genoa:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
+- **1610:** [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) · [Pedro Henriquez de Acevedo, Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes) · [Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
 - **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)

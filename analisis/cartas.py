@@ -255,6 +255,42 @@ CARTAS = [
    ],
    nota="**On the year.** The linked study dates it 1607, as the end of the copy seems to read. We believe it is from 1605 (inferred): the heading of the same copy seems to say 1605; the letter speaks of the “last conclave”; Cardinal Valier died in May 1606, and Villena left the embassy in Rome that same year.")),
  dict(
+  id="1610", repo="cartas-milan-1610", lectura="lectura_carta_milan_1610", img="1610_milan.jpg", mss="Mss/775, ff. 294r-v y 296r-298v", mss_en="Mss/775, ff. 294r-v and 296r-298v",
+  es=dict(
+   fecha="1610", titulo="Carlos Roca, bajo la protección del rey", de="Felipe III", a="Carlos Roca",
+   corto="El rey promete protección a Carlos Roca y lo manda al gobernador de Milán", estado="Una entera; la otra, en parte",
+   leer="Leer las cartas", ficha_cy="Avisada; aún sin ficha", apartado="cambios-recientes-y-conclusiones",
+   datos="Valladolid, 10 de abril de 1610: dos cartas sobre el mismo asunto",
+   alt="A la izquierda, una copia en letra corriente; a la derecha, la misma carta en números y sílabas",
+   pie="La segunda carta. A la izquierda, su copia en claro de la época; a la derecha, la cifra. Las dos empiezan «La copia de la carta de Su Magestad para Carlos Roca».",
+   intro="Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da las gracias y le manda acudir al conde de Fuentes, gobernador de Milán, y contárselo todo. Otra carta explica cómo recibirlo: tendrá la protección del rey y no lo entregarán.",
+   contexto="En la primavera de 1610 Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el tratado de Bruzolo, contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada.",
+   problema="Las cartas no dicen qué ofrecía Carlos Roca. Por lo que se le promete, temía que lo entregaran, quizá a Francia, y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte, por miedo a que lo interceptaran.",
+   personas=[
+    ("Escribe", "**Felipe III**, rey de España."),
+    ("Recibe", "**Carlos Roca** («Carles Roca» en la otra carta), de quien no hemos encontrado una biografía."),
+    ("Se menciona a", "el **conde de Fuentes**, Pedro Enríquez de Acevedo, gobernador de Milán, que murió en julio de 1610; y el Emperador, «mi señor, que haya gloria», a quien sirvieron los antepasados de Roca."),
+    ("Firma la nota", "**Andrés de Prada**, secretario de Estado."),
+   ],
+   nota="**Una copia de la época que lo confirma.** La clave no estaba en ninguna parte: la reconstruimos con otra carta del mismo año que trae su texto en claro, en otro tomo de la Biblioteca. Después apareció, dos hojas antes de la cifra, la copia en claro de la segunda carta. La clave, cerrada antes de mirarla, reproduce el 67 % de sus letras; la mejor de 200 claves barajadas, el 25 %."),
+  en=dict(
+   fecha="1610", titulo="Carlos Roca, under the king's protection", de="Philip III", a="Carlos Roca",
+   corto="The king promises Carlos Roca protection and sends him to the governor of Milan", estado="All of one; the other in part",
+   leer="Read the letters", ficha_cy="Notified; no entry yet", apartado="recent-changes-and-conclusions",
+   datos="Valladolid, 10 April 1610: two letters on the same matter",
+   alt="Left, a copy in ordinary handwriting; right, the same letter in numbers and syllables",
+   pie="The second letter. Left, its clear copy of the time; right, the cipher. Both begin “La copia de la carta de Su Magestad para Carlos Roca” (Copy of His Majesty's letter to Carlos Roca).",
+   intro="One Carlos Roca has sent a man to court with a message. The king thanks him and tells him to go to the Count of Fuentes, governor of Milan, and tell him everything. Another letter explains how to receive him: he will have the king's protection and will not be handed over.",
+   contexto="In the spring of 1610 Henry IV of France was preparing for war, and in April he signed the Treaty of Brussol with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing.",
+   problema="The letters do not say what Carlos Roca was offering. Judging by what he is promised, he feared being handed over, perhaps to France, and being called to account by the Inquisition (inferred). The signed original stayed at court, for fear that it might be seized.",
+   personas=[
+    ("Writer", "**Philip III**, King of Spain."),
+    ("Recipient", "**Carlos Roca** (“Carles Roca” in the other letter), for whom we have found no biography."),
+    ("Mentioned", "the **Count of Fuentes**, Pedro Enríquez de Acevedo, governor of Milan, who died in July 1610; and the Emperor, “my lord, may he be in glory”, whom Roca's forebears served."),
+    ("Signs the note", "**Andrés de Prada**, secretary of state."),
+   ],
+   nota="**A copy of the time that confirms it.** The key was nowhere to be found: we rebuilt it from another letter of the same year that carries its clear text, in another volume of the Library. Later, two leaves before the cipher, the clear copy of the second letter turned up. The key, closed before looking at it, reproduces 67% of its letters; the best of 200 shuffled keys, 25%.")),
+ dict(
   id="1624", repo="carta-londres-1624", lectura="lectura_carta_1624", img="1624_londres.jpg", mss="Mss/9373, ff. 235-236v", mss_en="Mss/9373, ff. 235-236v",
   es=dict(
    fecha="1624", titulo="Un embajador en una corte enemiga", de="Carlos Coloma, embajador en Londres", a="El conde-duque de Olivares",
@@ -411,10 +447,10 @@ CARTAS = [
 ]
 
 TEMAS = [
- dict(es="Espías y correos secretos", en="Spies and secret couriers", ids=["1573", "1632"]),
+ dict(es="Espías y correos secretos", en="Spies and secret couriers", ids=["1573", "1610", "1632"]),
  dict(es="Intrigas en la corte española", en="Intrigue at the Spanish court", ids=["1536", "1675"]),
  dict(es="Roma y los papas", en="Rome and the popes", ids=["1605", "1573", "1632"]),
- dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1524", "1530", "1536", "1575-paris", "1629", "1632"]),
+ dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1524", "1530", "1536", "1575-paris", "1610", "1629", "1632"]),
  dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1624", "1687"]),
  dict(es="Las cartas a don Juan de Austria, tras Lepanto", en="The letters to Don John of Austria, after Lepanto", ids=["1572", "1573", "1575-paris", "1575-genova"]),
  dict(es="Para empezar: la más corta y completa", en="To begin with: the shortest and most complete", ids=["1536"]),
@@ -430,6 +466,7 @@ FUENTES = [
  (dict(es="1575, París", en="1575, Paris"), [("Fifth War of Religion", "https://www.historyofwar.org/articles/wars_fifth_war_religion.html"), ("Truce of Champigny", "https://www.historyofwar.org/articles/truce_champigny.html")]),
  (dict(es="1575, Génova", en="1575, Genoa"), [("A. Pacini, Hispania 65/219, 2005", "https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159")]),
  (dict(es="1605", en="1605"), [("J. P. Adams, Sede Vacante 1605", "https://www.csun.edu/~hcfll004/SV1605-B.html"), ("Agostino Valier", "https://www.catholic-hierarchy.org/bishop/bvaliera.html"), ("La Embajada de España en Roma durante el siglo XVII", "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf")]),
+ (dict(es="1610", en="1610"), [("Treaty of Brussol", W + "Treaty_of_Brussol"), ("Pedro Henriquez de Acevedo, Count of Fuentes", W + "Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes"), ("Andrés de Prada", "https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada")]),
  (dict(es="1624", en="1624"), [("Commons Journal, 25 March 1624", "https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624"), ("Spanish match", W + "Spanish_match"), ("Carlos Coloma", W + "Carlos_Coloma")]),
  (dict(es="1629", en="1629"), [("Siege of 's-Hertogenbosch (1629)", W + "Siege_of_%27s-Hertogenbosch_(1629)"), ("Francisco de Moncada, 3rd Marquis of Aitona", W + "Francisco_de_Moncada,_3rd_Marquis_of_Aitona"), ("Electoral Palatinate", W + "Electoral_Palatinate")]),
  (dict(es="1632", en="1632"), [("Gaspar de Borja y Velasco", W + "Gaspar_de_Borja_y_Velasco"), ("J. Szabados, 2023", "https://hunghist.org/archive/83-articles/856-2023-2-szabados")]),

@@ -26,7 +26,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Cuatro de las diez claves que hemos sacado nosotros salieron de una carta así; otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Cinco de las once claves que hemos sacado nosotros salieron de una carta así; otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -42,6 +42,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1575, octubre | [La paz de los franceses que asustaba a España](#carta-1575-paris) | Diego de Zúñiga, embajador en Francia → don Juan de Austria | Catalina de Médicis negocia con su hijo rebelde | Casi entera | [Ver ficha](https://cyphersolver.com/zuniga1575.html) |
 | 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera | [Ver ficha](https://cyphersolver.com/gandia1575.html) |
 | 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | La mitad | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
+| 1610 | [Carlos Roca, bajo la protección del rey](#carta-1610) | Felipe III → Carlos Roca | El rey promete protección a Carlos Roca y lo manda al gobernador de Milán | Una entera; la otra, en parte | [Ver ficha](https://github.com/dbourdeau/cyphersolver/issues/4479) |
 | 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España | Frases sueltas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [El Palatinado como moneda de cambio](#carta-1629) | Felipe IV → el marqués de Aytona, embajador en Flandes | Gracias al Emperador por su ayuda, y qué sacar del Palatinado | Una entera; de la otra, dos tercios | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630) |
 | 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera | [Ver ficha](https://cyphersolver.com/siruela1632.html) |
@@ -50,10 +51,10 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 ## Elegir por tema
 
-- **Espías y correos secretos:** [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
+- **Espías y correos secretos:** [¿Es de fiar el espía?](#carta-1573) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El correo secreto de Constantinopla](#carta-1632)
 - **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675)
 - **Roma y los papas:** [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
-- **La rivalidad con Francia:** [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632)
+- **La rivalidad con Francia:** [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632)
 - **Inglaterra vista desde la embajada:** [Un embajador en una corte enemiga](#carta-1624) · [La rebelión que se veía venir](#carta-1687)
 - **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
@@ -68,8 +69,8 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 | **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 | **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
 | **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
-| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1610](#carta-1610) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
@@ -444,6 +445,50 @@ El papa ha estado muy grave. El duque de Saboya aconseja a su cuñado, el rey de
 
 ---
 
+<a id="carta-1610"></a>
+
+### 1610 · Carlos Roca, bajo la protección del rey
+
+**Felipe III** → **Carlos Roca**  
+*Valladolid, 10 de abril de 1610: dos cartas sobre el mismo asunto. Mss/775, ff. 294r-v y 296r-298v.*
+
+Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da las gracias y le manda acudir al conde de Fuentes, gobernador de Milán, y contárselo todo. Otra carta explica cómo recibirlo: tendrá la protección del rey y no lo entregarán.
+
+[![A la izquierda, una copia en letra corriente; a la derecha, la misma carta en números y sílabas](docs/img/1610_milan.jpg)](https://github.com/coforfe/cartas-milan-1610/blob/main/lectura_carta_milan_1610.md)
+
+*La segunda carta. A la izquierda, su copia en claro de la época; a la derecha, la cifra. Las dos empiezan «La copia de la carta de Su Magestad para Carlos Roca». Foto: Biblioteca Nacional de España, Mss/775, CC BY 4.0; recortada.*
+
+**Por qué se escribió.** En la primavera de 1610 Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el tratado de Bruzolo, contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada.
+
+**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca. Por lo que se le promete, temía que lo entregaran, quizá a Francia, y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte, por miedo a que lo interceptaran.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Retrato de Felipe III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a">Felipe III</a></b><br>escribe</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**, rey de España.
+- *Recibe:* **Carlos Roca** («Carles Roca» en la otra carta), de quien no hemos encontrado una biografía.
+- *Se menciona a:* el **[conde de Fuentes](https://es.wikipedia.org/wiki/Pedro_Enr%C3%ADquez_de_Acevedo)**, Pedro Enríquez de Acevedo, gobernador de Milán, que murió en julio de 1610; y el Emperador, «mi señor, que haya gloria», a quien sirvieron los antepasados de Roca.
+- *Firma la nota:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)**, secretario de Estado.
+
+**Cómo se cifró.** *Sílabas cambiadas por otras con la misma vocal, números y lista de palabras.* Los números de una y dos cifras valen letras o sílabas (15 es «a», 54 es «de»), y los de tres, palabras enteras: 230 es «Su Magestad». Los grupos de letras conservan la vocal y cambian la consonante por marcos fijos: «fal, fel, fol» son «la, le, lo», y «Ja, Je» son «sa, se». Algunos grupos valen una palabra: «bus» es «carta» y «pan», «rey». La clave la reconstruimos con otra carta del rey a Fuentes del mismo año que trae su texto en claro, y pasó dos pruebas con la predicción sellada antes de mirar.
+
+![Un renglón de números y sílabas y, debajo en rojo, lo que vale cada uno](docs/img/1610_ejemplo.jpg)
+
+*El encabezamiento de la segunda carta: «la copia de la carta de Su Magestad para Carlos Roca». Foto: Biblioteca Nacional de España, Mss/775, CC BY 4.0; recortada y con los valores añadidos.*
+
+> **Una copia de la época que lo confirma.** La clave no estaba en ninguna parte: la reconstruimos con otra carta del mismo año que trae su texto en claro, en otro tomo de la Biblioteca. Después apareció, dos hojas antes de la cifra, la copia en claro de la segunda carta. La clave, cerrada antes de mirarla, reproduce el 67 % de sus letras; la mejor de 200 claves barajadas, el 25 %.
+
+➜ **[Leer las cartas](https://github.com/coforfe/cartas-milan-1610/blob/main/lectura_carta_milan_1610.md)** · [Ver la clave](https://github.com/coforfe/cartas-milan-1610/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-milan-1610/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Avisada; aún sin ficha](https://github.com/dbourdeau/cyphersolver/issues/4479) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4479)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
 <a id="carta-1624"></a>
 
 ### 1624 · Un embajador en una corte enemiga
@@ -675,7 +720,7 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Once de estas trece cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Diez están ya registradas, y las de Venecia de 1572 y 1524 y las de Aytona de 1629 están avisadas. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Once de estas catorce cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524 y las de Milán de 1610 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Diez están ya registradas, y las de Venecia de 1572 y 1524, las de Aytona de 1629 y las de Milán de 1610 están avisadas. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
@@ -697,6 +742,7 @@ Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nues
 - **1575, París:** [Fifth War of Religion](https://www.historyofwar.org/articles/wars_fifth_war_religion.html) · [Truce of Champigny](https://www.historyofwar.org/articles/truce_champigny.html)
 - **1575, Génova:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
+- **1610:** [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) · [Pedro Henriquez de Acevedo, Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes) · [Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
 - **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)

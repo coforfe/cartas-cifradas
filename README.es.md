@@ -70,6 +70,8 @@ La técnica no mejora sin más con los años: la cifra de 1632 es casi tan senci
 
 ## Una a una
 
+*En «Quién es quién», cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
 <a id="carta-1530"></a>
 
 ### 1530 · Dos príncipes a cambio de un tesoro
@@ -89,9 +91,19 @@ Dos cartas con instrucciones para una operación muy delicada: entregar en la fr
 
 **Quién es quién**
 
-- *Escribe:* **Carlos V**, emperador y rey de España, de viaje por Italia y Alemania.
-- *Recibe:* **Pedro Fernández de Velasco**, condestable de Castilla, encargado de guardar y entregar a los príncipes. La primera carta va también a **Luis de Praet**, consejero flamenco del Emperador.
-- *Se menciona a:* los príncipes **Francisco**, el delfín, y **Enrique**, futuro Enrique II; **Leonor de Austria**, hermana del Emperador y nueva reina de Francia; **Anne de Montmorency**, gran maestre de Francia; **Álvaro de Lugo**, que recibe el dinero; y el **conde de Alcaudete**, que vigila la frontera desde Pamplona.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_III_de_Bretagne_-_Dauphin_de_France.jpg"><img src="docs/img/retratos/1530_delfin_francisco.jpg" width="110" alt="Retrato de Francisco, el delfín"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_III_de_Breta%C3%B1a">Francisco, el delfín</a></b><br>rehén</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_(altered).jpg"><img src="docs/img/retratos/1530_enrique_ii.jpg" width="110" alt="Retrato de Enrique, futuro Enrique II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_II_de_Francia">Enrique, futuro Enrique II</a></b><br>rehén; aquí, ya rey</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg"><img src="docs/img/retratos/1530_leonor_de_austria.jpg" width="110" alt="Retrato de Leonor de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Leonor_de_Austria">Leonor de Austria</a></b><br>reina de Francia</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg"><img src="docs/img/retratos/1530_anne_de_montmorency.jpg" width="110" alt="Retrato de Anne de Montmorency"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Anne_de_Montmorency">Anne de Montmorency</a></b><br>gran maestre de Francia</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**, emperador y rey de España, de viaje por Italia y Alemania.
+- *Recibe:* **[Pedro Fernández de Velasco](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_de_Velasco_y_Tovar)**, condestable de Castilla, encargado de guardar y entregar a los príncipes. La primera carta va también a **[Luis de Praet](https://es.wikipedia.org/wiki/Luis_de_Praet)**, consejero flamenco del Emperador.
+- *Se menciona a:* los príncipes **[Francisco](https://es.wikipedia.org/wiki/Francisco_III_de_Breta%C3%B1a)**, el delfín, y **[Enrique](https://es.wikipedia.org/wiki/Enrique_II_de_Francia)**, futuro Enrique II; **[Leonor de Austria](https://es.wikipedia.org/wiki/Leonor_de_Austria)**, hermana del Emperador y nueva reina de Francia; **[Anne de Montmorency](https://es.wikipedia.org/wiki/Anne_de_Montmorency)**, gran maestre de Francia; **Álvaro de Lugo**, que recibe el dinero; y el **[conde de Alcaudete](https://es.wikipedia.org/wiki/Mart%C3%ADn_Alonso_Fern%C3%A1ndez_de_C%C3%B3rdoba_Montemayor_y_Velasco)**, que vigila la frontera desde Pamplona.
 
 **Cómo se cifró.** *Un signo por letra, con varios signos para las letras más usadas.* Cada signo vale una letra, pero las más corrientes (a, e, o, r, u) tienen dos o tres signos distintos, para que contar no ayude tanto. Hay además seis signos que no valen nada, puestos casi siempre al principio o al final de un pasaje, y no se marcan los espacios entre palabras. La clave se sacó de la carta de abril y se comprobó en la de julio.
 
@@ -124,9 +136,22 @@ Una sola hoja con rumores peligrosos de la corte. Quien la escribe pide que la q
 
 **Quién es quién**
 
-- *Escribe:* el **conde de Nieva**, que viaja con la corte (inferido por la letra).
-- *Recibe:* «Vuestra señoría», probablemente el **condestable de Castilla**, a quien van las otras cartas de Nieva.
-- *Se menciona a:* el **duque de Alba**; **Francisco de los Cobos** y **Nicolás Perrenot de Granvela**, ministros del Emperador; el **duque de Urbino**, candidato a capitán general; **Pedro de la Cueva**, que pierde favor; el **duque de Saboya** y el **rey de Francia**.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg"><img src="docs/img/retratos/1536_duque_de_alba.jpg" width="110" alt="Retrato de El duque de Alba"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_%C3%81lvarez_de_Toledo_y_Pimentel">El duque de Alba</a></b><br>ofrece el dinero, según el rumor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Gossaert_(called_Mabuse)_(Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1536_francisco_de_los_cobos.jpg" width="110" alt="Retrato de Francisco de los Cobos"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_los_Cobos_y_Molina">Francisco de los Cobos</a></b><br>ministro del Emperador</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Retrato de Granvela"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Nicol%C3%A1s_Perrenot_de_Granvela">Granvela</a></b><br>ministro del Emperador</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Maria_della_Rovere,_Duke_of_Urbino_(by_Titian)_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg"><img src="docs/img/retratos/1536_duque_de_urbino.jpg" width="110" alt="Retrato de El duque de Urbino"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francesco_Maria_della_Rovere">El duque de Urbino</a></b><br>candidato a capitán general</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:CharlesIIIofSaboy-byJeanClouet.jpg"><img src="docs/img/retratos/1536_carlos_iii_de_saboya.jpg" width="110" alt="Retrato de Carlos III de Saboya"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_III_de_Saboya">Carlos III de Saboya</a></b><br>el atacado</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg"><img src="docs/img/retratos/1536_francisco_i.jpg" width="110" alt="Retrato de Francisco I de Francia"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_I_de_Francia">Francisco I de Francia</a></b><br>el atacante</sub></td>
+</tr>
+</table>
+
+- *Escribe:* el **[conde de Nieva](https://es.wikipedia.org/wiki/Condado_de_Nieva)** (el título), que viaja con la corte (inferido por la letra).
+- *Recibe:* «Vuestra señoría», probablemente el **[condestable de Castilla](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_de_Velasco_y_Tovar)**, a quien van las otras cartas de Nieva.
+- *Se menciona a:* el **[duque de Alba](https://es.wikipedia.org/wiki/Fernando_%C3%81lvarez_de_Toledo_y_Pimentel)**; **[Francisco de los Cobos](https://es.wikipedia.org/wiki/Francisco_de_los_Cobos_y_Molina)** y **[Nicolás Perrenot de Granvela](https://es.wikipedia.org/wiki/Nicol%C3%A1s_Perrenot_de_Granvela)**, ministros del Emperador; el **[duque de Urbino](https://es.wikipedia.org/wiki/Francesco_Maria_della_Rovere)**, candidato a capitán general; **[Pedro de la Cueva](https://es.wikipedia.org/wiki/Pedro_de_la_Cueva_y_Velasco)**, que pierde favor; el **[duque de Saboya](https://es.wikipedia.org/wiki/Carlos_III_de_Saboya)** y el **[rey de Francia](https://es.wikipedia.org/wiki/Francisco_I_de_Francia)**.
 
 **Cómo se cifró.** *Un signo por letra, siempre el mismo.* Es la técnica más sencilla: cada letra se cambia por otra letra o por un número, y las palabras van separadas. «Duda» se escribe «r2rq». La tabla ni siquiera está desordenada: casi toda es el abecedario corrido por tramos, y las letras de la m a la s se escriben de la a a la g. Para un papel que había que quemar, la protección era muy poca.
 
@@ -159,9 +184,15 @@ Don Juan de Austria quiere saber si puede creer a un agente. El embajador lo ha 
 
 **Quién es quién**
 
-- *Escribe:* **Juan de Zúñiga**, embajador de Felipe II en Roma.
-- *Recibe:* **don Juan de Austria**, hermanastro de Felipe II y vencedor de Lepanto.
-- *Se menciona a:* **fray Juan Vareli**, muy probablemente Giovanni Barelli, caballero de Malta y espía; y **Francisco Acida**, que se dice agente de don Juan y habla mal de Vareli.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Juan de Zúñiga](https://es.wikipedia.org/wiki/Juan_de_Z%C3%BA%C3%B1iga_y_Reques%C3%A9ns)**, embajador de Felipe II en Roma.
+- *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**, hermanastro de Felipe II y vencedor de Lepanto.
+- *Se menciona a:* **[fray Juan Vareli](https://www.treccani.it/enciclopedia/giovanni-barelli_%28Dizionario-Biografico%29/)** (en italiano), muy probablemente Giovanni Barelli, caballero de Malta y espía; y **Francisco Acida**, que se dice agente de don Juan y habla mal de Vareli.
 
 **Cómo se cifró.** *Sílabas con regla: un número y una marca.* El número da la consonante y una marca añadida da la vocal. El 21 es la t: con una cruz es «te», con un palito es «ti» y con una cola larga es «ta». Los números de las consonantes siguen el abecedario, y muchas palabras tienen signo propio, también por orden: 161 es «turco» y 183, «vuestra excelencia». La clave se encontró gracias a otra carta del mismo año que conserva su texto en claro.
 
@@ -194,9 +225,24 @@ Noticias de una Francia en guerra consigo misma, contadas por un embajador que t
 
 **Quién es quién**
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg"><img src="docs/img/retratos/1575_paris_catalina_de_medicis.jpg" width="110" alt="Retrato de Catalina de Médicis"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Catalina_de_M%C3%A9dici">Catalina de Médicis</a></b><br>la reina madre, años antes</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Retrato de Enrique III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_III_de_Francia">Enrique III</a></b><br>rey de Francia</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg"><img src="docs/img/retratos/1575_paris_duque_de_alencon.jpg" width="110" alt="Retrato de El duque de Alençon"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_Anjou">El duque de Alençon</a></b><br>el hermano rebelde</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Clouet-montmorencyfran%C3%A7ois.jpg"><img src="docs/img/retratos/1575_paris_mariscal_de_montmorency.jpg" width="110" alt="Retrato de El mariscal de Montmorency"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_Montmorency">El mariscal de Montmorency</a></b><br>preso</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Birague-Ren%C3%A9.jpg"><img src="docs/img/retratos/1575_paris_birague.jpg" width="110" alt="Retrato de Birague"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ren%C3%A9_de_Birague">Birague</a></b><br>consejero</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Albert-de-Gondi.jpg"><img src="docs/img/retratos/1575_paris_retz.jpg" width="110" alt="Retrato de Retz"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Albert_de_Gondi">Retz</a></b><br>consejero</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Philippe_Hurault_de_Cheverny_-_ch%C3%A2teau_de_Beauregard.jpg"><img src="docs/img/retratos/1575_paris_cheverny.jpg" width="110" alt="Retrato de Cheverny"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philippe_Hurault_de_Cheverny">Cheverny</a></b><br>consejero</sub></td>
+</tr>
+</table>
+
 - *Escribe:* **Diego de Zúñiga**, embajador de Felipe II en Francia. No es el Zúñiga de la carta de Roma.
-- *Recibe:* **don Juan de Austria**.
-- *Se menciona a:* **Catalina de Médicis**, la reina madre; el **duque de Alençon**; **Enrique III**; el **mariscal de Montmorency**, preso por apoyar a Alençon; y los consejeros que Alençon quiere echar: **Birague**, **Retz** y **Cheverny**.
+- *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**.
+- *Se menciona a:* **[Catalina de Médicis](https://es.wikipedia.org/wiki/Catalina_de_M%C3%A9dici)**, la reina madre; el **[duque de Alençon](https://es.wikipedia.org/wiki/Francisco_de_Anjou)**; **[Enrique III](https://es.wikipedia.org/wiki/Enrique_III_de_Francia)**; el **[mariscal de Montmorency](https://es.wikipedia.org/wiki/Francisco_de_Montmorency)**, preso por apoyar a Alençon; y los consejeros que Alençon quiere echar: **[Birague](https://en.wikipedia.org/wiki/Ren%C3%A9_de_Birague)** (en inglés), **[Retz](https://en.wikipedia.org/wiki/Albert_de_Gondi)** (en inglés) y **[Cheverny](https://en.wikipedia.org/wiki/Philippe_Hurault_de_Cheverny)** (en inglés).
 
 **Cómo se cifró.** *Sílabas con regla, signos vacíos y lista de palabras.* Funciona como la de 1573, pero con otra tabla: aquí un acento añade la a, una cruz la e y un punto la i. Una raya que cruza el signo mete una r: así «be» pasa a «bre». Hay signos con dos puntos encima que no valen nada, y palabras escritas con un número por orden alfabético: 12 «como», 58 «dicho», 72 «duque». La clave salió de otra carta suya, del día siguiente, que conserva la transcripción de la época.
 
@@ -229,9 +275,17 @@ Los enviados de Felipe II han salido por fin de Génova y se han llevado al lega
 
 **Quién es quién**
 
-- *Escribe:* el **duque de Gandía**, Carlos de Borja, enviado de Felipe II.
-- *Recibe:* **don Juan de Austria**.
-- *Se menciona a:* el **cardenal Giovanni Morone**, legado del papa; **Felipe II**; «los de dentro», los nobles nuevos, y «los de fuera», los viejos.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Anonimo_Giovanni_Morone.jpg"><img src="docs/img/retratos/1575_genova_cardenal_morone.jpg" width="110" alt="Retrato de El cardenal Morone"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Giovanni_Girolamo_Morone">El cardenal Morone</a></b><br>legado del papa</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>rey de España</sub></td>
+</tr>
+</table>
+
+- *Escribe:* el **[duque de Gandía](https://es.wikipedia.org/wiki/Ducado_de_Gand%C3%ADa)** (el título), Carlos de Borja, enviado de Felipe II.
+- *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**.
+- *Se menciona a:* el **[cardenal Giovanni Morone](https://es.wikipedia.org/wiki/Giovanni_Girolamo_Morone)**, legado del papa; **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**; «los de dentro», los nobles nuevos, y «los de fuera», los viejos.
 
 **Cómo se cifró.** *Sílabas con regla, signos vacíos y lista de palabras.* Es la misma idea que en la carta de París, y del mismo mes, pero con otra tabla: quien tuviera una clave no podía leer la otra. Aquí la cola en forma de b es la a, el palito es la e y la cruz es la o. Los tratamientos y los cargos tienen signo propio: 45 es «cardenal» y 142, «España». La clave salió de una carta del embajador en París a don Juan, que conserva su copia en claro.
 
@@ -264,9 +318,22 @@ El papa ha estado muy grave. El duque de Saboya aconseja a su cuñado, el rey de
 
 **Quién es quién**
 
-- *Escribe:* **Carlos Manuel I**, duque de Saboya, casado con una hermana de Felipe III.
-- *Recibe:* **Felipe III**.
-- *Se menciona a:* los cardenales **Serafino** (Olivier-Razali), **Verona** (Agostino Valier) y **Baronio**, a quienes el duque ve como contrarios; **Pietro Aldobrandini**, jefe de un gran grupo de cardenales; **Domenico Ginnasi**, el que propone; y el **marqués de Villena**, embajador en Roma. *Jusepe* parece ser un nombre en clave del rey.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_(1562-1630).jpg"><img src="docs/img/retratos/1605_carlos_manuel_i.jpg" width="110" alt="Retrato de Carlos Manuel I de Saboya"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_Manuel_I_de_Saboya">Carlos Manuel I de Saboya</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Retrato de Felipe III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a">Felipe III</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portret_van_de_Franse_kardinaal_S%C3%A9raphin_Olivier-Razali_Olivarivs_Razalivs_Card._Seraphinvs_(titel_op_object)_Portretten_van_kardinalen_(serietitel),_RP-P-1909-4591.jpg"><img src="docs/img/retratos/1605_serafino.jpg" width="110" alt="Retrato de Serafino Olivier-Razali"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/S%C3%A9raphin_Olivier-Razali">Serafino Olivier-Razali</a></b><br>contrario, según el duque</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Agostino_Valier_Via.jpg"><img src="docs/img/retratos/1605_agostino_valier.jpg" width="110" alt="Retrato de Agostino Valier, «Verona»"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Agostino_Valier">Agostino Valier, «Verona»</a></b><br>contrario, según el duque</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Baronius,_onbekend,_schilderij,_Museum_Plantin-Moretus_(Antwerpen)_-_MPM_V_IV_111_(cropped).jpg"><img src="docs/img/retratos/1605_baronio.jpg" width="110" alt="Retrato de Baronio"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/C%C3%A9sar_Baronio">Baronio</a></b><br>contrario, según el duque</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg"><img src="docs/img/retratos/1605_pietro_aldobrandini.jpg" width="110" alt="Retrato de Pietro Aldobrandini"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pietro_Aldobrandini">Pietro Aldobrandini</a></b><br>jefe de un gran grupo</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Carlos Manuel I](https://es.wikipedia.org/wiki/Carlos_Manuel_I_de_Saboya)**, duque de Saboya, casado con una hermana de Felipe III.
+- *Recibe:* **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**.
+- *Se menciona a:* los cardenales **[Serafino](https://en.wikipedia.org/wiki/S%C3%A9raphin_Olivier-Razali)** (en inglés) (Olivier-Razali), **[Verona](https://en.wikipedia.org/wiki/Agostino_Valier)** (en inglés) (Agostino Valier) y **[Baronio](https://es.wikipedia.org/wiki/C%C3%A9sar_Baronio)**, a quienes el duque ve como contrarios; **[Pietro Aldobrandini](https://es.wikipedia.org/wiki/Pietro_Aldobrandini)**, jefe de un gran grupo de cardenales; **[Domenico Ginnasi](https://en.wikipedia.org/wiki/Domenico_Ginnasi)** (en inglés), el que propone; y el **[marqués de Villena](https://es.wikipedia.org/wiki/Juan_Fern%C3%A1ndez_Pacheco_y_Toledo)**, embajador en Roma. *Jusepe* parece ser un nombre en clave del rey.
 
 **Cómo se cifró.** *Un signo por letra, con varios signos para las más usadas y nombres fingidos.* Ocho letras tienen dos o tres signos cada una, y las palabras van seguidas, sin separar. Entre los signos aparecen palabras sueltas en castellano que no encajan en la frase. Varias parecen nombres fingidos: «Jusepe» sería el rey (inferido). Lo que se conserva es la copia de un cronista, que quizá no entendía lo que copiaba, y eso explica parte de lo que no se lee.
 
@@ -301,9 +368,16 @@ El embajador español se queja de la insolencia con que se escribe en Londres y 
 
 **Quién es quién**
 
-- *Escribe:* **Carlos Coloma**, militar y embajador, según la ficha de la Biblioteca.
-- *Recibe:* el **conde-duque de Olivares**, ministro principal de Felipe IV.
-- *Se menciona a:* **Francis Cottington**, diplomático inglés que conocía bien España (lectura dudosa).
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg"><img src="docs/img/retratos/1624_carlos_coloma.jpg" width="110" alt="Retrato de Carlos Coloma"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_Coloma">Carlos Coloma</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg"><img src="docs/img/retratos/1624_olivares.jpg" width="110" alt="Retrato de El conde-duque de Olivares"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Conde-duque_de_Olivares">El conde-duque de Olivares</a></b><br>recibe</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Carlos Coloma](https://es.wikipedia.org/wiki/Carlos_Coloma)**, militar y embajador, según la ficha de la Biblioteca.
+- *Recibe:* el **[conde-duque de Olivares](https://es.wikipedia.org/wiki/Conde-duque_de_Olivares)**, ministro principal de Felipe IV.
+- *Se menciona a:* **[Francis Cottington](https://es.wikipedia.org/wiki/Francis_Cottington)**, diplomático inglés que conocía bien España (lectura dudosa).
 
 **Cómo se cifró.** *Sílabas cambiadas por otras sílabas, y lista de palabras.* Se escribe una sílaba y se lee otra con la misma vocal: «san, sen, sin, son, sun» son «la, le, li, lo, lu». A primera vista casi parece un idioma. Las letras sueltas van con números, varios para las más usadas, y muchas palabras tienen número propio. Como esas palabras salen una sola vez, 49 signos siguen sin leer, y por eso solo se entienden frases sueltas.
 
@@ -336,9 +410,18 @@ Un francés recién llegado de Constantinopla organiza en Ancona barcas y correo
 
 **Quién es quién**
 
-- *Escribe:* el **conde de Siruela**, probablemente Juan Velasco de la Cueva.
-- *Recibe:* el **cardenal Gaspar de Borja**, embajador de España ante el papa.
-- *Se menciona a:* «**mosiur Seches**», el francés, sin identificar; dos hermanos de Ragusa (hoy Dubrovnik), uno en Ancona, que otra carta llama **Juan Sturani**, y otro en Viena; el **emperador Fernando II**; el **conde de Monterrey**, virrey de Nápoles; el **papa** y el **rey de Francia**, Luis XIII.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG"><img src="docs/img/retratos/1632_cardenal_borja.jpg" width="110" alt="Retrato de El cardenal Borja"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco">El cardenal Borja</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Retrato de Fernando II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico">Fernando II</a></b><br>emperador</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_(ca._1624-1627)_-_Google_Art_Project_-_edited.jpg"><img src="docs/img/retratos/1632_urbano_viii.jpg" width="110" alt="Retrato de Urbano VIII"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Urbano_VIII">Urbano VIII</a></b><br>el papa</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:LouisXIII.jpg"><img src="docs/img/retratos/1632_luis_xiii.jpg" width="110" alt="Retrato de Luis XIII"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Luis_XIII_de_Francia">Luis XIII</a></b><br>rey de Francia</sub></td>
+</tr>
+</table>
+
+- *Escribe:* el **[conde de Siruela](https://es.wikipedia.org/wiki/Condado_de_Siruela)** (el título), probablemente Juan Velasco de la Cueva.
+- *Recibe:* el **[cardenal Gaspar de Borja](https://es.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco)**, embajador de España ante el papa.
+- *Se menciona a:* «**mosiur Seches**», el francés, sin identificar; dos hermanos de Ragusa (hoy Dubrovnik), uno en Ancona, que otra carta llama **Juan Sturani**, y otro en Viena; el **[emperador Fernando II](https://es.wikipedia.org/wiki/Fernando_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**; el **[conde de Monterrey](https://es.wikipedia.org/wiki/Manuel_de_Acevedo_y_Z%C3%BA%C3%B1iga)**, virrey de Nápoles; el **[papa](https://es.wikipedia.org/wiki/Urbano_VIII)** y el **[rey de Francia](https://es.wikipedia.org/wiki/Luis_XIII_de_Francia)**, Luis XIII.
 
 **Cómo se cifró.** *Un signo por letra, siempre el mismo.* Cada letra tiene un único signo: una cruz es la a y dos rayas son la n. Las palabras van casi siempre separadas y los números se dejan en claro. Una pequeña marca alta cambia el signo y lo convierte en «que», «ll», «ñ» o «rr». El propio Siruela la llama «zifrilla», cifra pequeña. La clave se sacó por las palabras cortas que se repiten.
 
@@ -371,8 +454,23 @@ Papeles cruzados entre dos hombres de la corte. En los primeros preparan la lleg
 
 **Quién es quién**
 
-- *Escriben y reciben:* **Pascual de Aragón**, cardenal y arzobispo de Toledo, y el **conde de Medellín**, que atiende al rey en palacio.
-- *Se menciona a:* **Carlos II**; **don Juan José de Austria**, distinto del don Juan de Austria de Lepanto; **Fernando de Valenzuela**; el maestro del rey, **Francisco Ramos del Manzano**; el confesor; «don **Pedro Fernández**», quizá el secretario Fernández del Campo; y los duques de **Medinaceli**, **Osuna** y **Alburquerque**.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg"><img src="docs/img/retratos/1675_pascual_de_aragon.jpg" width="110" alt="Retrato de Pascual de Aragón"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n">Pascual de Aragón</a></b><br>escribe y recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey de catorce años; aquí, mayor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Juan José de Austria</a></b><br>hermanastro del rey</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fernando_de_Valenzuela_Claudio_Coello.jpg"><img src="docs/img/retratos/1675_valenzuela.jpg" width="110" alt="Retrato de Fernando de Valenzuela"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_de_Valenzuela">Fernando de Valenzuela</a></b><br>favorito de la reina</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_Ramos_del_Manzano-Matriti_1680.jpg"><img src="docs/img/retratos/1675_ramos_del_manzano.jpg" width="110" alt="Retrato de Ramos del Manzano"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano">Ramos del Manzano</a></b><br>maestro del rey</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Claudio_Coello_-_Juan_Francisco_de_la_Cerda,_VIII_Duke_of_Medinaceli_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1675_medinaceli.jpg" width="110" alt="Retrato de El duque de Medinaceli"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda">El duque de Medinaceli</a></b><br>mencionado</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_02_385_-_Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval.jpg"><img src="docs/img/retratos/1675_osuna.jpg" width="110" alt="Retrato de El duque de Osuna"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval">El duque de Osuna</a></b><br>mencionado</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg"><img src="docs/img/retratos/1675_alburquerque.jpg" width="110" alt="Retrato de El duque de Alburquerque"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva_y_Enr%C3%ADquez_de_Cabrera">El duque de Alburquerque</a></b><br>mencionado</sub></td>
+</tr>
+</table>
+
+- *Escriben y reciben:* **[Pascual de Aragón](https://es.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)**, cardenal y arzobispo de Toledo, y el **[conde de Medellín](https://es.wikipedia.org/wiki/Pedro_Portocarrero_y_Arag%C3%B3n)**, que atiende al rey en palacio.
+- *Se menciona a:* **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a)**; **[don Juan José de Austria](https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria)**, distinto del don Juan de Austria de Lepanto; **[Fernando de Valenzuela](https://es.wikipedia.org/wiki/Fernando_de_Valenzuela)**; el maestro del rey, **[Francisco Ramos del Manzano](https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano)**; el confesor; «don **[Pedro Fernández](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_del_Campo_y_Angulo)**», quizá el secretario Fernández del Campo; y los duques de **[Medinaceli](https://es.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda)**, **[Osuna](https://es.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval)** y **[Alburquerque](https://es.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva_y_Enr%C3%ADquez_de_Cabrera)**.
 
 **Cómo se cifró.** *Tabla de sílabas en filas, con números vacíos.* Los números van de cinco en cinco, con las vocales en orden: del 21 al 25, «pa, pe, pi, po, pu»; del 26 al 30, «sa, se, si, so, su». Otras sílabas se escriben cambiando la consonante: se pone «ta» y se lee «da». «Vuestra excelencia» es el 281, y varios números de tres cifras no valen nada. La clave salió de una carta del mismo tomo que lleva la solución al margen.
 
@@ -407,9 +505,16 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 
 **Quién es quién**
 
-- *Escribe:* **Pedro Ronquillo**, embajador de Carlos II en Londres.
-- *Recibe:* el **conde de Oropesa**, que dirigía el gobierno en Madrid.
-- *Se menciona a:* **Jacobo II** y la reina **María de Módena**; el **marqués Cataneo**, que influye en ella; el **marqués de Albeville**, enviado inglés en La Haya; el **marqués de Lavardin**, embajador francés que entró en Roma con gente armada; y «la **Delfina**» de Francia.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg"><img src="docs/img/retratos/1687_pedro_ronquillo.jpg" width="110" alt="Retrato de Pedro Ronquillo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o">Pedro Ronquillo</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png"><img src="docs/img/retratos/1687_maria_de_modena.jpg" width="110" alt="Retrato de María de Módena"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Mar%C3%ADa_de_M%C3%B3dena">María de Módena</a></b><br>reina de Inglaterra</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Pedro Ronquillo](https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o)**, embajador de Carlos II en Londres.
+- *Recibe:* el **[conde de Oropesa](https://es.wikipedia.org/wiki/Manuel_Joaqu%C3%ADn_%C3%81lvarez_de_Toledo)**, que dirigía el gobierno en Madrid.
+- *Se menciona a:* **[Jacobo II](https://es.wikipedia.org/wiki/Jacobo_II_de_Inglaterra)** y la reina **[María de Módena](https://es.wikipedia.org/wiki/Mar%C3%ADa_de_M%C3%B3dena)**; el **marqués Cataneo**, que influye en ella; el **[marqués de Albeville](https://en.wikipedia.org/wiki/Ignatius_White)** (en inglés), enviado inglés en La Haya; el **[marqués de Lavardin](https://es.wikipedia.org/wiki/Henri-Charles_de_Beaumanoir_de_Lavardin)**, embajador francés que entró en Roma con gente armada; y «la **[Delfina](https://es.wikipedia.org/wiki/Mar%C3%ADa_Ana_Victoria_de_Baviera)**» de Francia.
 
 **Cómo se cifró.** *Sílabas cambiadas de consonante, varios signos por letra y lista de palabras.* Es una de las más completas de la serie. La sílaba conserva la vocal y cambia la consonante, muchas veces por la anterior del abecedario: para «ca» se escribe «ba», y para «de», «ce». Una raya que cruza el signo le da otro valor, las letras usan números bajos y las palabras, números de tres cifras por orden alfabético: 122 «Francia», 200 «marqués». La clave se cerró con el primer pasaje y funcionó en el segundo.
 
@@ -450,8 +555,61 @@ Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nues
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. Al pulsar en cada uno se abre el original. No todos son de la época de la carta: unos son anteriores, otros posteriores y algunos se hicieron cuando la persona ya había muerto. Autor y fecha son los que da Commons; la identificación es la de esa ficha.
+
+- **Carlos V:** atribuido a Tiziano, 1548. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_%281500%E2%80%931558%29,_formerly_attributed_to_Titian_%28Alte_Pinakothek,_Munich%29.jpg)
+- **Francisco, el delfín:** a la manera de Corneille de Lyon, siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_III_de_Bretagne_-_Dauphin_de_France.jpg)
+- **Enrique, futuro Enrique II:** taller de François Clouet, 1559. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_%28altered%29.jpg)
+- **Leonor de Austria:** Joos van Cleve, hacia 1530. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg)
+- **Anne de Montmorency:** Corneille de Lyon, hacia 1533-1536. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg)
+- **El duque de Alba:** Antonio Moro, 1557. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg)
+- **Francisco de los Cobos:** Jan Gossaert, hacia 1530-1532. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Gossaert_%28called_Mabuse%29_%28Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg)
+- **Granvela:** atribuido a Tiziano, 1548. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Titien_%28attribu%C3%A9_%C3%A0%29_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg)
+- **El duque de Urbino:** Tiziano, 1536-1538. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Maria_della_Rovere,_Duke_of_Urbino_%28by_Titian%29_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg)
+- **Carlos III de Saboya:** atribuido a Jean Clouet o a Defendente Ferrari, principios del siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CharlesIIIofSaboy-byJeanClouet.jpg)
+- **Francisco I de Francia:** Jean Clouet, hacia 1527-1530. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg)
+- **Don Juan de Austria:** Alonso Sánchez Coello, 1567. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+- **Catalina de Médicis:** atribuido a Germain Le Mannier, 1547-1559. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg)
+- **Enrique III:** atribuido a Étienne Dumonstier, hacia 1580-1586. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg)
+- **El duque de Alençon:** anónimo, 1572. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg)
+- **El mariscal de Montmorency:** escuela de François Clouet, hacia 1557. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clouet-montmorencyfran%C3%A7ois.jpg)
+- **Birague:** anónimo, siglo XVIII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birague-Ren%C3%A9.jpg)
+- **Retz:** Jean de Court, segunda mitad del siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albert-de-Gondi.jpg)
+- **Cheverny:** anónimo francés, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philippe_Hurault_de_Cheverny_-_ch%C3%A2teau_de_Beauregard.jpg)
+- **El cardenal Morone:** anónimo, siglo XVIII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anonimo_Giovanni_Morone.jpg)
+- **Felipe II:** Sofonisba Anguissola, 1565. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg)
+- **Carlos Manuel I de Saboya:** Jan Kraeck, siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_%281562-1630%29.jpg)
+- **Felipe III:** Pedro Antonio Vidal, 1617. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
+- **Serafino Olivier-Razali:** grabado, 1644; Rijksmuseum. CC0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_de_Franse_kardinaal_S%C3%A9raphin_Olivier-Razali_Olivarivs_Razalivs_Card._Seraphinvs_%28titel_op_object%29_Portretten_van_kardinalen_%28serietitel%29,_RP-P-1909-4591.jpg)
+- **Agostino Valier, «Verona»:** grabado de Alessandro a Via, hacia 1700. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agostino_Valier_Via.jpg)
+- **Baronio:** anónimo, 1622-1623; Museo Plantin-Moretus. CC0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Baronius,_onbekend,_schilderij,_Museum_Plantin-Moretus_%28Antwerpen%29_-_MPM_V_IV_111_%28cropped%29.jpg)
+- **Pietro Aldobrandini:** grabado anónimo, antes de 1621. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg)
+- **Carlos Coloma:** grabado de Paulus Pontius según Van Dyck, antes de 1658. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg)
+- **El conde-duque de Olivares:** Diego Velázquez, 1638. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg)
+- **El cardenal Borja:** según Velázquez, hacia 1643. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG)
+- **Fernando II:** anónimo, 1614. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+- **Urbano VIII:** Pietro da Cortona, hacia 1624-1627. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_%28ca._1624-1627%29_-_Google_Art_Project_-_edited.jpg)
+- **Luis XIII:** Philippe de Champaigne, entre 1622 y 1639. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LouisXIII.jpg)
+- **Pascual de Aragón:** anónimo, siglo XVIII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg)
+- **Carlos II:** Juan Carreño de Miranda, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg)
+- **Juan José de Austria:** Juan Carreño de Miranda, hacia 1678. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg)
+- **Fernando de Valenzuela:** Claudio Coello, hacia 1660. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_de_Valenzuela_Claudio_Coello.jpg)
+- **Ramos del Manzano:** grabado anónimo, 1680; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_Ramos_del_Manzano-Matriti_1680.jpg)
+- **El duque de Medinaceli:** Claudio Coello, hacia 1670. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claudio_Coello_-_Juan_Francisco_de_la_Cerda,_VIII_Duke_of_Medinaceli_-_Google_Art_Project.jpg)
+- **El duque de Osuna:** grabado de Johann Jakob Schollenberger, 1674. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_02_385_-_Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval.jpg)
+- **El duque de Alburquerque:** anónimo, hacia 1653-1660. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg)
+- **Pedro Ronquillo:** grabado de Herman Hendrik de Quiter, 1678-1679. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg)
+- **María de Módena:** taller de Godfrey Kneller, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png)
+
+Quien no tiene retrato aquí es porque no lo hemos encontrado con origen claro o porque su foto tiene derechos reclamados.
+
+</details>
+
 ## Créditos y licencia
 
 - **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0.
-- **Los textos y las figuras de esta página:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). El código, [MIT](LICENSE).
+- **Los retratos:** Wikimedia Commons, cada uno con la licencia que se indica arriba.
+- **Los textos y las demás figuras de esta página:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). El código, [MIT](LICENSE).
 - Esta página se genera con `python3 -I analisis/generar.py .` a partir de [`analisis/cartas.py`](analisis/cartas.py). Se añadirán cartas a medida que se lean.

@@ -1,12 +1,48 @@
 """Genera README.es.md y README.md a partir de cartas.py.
 Uso: python3 -I analisis/generar.py ."""
-import importlib.util, pathlib, sys
+import importlib.util, json, pathlib, re, sys, unicodedata, urllib.parse
 
 raiz = pathlib.Path(sys.argv[1]).resolve()
 spec = importlib.util.spec_from_file_location("cartas", raiz / "analisis" / "cartas.py")
 m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 spec = importlib.util.spec_from_file_location("tecnicas", raiz / "analisis" / "tecnicas.py")
 q = importlib.util.module_from_spec(spec); spec.loader.exec_module(q)
+spec = importlib.util.spec_from_file_location("retratos", raiz / "analisis" / "retratos.py")
+g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
+REG = {r["persona"]: r for r in json.loads((raiz / "docs/img/retratos/registro.json").read_text(encoding="utf-8"))}
+
+spec = importlib.util.spec_from_file_location("biografias", raiz / "analisis" / "biografias.py")
+b = importlib.util.module_from_spec(spec); spec.loader.exec_module(b)
+
+def biografia(i, L):
+    """(dirección, aclaración) de la biografía en el idioma de la página o, si no la hay, en otro."""
+    x = b.BIO[i]; l = L if L in x else next(k for k in ("es", "en", "it") if k in x)
+    u = x[l] if x[l].startswith("https://") else f"https://{l}.wikipedia.org/wiki/" + urllib.parse.quote(x[l].replace(" ", "_"), safe="_,-'")
+    n = [T[L]["titulo_nob"]] * bool(x.get("titulo")) + ([] if l == L else [T[L]["idiomas"][l]])
+    return u.replace("(", "%28").replace(")", "%29").replace("'", "%27"), f" ({', '.join(n)})" if n else ""
+
+def enlazar(texto, cola, L):
+    def f(z):
+        i = cola.pop(0)
+        if i is None: return z.group(0)
+        u, n = biografia(i, L)
+        return f"**[{z.group(1)}]({u})**{n}"
+    return re.sub(r"\*\*(.+?)\*\*", f, texto)
+
+def fichero(p):
+    s = unicodedata.normalize("NFKD", p.lower()).encode("ascii", "ignore").decode().replace(" ", "_")
+    return "docs/img/retratos/" + REG[p]["carta"].replace("-", "_") + "_" + s + ".jpg"
+
+def galeria(lista, L):
+    """Tabla HTML de retratos, en filas de cinco como mucho."""
+    n = len(lista); filas = -(-n // 5); por = -(-n // filas); o = ['<table align="center">']
+    for k in range(0, n, por):
+        o.append("<tr>")
+        for p, nes, pes, nen, pen in lista[k:k + por]:
+            nom, pap = (nes, pes) if L == "es" else (nen, pen)
+            o.append(f'<td align="center" valign="top" width="130"><a href="{REG[p]["page"]}"><img src="{fichero(p)}" width="110" alt="{T[L]["retrato_de"]} {nom}"></a><br><sub><b><a href="{biografia(b.RETRATOS[p], L)[0]}">{nom}</a></b><br>{pap}</sub></td>')
+        o.append("</tr>")
+    return o + ["</table>"]
 
 T = {
  "es": dict(
@@ -30,7 +66,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.""",
   aviso="> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España.",
   ir="**Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)",
-  tecnica="**Cómo se cifró.**", ficha_cy="Solución en Cyphersolver", aviso_cy="Aviso enviado", valores=" y con los valores añadidos",
+  tecnica="**Cómo se cifró.**", titulo_nob="el título", idiomas=dict(en="en inglés", it="en italiano"), nota_bio="*En «Quién es quién», cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*", retrato_de="Retrato de", creditos=("Retratos: autores, fechas y licencias", "Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. Al pulsar en cada uno se abre el original. No todos son de la época de la carta: unos son anteriores, otros posteriores y algunos se hicieron cuando la persona ya había muerto. Autor y fecha son los que da Commons; la identificación es la de esa ficha.", "Quien no tiene retrato aquí es porque no lo hemos encontrado con origen claro o porque su foto tiene derechos reclamados.", "Dominio público"), ficha_cy="Solución en Cyphersolver", aviso_cy="Aviso enviado", valores=" y con los valores añadidos",
   indice="## Todas las cartas", cab=["Fecha", "Carta", "De quién a quién", "Asunto", "Qué se lee", "Solución en Cyphersolver"], ver="Ver ficha",
   temas="## Elegir por tema", una="## Una a una",
   porque="**Por qué se escribió.**", preocupa="**Qué preocupaba.**", quien="**Quién es quién**",
@@ -65,7 +101,8 @@ Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da 
   final="""## Créditos y licencia
 
 - **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0.
-- **Los textos y las figuras de esta página:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). El código, [MIT](LICENSE).
+- **Los retratos:** Wikimedia Commons, cada uno con la licencia que se indica arriba.
+- **Los textos y las demás figuras de esta página:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). El código, [MIT](LICENSE).
 - Esta página se genera con `python3 -I analisis/generar.py .` a partir de [`analisis/cartas.py`](analisis/cartas.py). Se añadirán cartas a medida que se lean."""),
  "en": dict(
   titulo="# Letters in cipher, 1530-1687", idioma="**English** · [Español](README.es.md)",
@@ -88,7 +125,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.""",
   aviso="> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain.",
   ir="**Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)",
-  tecnica="**How it was enciphered.**", ficha_cy="Solution on Cyphersolver", aviso_cy="Notice sent", valores=", with the values added",
+  tecnica="**How it was enciphered.**", titulo_nob="the title", idiomas=dict(es="in Spanish", it="in Italian"), nota_bio="*Under “Who is who”, each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*", retrato_de="Portrait of", creditos=("Portraits: artists, dates and licences", "The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Clicking on one opens the original. Not all of them are from the time of the letter: some are earlier, others later, and a few were made when the person had already died. Artist and date are those given by Commons; the identification is the one on that page.", "People without a portrait here are those for whom we have not found one with a clear origin, or whose photograph is under a rights claim.", "Public domain"), ficha_cy="Solution on Cyphersolver", aviso_cy="Notice sent", valores=", with the values added",
   indice="## All the letters", cab=["Date", "Letter", "From and to", "Subject", "How much can be read", "Solution on Cyphersolver"], ver="See entry",
   temas="## Choose by theme", una="## One by one",
   porque="**Why it was written.**", preocupa="**What was worrying them.**", quien="**Who is who**",
@@ -123,7 +160,8 @@ Their count is stricter than ours: a word only counts if the key gives it whole 
   final="""## Credits and licence
 
 - **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0.
-- **The text and figures on this page:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). The code, [MIT](LICENSE).
+- **The portraits:** Wikimedia Commons, each under the licence given above.
+- **The text and the other figures on this page:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). The code, [MIT](LICENSE).
 - This page is generated with `python3 -I analisis/generar.py .` from [`analisis/cartas.py`](analisis/cartas.py). Letters will be added as they are read."""),
 }
 
@@ -136,6 +174,8 @@ for c in m.CARTAS:
     assert (raiz / "docs/img" / c["ejemplo"]).is_file(), c["ejemplo"]
     assert set(c["es"]) == set(c["en"]), c["id"]
     assert len(c["es"]["personas"]) == len(c["en"]["personas"]), c["id"]
+assert set(g.RETRATOS) == set(ids) and {x[0] for v in g.RETRATOS.values() for x in v} == set(REG) == set(g.CREDITOS)
+assert all((raiz / fichero(p)).is_file() for p in REG) and set(b.RETRATOS) == set(REG)
 for t in m.TEMAS:
     assert set(t["ids"]) <= set(ids), t
 
@@ -152,7 +192,7 @@ for L, t in T.items():
     o += ["", t["temas"], ""]
     for x in m.TEMAS:
         o.append(f"- **{x[L]}:** " + " · ".join(f"[{por_id[i]['titulo']}](#carta-{i})" for i in x["ids"]))
-    o += ["", t["cifra"], "", t["una"], ""]
+    o += ["", t["cifra"], "", t["una"], "", t["nota_bio"], ""]
     for c in m.CARTAS:
         d, url = c[L], m.G + c["repo"]
         lect = f"{url}/blob/main/{c['lectura']}{t['sufijo']}"
@@ -162,11 +202,13 @@ for L, t in T.items():
               f"**{d['de']}** {'↔' if d.get('mutua') else '→'} **{d['a']}**  ", f"*{d['datos'][0].upper() + d['datos'][1:]}. {mss}.*", "", d["intro"], "",
               f"[![{d['alt']}](docs/img/{c['img']})]({lect})", "",
               f"*{d['pie']} {t['foto'].format(mss.split(',')[0], '' if c['img'] in SIN_MARCA else t['marca'])}*", "",
-              f"{t['porque']} {d['contexto']}", "", f"{t['preocupa']} {d['problema']}", "", t["quien"], ""]
+              f"{t['porque']} {d['contexto']}", "", f"{t['preocupa']} {d['problema']}", "", t["quien"], ""] + galeria(g.RETRATOS[c["id"]], L) + [""]
         nombre, texto, alt, pie = q.TECNICAS[c["id"]][L]
         numeros = q.TECNICAS[c["id"]]["aviso"]
         avisos = " · ".join(f"[{t['aviso_cy']}{f' ({k})' if len(numeros) > 1 else ''}]({q.AVISOS}{n})" for k, n in enumerate(numeros, 1))
-        o += [f"- *{a}:* {b}" for a, b in d["personas"]] + [""]
+        cola = list(b.CARTAS[c["id"]])
+        o += [f"- *{rol}:* {enlazar(txt, cola, L)}" for rol, txt in d["personas"]] + [""]
+        assert not cola, c["id"]
         o += [f"{t['tecnica']} *{nombre}.* {texto}", "", f"![{alt}](docs/img/{c['ejemplo']})", "",
               f"*{pie} {t['foto'].format(mss.split(',')[0], t['valores'])}*", ""]
         if d.get("nota"):
@@ -174,6 +216,14 @@ for L, t in T.items():
         o += [f"➜ **[{t['leer']}]({lect})** · [{t['clave']}]({est}#{t['ancla']}) · [{t['estudio']}]({est}) · [{t['ficha_cy']}]({q.TECNICAS[c['id']]['ficha']}) · {avisos}", "", t["volver"], "", "---", ""]
     o += [t["destino"], "", t["fuentes"], ""]
     o += [f"- **{f[L]}:** " + " · ".join(f"[{n}]({u})" for n, u in v) for f, v in m.FUENTES]
+    cr = t["creditos"]; k = 0 if L == "es" else 1
+    LIC = {"Public domain": cr[3], "CC BY 2.0": "[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)", "CC BY-SA 4.0": "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)", "CC0": "CC0"}
+    nombres = {}
+    for v in g.RETRATOS.values():
+        for x in v: nombres.setdefault(x[0], x[1] if L == "es" else x[3])
+    o += ["", f"<details><summary><b>{cr[0]}</b></summary>", "", cr[1], ""]
+    o += [f"- **{n}:** {g.CREDITOS[p][k]}. {LIC[REG[p]['LicenseShortName']]}. [Wikimedia Commons]({REG[p]['page'].replace('(', '%28').replace(')', '%29')})" for p, n in nombres.items()]
+    o += ["", cr[2], "", "</details>"]
     o += ["", t["final"], ""]
     (raiz / t["readme"]).write_text("\n".join(o), encoding="utf-8")
     print(t["readme"], len("\n".join(o).split()), "palabras")

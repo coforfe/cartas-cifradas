@@ -70,6 +70,8 @@ The technique does not simply improve over the years: the cipher of 1632 is almo
 
 ## One by one
 
+*Under “Who is who”, each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
 <a id="carta-1530"></a>
 
 ### 1530 · Two princes in exchange for a treasure
@@ -89,9 +91,19 @@ Two letters with instructions for a very delicate operation: handing over the Ki
 
 **Who is who**
 
-- *Writer:* **Charles V**, Emperor and King of Spain, travelling through Italy and Germany.
-- *Recipient:* **Pedro Fernández de Velasco**, Constable of Castile, charged with guarding and handing over the princes. The first letter is also addressed to **Louis de Praet**, the Emperor's Flemish counsellor.
-- *Mentioned:* the princes **Francis**, the Dauphin, and **Henry**, the future Henry II; **Eleanor of Austria**, the Emperor's sister and new Queen of France; **Anne de Montmorency**, Grand Master of France; **Álvaro de Lugo**, who receives the money; and the **Count of Alcaudete**, who watches the border from Pamplona.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_III_de_Bretagne_-_Dauphin_de_France.jpg"><img src="docs/img/retratos/1530_delfin_francisco.jpg" width="110" alt="Portrait of Francis, the Dauphin"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francis_III_of_Brittany">Francis, the Dauphin</a></b><br>hostage</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_(altered).jpg"><img src="docs/img/retratos/1530_enrique_ii.jpg" width="110" alt="Portrait of Henry, the future Henry II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_II_of_France">Henry, the future Henry II</a></b><br>hostage; here, already king</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg"><img src="docs/img/retratos/1530_leonor_de_austria.jpg" width="110" alt="Portrait of Eleanor of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Eleanor_of_Austria">Eleanor of Austria</a></b><br>Queen of France</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg"><img src="docs/img/retratos/1530_anne_de_montmorency.jpg" width="110" alt="Portrait of Anne de Montmorency"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Anne_de_Montmorency,_1st_Duke_of_Montmorency">Anne de Montmorency</a></b><br>Grand Master of France</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**, Emperor and King of Spain, travelling through Italy and Germany.
+- *Recipient:* **[Pedro Fernández de Velasco](https://en.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_de_Velasco,_3rd_Duke_of_Fr%C3%ADas)**, Constable of Castile, charged with guarding and handing over the princes. The first letter is also addressed to **[Louis de Praet](https://en.wikipedia.org/wiki/Louis_of_Praet)**, the Emperor's Flemish counsellor.
+- *Mentioned:* the princes **[Francis](https://en.wikipedia.org/wiki/Francis_III_of_Brittany)**, the Dauphin, and **[Henry](https://en.wikipedia.org/wiki/Henry_II_of_France)**, the future Henry II; **[Eleanor of Austria](https://en.wikipedia.org/wiki/Eleanor_of_Austria)**, the Emperor's sister and new Queen of France; **[Anne de Montmorency](https://en.wikipedia.org/wiki/Anne_de_Montmorency,_1st_Duke_of_Montmorency)**, Grand Master of France; **Álvaro de Lugo**, who receives the money; and the **[Count of Alcaudete](https://en.wikipedia.org/wiki/Mart%C3%ADn_Alonso_Fern%C3%A1ndez_de_C%C3%B3rdoba_Montemayor_y_Velasco)**, who watches the border from Pamplona.
 
 **How it was enciphered.** *One sign per letter, with several signs for the commonest letters.* Each sign stands for one letter, but the commonest ones (a, e, o, r, u) have two or three different signs, so that counting helps less. There are also six signs that mean nothing, almost always placed at the start or end of a passage, and the spaces between words are not marked. The key was worked out from the April letter and tested on the July one.
 
@@ -124,9 +136,22 @@ A single sheet of dangerous court rumours. The writer asks for it to be burned a
 
 **Who is who**
 
-- *Writer:* the **Count of Nieva**, travelling with the court (inferred from the handwriting).
-- *Recipient:* “Your lordship”, probably the **Constable of Castile**, to whom Nieva's other letters are addressed.
-- *Mentioned:* the **Duke of Alba**; **Francisco de los Cobos** and **Nicolas Perrenot de Granvelle**, the Emperor's ministers; the **Duke of Urbino**, a candidate for captain general; **Pedro de la Cueva**, who is losing favour; the **Duke of Savoy** and the **King of France**.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg"><img src="docs/img/retratos/1536_duque_de_alba.jpg" width="110" alt="Portrait of The Duke of Alba"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fernando_%C3%81lvarez_de_Toledo,_3rd_Duke_of_Alba">The Duke of Alba</a></b><br>offers the money, rumour has it</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Gossaert_(called_Mabuse)_(Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1536_francisco_de_los_cobos.jpg" width="110" alt="Portrait of Francisco de los Cobos"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francisco_de_los_Cobos">Francisco de los Cobos</a></b><br>the Emperor's minister</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Portrait of Granvelle"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Nicolas_Perrenot_de_Granvelle">Granvelle</a></b><br>the Emperor's minister</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Maria_della_Rovere,_Duke_of_Urbino_(by_Titian)_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg"><img src="docs/img/retratos/1536_duque_de_urbino.jpg" width="110" alt="Portrait of The Duke of Urbino"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francesco_Maria_I_della_Rovere">The Duke of Urbino</a></b><br>candidate for captain general</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:CharlesIIIofSaboy-byJeanClouet.jpg"><img src="docs/img/retratos/1536_carlos_iii_de_saboya.jpg" width="110" alt="Portrait of Charles III of Savoy"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_III_of_Savoy">Charles III of Savoy</a></b><br>under attack</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg"><img src="docs/img/retratos/1536_francisco_i.jpg" width="110" alt="Portrait of Francis I of France"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francis_I_of_France">Francis I of France</a></b><br>the attacker</sub></td>
+</tr>
+</table>
+
+- *Writer:* the **[Count of Nieva](https://es.wikipedia.org/wiki/Condado_de_Nieva)** (the title, in Spanish), travelling with the court (inferred from the handwriting).
+- *Recipient:* “Your lordship”, probably the **[Constable of Castile](https://en.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_de_Velasco,_3rd_Duke_of_Fr%C3%ADas)**, to whom Nieva's other letters are addressed.
+- *Mentioned:* the **[Duke of Alba](https://en.wikipedia.org/wiki/Fernando_%C3%81lvarez_de_Toledo,_3rd_Duke_of_Alba)**; **[Francisco de los Cobos](https://en.wikipedia.org/wiki/Francisco_de_los_Cobos)** and **[Nicolas Perrenot de Granvelle](https://en.wikipedia.org/wiki/Nicolas_Perrenot_de_Granvelle)**, the Emperor's ministers; the **[Duke of Urbino](https://en.wikipedia.org/wiki/Francesco_Maria_I_della_Rovere)**, a candidate for captain general; **[Pedro de la Cueva](https://es.wikipedia.org/wiki/Pedro_de_la_Cueva_y_Velasco)** (in Spanish), who is losing favour; the **[Duke of Savoy](https://en.wikipedia.org/wiki/Charles_III_of_Savoy)** and the **[King of France](https://en.wikipedia.org/wiki/Francis_I_of_France)**.
 
 **How it was enciphered.** *One sign per letter, always the same.* This is the simplest technique: each letter is replaced by another letter or by a number, and the words are kept apart. “Duda” (doubt) is written “r2rq”. The table is not even shuffled: most of it is the alphabet shifted in blocks, and the letters from m to s are written a to g. For a paper that was meant to be burned, it was very little protection.
 
@@ -159,9 +184,15 @@ Don John of Austria wants to know whether he can believe an agent. The ambassado
 
 **Who is who**
 
-- *Writer:* **Juan de Zúñiga**, Philip II's ambassador in Rome.
-- *Recipient:* **Don John of Austria**, Philip II's half-brother and the victor of Lepanto.
-- *Mentioned:* **Fray Juan Vareli**, very probably Giovanni Barelli, a knight of Malta and spy; and **Francisco Acida**, who calls himself Don John's agent and speaks ill of Vareli.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Juan de Zúñiga](https://en.wikipedia.org/wiki/Juan_de_Z%C3%BA%C3%B1iga_y_Requesens)**, Philip II's ambassador in Rome.
+- *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**, Philip II's half-brother and the victor of Lepanto.
+- *Mentioned:* **[Fray Juan Vareli](https://www.treccani.it/enciclopedia/giovanni-barelli_%28Dizionario-Biografico%29/)** (in Italian), very probably Giovanni Barelli, a knight of Malta and spy; and **Francisco Acida**, who calls himself Don John's agent and speaks ill of Vareli.
 
 **How it was enciphered.** *Syllables by rule: a number and a mark.* The number gives the consonant and an added mark gives the vowel. 21 is t: with a cross it is “te”, with a short stroke “ti” and with a long tail “ta”. The numbers of the consonants follow the alphabet, and many words have a sign of their own, also in order: 161 is “Turk” and 183, “your excellency”. The key was found thanks to another letter of the same year that survives with its plain text.
 
@@ -194,9 +225,24 @@ News of a France at war with itself, told by an ambassador whose greatest fear i
 
 **Who is who**
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg"><img src="docs/img/retratos/1575_paris_catalina_de_medicis.jpg" width="110" alt="Portrait of Catherine de' Medici"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Catherine_de%27_Medici">Catherine de' Medici</a></b><br>the queen mother, years earlier</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Portrait of Henry III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_III_of_France">Henry III</a></b><br>King of France</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg"><img src="docs/img/retratos/1575_paris_duque_de_alencon.jpg" width="110" alt="Portrait of The Duke of Alençon"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou">The Duke of Alençon</a></b><br>the rebel brother</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Clouet-montmorencyfran%C3%A7ois.jpg"><img src="docs/img/retratos/1575_paris_mariscal_de_montmorency.jpg" width="110" alt="Portrait of Marshal Montmorency"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Montmorency,_2nd_Duke_of_Montmorency">Marshal Montmorency</a></b><br>in prison</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Birague-Ren%C3%A9.jpg"><img src="docs/img/retratos/1575_paris_birague.jpg" width="110" alt="Portrait of Birague"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ren%C3%A9_de_Birague">Birague</a></b><br>counsellor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Albert-de-Gondi.jpg"><img src="docs/img/retratos/1575_paris_retz.jpg" width="110" alt="Portrait of Retz"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Albert_de_Gondi">Retz</a></b><br>counsellor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Philippe_Hurault_de_Cheverny_-_ch%C3%A2teau_de_Beauregard.jpg"><img src="docs/img/retratos/1575_paris_cheverny.jpg" width="110" alt="Portrait of Cheverny"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philippe_Hurault_de_Cheverny">Cheverny</a></b><br>counsellor</sub></td>
+</tr>
+</table>
+
 - *Writer:* **Diego de Zúñiga**, Philip II's ambassador in France. He is not the Zúñiga of the Rome letter.
-- *Recipient:* **Don John of Austria**.
-- *Mentioned:* **Catherine de' Medici**, the Queen Mother; the **Duke of Alençon**; **Henry III**; **Marshal Montmorency**, imprisoned on Alençon's account; and the counsellors Alençon wants removed: **Birague**, **Retz** and **Cheverny**.
+- *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**.
+- *Mentioned:* **[Catherine de' Medici](https://en.wikipedia.org/wiki/Catherine_de%27_Medici)**, the Queen Mother; the **[Duke of Alençon](https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou)**; **[Henry III](https://en.wikipedia.org/wiki/Henry_III_of_France)**; **[Marshal Montmorency](https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Montmorency,_2nd_Duke_of_Montmorency)**, imprisoned on Alençon's account; and the counsellors Alençon wants removed: **[Birague](https://en.wikipedia.org/wiki/Ren%C3%A9_de_Birague)**, **[Retz](https://en.wikipedia.org/wiki/Albert_de_Gondi)** and **[Cheverny](https://en.wikipedia.org/wiki/Philippe_Hurault_de_Cheverny)**.
 
 **How it was enciphered.** *Syllables by rule, empty signs and a list of words.* It works like the one of 1573, but with another table: here an accent adds a, a cross e and a dot i. A stroke across the sign inserts an r, so “be” becomes “bre”. Signs with two dots above mean nothing, and some words are written as a number in alphabetical order: 12 “como” (as), 58 “dicho” (said), 72 “duque” (duke). The key came from another letter of his, written the next day, which survives with a transcription of the time.
 
@@ -229,9 +275,17 @@ Philip II's envoys have at last left Genoa and brought the pope's legate away wi
 
 **Who is who**
 
-- *Writer:* the **Duke of Gandía**, Carlos de Borja, Philip II's envoy.
-- *Recipient:* **Don John of Austria**.
-- *Mentioned:* **Cardinal Giovanni Morone**, the pope's legate; **Philip II**; “those inside”, the new nobles, and “those outside”, the old ones.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Anonimo_Giovanni_Morone.jpg"><img src="docs/img/retratos/1575_genova_cardenal_morone.jpg" width="110" alt="Portrait of Cardinal Morone"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Giovanni_Morone">Cardinal Morone</a></b><br>papal legate</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>King of Spain</sub></td>
+</tr>
+</table>
+
+- *Writer:* the **[Duke of Gandía](https://en.wikipedia.org/wiki/Duchy_of_Gand%C3%ADa)** (the title), Carlos de Borja, Philip II's envoy.
+- *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**.
+- *Mentioned:* **[Cardinal Giovanni Morone](https://en.wikipedia.org/wiki/Giovanni_Morone)**, the pope's legate; **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**; “those inside”, the new nobles, and “those outside”, the old ones.
 
 **How it was enciphered.** *Syllables by rule, empty signs and a list of words.* The idea is the same as in the Paris letter, and the month too, but the table is different: whoever had one key could not read the other. Here the b-shaped tail is a, the short stroke e and the cross o. Titles and offices have signs of their own: 45 is “cardenal” (cardinal) and 142, “España” (Spain). The key came from a letter of the ambassador in Paris to Don John that survives with its plain copy.
 
@@ -264,9 +318,22 @@ The pope has been gravely ill. The Duke of Savoy advises his brother-in-law, the
 
 **Who is who**
 
-- *Writer:* **Charles Emmanuel I**, Duke of Savoy, married to a sister of Philip III.
-- *Recipient:* **Philip III**.
-- *Mentioned:* the cardinals **Serafino** (Olivier-Razali), **Verona** (Agostino Valier) and **Baronio**, whom the duke sees as opponents; **Pietro Aldobrandini**, head of a large group of cardinals; **Domenico Ginnasi**, the one he proposes; and the **Marquis of Villena**, ambassador in Rome. *Jusepe* seems to be a code name for the king.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_(1562-1630).jpg"><img src="docs/img/retratos/1605_carlos_manuel_i.jpg" width="110" alt="Portrait of Charles Emmanuel I of Savoy"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_Emmanuel_I">Charles Emmanuel I of Savoy</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Portrait of Philip III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_III_of_Spain">Philip III</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portret_van_de_Franse_kardinaal_S%C3%A9raphin_Olivier-Razali_Olivarivs_Razalivs_Card._Seraphinvs_(titel_op_object)_Portretten_van_kardinalen_(serietitel),_RP-P-1909-4591.jpg"><img src="docs/img/retratos/1605_serafino.jpg" width="110" alt="Portrait of Séraphin Olivier-Razali"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/S%C3%A9raphin_Olivier-Razali">Séraphin Olivier-Razali</a></b><br>hostile, says the duke</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Agostino_Valier_Via.jpg"><img src="docs/img/retratos/1605_agostino_valier.jpg" width="110" alt="Portrait of Agostino Valier, “Verona”"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Agostino_Valier">Agostino Valier, “Verona”</a></b><br>hostile, says the duke</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Baronius,_onbekend,_schilderij,_Museum_Plantin-Moretus_(Antwerpen)_-_MPM_V_IV_111_(cropped).jpg"><img src="docs/img/retratos/1605_baronio.jpg" width="110" alt="Portrait of Baronius"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Caesar_Baronius">Baronius</a></b><br>hostile, says the duke</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg"><img src="docs/img/retratos/1605_pietro_aldobrandini.jpg" width="110" alt="Portrait of Pietro Aldobrandini"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Pietro_Aldobrandini">Pietro Aldobrandini</a></b><br>leader of a large group</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Charles Emmanuel I](https://en.wikipedia.org/wiki/Charles_Emmanuel_I)**, Duke of Savoy, married to a sister of Philip III.
+- *Recipient:* **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**.
+- *Mentioned:* the cardinals **[Serafino](https://en.wikipedia.org/wiki/S%C3%A9raphin_Olivier-Razali)** (Olivier-Razali), **[Verona](https://en.wikipedia.org/wiki/Agostino_Valier)** (Agostino Valier) and **[Baronio](https://en.wikipedia.org/wiki/Caesar_Baronius)**, whom the duke sees as opponents; **[Pietro Aldobrandini](https://en.wikipedia.org/wiki/Pietro_Aldobrandini)**, head of a large group of cardinals; **[Domenico Ginnasi](https://en.wikipedia.org/wiki/Domenico_Ginnasi)**, the one he proposes; and the **[Marquis of Villena](https://en.wikipedia.org/wiki/Juan_Fernandez_Pacheco,_5th_Duke_of_Escalona)**, ambassador in Rome. *Jusepe* seems to be a code name for the king.
 
 **How it was enciphered.** *One sign per letter, with several signs for the commonest ones, and false names.* Eight letters have two or three signs each, and the words run on without spaces. Among the signs there are single words in Spanish that do not fit the sentence. Several look like false names: “Jusepe” would be the King (inferred). What survives is a chronicler's copy, and he may not have understood what he was copying, which explains part of what cannot be read.
 
@@ -301,9 +368,16 @@ The Spanish ambassador complains of the insolence with which people write in Lon
 
 **Who is who**
 
-- *Writer:* **Carlos Coloma**, soldier and ambassador, according to the library's record.
-- *Recipient:* the **Count-Duke of Olivares**, Philip IV's chief minister.
-- *Mentioned:* **Francis Cottington**, an English diplomat who knew Spain well (doubtful reading).
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg"><img src="docs/img/retratos/1624_carlos_coloma.jpg" width="110" alt="Portrait of Carlos Coloma"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Carlos_Coloma">Carlos Coloma</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg"><img src="docs/img/retratos/1624_olivares.jpg" width="110" alt="Portrait of The Count-Duke of Olivares"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Gaspar_de_Guzm%C3%A1n,_Count-Duke_of_Olivares">The Count-Duke of Olivares</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)**, soldier and ambassador, according to the library's record.
+- *Recipient:* the **[Count-Duke of Olivares](https://en.wikipedia.org/wiki/Gaspar_de_Guzm%C3%A1n,_Count-Duke_of_Olivares)**, Philip IV's chief minister.
+- *Mentioned:* **[Francis Cottington](https://en.wikipedia.org/wiki/Francis_Cottington,_1st_Baron_Cottington)**, an English diplomat who knew Spain well (doubtful reading).
 
 **How it was enciphered.** *Syllables swapped for other syllables, and a list of words.* One syllable is written and another with the same vowel is read: “san, sen, sin, son, sun” are “la, le, li, lo, lu”. At first sight it almost looks like a language. Single letters are written as numbers, several for the commonest ones, and many words have a number of their own. Since those words occur only once, 49 signs remain unread, and that is why only separate phrases can be understood.
 
@@ -336,9 +410,18 @@ A Frenchman just arrived from Constantinople is organising secret boats and cour
 
 **Who is who**
 
-- *Writer:* the **Count of Siruela**, probably Juan Velasco de la Cueva.
-- *Recipient:* **Cardinal Gaspar de Borja**, Spain's ambassador to the pope.
-- *Mentioned:* “**Monsieur Seches**”, the Frenchman, unidentified; two brothers from Ragusa (today Dubrovnik), one in Ancona, whom another letter calls **Juan Sturani**, and one in Vienna; **Emperor Ferdinand II**; the **Count of Monterrey**, Viceroy of Naples; the **pope** and the **King of France**, Louis XIII.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG"><img src="docs/img/retratos/1632_cardenal_borja.jpg" width="110" alt="Portrait of Cardinal Borja"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco">Cardinal Borja</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Portrait of Ferdinand II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor">Ferdinand II</a></b><br>Emperor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_(ca._1624-1627)_-_Google_Art_Project_-_edited.jpg"><img src="docs/img/retratos/1632_urbano_viii.jpg" width="110" alt="Portrait of Urban VIII"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Pope_Urban_VIII">Urban VIII</a></b><br>the pope</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:LouisXIII.jpg"><img src="docs/img/retratos/1632_luis_xiii.jpg" width="110" alt="Portrait of Louis XIII"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Louis_XIII">Louis XIII</a></b><br>King of France</sub></td>
+</tr>
+</table>
+
+- *Writer:* the **[Count of Siruela](https://es.wikipedia.org/wiki/Condado_de_Siruela)** (the title, in Spanish), probably Juan Velasco de la Cueva.
+- *Recipient:* **[Cardinal Gaspar de Borja](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco)**, Spain's ambassador to the pope.
+- *Mentioned:* “**Monsieur Seches**”, the Frenchman, unidentified; two brothers from Ragusa (today Dubrovnik), one in Ancona, whom another letter calls **Juan Sturani**, and one in Vienna; **[Emperor Ferdinand II](https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor)**; the **[Count of Monterrey](https://en.wikipedia.org/wiki/Manuel_de_Acevedo_y_Z%C3%BA%C3%B1iga)**, Viceroy of Naples; the **[pope](https://en.wikipedia.org/wiki/Pope_Urban_VIII)** and the **[King of France](https://en.wikipedia.org/wiki/Louis_XIII)**, Louis XIII.
 
 **How it was enciphered.** *One sign per letter, always the same.* Each letter has a single sign: a cross is a and two strokes are n. The words are almost always kept apart and numbers are left in clear. A small raised mark changes the sign and turns it into “que”, “ll”, “ñ” or “rr”. Siruela himself calls it a “zifrilla”, a little cipher. The key was worked out from the short words that keep coming back.
 
@@ -371,8 +454,23 @@ Papers exchanged by two men of the court. In the first ones they are preparing t
 
 **Who is who**
 
-- *Writers and recipients:* **Pascual de Aragón**, cardinal and Archbishop of Toledo, and the **Count of Medellín**, who attends the king in the palace.
-- *Mentioned:* **Charles II**; **Don Juan José of Austria**, not the Don John of Austria of Lepanto; **Fernando de Valenzuela**; the king's tutor, **Francisco Ramos del Manzano**; the confessor; “don **Pedro Fernández**”, perhaps the secretary Fernández del Campo; and the dukes of **Medinaceli**, **Osuna** and **Alburquerque**.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg"><img src="docs/img/retratos/1675_pascual_de_aragon.jpg" width="110" alt="Portrait of Pascual de Aragón"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n">Pascual de Aragón</a></b><br>writer and recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the fourteen-year-old king; here, older</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Portrait of Juan José of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_Joseph_of_Austria">Juan José of Austria</a></b><br>the king's half-brother</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fernando_de_Valenzuela_Claudio_Coello.jpg"><img src="docs/img/retratos/1675_valenzuela.jpg" width="110" alt="Portrait of Fernando de Valenzuela"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fernando_de_Valenzuela,_1st_Marquis_of_Villasierra">Fernando de Valenzuela</a></b><br>the queen's favourite</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_Ramos_del_Manzano-Matriti_1680.jpg"><img src="docs/img/retratos/1675_ramos_del_manzano.jpg" width="110" alt="Portrait of Ramos del Manzano"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano">Ramos del Manzano</a></b><br>the king's tutor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Claudio_Coello_-_Juan_Francisco_de_la_Cerda,_VIII_Duke_of_Medinaceli_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1675_medinaceli.jpg" width="110" alt="Portrait of The Duke of Medinaceli"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda,_8th_Duke_of_Medinaceli">The Duke of Medinaceli</a></b><br>mentioned</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_02_385_-_Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval.jpg"><img src="docs/img/retratos/1675_osuna.jpg" width="110" alt="Portrait of The Duke of Osuna"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n,_5th_Duke_of_Osuna">The Duke of Osuna</a></b><br>mentioned</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg"><img src="docs/img/retratos/1675_alburquerque.jpg" width="110" alt="Portrait of The Duke of Alburquerque"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva,_8th_Duke_of_Alburquerque">The Duke of Alburquerque</a></b><br>mentioned</sub></td>
+</tr>
+</table>
+
+- *Writers and recipients:* **[Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)**, cardinal and Archbishop of Toledo, and the **[Count of Medellín](https://es.wikipedia.org/wiki/Pedro_Portocarrero_y_Arag%C3%B3n)** (in Spanish), who attends the king in the palace.
+- *Mentioned:* **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**; **[Don Juan José of Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)**, not the Don John of Austria of Lepanto; **[Fernando de Valenzuela](https://en.wikipedia.org/wiki/Fernando_de_Valenzuela,_1st_Marquis_of_Villasierra)**; the king's tutor, **[Francisco Ramos del Manzano](https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano)** (in Spanish); the confessor; “don **[Pedro Fernández](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_del_Campo_y_Angulo)** (in Spanish)”, perhaps the secretary Fernández del Campo; and the dukes of **[Medinaceli](https://en.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda,_8th_Duke_of_Medinaceli)**, **[Osuna](https://en.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n,_5th_Duke_of_Osuna)** and **[Alburquerque](https://en.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva,_8th_Duke_of_Alburquerque)**.
 
 **How it was enciphered.** *A table of syllables in rows, with empty numbers.* The numbers go in fives, with the vowels in order: 21 to 25 are “pa, pe, pi, po, pu”; 26 to 30, “sa, se, si, so, su”. Other syllables are written with a different consonant: “ta” is written and “da” is read. “Your excellency” is 281, and several three-figure numbers mean nothing. The key came from a letter in the same volume that has its solution in the margin.
 
@@ -407,9 +505,16 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 **Who is who**
 
-- *Writer:* **Pedro Ronquillo**, Charles II of Spain's ambassador in London.
-- *Recipient:* the **Count of Oropesa**, who led the government in Madrid.
-- *Mentioned:* **James II** and Queen **Mary of Modena**; the **Marquis Cataneo**, who has influence over her; the **Marquis of Albeville**, English envoy at The Hague; the **Marquis of Lavardin**, the French ambassador who entered Rome with armed men; and “the **Dauphine**” of France.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg"><img src="docs/img/retratos/1687_pedro_ronquillo.jpg" width="110" alt="Portrait of Pedro Ronquillo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o">Pedro Ronquillo</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png"><img src="docs/img/retratos/1687_maria_de_modena.jpg" width="110" alt="Portrait of Mary of Modena"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Mary_of_Modena">Mary of Modena</a></b><br>Queen of England</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Pedro Ronquillo](https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o)** (in Spanish), Charles II of Spain's ambassador in London.
+- *Recipient:* the **[Count of Oropesa](https://en.wikipedia.org/wiki/Manuel_Joaqu%C3%ADn_%C3%81lvarez_de_Toledo)**, who led the government in Madrid.
+- *Mentioned:* **[James II](https://en.wikipedia.org/wiki/James_II_of_England)** and Queen **[Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena)**; the **Marquis Cataneo**, who has influence over her; the **[Marquis of Albeville](https://en.wikipedia.org/wiki/Ignatius_White)**, English envoy at The Hague; the **[Marquis of Lavardin](https://en.wikipedia.org/wiki/Henri-Charles_de_Beaumanoir_of_Lavardin)**, the French ambassador who entered Rome with armed men; and “the **[Dauphine](https://en.wikipedia.org/wiki/Maria_Anna_Victoria_of_Bavaria)**” of France.
 
 **How it was enciphered.** *Syllables with the consonant changed, several signs per letter and a list of words.* This is one of the most complete in the series. The syllable keeps its vowel and changes its consonant, often to the previous one in the alphabet: “ca” is written “ba”, and “de”, “ce”. A stroke across the sign gives it another value, letters use low numbers and words use three-figure numbers in alphabetical order: 122 “Francia” (France), 200 “marqués” (marquis). The key was settled on the first passage and worked on the second.
 
@@ -450,8 +555,61 @@ What each letter says comes from its own study. The context is our summary, from
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Clicking on one opens the original. Not all of them are from the time of the letter: some are earlier, others later, and a few were made when the person had already died. Artist and date are those given by Commons; the identification is the one on that page.
+
+- **Charles V:** attributed to Titian, 1548. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_%281500%E2%80%931558%29,_formerly_attributed_to_Titian_%28Alte_Pinakothek,_Munich%29.jpg)
+- **Francis, the Dauphin:** manner of Corneille de Lyon, 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_III_de_Bretagne_-_Dauphin_de_France.jpg)
+- **Henry, the future Henry II:** workshop of François Clouet, 1559. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_%28altered%29.jpg)
+- **Eleanor of Austria:** Joos van Cleve, about 1530. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg)
+- **Anne de Montmorency:** Corneille de Lyon, about 1533-1536. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg)
+- **The Duke of Alba:** Antonis Mor, 1557. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg)
+- **Francisco de los Cobos:** Jan Gossaert, about 1530-1532. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Gossaert_%28called_Mabuse%29_%28Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg)
+- **Granvelle:** attributed to Titian, 1548. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Titien_%28attribu%C3%A9_%C3%A0%29_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg)
+- **The Duke of Urbino:** Titian, 1536-1538. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Maria_della_Rovere,_Duke_of_Urbino_%28by_Titian%29_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg)
+- **Charles III of Savoy:** attributed to Jean Clouet or Defendente Ferrari, early 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CharlesIIIofSaboy-byJeanClouet.jpg)
+- **Francis I of France:** Jean Clouet, about 1527-1530. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg)
+- **Don John of Austria:** Alonso Sánchez Coello, 1567. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+- **Catherine de' Medici:** attributed to Germain Le Mannier, 1547-1559. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catarina_de%27_Medici_Uffizi.jpg)
+- **Henry III:** attributed to Étienne Dumonstier, about 1580-1586. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg)
+- **The Duke of Alençon:** anonymous, 1572. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg)
+- **Marshal Montmorency:** school of François Clouet, about 1557. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clouet-montmorencyfran%C3%A7ois.jpg)
+- **Birague:** anonymous, 18th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birague-Ren%C3%A9.jpg)
+- **Retz:** Jean de Court, second half of the 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albert-de-Gondi.jpg)
+- **Cheverny:** French, anonymous, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philippe_Hurault_de_Cheverny_-_ch%C3%A2teau_de_Beauregard.jpg)
+- **Cardinal Morone:** anonymous, 18th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anonimo_Giovanni_Morone.jpg)
+- **Philip II:** Sofonisba Anguissola, 1565. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg)
+- **Charles Emmanuel I of Savoy:** Jan Kraeck, 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_%281562-1630%29.jpg)
+- **Philip III:** Pedro Antonio Vidal, 1617. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
+- **Séraphin Olivier-Razali:** print, 1644; Rijksmuseum. CC0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_de_Franse_kardinaal_S%C3%A9raphin_Olivier-Razali_Olivarivs_Razalivs_Card._Seraphinvs_%28titel_op_object%29_Portretten_van_kardinalen_%28serietitel%29,_RP-P-1909-4591.jpg)
+- **Agostino Valier, “Verona”:** engraving by Alessandro a Via, about 1700. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agostino_Valier_Via.jpg)
+- **Baronius:** anonymous, 1622-1623; Museum Plantin-Moretus. CC0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Baronius,_onbekend,_schilderij,_Museum_Plantin-Moretus_%28Antwerpen%29_-_MPM_V_IV_111_%28cropped%29.jpg)
+- **Pietro Aldobrandini:** anonymous engraving, before 1621. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg)
+- **Carlos Coloma:** engraving by Paulus Pontius after Van Dyck, before 1658. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg)
+- **The Count-Duke of Olivares:** Diego Velázquez, 1638. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg)
+- **Cardinal Borja:** after Velázquez, about 1643. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG)
+- **Ferdinand II:** anonymous, 1614. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+- **Urban VIII:** Pietro da Cortona, about 1624-1627. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_%28ca._1624-1627%29_-_Google_Art_Project_-_edited.jpg)
+- **Louis XIII:** Philippe de Champaigne, between 1622 and 1639. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LouisXIII.jpg)
+- **Pascual de Aragón:** anonymous, 18th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg)
+- **Charles II:** Juan Carreño de Miranda, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg)
+- **Juan José of Austria:** Juan Carreño de Miranda, about 1678. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg)
+- **Fernando de Valenzuela:** Claudio Coello, about 1660. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_de_Valenzuela_Claudio_Coello.jpg)
+- **Ramos del Manzano:** anonymous engraving, 1680; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_Ramos_del_Manzano-Matriti_1680.jpg)
+- **The Duke of Medinaceli:** Claudio Coello, about 1670. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claudio_Coello_-_Juan_Francisco_de_la_Cerda,_VIII_Duke_of_Medinaceli_-_Google_Art_Project.jpg)
+- **The Duke of Osuna:** engraving by Johann Jakob Schollenberger, 1674. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_02_385_-_Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval.jpg)
+- **The Duke of Alburquerque:** anonymous, about 1653-1660. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg)
+- **Pedro Ronquillo:** print by Herman Hendrik de Quiter, 1678-1679. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg)
+- **Mary of Modena:** studio of Godfrey Kneller, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png)
+
+People without a portrait here are those for whom we have not found one with a clear origin, or whose photograph is under a rights claim.
+
+</details>
+
 ## Credits and licence
 
 - **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0.
-- **The text and figures on this page:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). The code, [MIT](LICENSE).
+- **The portraits:** Wikimedia Commons, each under the licence given above.
+- **The text and the other figures on this page:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). The code, [MIT](LICENSE).
 - This page is generated with `python3 -I analisis/generar.py .` from [`analisis/cartas.py`](analisis/cartas.py). Letters will be added as they are read.

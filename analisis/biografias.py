@@ -95,6 +95,11 @@ CARTAS = {
 }
 
 RETRATOS = {
+ 'Felipe IV': 'felipe4',
+ 'Marqués de Aytona': 'aytona3',
+ 'Isabel Clara Eugenia': 'isabelclara',
+ 'Fernando III': 'fernando3',
+ 'Wallenstein': 'wallenstein',
  'Duque de Borbón': 'borbon',
  'Fernando de Austria': 'fernando1',
  'Nuncio Facchinetti': 'inocencio',

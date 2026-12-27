@@ -506,7 +506,14 @@ Dos cartas del rey a su embajador del mismo día. En una le encarga dar las grac
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_de_Moncada,_Marqu%C3%A9s_de_Aytona,_by_Anthonis_van_Dyck.jpg"><img src="docs/img/retratos/1629_marques_de_aytona.jpg" width="110" alt="Retrato de El marqués de Aytona"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_Moncada_y_Moncada">El marqués de Aytona</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg"><img src="docs/img/retratos/1629_isabel_clara_eugenia.jpg" width="110" alt="Retrato de Isabel Clara Eugenia"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria">Isabel Clara Eugenia</a></b><br>gobernadora de Flandes, «mi tía»</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Retrato de Fernando II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico">Fernando II</a></b><br>el Emperador, «mi tío»</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Frans_Luycx_002_-_Emperor_Ferdinand_III.jpg"><img src="docs/img/retratos/1629_fernando_iii.jpg" width="110" alt="Retrato de El rey de Hungría"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_III_del_Sacro_Imperio_Romano_Germ%C3%A1nico">El rey de Hungría</a></b><br>futuro Fernando III</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Albrecht_von_Wallenstein.jpeg"><img src="docs/img/retratos/1629_wallenstein.jpg" width="110" alt="Retrato de Wallenstein"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Albrecht_von_Wallenstein">Wallenstein</a></b><br>«el duque de Fritland»</sub></td>
 </tr>
 </table>
 
@@ -731,7 +738,12 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 - **Pietro Aldobrandini:** grabado anónimo, antes de 1621. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg)
 - **Carlos Coloma:** grabado de Paulus Pontius según Van Dyck, antes de 1658. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg)
 - **El conde-duque de Olivares:** Diego Velázquez, 1638. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg)
+- **Felipe IV:** Diego Velázquez, 1644; Frick Collection. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_%28Vel%C3%A1zquez%29.jpg)
+- **El marqués de Aytona:** Anton van Dyck, hacia 1633-1634; Kunsthistorisches Museum de Viena. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_de_Moncada,_Marqu%C3%A9s_de_Aytona,_by_Anthonis_van_Dyck.jpg)
+- **Isabel Clara Eugenia:** taller de Rubens, hacia 1615; National Gallery de Londres. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg)
 - **Fernando II:** anónimo, 1614. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+- **El rey de Hungría:** Frans Luycx, hacia 1637-1638; Kunsthistorisches Museum de Viena. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frans_Luycx_002_-_Emperor_Ferdinand_III.jpg)
+- **Wallenstein:** copia de Julius Schnorr von Carolsfeld, 1823, de un original de Van Dyck de 1629. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albrecht_von_Wallenstein.jpeg)
 - **El cardenal Borja:** según Velázquez, hacia 1643. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardenal_Gaspar_de_Borja_y_Velasco.JPG)
 - **Urbano VIII:** Pietro da Cortona, hacia 1624-1627. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Portrait_of_Urban_VIII_%28ca._1624-1627%29_-_Google_Art_Project_-_edited.jpg)
 - **Luis XIII:** Philippe de Champaigne, entre 1622 y 1639. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LouisXIII.jpg)

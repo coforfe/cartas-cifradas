@@ -31,7 +31,10 @@ RETRATOS = {
   ("Agostino Valier", "Agostino Valier, «Verona»", "contrario, según el duque", "Agostino Valier, “Verona”", "hostile, says the duke"),
   ("Baronio", "Baronio", "contrario, según el duque", "Baronius", "hostile, says the duke"), ("Pietro Aldobrandini", "Pietro Aldobrandini", "jefe de un gran grupo", "Pietro Aldobrandini", "leader of a large group")],
  "1624": [("Carlos Coloma", "Carlos Coloma", "escribe", "Carlos Coloma", "writer"), ("Olivares", "El conde-duque de Olivares", "recibe", "The Count-Duke of Olivares", "recipient")],
- "1629": [("Fernando II", "Fernando II", "el Emperador, «mi tío»", "Ferdinand II", "the Emperor, “my uncle”")],
+ "1629": [("Felipe IV", "Felipe IV", "escribe", "Philip IV", "writer"), ("Marqués de Aytona", "El marqués de Aytona", "recibe", "The Marquis of Aytona", "recipient"),
+  ("Isabel Clara Eugenia", "Isabel Clara Eugenia", "gobernadora de Flandes, «mi tía»", "Isabella Clara Eugenia", "governor of Flanders, “my aunt”"),
+  ("Fernando II", "Fernando II", "el Emperador, «mi tío»", "Ferdinand II", "the Emperor, “my uncle”"), ("Fernando III", "El rey de Hungría", "futuro Fernando III", "The King of Hungary", "the future Ferdinand III"),
+  ("Wallenstein", "Wallenstein", "«el duque de Fritland»", "Wallenstein", "“the Duke of Fritland”")],
  "1632": [("Cardenal Borja", "El cardenal Borja", "recibe", "Cardinal Borja", "recipient"), ("Fernando II", "Fernando II", "emperador", "Ferdinand II", "Emperor"),
   ("Urbano VIII", "Urbano VIII", "el papa", "Urban VIII", "the pope"), ("Luis XIII", "Luis XIII", "rey de Francia", "Louis XIII", "King of France")],
  "1675": [("Pascual de Aragón", "Pascual de Aragón", "escribe y recibe", "Pascual de Aragón", "writer and recipient"), ("Carlos II", "Carlos II", "el rey de catorce años; aquí, mayor", "Charles II", "the fourteen-year-old king; here, older"),
@@ -41,6 +44,9 @@ RETRATOS = {
  "1687": [("Pedro Ronquillo", "Pedro Ronquillo", "escribe", "Pedro Ronquillo", "writer"), ("María de Módena", "María de Módena", "reina de Inglaterra", "Mary of Modena", "Queen of England")],
 }
 CREDITOS = {
+ "Felipe IV": ("Diego Velázquez, 1644; Frick Collection", "Diego Velázquez, 1644; Frick Collection"), "Marqués de Aytona": ("Anton van Dyck, hacia 1633-1634; Kunsthistorisches Museum de Viena", "Anthony van Dyck, about 1633-1634; Kunsthistorisches Museum, Vienna"),
+ "Isabel Clara Eugenia": ("taller de Rubens, hacia 1615; National Gallery de Londres", "workshop of Rubens, about 1615; National Gallery, London"), "Fernando III": ("Frans Luycx, hacia 1637-1638; Kunsthistorisches Museum de Viena", "Frans Luycx, about 1637-1638; Kunsthistorisches Museum, Vienna"),
+ "Wallenstein": ("copia de Julius Schnorr von Carolsfeld, 1823, de un original de Van Dyck de 1629", "copy by Julius Schnorr von Carolsfeld, 1823, of an original by Van Dyck of 1629"),
  "Duque de Borbón": ("anónimo francés, siglo XVI; castillo de Beauregard", "anonymous French painter, 16th century; Château de Beauregard"), "Fernando de Austria": ("Hans Bocksberger el Viejo, siglo XVI", "Hans Bocksberger the Elder, 16th century"),
  "Carlos V": ("atribuido a Tiziano, 1548", "attributed to Titian, 1548"), "Delfín Francisco": ("a la manera de Corneille de Lyon, siglo XVI", "manner of Corneille de Lyon, 16th century"),
  "Enrique II": ("taller de François Clouet, 1559", "workshop of François Clouet, 1559"), "Leonor de Austria": ("Joos van Cleve, hacia 1530", "Joos van Cleve, about 1530"),

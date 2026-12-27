@@ -30,18 +30,18 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 ## All the letters
 
-| Date | Letter | From and to | Subject | How much can be read |
-|:---:|:---|:---|:---|:---:|
-| 1530 | [Two princes in exchange for a treasure](#carta-1530) | Charles V → the Constable of Castile | How to exchange the King of France's sons for their ransom | Almost all |
-| 1536 | [The paper that should have been burned](#carta-1536) | The Count of Nieva → the Constable of Castile (probable) | A bribe of a hundred thousand ducats and the start of a war | All |
-| 1573 | [Can the spy be trusted?](#carta-1573) | Juan de Zúñiga, ambassador in Rome → Don John of Austria | A report on a knight of Malta who promises too much | All |
-| 1575, October | [The French peace that frightened Spain](#carta-1575-paris) | Diego de Zúñiga, ambassador in France → Don John of Austria | Catherine de' Medici negotiates with her rebel son | Almost all |
-| 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all |
-| 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Half |
-| 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases |
-| 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All |
-| About 1675 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín | Who will rule when Charles II comes of age | Almost all |
-| 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all |
+| Date | Letter | From and to | Subject | How much can be read | Solution on Cyphersolver |
+|:---:|:---|:---|:---|:---:|:---:|
+| 1530 | [Two princes in exchange for a treasure](#carta-1530) | Charles V → the Constable of Castile | How to exchange the King of France's sons for their ransom | Almost all | [See entry](https://cyphersolver.com/carlosv1530.html) |
+| 1536 | [The paper that should have been burned](#carta-1536) | The Count of Nieva → the Constable of Castile (probable) | A bribe of a hundred thousand ducats and the start of a war | All | [See entry](https://cyphersolver.com/nieva1536.html) |
+| 1573 | [Can the spy be trusted?](#carta-1573) | Juan de Zúñiga, ambassador in Rome → Don John of Austria | A report on a knight of Malta who promises too much | All | [See entry](https://cyphersolver.com/zuniga1573.html) |
+| 1575, October | [The French peace that frightened Spain](#carta-1575-paris) | Diego de Zúñiga, ambassador in France → Don John of Austria | Catherine de' Medici negotiates with her rebel son | Almost all | [See entry](https://cyphersolver.com/zuniga1575.html) |
+| 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
+| 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Half | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
+| 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
+| 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
+| About 1675 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín | Who will rule when Charles II comes of age | Almost all | [See entry](https://cyphersolver.com/aragon1676.html) |
+| 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all | [See entry](https://cyphersolver.com/ronquillo1687.html) |
 
 ## Choose by theme
 
@@ -99,7 +99,7 @@ Two letters with instructions for a very delicate operation: handing over the Ki
 
 *Above, two lines of cipher. Below, what they say: “… and that the exchange should be made on the sandbank on the side of Fuen[terrabía]”. Photo: Biblioteca Nacional de España, Mss/991, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read the letter](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.en.md)** · [See the key](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4158)
+➜ **[Read the letter](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.en.md)** · [See the key](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/carlosv1530.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4158)
 
 [↑ All the letters](#all-the-letters)
 
@@ -134,7 +134,7 @@ A single sheet of dangerous court rumours. The writer asks for it to be burned a
 
 *“Mucha duda se pone en que iremos…” (There is much doubt that we shall go…). In red, the letter each sign stands for. Photo: Biblioteca Nacional de España, Mss/1757, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read the letter](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.en.md)** · [See the key](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4272)
+➜ **[Read the letter](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.en.md)** · [See the key](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/nieva1536.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4272)
 
 [↑ All the letters](#all-the-letters)
 
@@ -169,7 +169,7 @@ Don John of Austria wants to know whether he can believe an agent. The ambassado
 
 *A line from Sancho de Padilla's letter, which gave the key: “[mane]ra que sea necesario hazerse tal de[mostración]” (…that it be necessary to make such a show). Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read the letter](https://github.com/coforfe/carta-roma-1573/blob/main/lectura_carta_roma_1573.en.md)** · [See the key](https://github.com/coforfe/carta-roma-1573/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1573/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4196)
+➜ **[Read the letter](https://github.com/coforfe/carta-roma-1573/blob/main/lectura_carta_roma_1573.en.md)** · [See the key](https://github.com/coforfe/carta-roma-1573/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1573/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/zuniga1573.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4196)
 
 [↑ All the letters](#all-the-letters)
 
@@ -204,7 +204,7 @@ News of a France at war with itself, told by an ambassador whose greatest fear i
 
 *A line from the letter of 3 October, which gave the key: “que sobre esto particularmente” (that on this in particular). Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read the letter](https://github.com/coforfe/carta-paris-1575/blob/main/lectura_carta_1575.en.md)** · [See the key](https://github.com/coforfe/carta-paris-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-paris-1575/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3978)
+➜ **[Read the letter](https://github.com/coforfe/carta-paris-1575/blob/main/lectura_carta_1575.en.md)** · [See the key](https://github.com/coforfe/carta-paris-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-paris-1575/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/zuniga1575.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/3978)
 
 [↑ All the letters](#all-the-letters)
 
@@ -239,7 +239,7 @@ Philip II's envoys have at last left Genoa and brought the pope's legate away wi
 
 *A line from the letter of 9 October 1575 that gave the key: “quiso bolver a verse mas con su madre” (wished to meet his mother again). Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read the letter](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.en.md)** · [See the key](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4171)
+➜ **[Read the letter](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.en.md)** · [See the key](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/gandia1575.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4171)
 
 [↑ All the letters](#all-the-letters)
 
@@ -276,7 +276,7 @@ The pope has been gravely ill. The Duke of Savoy advises his brother-in-law, the
 
 > **On the year.** The linked study dates it 1607, as the end of the copy seems to read. We believe it is from 1605 (inferred): the heading of the same copy seems to say 1605; the letter speaks of the “last conclave”; Cardinal Valier died in May 1606, and Villena left the embassy in Rome that same year.
 
-➜ **[Read the letter](https://github.com/coforfe/carta-saboya-1607/blob/main/lectura_carta_saboya_1607.en.md)** · [See the key](https://github.com/coforfe/carta-saboya-1607/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-saboya-1607/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4274)
+➜ **[Read the letter](https://github.com/coforfe/carta-saboya-1607/blob/main/lectura_carta_saboya_1607.en.md)** · [See the key](https://github.com/coforfe/carta-saboya-1607/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-saboya-1607/blob/main/README.md) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4274)
 
 [↑ All the letters](#all-the-letters)
 
@@ -311,7 +311,7 @@ The Spanish ambassador complains of the insolence with which people write in Lon
 
 *“Sin medios para defenderse, y no…” (Without means to defend themselves, and not…). “Para” is written “xar al”. Photo: Biblioteca Nacional de España, Mss/9373, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read the letter](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.en.md)** · [See the key](https://github.com/coforfe/carta-londres-1624/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-londres-1624/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3963)
+➜ **[Read the letter](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.en.md)** · [See the key](https://github.com/coforfe/carta-londres-1624/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-londres-1624/blob/main/README.md) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/3963)
 
 [↑ All the letters](#all-the-letters)
 
@@ -346,7 +346,7 @@ A Frenchman just arrived from Constantinople is organising secret boats and cour
 
 *“El frances quanto pudiere” (The Frenchman, as much as he can). Photo: Biblioteca Nacional de España, Mss/2364, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read the letter](https://github.com/coforfe/carta-laxenburg-1632/blob/main/lectura_carta_laxenburg_1632.en.md)** · [See the key](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4251)
+➜ **[Read the letter](https://github.com/coforfe/carta-laxenburg-1632/blob/main/lectura_carta_laxenburg_1632.en.md)** · [See the key](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/siruela1632.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4251)
 
 [↑ All the letters](#all-the-letters)
 
@@ -382,7 +382,7 @@ Papers exchanged by two men of the court. In the first ones they are preparing t
 
 > **Earlier work.** Brice Dudout published a partial key to this cipher before us. The volume itself keeps copies in clear, made at the time, of almost all these papers.
 
-➜ **[Read the letter](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.en.md)** · [See the key](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md) · [Notice on Cyphersolver (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Notice on Cyphersolver (2)](https://github.com/dbourdeau/cyphersolver/issues/4392)
+➜ **[Read the letter](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.en.md)** · [See the key](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/aragon1676.html) · [Notice sent (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Notice sent (2)](https://github.com/dbourdeau/cyphersolver/issues/4392)
 
 [↑ All the letters](#all-the-letters)
 
@@ -417,7 +417,7 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 *“[He comenza]do a tener algunas sospechas de” ([I have begun] to have some suspicions of). Photo: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read the letter](https://github.com/coforfe/carta-londres-1687/blob/main/lectura_carta_1687.en.md)** · [See the key](https://github.com/coforfe/carta-londres-1687/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-londres-1687/blob/main/README.md) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3943)
+➜ **[Read the letter](https://github.com/coforfe/carta-londres-1687/blob/main/lectura_carta_1687.en.md)** · [See the key](https://github.com/coforfe/carta-londres-1687/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-londres-1687/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/ronquillo1687.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/3943)
 
 [↑ All the letters](#all-the-letters)
 
@@ -425,7 +425,9 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Nine of these ten entries were pending in its catalogue; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. The link is at the foot of each letter.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Nine of these ten entries were pending in its catalogue; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. All ten are now recorded, with a link in the [table of letters](#all-the-letters) and at the foot of each one.
+
+Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
 **The Biblioteca Nacional de España, which keeps the letters.** All of them are in the manuscript collection of the national library of Spain. When one has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
 

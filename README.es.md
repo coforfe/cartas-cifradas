@@ -30,18 +30,18 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 ## Todas las cartas
 
-| Fecha | Carta | De quién a quién | Asunto | Qué se lee |
-|:---:|:---|:---|:---|:---:|
-| 1530 | [Dos príncipes a cambio de un tesoro](#carta-1530) | Carlos V → el condestable de Castilla | Cómo cambiar a los hijos del rey de Francia por su rescate | Casi entera |
-| 1536 | [El papel que había que quemar](#carta-1536) | El conde de Nieva → el condestable de Castilla (probable) | Un soborno de cien mil ducados y una guerra que empieza | Entera |
-| 1573 | [¿Es de fiar el espía?](#carta-1573) | Juan de Zúñiga, embajador en Roma → don Juan de Austria | Informe sobre un caballero de Malta que promete demasiado | Entera |
-| 1575, octubre | [La paz de los franceses que asustaba a España](#carta-1575-paris) | Diego de Zúñiga, embajador en Francia → don Juan de Austria | Catalina de Médicis negocia con su hijo rebelde | Casi entera |
-| 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera |
-| 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | La mitad |
-| 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España | Frases sueltas |
-| 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera |
-| Hacia 1675 | [Conspirar en torno a un rey de catorce años](#carta-1675) | El cardenal Pascual de Aragón ↔ el conde de Medellín | Quién mandará cuando Carlos II sea mayor de edad | Casi todo |
-| 1687 | [La rebelión que se veía venir](#carta-1687) | Pedro Ronquillo, embajador en Londres → el conde de Oropesa | Un aviso, un año antes de la caída de Jacobo II | Casi entera |
+| Fecha | Carta | De quién a quién | Asunto | Qué se lee | Solución en Cyphersolver |
+|:---:|:---|:---|:---|:---:|:---:|
+| 1530 | [Dos príncipes a cambio de un tesoro](#carta-1530) | Carlos V → el condestable de Castilla | Cómo cambiar a los hijos del rey de Francia por su rescate | Casi entera | [Ver ficha](https://cyphersolver.com/carlosv1530.html) |
+| 1536 | [El papel que había que quemar](#carta-1536) | El conde de Nieva → el condestable de Castilla (probable) | Un soborno de cien mil ducados y una guerra que empieza | Entera | [Ver ficha](https://cyphersolver.com/nieva1536.html) |
+| 1573 | [¿Es de fiar el espía?](#carta-1573) | Juan de Zúñiga, embajador en Roma → don Juan de Austria | Informe sobre un caballero de Malta que promete demasiado | Entera | [Ver ficha](https://cyphersolver.com/zuniga1573.html) |
+| 1575, octubre | [La paz de los franceses que asustaba a España](#carta-1575-paris) | Diego de Zúñiga, embajador en Francia → don Juan de Austria | Catalina de Médicis negocia con su hijo rebelde | Casi entera | [Ver ficha](https://cyphersolver.com/zuniga1575.html) |
+| 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera | [Ver ficha](https://cyphersolver.com/gandia1575.html) |
+| 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | La mitad | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
+| 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España | Frases sueltas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
+| 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera | [Ver ficha](https://cyphersolver.com/siruela1632.html) |
+| Hacia 1675 | [Conspirar en torno a un rey de catorce años](#carta-1675) | El cardenal Pascual de Aragón ↔ el conde de Medellín | Quién mandará cuando Carlos II sea mayor de edad | Casi todo | [Ver ficha](https://cyphersolver.com/aragon1676.html) |
+| 1687 | [La rebelión que se veía venir](#carta-1687) | Pedro Ronquillo, embajador en Londres → el conde de Oropesa | Un aviso, un año antes de la caída de Jacobo II | Casi entera | [Ver ficha](https://cyphersolver.com/ronquillo1687.html) |
 
 ## Elegir por tema
 
@@ -99,7 +99,7 @@ Dos cartas con instrucciones para una operación muy delicada: entregar en la fr
 
 *Arriba, dos líneas de la cifra. Debajo, lo que valen: «… y que el trueque se hiziese en el arenal de la parte de Fuen[terrabía]». Foto: Biblioteca Nacional de España, Mss/991, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer la carta](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.md)** · [Ver la clave](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4158)
+➜ **[Leer la carta](https://github.com/coforfe/cartas-carlosv-1530/blob/main/lectura_carta_1530.md)** · [Ver la clave](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-carlosv-1530/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/carlosv1530.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4158)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -134,7 +134,7 @@ Una sola hoja con rumores peligrosos de la corte. Quien la escribe pide que la q
 
 *«Mucha duda se pone en que iremos…». En rojo, la letra que vale cada signo. Foto: Biblioteca Nacional de España, Mss/1757, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.md)** · [Ver la clave](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4272)
+➜ **[Leer la carta](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.md)** · [Ver la clave](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/nieva1536.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4272)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -169,7 +169,7 @@ Don Juan de Austria quiere saber si puede creer a un agente. El embajador lo ha 
 
 *Línea de la carta de Sancho de Padilla que dio la clave: «[mane]ra que sea necesario hazerse tal de[mostración]». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-roma-1573/blob/main/lectura_carta_roma_1573.md)** · [Ver la clave](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4196)
+➜ **[Leer la carta](https://github.com/coforfe/carta-roma-1573/blob/main/lectura_carta_roma_1573.md)** · [Ver la clave](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1573/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/zuniga1573.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4196)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -204,7 +204,7 @@ Noticias de una Francia en guerra consigo misma, contadas por un embajador que t
 
 *Línea de la carta del 3 de octubre, que dio la clave: «que sobre esto particularmente». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-paris-1575/blob/main/lectura_carta_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-paris-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-paris-1575/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3978)
+➜ **[Leer la carta](https://github.com/coforfe/carta-paris-1575/blob/main/lectura_carta_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-paris-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-paris-1575/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/zuniga1575.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/3978)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -239,7 +239,7 @@ Los enviados de Felipe II han salido por fin de Génova y se han llevado al lega
 
 *Línea de la carta del 9 de octubre de 1575 que dio la clave: «quiso bolver a verse mas con su madre». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4171)
+➜ **[Leer la carta](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/gandia1575.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4171)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -276,7 +276,7 @@ El papa ha estado muy grave. El duque de Saboya aconseja a su cuñado, el rey de
 
 > **Sobre el año.** El estudio enlazado la fecha en 1607, como parece leerse al final de la copia. Creemos que es de 1605 (inferido): el encabezado de la misma copia parece decir 1605; la carta habla del «postrer cónclave»; el cardenal Valier murió en mayo de 1606, y Villena dejó la embajada de Roma ese mismo año.
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-saboya-1607/blob/main/lectura_carta_saboya_1607.md)** · [Ver la clave](https://github.com/coforfe/carta-saboya-1607/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-saboya-1607/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4274)
+➜ **[Leer la carta](https://github.com/coforfe/carta-saboya-1607/blob/main/lectura_carta_saboya_1607.md)** · [Ver la clave](https://github.com/coforfe/carta-saboya-1607/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-saboya-1607/blob/main/README.es.md) · [Solución en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4274)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -311,7 +311,7 @@ El embajador español se queja de la insolencia con que se escribe en Londres y 
 
 *«Sin medios para defenderse, y no…». «Para» se escribe «xar al». Foto: Biblioteca Nacional de España, Mss/9373, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.md)** · [Ver la clave](https://github.com/coforfe/carta-londres-1624/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-londres-1624/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3963)
+➜ **[Leer la carta](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.md)** · [Ver la clave](https://github.com/coforfe/carta-londres-1624/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-londres-1624/blob/main/README.es.md) · [Solución en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/3963)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -346,7 +346,7 @@ Un francés recién llegado de Constantinopla organiza en Ancona barcas y correo
 
 *«El frances quanto pudiere». Foto: Biblioteca Nacional de España, Mss/2364, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-laxenburg-1632/blob/main/lectura_carta_laxenburg_1632.md)** · [Ver la clave](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4251)
+➜ **[Leer la carta](https://github.com/coforfe/carta-laxenburg-1632/blob/main/lectura_carta_laxenburg_1632.md)** · [Ver la clave](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-laxenburg-1632/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/siruela1632.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4251)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -382,7 +382,7 @@ Papeles cruzados entre dos hombres de la corte. En los primeros preparan la lleg
 
 > **Trabajo anterior.** Brice Dudout publicó antes una clave parcial de esta cifra. El propio tomo guarda copias en claro de la época de casi todos estos papeles.
 
-➜ **[Leer la carta](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.md)** · [Ver la clave](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md) · [Aviso en Cyphersolver (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Aviso en Cyphersolver (2)](https://github.com/dbourdeau/cyphersolver/issues/4392)
+➜ **[Leer la carta](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.md)** · [Ver la clave](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/aragon1676.html) · [Aviso enviado (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Aviso enviado (2)](https://github.com/dbourdeau/cyphersolver/issues/4392)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -417,7 +417,7 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 
 *«[He comenza]do a tener algunas sospechas de». Foto: Biblioteca Nacional de España, Mss/9400, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer la carta](https://github.com/coforfe/carta-londres-1687/blob/main/lectura_carta_1687.md)** · [Ver la clave](https://github.com/coforfe/carta-londres-1687/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-londres-1687/blob/main/README.es.md) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/3943)
+➜ **[Leer la carta](https://github.com/coforfe/carta-londres-1687/blob/main/lectura_carta_1687.md)** · [Ver la clave](https://github.com/coforfe/carta-londres-1687/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-londres-1687/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/ronquillo1687.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/3943)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -425,7 +425,9 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Nueve de estas diez entradas estaban en su catálogo como pendientes; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. El enlace está al pie de cada carta.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Nueve de estas diez entradas estaban en su catálogo como pendientes; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Las diez están ya registradas, con su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+
+Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
 **La Biblioteca Nacional de España, que guarda las cartas.** Todas están en su colección de manuscritos. Cuando una queda leída, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
 

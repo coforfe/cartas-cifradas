@@ -30,8 +30,8 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.""",
   aviso="> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España.",
   ir="**Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)",
-  tecnica="**Cómo se cifró.**", aviso_cy="Aviso en Cyphersolver", valores=" y con los valores añadidos",
-  indice="## Todas las cartas", cab=["Fecha", "Carta", "De quién a quién", "Asunto", "Qué se lee"],
+  tecnica="**Cómo se cifró.**", ficha_cy="Solución en Cyphersolver", aviso_cy="Aviso enviado", valores=" y con los valores añadidos",
+  indice="## Todas las cartas", cab=["Fecha", "Carta", "De quién a quién", "Asunto", "Qué se lee", "Solución en Cyphersolver"], ver="Ver ficha",
   temas="## Elegir por tema", una="## Una a una",
   porque="**Por qué se escribió.**", preocupa="**Qué preocupaba.**", quien="**Quién es quién**",
   leer="Leer la carta", clave="Ver la clave", estudio="Estudio completo", ancla="la-clave-y-el-sistema-de-cifrado", sufijo=".md", readme="README.es.md",
@@ -52,7 +52,9 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.""",
   destino="""## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Nueve de estas diez entradas estaban en su catálogo como pendientes; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. El enlace está al pie de cada carta.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Nueve de estas diez entradas estaban en su catálogo como pendientes; la otra, la de 1675, es de un tomo que Brice Dudout ya había leído en parte. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Las diez están ya registradas, con su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+
+Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
 **La Biblioteca Nacional de España, que guarda las cartas.** Todas están en su colección de manuscritos. Cuando una queda leída, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
 
@@ -86,8 +88,8 @@ Today's problem is that **the letter has survived and the table has not**, or no
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.""",
   aviso="> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain.",
   ir="**Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)",
-  tecnica="**How it was enciphered.**", aviso_cy="Notice on Cyphersolver", valores=", with the values added",
-  indice="## All the letters", cab=["Date", "Letter", "From and to", "Subject", "How much can be read"],
+  tecnica="**How it was enciphered.**", ficha_cy="Solution on Cyphersolver", aviso_cy="Notice sent", valores=", with the values added",
+  indice="## All the letters", cab=["Date", "Letter", "From and to", "Subject", "How much can be read", "Solution on Cyphersolver"], ver="See entry",
   temas="## Choose by theme", una="## One by one",
   porque="**Why it was written.**", preocupa="**What was worrying them.**", quien="**Who is who**",
   leer="Read the letter", clave="See the key", estudio="Full study", ancla="the-key-and-the-cipher-system", sufijo=".en.md", readme="README.md",
@@ -108,7 +110,9 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.""",
   destino="""## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Nine of these ten entries were pending in its catalogue; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. The link is at the foot of each letter.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Nine of these ten entries were pending in its catalogue; the other one, of 1675, belongs to a volume that Brice Dudout had already read in part. When each one is finished we send the key and the reading there, so that others can check them. All ten are now recorded, with a link in the [table of letters](#all-the-letters) and at the foot of each one.
+
+Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
 **The Biblioteca Nacional de España, which keeps the letters.** All of them are in the manuscript collection of the national library of Spain. When one has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
 
@@ -138,13 +142,13 @@ for t in m.TEMAS:
 for L, t in T.items():
     por_id = {c["id"]: c[L] for c in m.CARTAS}
     o = [t["titulo"], "", t["idioma"], "", t["portada"], "", t["entrada"], "", t["ir"], "", t["aviso"], "", t["intro"], "", t["indice"], ""]
-    o += ["| " + " | ".join(t["cab"]) + " |", "|:---:|:---|:---|:---|:---:|"]
+    o += ["| " + " | ".join(t["cab"]) + " |", "|:---:|:---|:---|:---|:---:|:---:|"]
     for c in m.CARTAS:
         d = c[L]
         a = d["a"]
         if a.split()[0] in ("El", "The", "Don") and not (L == "en" and a.startswith("Don")):
             a = a[0].lower() + a[1:]
-        o.append(f"| {d['fecha']} | [{d['titulo']}](#carta-{c['id']}) | {d['de']} {'↔' if d.get('mutua') else '→'} {a} | {d['corto']} | {d['estado']} |")
+        o.append(f"| {d['fecha']} | [{d['titulo']}](#carta-{c['id']}) | {d['de']} {'↔' if d.get('mutua') else '→'} {a} | {d['corto']} | {d['estado']} | [{t['ver']}]({q.TECNICAS[c['id']]['ficha']}) |")
     o += ["", t["temas"], ""]
     for x in m.TEMAS:
         o.append(f"- **{x[L]}:** " + " · ".join(f"[{por_id[i]['titulo']}](#carta-{i})" for i in x["ids"]))
@@ -167,7 +171,7 @@ for L, t in T.items():
               f"*{pie} {t['foto'].format(mss.split(',')[0], t['valores'])}*", ""]
         if d.get("nota"):
             o += ["> " + d["nota"], ""]
-        o += [f"➜ **[{t['leer']}]({lect})** · [{t['clave']}]({est}#{t['ancla']}) · [{t['estudio']}]({est}) · {avisos}", "", t["volver"], "", "---", ""]
+        o += [f"➜ **[{t['leer']}]({lect})** · [{t['clave']}]({est}#{t['ancla']}) · [{t['estudio']}]({est}) · [{t['ficha_cy']}]({q.TECNICAS[c['id']]['ficha']}) · {avisos}", "", t["volver"], "", "---", ""]
     o += [t["destino"], "", t["fuentes"], ""]
     o += [f"- **{f[L]}:** " + " · ".join(f"[{n}]({u})" for n, u in v) for f, v in m.FUENTES]
     o += ["", t["final"], ""]

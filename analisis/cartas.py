@@ -299,7 +299,7 @@ CARTAS = [
    datos="Bruselas, 1620: cartas al conde de Gondomar, y la copia de una de Bedmar al Rey del 5 de agosto",
    alt="A la izquierda, renglones de números y sílabas; a la derecha, la misma carta en letra corriente",
    pie="La carta de Bedmar al Rey. A la izquierda, el final de la copia en cifra; a la derecha, su «traducción» de la época, que empieza «El residente, o agente como aquí dizen, de Ingalaterra».",
-   intro="El embajador en Londres recibía de Bruselas las noticias del ejército que preparaba Spínola. Muchos pasajes iban en cifra, y su secretaría escribió al margen lo que decían. Con esas glosas hemos sacado la tabla y leído dos bloques que no las tienen; a uno lo confirma su traducción de la época.",
+   intro="El embajador en Londres recibía de Bruselas las noticias del ejército que preparaba Spínola. Muchos pasajes iban en cifra, y su secretaría escribió al margen lo que decían. Con esas glosas sacamos la tabla y leímos dos bloques que no las tienen; a uno lo confirma su traducción de la época. Después supimos que la clave, la *cifra general* de 1620, ya estaba impresa: la reconstruyó José Luis Rodríguez Gómez a partir de otra carta (*Avisos* 98, 2022).",
    contexto="En 1619 los rebeldes de Bohemia eligieron rey a Federico V, elector del Palatinado y yerno de Jacobo I de Inglaterra. En el verano de 1620 Spínola reunió en Flandes un ejército para entrar en el Palatinado, y en septiembre tomó sus primeras plazas.",
    problema="Que Jacobo I entrara en la guerra para defender las tierras de su yerno. Sus enviados pidieron en Bruselas que el ejército no fuera contra el Palatinado. Bedmar les contestó que el Palatino se había rebelado sin causa contra el Emperador, y notó que los ingleses no lo llamaban rey de Bohemia, sino «el yerno del Rey».",
    personas=[
@@ -307,7 +307,7 @@ CARTAS = [
     ("Recibe", "el **conde de Gondomar**, Diego Sarmiento de Acuña, embajador en Londres; la copia de la carta del 5 de agosto va dirigida a **Felipe III**."),
     ("Se menciona a", "**Jacobo I** de Inglaterra; su yerno **Federico V**, el elector palatino; «Sus Altezas», el **archiduque Alberto** e **Isabel Clara Eugenia**; y el marqués **Ambrosio Spínola**, que manda el ejército."),
    ],
-   nota="**Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y pasó dos pruebas con la predicción sellada. Después leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %."),
+   nota="**Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y pasó dos pruebas con la predicción sellada. Después leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %. Comparada después con la clave impresa de [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), coinciden 88 de 102 valores de letras y sílabas; leída con las dos juntas, la traducción sale al 81 %."),
   en=dict(
    fecha="1620", titulo="Spínola's army and the King of England's son-in-law", de="The Marquis of Bedmar and others, from Brussels", a="The Count of Gondomar, ambassador in London",
    corto="Brussels tells London what is happening with the army bound for the Palatinate", estado="Glossed at the time; two more blocks read",
@@ -315,7 +315,7 @@ CARTAS = [
    datos="Brussels, 1620: letters to the Count of Gondomar, and the copy of one from Bedmar to the King of 5 August",
    alt="Left, lines of numbers and syllables; right, the same letter in ordinary handwriting",
    pie="Bedmar's letter to the King. Left, the end of the ciphered copy; right, its “translation” of the time, which begins “El residente, o agente como aquí dizen, de Ingalaterra” (The resident, or agent as they say here, of England).",
-   intro="The ambassador in London received from Brussels the news of the army Spínola was preparing. Many passages were in cipher, and his secretariat wrote in the margin what they said. From those glosses we have built the key and read two blocks that have none; one is confirmed by its translation of the time.",
+   intro="The ambassador in London received from Brussels the news of the army Spínola was preparing. Many passages were in cipher, and his secretariat wrote in the margin what they said. From those glosses we built the key and read two blocks that have none; one is confirmed by its translation of the time. We later learnt that the key, the *general cipher* of 1620, was already in print: José Luis Rodríguez Gómez rebuilt it from another letter (*Avisos* 98, 2022).",
    contexto="In 1619 the Bohemian rebels chose as king Frederick V, Elector Palatine and son-in-law of James I of England. In the summer of 1620 Spínola gathered an army in Flanders to enter the Palatinate, and in September he took its first strongholds.",
    problema="That James I might go to war to defend his son-in-law's lands. His envoys asked in Brussels that the army not be sent against the Palatinate. Bedmar answered that the Elector had rebelled against the Emperor without cause, and noticed that the English did not call him King of Bohemia but “the King's son-in-law”.",
    personas=[
@@ -323,7 +323,7 @@ CARTAS = [
     ("Recipient", "the **Count of Gondomar**, Diego Sarmiento de Acuña, ambassador in London; the copy of the letter of 5 August is addressed to **Philip III**."),
     ("Mentioned", "**James I** of England; his son-in-law **Frederick V**, the Elector Palatine; “Their Highnesses”, **Archduke Albert** and **Isabella Clara Eugenia**; and the Marquis **Ambrogio Spinola**, who commands the army."),
    ],
-   nota="**A translation of the time that confirms it.** The key comes from the glosses of Gondomar's secretariat and passed two tests with the prediction sealed. We then read Bedmar's letter to the King, which has no gloss, and its translation turned up two pages further on. The key, untouched and without having seen that text, recovers 70% of its letters; 200 shuffled keys, 19%.")),
+   nota="**A translation of the time that confirms it.** The key comes from the glosses of Gondomar's secretariat and passed two tests with the prediction sealed. We then read Bedmar's letter to the King, which has no gloss, and its translation turned up two pages further on. The key, untouched and without having seen that text, recovers 70% of its letters; 200 shuffled keys, 19%. Compared afterwards with the printed key of [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), 88 of 102 letter and syllable values agree; read with both together, the translation comes out at 81%.")),
  dict(
   id="1624", repo="carta-londres-1624", lectura="lectura_carta_1624", img="1624_londres.jpg", mss="Mss/9373, ff. 235-236v", mss_en="Mss/9373, ff. 235-236v",
   es=dict(

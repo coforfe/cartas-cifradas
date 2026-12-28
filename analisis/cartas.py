@@ -327,7 +327,7 @@ CARTAS = [
   es=dict(
    fecha="1620", titulo="El ejército de Spínola y el yerno del rey de Inglaterra", de="El marqués de Bedmar y otros, desde Bruselas", a="El conde de Gondomar, embajador en Londres",
    corto="Bruselas cuenta a Londres qué pasa con el ejército que va al Palatinado", estado="Glosadas en la época; dos bloques más, leídos",
-   leer="Leer los bloques", ficha_cy="Aviso en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
+   leer="Leer los bloques", ficha_cy="Ficha en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
    datos="Bruselas, 1620: cartas al conde de Gondomar, y la copia de una de Bedmar al Rey del 5 de agosto",
    alt="A la izquierda, renglones de números y sílabas; a la derecha, la misma carta en letra corriente",
    pie="La carta de Bedmar al Rey. A la izquierda, el final de la copia en cifra; a la derecha, su «traducción» de la época, que empieza «El residente, o agente como aquí dizen, de Ingalaterra».",
@@ -343,7 +343,7 @@ CARTAS = [
   en=dict(
    fecha="1620", titulo="Spínola's army and the King of England's son-in-law", de="The Marquis of Bedmar and others, from Brussels", a="The Count of Gondomar, ambassador in London",
    corto="Brussels tells London what is happening with the army bound for the Palatinate", estado="Glossed at the time; two more blocks read",
-   leer="Read the blocks", ficha_cy="Notice on Cyphersolver", apartado="recent-changes-and-conclusions",
+   leer="Read the blocks", ficha_cy="Entry on Cyphersolver", apartado="recent-changes-and-conclusions",
    datos="Brussels, 1620: letters to the Count of Gondomar, and the copy of one from Bedmar to the King of 5 August",
    alt="Left, lines of numbers and syllables; right, the same letter in ordinary handwriting",
    pie="Bedmar's letter to the King. Left, the end of the ciphered copy; right, its “translation” of the time, which begins “El residente, o agente como aquí dizen, de Ingalaterra” (The resident, or agent as they say here, of England).",

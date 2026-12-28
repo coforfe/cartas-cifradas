@@ -291,6 +291,40 @@ CARTAS = [
    ],
    nota="**A copy of the time that confirms it.** We rebuilt the key from another letter of the same year that carries its clear text, in another volume of the Library; we later learnt that [Alberto Garvía García](https://doi.org/10.5281/zenodo.24174363) had already published it (Zenodo, 2026) and that Cyphersolver held it, and the two agree on the main values. Later, two leaves before the cipher, the clear copy of the second letter turned up. The key, closed before looking at it, reproduces 67% of its letters; the best of 200 shuffled keys, 25%.")),
  dict(
+  id="1620", repo="cartas-gondomar-1620", lectura="lectura_sin_glosa", img="1620_gondomar.jpg", mss="MSS/18421, vistas 152 y 177-179", mss_en="MSS/18421, views 152 and 177-179",
+  es=dict(
+   fecha="1620", titulo="El ejército de Spínola y el yerno del rey de Inglaterra", de="El marqués de Bedmar y otros, desde Bruselas", a="El conde de Gondomar, embajador en Londres",
+   corto="Bruselas cuenta a Londres qué pasa con el ejército que va al Palatinado", estado="Glosadas en la época; dos bloques más, leídos",
+   leer="Leer los bloques", ficha_cy="Aviso en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
+   datos="Bruselas, 1620: cartas al conde de Gondomar, y la copia de una de Bedmar al Rey del 5 de agosto",
+   alt="A la izquierda, renglones de números y sílabas; a la derecha, la misma carta en letra corriente",
+   pie="La carta de Bedmar al Rey. A la izquierda, el final de la copia en cifra; a la derecha, su «traducción» de la época, que empieza «El residente, o agente como aquí dizen, de Ingalaterra».",
+   intro="El embajador en Londres recibía de Bruselas las noticias del ejército que preparaba Spínola. Muchos pasajes iban en cifra, y su secretaría escribió al margen lo que decían. Con esas glosas hemos sacado la tabla y leído dos bloques que no las tienen; a uno lo confirma su traducción de la época.",
+   contexto="En 1619 los rebeldes de Bohemia eligieron rey a Federico V, elector del Palatinado y yerno de Jacobo I de Inglaterra. En el verano de 1620 Spínola reunió en Flandes un ejército para entrar en el Palatinado, y en septiembre tomó sus primeras plazas.",
+   problema="Que Jacobo I entrara en la guerra para defender las tierras de su yerno. Sus enviados pidieron en Bruselas que el ejército no fuera contra el Palatinado. Bedmar les contestó que el Palatino se había rebelado sin causa contra el Emperador, y notó que los ingleses no lo llamaban rey de Bohemia, sino «el yerno del Rey».",
+   personas=[
+    ("Escribe", "el **marqués de Bedmar**, Alonso de la Cueva, embajador de Felipe III ante los archiduques en Bruselas, y otros corresponsales."),
+    ("Recibe", "el **conde de Gondomar**, Diego Sarmiento de Acuña, embajador en Londres; la copia de la carta del 5 de agosto va dirigida a **Felipe III**."),
+    ("Se menciona a", "**Jacobo I** de Inglaterra; su yerno **Federico V**, el elector palatino; «Sus Altezas», el **archiduque Alberto** e **Isabel Clara Eugenia**; y el marqués **Ambrosio Spínola**, que manda el ejército."),
+   ],
+   nota="**Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y pasó dos pruebas con la predicción sellada. Después leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %."),
+  en=dict(
+   fecha="1620", titulo="Spínola's army and the King of England's son-in-law", de="The Marquis of Bedmar and others, from Brussels", a="The Count of Gondomar, ambassador in London",
+   corto="Brussels tells London what is happening with the army bound for the Palatinate", estado="Glossed at the time; two more blocks read",
+   leer="Read the blocks", ficha_cy="Notice on Cyphersolver", apartado="recent-changes-and-conclusions",
+   datos="Brussels, 1620: letters to the Count of Gondomar, and the copy of one from Bedmar to the King of 5 August",
+   alt="Left, lines of numbers and syllables; right, the same letter in ordinary handwriting",
+   pie="Bedmar's letter to the King. Left, the end of the ciphered copy; right, its “translation” of the time, which begins “El residente, o agente como aquí dizen, de Ingalaterra” (The resident, or agent as they say here, of England).",
+   intro="The ambassador in London received from Brussels the news of the army Spínola was preparing. Many passages were in cipher, and his secretariat wrote in the margin what they said. From those glosses we have built the key and read two blocks that have none; one is confirmed by its translation of the time.",
+   contexto="In 1619 the Bohemian rebels chose as king Frederick V, Elector Palatine and son-in-law of James I of England. In the summer of 1620 Spínola gathered an army in Flanders to enter the Palatinate, and in September he took its first strongholds.",
+   problema="That James I might go to war to defend his son-in-law's lands. His envoys asked in Brussels that the army not be sent against the Palatinate. Bedmar answered that the Elector had rebelled against the Emperor without cause, and noticed that the English did not call him King of Bohemia but “the King's son-in-law”.",
+   personas=[
+    ("Writer", "the **Marquis of Bedmar**, Alonso de la Cueva, Philip III's ambassador to the Archdukes in Brussels, and other correspondents."),
+    ("Recipient", "the **Count of Gondomar**, Diego Sarmiento de Acuña, ambassador in London; the copy of the letter of 5 August is addressed to **Philip III**."),
+    ("Mentioned", "**James I** of England; his son-in-law **Frederick V**, the Elector Palatine; “Their Highnesses”, **Archduke Albert** and **Isabella Clara Eugenia**; and the Marquis **Ambrogio Spinola**, who commands the army."),
+   ],
+   nota="**A translation of the time that confirms it.** The key comes from the glosses of Gondomar's secretariat and passed two tests with the prediction sealed. We then read Bedmar's letter to the King, which has no gloss, and its translation turned up two pages further on. The key, untouched and without having seen that text, recovers 70% of its letters; 200 shuffled keys, 19%.")),
+ dict(
   id="1624", repo="carta-londres-1624", lectura="lectura_carta_1624", img="1624_londres.jpg", mss="Mss/9373, ff. 235-236v", mss_en="Mss/9373, ff. 235-236v",
   es=dict(
    fecha="1624", titulo="Un embajador en una corte enemiga", de="Carlos Coloma, embajador en Londres", a="El conde-duque de Olivares",
@@ -451,7 +485,7 @@ TEMAS = [
  dict(es="Intrigas en la corte española", en="Intrigue at the Spanish court", ids=["1536", "1675"]),
  dict(es="Roma y los papas", en="Rome and the popes", ids=["1605", "1573", "1632"]),
  dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1524", "1530", "1536", "1575-paris", "1610", "1629", "1632"]),
- dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1624", "1687"]),
+ dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1620", "1624", "1687"]),
  dict(es="Las cartas a don Juan de Austria, tras Lepanto", en="The letters to Don John of Austria, after Lepanto", ids=["1572", "1573", "1575-paris", "1575-genova"]),
  dict(es="Para empezar: la más corta y completa", en="To begin with: the shortest and most complete", ids=["1536"]),
 ]
@@ -467,6 +501,7 @@ FUENTES = [
  (dict(es="1575, Génova", en="1575, Genoa"), [("A. Pacini, Hispania 65/219, 2005", "https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159")]),
  (dict(es="1605", en="1605"), [("J. P. Adams, Sede Vacante 1605", "https://www.csun.edu/~hcfll004/SV1605-B.html"), ("Agostino Valier", "https://www.catholic-hierarchy.org/bishop/bvaliera.html"), ("La Embajada de España en Roma durante el siglo XVII", "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf")]),
  (dict(es="1610", en="1610"), [("Treaty of Brussol", W + "Treaty_of_Brussol"), ("Pedro Henriquez de Acevedo, Count of Fuentes", W + "Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes"), ("Andrés de Prada", "https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada")]),
+ (dict(es="1620", en="1620"), [("Frederick V of the Palatinate", W + "Frederick_V_of_the_Palatinate"), ("Ambrogio Spinola", W + "Ambrogio_Spinola"), ("Diego Sarmiento de Acuña, 1st Count of Gondomar", W + "Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar")]),
  (dict(es="1624", en="1624"), [("Commons Journal, 25 March 1624", "https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624"), ("Spanish match", W + "Spanish_match"), ("Carlos Coloma", W + "Carlos_Coloma")]),
  (dict(es="1629", en="1629"), [("Siege of 's-Hertogenbosch (1629)", W + "Siege_of_%27s-Hertogenbosch_(1629)"), ("Francisco de Moncada, 3rd Marquis of Aitona", W + "Francisco_de_Moncada,_3rd_Marquis_of_Aitona"), ("Electoral Palatinate", W + "Electoral_Palatinate")]),
  (dict(es="1632", en="1632"), [("Gaspar de Borja y Velasco", W + "Gaspar_de_Borja_y_Velasco"), ("J. Szabados, 2023", "https://hunghist.org/archive/83-articles/856-2023-2-szabados")]),

@@ -15,7 +15,7 @@ Suggested credit:
 ## Third-party material
 
 - **Photographs of the manuscripts.** The images in `docs/img/` are crops, with marks added, of photographs by the
-  Biblioteca Nacional de España: Mss/991, Mss/1757, Mss/783, Mss/1492, Mss/775, Mss/9373, Mss/2364, Mss/2043, Mss/2361, Mss/20214/42 and Mss/9400. The library
+  Biblioteca Nacional de España: Mss/991, Mss/1757, Mss/783, Mss/1492, Mss/775, MSS/18421, Mss/9373, Mss/2364, Mss/2043, Mss/2361, Mss/20214/42 and Mss/9400. The library
   states that the works are in the public domain and offers its images under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the Biblioteca Nacional de España when you reuse them.
 - **Portraits.** The files in `docs/img/retratos/` come from Wikimedia Commons, cropped and reduced, and are not covered by the

@@ -26,7 +26,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Cinco de las once claves que hemos sacado nosotros salieron de una carta así; una de ellas, la de 1610, ya la había publicado Alberto Garvía García sin que lo supiéramos. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Seis de las doce claves que hemos sacado nosotros salieron de cartas así; una de ellas, la de 1610, ya la había publicado Alberto Garvía García sin que lo supiéramos. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -43,6 +43,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera | [Ver ficha](https://cyphersolver.com/gandia1575.html) |
 | 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | La mitad | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, bajo la protección del rey](#carta-1610) | Felipe III → Carlos Roca | El rey promete protección a Carlos Roca y lo manda al gobernador de Milán | Una entera; la otra, en parte | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
+| 1620 | [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) | El marqués de Bedmar y otros, desde Bruselas → el conde de Gondomar, embajador en Londres | Bruselas cuenta a Londres qué pasa con el ejército que va al Palatinado | Glosadas en la época; dos bloques más, leídos | [Ver ficha](https://github.com/dbourdeau/cyphersolver/issues/4580) |
 | 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España | Frases sueltas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [El Palatinado como moneda de cambio](#carta-1629) | Felipe IV → el marqués de Aytona, embajador en Flandes | Gracias al Emperador por su ayuda, y qué sacar del Palatinado | Una entera; de la otra, dos tercios | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera | [Ver ficha](https://cyphersolver.com/siruela1632.html) |
@@ -55,7 +56,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 - **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675)
 - **Roma y los papas:** [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
 - **La rivalidad con Francia:** [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632)
-- **Inglaterra vista desde la embajada:** [Un embajador en una corte enemiga](#carta-1624) · [La rebelión que se veía venir](#carta-1687)
+- **Inglaterra vista desde la embajada:** [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La rebelión que se veía venir](#carta-1687)
 - **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
 
@@ -66,11 +67,11 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 | Técnica | En qué consiste | Ejemplo | Cartas |
 |:---|:---|:---|:---:|
 | **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
-| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 | **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
 | **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
-| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1610](#carta-1610) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
@@ -489,6 +490,50 @@ Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da
 
 ---
 
+<a id="carta-1620"></a>
+
+### 1620 · El ejército de Spínola y el yerno del rey de Inglaterra
+
+**El marqués de Bedmar y otros, desde Bruselas** → **El conde de Gondomar, embajador en Londres**  
+*Bruselas, 1620: cartas al conde de Gondomar, y la copia de una de Bedmar al Rey del 5 de agosto. MSS/18421, vistas 152 y 177-179.*
+
+El embajador en Londres recibía de Bruselas las noticias del ejército que preparaba Spínola. Muchos pasajes iban en cifra, y su secretaría escribió al margen lo que decían. Con esas glosas hemos sacado la tabla y leído dos bloques que no las tienen; a uno lo confirma su traducción de la época.
+
+[![A la izquierda, renglones de números y sílabas; a la derecha, la misma carta en letra corriente](docs/img/1620_gondomar.jpg)](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_sin_glosa.md)
+
+*La carta de Bedmar al Rey. A la izquierda, el final de la copia en cifra; a la derecha, su «traducción» de la época, que empieza «El residente, o agente como aquí dizen, de Ingalaterra». Foto: Biblioteca Nacional de España, MSS/18421, CC BY 4.0; recortada.*
+
+**Por qué se escribió.** En 1619 los rebeldes de Bohemia eligieron rey a Federico V, elector del Palatinado y yerno de Jacobo I de Inglaterra. En el verano de 1620 Spínola reunió en Flandes un ejército para entrar en el Palatinado, y en septiembre tomó sus primeras plazas.
+
+**Qué preocupaba.** Que Jacobo I entrara en la guerra para defender las tierras de su yerno. Sus enviados pidieron en Bruselas que el ejército no fuera contra el Palatinado. Bedmar les contestó que el Palatino se había rebelado sin causa contra el Emperador, y notó que los ingleses no lo llamaban rey de Bohemia, sino «el yerno del Rey».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Retrato de Felipe III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a">Felipe III</a></b><br>recibe la copia del 5 de agosto</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg"><img src="docs/img/retratos/1629_isabel_clara_eugenia.jpg" width="110" alt="Retrato de Isabel Clara Eugenia"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria">Isabel Clara Eugenia</a></b><br>con el archiduque Alberto, «Sus Altezas»</sub></td>
+</tr>
+</table>
+
+- *Escribe:* el **[marqués de Bedmar](https://es.wikipedia.org/wiki/Alonso_II_de_la_Cueva_y_Benavides)**, Alonso de la Cueva, embajador de Felipe III ante los archiduques en Bruselas, y otros corresponsales.
+- *Recibe:* el **[conde de Gondomar](https://es.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a)**, Diego Sarmiento de Acuña, embajador en Londres; la copia de la carta del 5 de agosto va dirigida a **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**.
+- *Se menciona a:* **[Jacobo I](https://es.wikipedia.org/wiki/Jacobo_I_de_Inglaterra_y_VI_de_Escocia)** de Inglaterra; su yerno **[Federico V](https://es.wikipedia.org/wiki/Federico_V_del_Palatinado)**, el elector palatino; «Sus Altezas», el **[archiduque Alberto](https://es.wikipedia.org/wiki/Alberto_de_Austria)** e **[Isabel Clara Eugenia](https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria)**; y el marqués **[Ambrosio Spínola](https://es.wikipedia.org/wiki/Ambrosio_Sp%C3%ADnola)**, que manda el ejército.
+
+**Cómo se cifró.** *Sílabas cambiadas o al revés, números y lista de palabras.* Se escribe una sílaba y se lee otra con la misma vocal: «fan, fen, fin» son «sa, se, si», y «gan, gen, gon», «ta, te, to». Otras van al revés: «os» es «no» y «as», «na». Las letras sueltas van con números, varios para las más usadas (10, 12 y 13 son «a»), y algunas palabras tienen número de tres cifras: 446 es «venecianos» y 177, «rey». La secretaría de Gondomar escribió al margen lo que decía la cifra; con esas glosas sacamos la tabla, que pasó dos pruebas con la predicción sellada.
+
+![Un renglón de números y sílabas y, debajo en rojo, lo que vale cada uno](docs/img/1620_ejemplo.jpg)
+
+*«…[h]ierno del rei, que es un término…»: los ingleses no llamaban rey de Bohemia a Federico, sino «el yerno del rey». Foto: Biblioteca Nacional de España, MSS/18421, CC BY 4.0; recortada y con los valores añadidos.*
+
+> **Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y pasó dos pruebas con la predicción sellada. Después leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %.
+
+➜ **[Leer los bloques](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_sin_glosa.md)** · [Ver la clave](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4580) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4580)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
 <a id="carta-1624"></a>
 
 ### 1624 · Un embajador en una corte enemiga
@@ -720,7 +765,7 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Once de estas catorce cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524 y las de Milán de 1610 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Trece tienen ya ficha, con las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) y las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), añadidas el 27 y el 28 de diciembre de 2026. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Once de estas quince cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610 y las de Gondomar de 1620 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Trece tienen ya ficha, con las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) y las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), añadidas el 27 y el 28 de diciembre de 2026. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
@@ -743,6 +788,7 @@ Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nues
 - **1575, Génova:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
 - **1610:** [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) · [Pedro Henriquez de Acevedo, Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes) · [Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)
+- **1620:** [Frederick V of the Palatinate](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate) · [Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola) · [Diego Sarmiento de Acuña, 1st Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
 - **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)
@@ -784,11 +830,11 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 - **Agostino Valier, «Verona»:** grabado de Alessandro a Via, hacia 1700. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agostino_Valier_Via.jpg)
 - **Baronio:** anónimo, 1622-1623; Museo Plantin-Moretus. CC0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Baronius,_onbekend,_schilderij,_Museum_Plantin-Moretus_%28Antwerpen%29_-_MPM_V_IV_111_%28cropped%29.jpg)
 - **Pietro Aldobrandini:** grabado anónimo, antes de 1621. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg)
+- **Isabel Clara Eugenia:** taller de Rubens, hacia 1615; National Gallery de Londres. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg)
 - **Carlos Coloma:** grabado de Paulus Pontius según Van Dyck, antes de 1658. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carlos_Coloma,_engraved_by_Paulus_Pontius_after_Anthony_van_Dyck.jpg)
 - **El conde-duque de Olivares:** Diego Velázquez, 1638. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conde-Duque_de_Olivares.jpg)
 - **Felipe IV:** Diego Velázquez, 1644; Frick Collection. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_%28Vel%C3%A1zquez%29.jpg)
 - **El marqués de Aytona:** Anton van Dyck, hacia 1633-1634; Kunsthistorisches Museum de Viena. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_de_Moncada,_Marqu%C3%A9s_de_Aytona,_by_Anthonis_van_Dyck.jpg)
-- **Isabel Clara Eugenia:** taller de Rubens, hacia 1615; National Gallery de Londres. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg)
 - **Fernando II:** anónimo, 1614. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
 - **El rey de Hungría:** Frans Luycx, hacia 1637-1638; Kunsthistorisches Museum de Viena. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frans_Luycx_002_-_Emperor_Ferdinand_III.jpg)
 - **Wallenstein:** copia de Julius Schnorr von Carolsfeld, 1823, de un original de Van Dyck de 1629. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albrecht_von_Wallenstein.jpeg)

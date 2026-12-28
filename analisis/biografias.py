@@ -3,6 +3,13 @@ CARTAS: carta -> biografía de cada nombre en negrita de «Quién es quién», e
 RETRATOS: persona de registro.json -> biografía."""
 
 BIO = {
+ 'gregorio13': {'es': 'Gregorio XIII', 'en': 'Pope Gregory XIII'},
+ 'boncompagni': {'es': 'Giacomo Boncompagni', 'en': 'Giacomo Boncompagni'},
+ 'cardenas': {'es': 'Alonso de Cárdenas (embajador)', 'en': 'Alonso de Cárdenas (ambassador)'},
+ 'infantado': {'es': 'Ducado del Infantado', 'en': 'Duke of the Infantado', 'titulo': True},
+ 'cromwell': {'es': 'Oliver Cromwell', 'en': 'Oliver Cromwell'},
+ 'carlos2ing': {'es': 'Carlos II de Inglaterra', 'en': 'Charles II of England'},
+ 'ascham': {'es': 'Anthony Ascham', 'en': 'Anthony Ascham'},
  'borbon': {'es': 'Carlos III de Borbón', 'en': 'Charles III, Duke of Bourbon'},
  'claudia': {'es': 'Claudia de Francia', 'en': 'Claude of France'},
  'fernando1': {'es': 'Fernando I del Sacro Imperio Romano Germánico', 'en': 'Ferdinand I, Holy Roman Emperor'},
@@ -94,12 +101,14 @@ CARTAS = {
  '1573': ['Q6301354', 'Q157107', 'barelli', None],
  '1575-paris': [None, 'Q157107', 'Q131552', 'Q318380', 'Q53448', 'Q580292', 'Q921075', 'Q1968726', 'Q3380037'],
  '1575-genova': ['Q617259', 'Q157107', 'Q82697', 'Q34417'],
+ '1580': [None, 'Q34417', 'gregorio13', 'boncompagni'],
  '1605': ['Q318091', 'Q34464', 'Q3511116', 'Q1768433', 'Q317900', 'Q691894', 'Q1237172', 'Q6299717'],
  '1610': ['Q34464', None, 'fuentes', 'prada'],
  '1620': ['bedmar', 'gondomar', 'Q34464', 'jacobo1', 'federico5', 'alberto', 'isabelclara', 'spinola'],
  '1624': ['Q2176092', 'Q371833', 'Q5480626'],
  '1629': ['felipe4', 'aytona3', 'Q150599', 'fernando3', 'isabelclara', 'wallenstein'],
  '1632': ['Q5782092', 'Q615673', None, None, 'Q150599', 'Q3845070', 'Q131579', 'Q737533'],
+ '1650': ['cardenas', 'infantado', 'cromwell', 'carlos2ing', 'ascham'],
  '1675': ['Q3367747', 'Q6069853', 'Q36174', 'Q442594', 'Q5445009', 'Q5867218', 'Q141204388', 'Q3067105', 'Q2065844', 'Q2540320'],
  '1687': ['Q2066763', 'Q5677096', 'Q126188', 'Q232475', None, 'Q5992806', 'Q55676954', 'Q57623'],
 }

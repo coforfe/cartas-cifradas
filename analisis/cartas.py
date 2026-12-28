@@ -223,6 +223,38 @@ CARTAS = [
     ("Mentioned", "**Cardinal Giovanni Morone**, the pope's legate; **Philip II**; “those inside”, the new nobles, and “those outside”, the old ones."),
    ])),
  dict(
+  id="1580", repo="carta-roma-1580", lectura=None, img="1580_roma.jpg", mss="MSS/18181, h. 36-39", mss_en="MSS/18181, ff. 36-39",
+  es=dict(
+   fecha="1580", titulo="Inglaterra, Portugal y el subsidio del papa", de="El marqués de Alcañices, en Roma", a="Felipe II",
+   corto="Qué se trata con Gregorio XIII: el legado, las jurisdicciones y una empresa contra Inglaterra", estado="Descifrada en la época; clave reconstruida",
+   lect="README.es.md#qué-dice-en-español-y-en-inglés", leer="Leer qué dice", ficha_cy="Aviso en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
+   datos="Roma, 3 de octubre de 1580 (sobrescrito); recibida en Badajoz el 6 de noviembre",
+   alt="A la izquierda, renglones de números con marcas; a la derecha, en letra corriente, «Acerca del sentimiento acerca del tratamiento del legado…»",
+   pie="A la izquierda, el principio de la cifra (h. 36v); a la derecha, el descifrado que hizo la secretaría del Rey, en hoja aparte (h. 37r).",
+   intro="Felipe II acaba de hacerse con Portugal. Desde Roma, su enviado le cuenta lo que se trata con el papa, y lo más delicado va en cifra.",
+   contexto="En 1580 Felipe II se hizo rey de Portugal, y en otoño estaba en Badajoz. Su enviado en Roma le informa del trato dado al legado, de un pleito de jurisdicciones con el papa y de una propuesta del deán de Calahorra que había consultado con el virrey de Nápoles.",
+   problema="No estropear el «camino que agora está abierto» para negociar con Gregorio XIII. Y el dinero: Jacobo Boncompagni, hijo del papa, le había propuesto a su padre ofrecer al Rey el subsidio para una «jornada a Ingalaterra». El papa respondió que, siendo ya rey de Portugal, Felipe no necesitaría tanta ayuda.",
+   personas=[
+    ("Escribe", "don **Álvaro de Borja, marqués de Alcañices**, en Roma por encargo de Felipe II (firma y sobrescrito)."),
+    ("Recibe", "**Felipe II**."),
+    ("Se menciona a", "**Gregorio XIII**; su hijo **Jacobo Boncompagni**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, Ruy Gómez de Silva, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey."),
+   ]),
+  en=dict(
+   fecha="1580", titulo="England, Portugal and the pope's subsidy", de="The Marquis of Alcañices, in Rome", a="Philip II",
+   corto="Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England", estado="Deciphered at the time; key reconstructed",
+   lect="README.md#what-it-says-in-spanish-and-english", leer="Read what it says", ficha_cy="Notice on Cyphersolver", apartado="recent-changes-and-conclusions",
+   datos="Rome, 3 October 1580 (endorsement); received at Badajoz on 6 November",
+   alt="On the left, lines of numbers with marks; on the right, in ordinary handwriting, «Acerca del sentimiento acerca del tratamiento del legado…»",
+   pie="Left, the beginning of the cipher (f. 36v); right, the decipherment made by the King's secretariat, on a separate sheet (f. 37r).",
+   intro="Philip II has just taken Portugal. From Rome, his envoy tells him what is being discussed with the pope, and the most delicate part goes in cipher.",
+   contexto="In 1580 Philip II became King of Portugal, and in the autumn he was at Badajoz. His envoy in Rome reports on the treatment of the legate, a dispute over jurisdictions with the pope, and a proposal of the Dean of Calahorra that he had discussed with the Viceroy of Naples.",
+   problema="Not spoiling the “road that is now open” for negotiating with Gregory XIII. And money: Giacomo Boncompagni, the pope's son, had suggested to his father offering the King the subsidy for an expedition to England. The pope answered that, now that he was King of Portugal, Philip would not need so much help.",
+   personas=[
+    ("Writer", "don **Álvaro de Borja, Marquis of Alcañices**, in Rome on Philip II's business (signature and endorsement)."),
+    ("Recipient", "**Philip II**."),
+    ("Mentioned", "**Gregory XIII**; his son **Giacomo Boncompagni**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, Ruy Gómez de Silva, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand."),
+   ])),
+ dict(
   id="1605", repo="carta-saboya-1607", lectura="lectura_carta_saboya_1607", img="1605_saboya.jpg", mss="Mss/1492, f. 299", mss_en="Mss/1492, f. 299",
   es=dict(
    fecha="1605 (?)", titulo="Quién debía ser el próximo papa", de="El duque de Saboya", a="Felipe III",
@@ -419,6 +451,40 @@ CARTAS = [
     ("Mentioned", "“**Monsieur Seches**”, the Frenchman, unidentified; two brothers from Ragusa (today Dubrovnik), one in Ancona, whom another letter calls **Juan Sturani**, and one in Vienna; **Emperor Ferdinand II**; the **Count of Monterrey**, Viceroy of Naples; the **pope** and the **King of France**, Louis XIII."),
    ])),
  dict(
+  id="1650", repo="cartas-cardenas-1650", lectura="lectura_cartas_cardenas_1650", img="1650_londres.jpg", mss="Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37)", mss_en="Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37)",
+  foto=dict(es="Foto: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; recortada{}.",
+            en="Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; cropped{}."),
+  es=dict(
+   fecha="1650-1653", titulo="La república de Cromwell, semana a semana", de="Alonso de Cárdenas, embajador en Londres", a="El duque del Infantado",
+   corto="Escocia, Portugal, Francia y la guerra con Holanda, vistos desde Londres", estado="Descifradas en la época; dos claves reconstruidas",
+   leer="Leer las cartas", ficha_cy="Aviso en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
+   datos="Londres, 7 de septiembre de 1650 a 26 de diciembre de 1653; 37 cartas, recibidas en Roma, Palermo y Mesina",
+   alt="A la izquierda, renglones de cifra con números y sílabas; a la derecha, en letra corriente, «De aqui lo que se offrece decir a V.E. es que el Rey no ha salido de Escocia»",
+   pie="Carta del 11 de noviembre de 1650: a la izquierda, la cifra; a la derecha, el descifrado que se hizo al recibirla.",
+   intro="El embajador de Felipe IV se ha quedado en la Inglaterra sin rey. Cada semana cuenta a otro embajador español lo que pasa en Londres, y lo más delicado va en cifra.",
+   contexto="Tras la ejecución de Carlos I, Inglaterra era una república, y España fue de las primeras potencias en tratar con ella. Cárdenas informa al duque del Infantado, embajador en Roma y luego virrey de Sicilia, de la guerra de Escocia, de los tratos con Portugal y Francia y, en 1653, de la guerra con Holanda.",
+   problema="Que Londres reconociera al «tirano de Portugal» y se arreglara con Francia mientras España perdía la ocasión. Al principio el Parlamento ni siquiera admitía a Cárdenas como embajador: le abría el correo. Y la muerte en Madrid del residente inglés, sin castigo, lo enturbiaba todo.",
+   personas=[
+    ("Escribe", "**Alonso de Cárdenas** (h. 1592-1664), embajador de Felipe IV en Londres, donde siguió después de la ejecución de Carlos I."),
+    ("Recibe", "el **duque del Infantado**, Rodrigo de Sandoval y Mendoza: en 1650, como embajador en Roma; en 1653, en Palermo y Mesina (inferido por las cubiertas)."),
+    ("Se menciona a", "**Oliver Cromwell**, de la campaña de Escocia de 1650 a la disolución del Parlamento en 1653; **Carlos II**, rey en Escocia; **Anthony Ascham**, el residente inglés muerto en Madrid en 1650; el «tirano de Portugal», Juan IV de Braganza; Mazarino; los diputados de Holanda; los enviados de Portugal."),
+   ]),
+  en=dict(
+   fecha="1650-1653", titulo="Cromwell's republic, week by week", de="Alonso de Cárdenas, ambassador in London", a="The Duke of the Infantado",
+   corto="Scotland, Portugal, France and the war with Holland, seen from London", estado="Deciphered at the time; two keys reconstructed",
+   leer="Read the letters", ficha_cy="Notice on Cyphersolver", apartado="recent-changes-and-conclusions",
+   datos="London, 7 September 1650 to 26 December 1653; 37 letters, received in Rome, Palermo and Messina",
+   alt="On the left, lines of cipher with numbers and syllables; on the right, in ordinary handwriting, «De aqui lo que se offrece decir a V.E. es que el Rey no ha salido de Escocia»",
+   pie="Letter of 11 November 1650: left, the cipher; right, the decipherment made when it arrived.",
+   intro="Philip IV's ambassador has stayed on in an England without a king. Every week he tells another Spanish ambassador what is happening in London, and the most delicate part goes in cipher.",
+   contexto="After the execution of Charles I, England was a republic, and Spain was among the first powers to deal with it. Cárdenas reports to the Duke of the Infantado, ambassador in Rome and later Viceroy of Sicily, on the Scottish war, on the dealings with Portugal and France and, in 1653, on the war with Holland.",
+   problema="That London would recognise the “tyrant of Portugal” and settle with France while Spain let the chance slip. At first Parliament would not even admit Cárdenas as ambassador: it opened his post. And the unpunished killing of the English resident in Madrid clouded everything.",
+   personas=[
+    ("Writer", "**Alonso de Cárdenas** (c. 1592-1664), Philip IV's ambassador in London, where he stayed on after the execution of Charles I."),
+    ("Recipient", "the **Duke of the Infantado**, Rodrigo de Sandoval y Mendoza: in 1650 as ambassador in Rome; in 1653 in Palermo and Messina (inferred from the covers)."),
+    ("Mentioned", "**Oliver Cromwell**, from the Scottish campaign of 1650 to the dissolution of Parliament in 1653; **Charles II**, king in Scotland; **Anthony Ascham**, the English resident killed in Madrid in 1650; the “tyrant of Portugal”, John IV of Braganza; Mazarin; the Dutch deputies; the Portuguese envoys."),
+   ])),
+ dict(
   id="1675", repo="cartas-aragon-1675", lectura="lectura_cartas_aragon_1675", img="1675_aragon.jpg", mss="Mss/2043, ff. 28-52, 72-73 y 660", mss_en="Mss/2043, ff. 28-52, 72-73 and 660",
   es=dict(
    fecha="Hacia 1675", titulo="Conspirar en torno a un rey de catorce años", de="El cardenal Pascual de Aragón", a="El conde de Medellín", mutua=True,
@@ -483,9 +549,9 @@ CARTAS = [
 TEMAS = [
  dict(es="Espías y correos secretos", en="Spies and secret couriers", ids=["1573", "1610", "1632"]),
  dict(es="Intrigas en la corte española", en="Intrigue at the Spanish court", ids=["1536", "1675"]),
- dict(es="Roma y los papas", en="Rome and the popes", ids=["1605", "1573", "1632"]),
+ dict(es="Roma y los papas", en="Rome and the popes", ids=["1580", "1605", "1573", "1632"]),
  dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1524", "1530", "1536", "1575-paris", "1610", "1629", "1632"]),
- dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1620", "1624", "1687"]),
+ dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1620", "1624", "1650", "1687"]),
  dict(es="Las cartas a don Juan de Austria, tras Lepanto", en="The letters to Don John of Austria, after Lepanto", ids=["1572", "1573", "1575-paris", "1575-genova"]),
  dict(es="Para empezar: la más corta y completa", en="To begin with: the shortest and most complete", ids=["1536"]),
 ]
@@ -499,12 +565,14 @@ FUENTES = [
  (dict(es="1573", en="1573"), [("Holy League (1571)", W + "Holy_League_(1571)"), ("G. De Caro, «Barelli, Giovanni», DBI", "https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/")]),
  (dict(es="1575, París", en="1575, Paris"), [("Fifth War of Religion", "https://www.historyofwar.org/articles/wars_fifth_war_religion.html"), ("Truce of Champigny", "https://www.historyofwar.org/articles/truce_champigny.html")]),
  (dict(es="1575, Génova", en="1575, Genoa"), [("A. Pacini, Hispania 65/219, 2005", "https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159")]),
+ (dict(es="1580", en="1580"), [("Pope Gregory XIII", W + "Pope_Gregory_XIII"), ("Giacomo Boncompagni", W + "Giacomo_Boncompagni"), ("War of the Portuguese Succession", W + "War_of_the_Portuguese_Succession")]),
  (dict(es="1605", en="1605"), [("J. P. Adams, Sede Vacante 1605", "https://www.csun.edu/~hcfll004/SV1605-B.html"), ("Agostino Valier", "https://www.catholic-hierarchy.org/bishop/bvaliera.html"), ("La Embajada de España en Roma durante el siglo XVII", "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf")]),
  (dict(es="1610", en="1610"), [("Treaty of Brussol", W + "Treaty_of_Brussol"), ("Pedro Henriquez de Acevedo, Count of Fuentes", W + "Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes"), ("Andrés de Prada", "https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada")]),
  (dict(es="1620", en="1620"), [("Frederick V of the Palatinate", W + "Frederick_V_of_the_Palatinate"), ("Ambrogio Spinola", W + "Ambrogio_Spinola"), ("Diego Sarmiento de Acuña, 1st Count of Gondomar", W + "Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar")]),
  (dict(es="1624", en="1624"), [("Commons Journal, 25 March 1624", "https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624"), ("Spanish match", W + "Spanish_match"), ("Carlos Coloma", W + "Carlos_Coloma")]),
  (dict(es="1629", en="1629"), [("Siege of 's-Hertogenbosch (1629)", W + "Siege_of_%27s-Hertogenbosch_(1629)"), ("Francisco de Moncada, 3rd Marquis of Aitona", W + "Francisco_de_Moncada,_3rd_Marquis_of_Aitona"), ("Electoral Palatinate", W + "Electoral_Palatinate")]),
  (dict(es="1632", en="1632"), [("Gaspar de Borja y Velasco", W + "Gaspar_de_Borja_y_Velasco"), ("J. Szabados, 2023", "https://hunghist.org/archive/83-articles/856-2023-2-szabados")]),
+ (dict(es="1650-1653", en="1650-1653"), [("Commonwealth of England", W + "Commonwealth_of_England"), ("Alonso de Cárdenas (ambassador)", W + "Alonso_de_C%C3%A1rdenas_(ambassador)"), ("Anthony Ascham", W + "Anthony_Ascham"), ("Battle of Dunbar (1650)", W + "Battle_of_Dunbar_(1650)"), ("First Anglo-Dutch War", W + "First_Anglo-Dutch_War")]),
  (dict(es="1675", en="1675"), [("L. Oliván Santaliestra, 2006", "https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf"), ("Pascual de Aragón", W + "Pascual_de_Arag%C3%B3n")]),
  (dict(es="1687", en="1687"), [("C. Bravo Lozano, Culture & History, 2017", "https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115"), ("Mary of Modena", W + "Mary_of_Modena"), ("Conde de Oropesa", "https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal"), ("Pope Innocent XI", "https://www.newadvent.org/cathen/08021a.htm")]),
 ]

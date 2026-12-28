@@ -12,7 +12,7 @@ This page gathers the ones we have read so far, in historical order. For each on
 
 **Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)
 
-> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain.
+> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain, except the Cárdenas letters, which are kept by the Archivo Histórico de la Nobleza.
 
 ## What a letter in cipher is
 
@@ -41,14 +41,14 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1573 | [Can the spy be trusted?](#carta-1573) | Juan de Zúñiga, ambassador in Rome → Don John of Austria | A report on a knight of Malta who promises too much | All | [See entry](https://cyphersolver.com/zuniga1573.html) |
 | 1575, October | [The French peace that frightened Spain](#carta-1575-paris) | Diego de Zúñiga, ambassador in France → Don John of Austria | Catherine de' Medici negotiates with her rebel son | Almost all | [See entry](https://cyphersolver.com/zuniga1575.html) |
 | 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
-| 1580 | [England, Portugal and the pope's subsidy](#carta-1580) | The Marquis of Alcañices, in Rome → Philip II | Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England | Deciphered at the time; key reconstructed | [Notice](https://github.com/dbourdeau/cyphersolver/issues/4779) |
+| 1580 | [England, Portugal and the pope's subsidy](#carta-1580) | The Marquis of Alcañices, in Rome → Philip II | Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England | Deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/issues/4779) |
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Half | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other in part | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [Spínola's army and the King of England's son-in-law](#carta-1620) | The Marquis of Bedmar and others, from Brussels → the Count of Gondomar, ambassador in London | Brussels tells London what is happening with the army bound for the Palatinate | Glossed at the time; two more blocks read | [See entry](https://github.com/dbourdeau/cyphersolver/issues/4580) |
 | 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [The Palatinate as a bargaining chip](#carta-1629) | Philip IV → the Marquis of Aytona, ambassador in Flanders | Thanks to the Emperor for his help, and what to get for the Palatinate | All of one; two thirds of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
-| 1650-1653 | [Cromwell's republic, week by week](#carta-1650) | Alonso de Cárdenas, ambassador in London → the Duke of the Infantado | Scotland, Portugal, France and the war with Holland, seen from London | Deciphered at the time; two keys reconstructed | [Notice](https://github.com/dbourdeau/cyphersolver/issues/4794) |
+| 1650-1653 | [Cromwell's republic, week by week](#carta-1650) | Alonso de Cárdenas, ambassador in London → the Duke of the Infantado | Scotland, Portugal, France and the war with Holland, seen from London | Deciphered at the time; two keys reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/issues/4794) |
 | About 1675 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín | Who will rule when Charles II comes of age | Almost all | [See entry](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all | [See entry](https://cyphersolver.com/ronquillo1687.html) |
 
@@ -70,7 +70,7 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 |:---|:---|:---|:---:|
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
-| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1650](#carta-1650) · [1675](#carta-1675) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
 | **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1687](#carta-1687) |
@@ -402,28 +402,38 @@ Philip II's envoys have at last left Genoa and brought the pope's legate away wi
 
 ### 1580 · England, Portugal and the pope's subsidy
 
-**The Marquis of Alcañices** → **Philip II**  
+**The Marquis of Alcañices, in Rome** → **Philip II**  
 *Rome, 3 October 1580 (endorsement); received at Badajoz on 6 November. MSS/18181, ff. 36-39.*
 
 Philip II has just taken Portugal. From Rome, his envoy tells him what is being discussed with the pope, and the most delicate part goes in cipher.
 
-[![On the left, lines of numbers with marks; on the right, in ordinary handwriting, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/README.md)
+[![On the left, lines of numbers with marks; on the right, in ordinary handwriting, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#what-it-says-in-spanish-and-english)
 
 *Left, the beginning of the cipher (f. 36v); right, the decipherment made by the King's secretariat, on a separate sheet (f. 37r). Photo: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; cropped.*
 
 **Why it was written.** In 1580 Philip II became King of Portugal, and in the autumn he was at Badajoz. His envoy in Rome reports on the treatment of the legate, a dispute over jurisdictions with the pope, and a proposal of the Dean of Calahorra that he had discussed with the Viceroy of Naples.
 
-**What was worrying them.** Not spoiling the «road that is now open» for negotiating with Gregory XIII. And money: Giacomo Boncompagni, the pope's son, had suggested to his father offering the King the subsidy for an expedition to England. The pope answered that, now that he was King of Portugal, Philip would not need so much help.
+**What was worrying them.** Not spoiling the “road that is now open” for negotiating with Gregory XIII. And money: Giacomo Boncompagni, the pope's son, had suggested to his father offering the King the subsidy for an expedition to England. The pope answered that, now that he was King of Portugal, Philip would not need so much help.
 
 **Who is who**
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
 - *Writer:* don **Álvaro de Borja, Marquis of Alcañices**, in Rome on Philip II's business (signature and endorsement).
 - *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
-- *Mentioned:* **[Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII)**; his son **[Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni)**; the Viceroy of Naples; the Dean of Calahorra; the Cardinal of Como; the legate; Ruy Gómez de Silva, Portugal's ambassador in Rome.
+- *Mentioned:* **[Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII)**; his son **[Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni)**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, Ruy Gómez de Silva, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand.
 
-**How it was enciphered.** *Syllables with a mark and a list of words.* The number gives the consonant that opens the syllable, a mark after it gives the vowel and another above, the closing consonant: 24 with a tail is “to”; with a cross, “ta”; 16 with a loop, “mi”. Bare numbers are vowels, and some words have signs of their own, such as 72 with a cross above, “Portugal”. It is the same idea as the Rome letter of 1573, with another table. The key came from the period decipherment and was checked on a held-out paragraph.
+**How it was enciphered.** *Three-piece syllables: a number, a mark after it and another above.* The number gives the consonant that opens the syllable, a mark after it gives the vowel and another above, the closing consonant: 24 with a tail is “to”; with a cross, “ta”; 16 with a loop, “mi”; an angle above adds an n. Bare numbers are vowels, and some words have signs of their own, such as 72 with a cross above, “Portugal”. It is the same idea as the Rome letter of 1573, with another table. The key came from the period decipherment and was checked on a held-out paragraph: it reads 59.5 % of its letters, and shuffled tables 16.5 % at most.
 
-➜ **[Full study and key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md)** · [See the key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#the-key-and-the-cipher-system) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4779)
+![A line of numbers with marks and, below in red, the syllable each one stands for](docs/img/1580_ejemplo.jpg)
+
+*Second line of the cipher: “tratamiento del legado, sino toda satisfación” (the treatment of the legate, but full satisfaction). In red, what the key gives: 1H, which it reads “gal”, here stands for “ga”. Photo: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; cropped, with the values added.*
+
+➜ **[Read what it says](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#what-it-says-in-spanish-and-english)** · [See the key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#recent-changes-and-conclusions) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4779)
 
 [↑ All the letters](#all-the-letters)
 
@@ -707,7 +717,7 @@ A Frenchman just arrived from Constantinople is organising secret boats and cour
 
 ### 1650-1653 · Cromwell's republic, week by week
 
-**Alonso de Cárdenas** → **the Duke of the Infantado**  
+**Alonso de Cárdenas, ambassador in London** → **The Duke of the Infantado**  
 *London, 7 September 1650 to 26 December 1653; 37 letters, received in Rome, Palermo and Messina. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37).*
 
 Philip IV's ambassador has stayed on in an England without a king. Every week he tells another Spanish ambassador what is happening in London, and the most delicate part goes in cipher.
@@ -718,17 +728,27 @@ Philip IV's ambassador has stayed on in an England without a king. Every week he
 
 **Why it was written.** After the execution of Charles I, England was a republic, and Spain was among the first powers to deal with it. Cárdenas reports to the Duke of the Infantado, ambassador in Rome and later Viceroy of Sicily, on the Scottish war, on the dealings with Portugal and France and, in 1653, on the war with Holland.
 
-**What was worrying them.** That London would recognise the «tyrant of Portugal» and settle with France while Spain let the chance slip. At first Parliament would not even admit Cárdenas as ambassador: it opened his post. And the unpunished killing of the English resident in Madrid clouded everything.
+**What was worrying them.** That London would recognise the “tyrant of Portugal” and settle with France while Spain let the chance slip. At first Parliament would not even admit Cárdenas as ambassador: it opened his post. And the unpunished killing of the English resident in Madrid clouded everything.
 
 **Who is who**
 
-- *Writer:* **[Alonso de Cárdenas](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador))**, Philip IV's ambassador in London.
-- *Recipient:* the **[Duke of the Infantado](https://en.wikipedia.org/wiki/Duke_of_the_Infantado)**, Rodrigo de Sandoval y Mendoza.
-- *Mentioned:* **[Oliver Cromwell](https://en.wikipedia.org/wiki/Oliver_Cromwell)**; **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England)**, king in Scotland; **[Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham)**, the English resident killed in Madrid; Mazarin; the Dutch deputies; the Portuguese envoys.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>king; Cárdenas is his ambassador</sub></td>
+</tr>
+</table>
 
-**How it was enciphered.** *Swapped syllables, rows of numbers, a list of words and nulls.* A written syllable is read with another consonant and the same vowel: `no` is “co” and `pe`, “de”. Two-digit numbers go in rows of five (50 to 54 are na, ne, ni, no, nu), and others stand for whole words: 173 is “rey” (king) and 60, “que” (that). The embassy changed table between 4 and 11 November 1650. Both keys came from the period decipherments and were checked on held-out letters.
+- *Writer:* **[Alonso de Cárdenas](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_%28ambassador%29)** (c. 1592-1664), Philip IV's ambassador in London, where he stayed on after the execution of Charles I.
+- *Recipient:* the **[Duke of the Infantado](https://en.wikipedia.org/wiki/Duke_of_the_Infantado)** (the title), Rodrigo de Sandoval y Mendoza: in 1650 as ambassador in Rome; in 1653 in Palermo and Messina (inferred from the covers).
+- *Mentioned:* **[Oliver Cromwell](https://en.wikipedia.org/wiki/Oliver_Cromwell)**, from the Scottish campaign of 1650 to the dissolution of Parliament in 1653; **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England)**, king in Scotland; **[Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham)**, the English resident killed in Madrid in 1650; the “tyrant of Portugal”, John IV of Braganza; Mazarin; the Dutch deputies; the Portuguese envoys.
 
-➜ **[Read the letters](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.en.md)** · [See the keys](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4794)
+**How it was enciphered.** *Swapped syllables, rows of numbers, a list of words and nulls, with two tables.* A written syllable is read with another consonant and the same vowel: `no` is “co” and `pe`, “de”. Two-digit numbers go in rows of five (50 to 54 are na, ne, ni, no, nu), and others stand for whole words: 173 is “rey” (king) and 60, “que” (that). The crossed 8 means nothing and opens and closes the passages. The embassy changed table between 4 and 11 November 1650. Both keys came from the period decipherments and were checked on held-out letters: the first reads 89-90 % of the letters of three letters, and the second 81 % of the two held out.
+
+![A line of numbers and syllables and, below in red, what each one stands for](docs/img/1650_ejemplo.jpg)
+
+*Letter of 11 November 1650, in the second table: “es que el Rey no ha salido de Escocia, según los…” (that the King has not left Scotland, according to the…). In red, what the key gives, sign by sign. Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; cropped, with the values added.*
+
+➜ **[Read the letters](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.en.md)** · [See the key](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#recent-changes-and-conclusions) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4794)
 
 [↑ All the letters](#all-the-letters)
 
@@ -829,11 +849,11 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Eleven of these seventeen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610 the Gondomar letters of 1620, the Rome letter of 1580 and the Cárdenas letters of 1650 to them. When each one is finished we send the key and the reading there, so that others can check them. Thirteen now have an entry, with the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) and [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), added on 27 and 28 December 2026. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Eleven of these seventeen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610, the Gondomar letters of 1620, the Rome letter of 1580 and the Cárdenas letters of 1650 to them. When each one is finished we send the key and the reading there, so that others can check them. Thirteen now have an entry, with the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) and [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), added on 27 and 28 December 2026. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
-**The Biblioteca Nacional de España, which keeps the letters.** All of them are in the manuscript collection of the national library of Spain. When one has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
+**The Biblioteca Nacional de España, which keeps the letters.** All of them except the Cárdenas letters are in the manuscript collection of the national library of Spain; those are kept by the Archivo Histórico de la Nobleza, in Toledo, and can be seen on [PARES](https://pares.cultura.gob.es/). When one has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
 
 **None of this would have been possible without digitisation.** The library offers these manuscripts in the [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), in good resolution, free of charge and under an open licence. Thanks to that, anyone can enlarge a sign from 1530 at home, check whether the reading is right and correct it. It is quiet and very valuable work, and it deserves recognition: every volume digitised opens the door to letters that nobody had been able to read for centuries.
 
@@ -850,12 +870,14 @@ What each letter says comes from its own study. The context is our summary, from
 - **1573:** [Holy League (1571)](https://en.wikipedia.org/wiki/Holy_League_(1571)) · [G. De Caro, «Barelli, Giovanni», DBI](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/)
 - **1575, Paris:** [Fifth War of Religion](https://www.historyofwar.org/articles/wars_fifth_war_religion.html) · [Truce of Champigny](https://www.historyofwar.org/articles/truce_champigny.html)
 - **1575, Genoa:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)
+- **1580:** [Pope Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII) · [Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni) · [War of the Portuguese Succession](https://en.wikipedia.org/wiki/War_of_the_Portuguese_Succession)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
 - **1610:** [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) · [Pedro Henriquez de Acevedo, Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes) · [Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)
 - **1620:** [Frederick V of the Palatinate](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate) · [Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola) · [Diego Sarmiento de Acuña, 1st Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
 - **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)
+- **1650-1653:** [Commonwealth of England](https://en.wikipedia.org/wiki/Commonwealth_of_England) · [Alonso de Cárdenas (ambassador)](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador)) · [Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham) · [Battle of Dunbar (1650)](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)) · [First Anglo-Dutch War](https://en.wikipedia.org/wiki/First_Anglo-Dutch_War)
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 
@@ -922,7 +944,7 @@ People without a portrait here are those for whom we have not found one with a c
 
 ## Credits and licence
 
-- **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0.
+- **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; the Cárdenas letters, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367), free to reproduce citing the source.
 - **The portraits:** Wikimedia Commons, each under the licence given above.
 - **The text and the other figures on this page:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). The code, [MIT](LICENSE).
 - This page is generated with `python3 -I analisis/generar.py .` from [`analisis/cartas.py`](analisis/cartas.py). Letters will be added as they are read.

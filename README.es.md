@@ -12,7 +12,7 @@ Aquí están reunidas las que ya hemos leído, por orden histórico. De cada una
 
 **Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)
 
-> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España.
+> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España, salvo las cartas de Cárdenas, que guarda el Archivo Histórico de la Nobleza.
 
 ## Qué es una carta en cifra
 
@@ -41,14 +41,14 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1573 | [¿Es de fiar el espía?](#carta-1573) | Juan de Zúñiga, embajador en Roma → don Juan de Austria | Informe sobre un caballero de Malta que promete demasiado | Entera | [Ver ficha](https://cyphersolver.com/zuniga1573.html) |
 | 1575, octubre | [La paz de los franceses que asustaba a España](#carta-1575-paris) | Diego de Zúñiga, embajador en Francia → don Juan de Austria | Catalina de Médicis negocia con su hijo rebelde | Casi entera | [Ver ficha](https://cyphersolver.com/zuniga1575.html) |
 | 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera | [Ver ficha](https://cyphersolver.com/gandia1575.html) |
-| 1580 | [Inglaterra, Portugal y el subsidio del papa](#carta-1580) | El marqués de Alcañices, en Roma → Felipe II | Qué se trata con Gregorio XIII: el legado, las jurisdicciones y una empresa contra Inglaterra | Descifrada en la época; clave reconstruida | [Aviso](https://github.com/dbourdeau/cyphersolver/issues/4779) |
+| 1580 | [Inglaterra, Portugal y el subsidio del papa](#carta-1580) | El marqués de Alcañices, en Roma → Felipe II | Qué se trata con Gregorio XIII: el legado, las jurisdicciones y una empresa contra Inglaterra | Descifrada en la época; clave reconstruida | [Ver ficha](https://github.com/dbourdeau/cyphersolver/issues/4779) |
 | 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | La mitad | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, bajo la protección del rey](#carta-1610) | Felipe III → Carlos Roca | El rey promete protección a Carlos Roca y lo manda al gobernador de Milán | Una entera; la otra, en parte | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) | El marqués de Bedmar y otros, desde Bruselas → el conde de Gondomar, embajador en Londres | Bruselas cuenta a Londres qué pasa con el ejército que va al Palatinado | Glosadas en la época; dos bloques más, leídos | [Ver ficha](https://github.com/dbourdeau/cyphersolver/issues/4580) |
 | 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España | Frases sueltas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [El Palatinado como moneda de cambio](#carta-1629) | Felipe IV → el marqués de Aytona, embajador en Flandes | Gracias al Emperador por su ayuda, y qué sacar del Palatinado | Una entera; de la otra, dos tercios | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera | [Ver ficha](https://cyphersolver.com/siruela1632.html) |
-| 1650-1653 | [La república de Cromwell, semana a semana](#carta-1650) | Alonso de Cárdenas, embajador en Londres → el duque del Infantado | Escocia, Portugal, Francia y la guerra con Holanda, vistos desde Londres | Descifradas en la época; dos claves reconstruidas | [Aviso](https://github.com/dbourdeau/cyphersolver/issues/4794) |
+| 1650-1653 | [La república de Cromwell, semana a semana](#carta-1650) | Alonso de Cárdenas, embajador en Londres → el duque del Infantado | Escocia, Portugal, Francia y la guerra con Holanda, vistos desde Londres | Descifradas en la época; dos claves reconstruidas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/issues/4794) |
 | Hacia 1675 | [Conspirar en torno a un rey de catorce años](#carta-1675) | El cardenal Pascual de Aragón ↔ el conde de Medellín | Quién mandará cuando Carlos II sea mayor de edad | Casi todo | [Ver ficha](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [La rebelión que se veía venir](#carta-1687) | Pedro Ronquillo, embajador en Londres → el conde de Oropesa | Un aviso, un año antes de la caída de Jacobo II | Casi entera | [Ver ficha](https://cyphersolver.com/ronquillo1687.html) |
 
@@ -70,7 +70,7 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 |:---|:---|:---|:---:|
 | **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
-| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
+| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1650](#carta-1650) · [1675](#carta-1675) |
 | **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
 | **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1687](#carta-1687) |
@@ -402,12 +402,12 @@ Los enviados de Felipe II han salido por fin de Génova y se han llevado al lega
 
 ### 1580 · Inglaterra, Portugal y el subsidio del papa
 
-**El marqués de Alcañices** → **Felipe II**  
+**El marqués de Alcañices, en Roma** → **Felipe II**  
 *Roma, 3 de octubre de 1580 (sobrescrito); recibida en Badajoz el 6 de noviembre. MSS/18181, h. 36-39.*
 
 Felipe II acaba de hacerse con Portugal. Desde Roma, su enviado le cuenta lo que se trata con el papa, y lo más delicado va en cifra.
 
-[![A la izquierda, renglones de números con marcas; a la derecha, en letra corriente, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md)
+[![A la izquierda, renglones de números con marcas; a la derecha, en letra corriente, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)
 
 *A la izquierda, el principio de la cifra (h. 36v); a la derecha, el descifrado que hizo la secretaría del Rey, en hoja aparte (h. 37r). Foto: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; recortada.*
 
@@ -417,13 +417,23 @@ Felipe II acaba de hacerse con Portugal. Desde Roma, su enviado le cuenta lo que
 
 **Quién es quién**
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
 - *Escribe:* don **Álvaro de Borja, marqués de Alcañices**, en Roma por encargo de Felipe II (firma y sobrescrito).
 - *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
-- *Se menciona a:* **[Gregorio XIII](https://es.wikipedia.org/wiki/Gregorio_XIII)**; su hijo **[Jacobo Boncompagni](https://es.wikipedia.org/wiki/Giacomo_Boncompagni)**; el virrey de Nápoles; el deán de Calahorra; el cardenal de Como; el legado; Ruy Gómez de Silva, embajador de Portugal en Roma.
+- *Se menciona a:* **[Gregorio XIII](https://es.wikipedia.org/wiki/Gregorio_XIII)**; su hijo **[Jacobo Boncompagni](https://es.wikipedia.org/wiki/Giacomo_Boncompagni)**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, Ruy Gómez de Silva, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey.
 
-**Cómo se cifró.** *Sílabas con marca y lista de palabras.* El número da la consonante con que empieza la sílaba, una marca detrás da la vocal y otra encima, la consonante final: 24 con cola es «to»; con cruz, «ta»; 16 con lazo, «mi». Los números solos son vocales, y algunas palabras tienen signo propio, como 72 con cruz encima, «Portugal». Es la misma idea que la carta de Roma de 1573, con otra tabla. La clave salió del descifrado de la época, y se comprobó en un párrafo apartado.
+**Cómo se cifró.** *Sílabas de tres piezas: un número, una marca detrás y otra encima.* El número da la consonante con que empieza la sílaba, una marca detrás da la vocal y otra encima, la consonante final: 24 con cola es «to»; con cruz, «ta»; 16 con lazo, «mi»; un ángulo encima añade una n. Los números solos son vocales, y algunas palabras tienen signo propio, como 72 con cruz encima, «Portugal». Es la misma idea que la carta de Roma de 1573, con otra tabla. La clave salió del descifrado de la época y se comprobó en un párrafo apartado: lee el 59,5 % de sus letras, y las tablas barajadas, el 16,5 % como mucho.
 
-➜ **[Estudio completo y clave](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md)** · [Ver la clave](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4779)
+![Un renglón de números con marcas y, debajo en rojo, la sílaba que vale cada uno](docs/img/1580_ejemplo.jpg)
+
+*Segundo renglón de la cifra: «tratamiento del legado, sino toda satisfación». En rojo, lo que da la clave: el 1H, que lee «gal», aquí vale «ga». Foto: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; recortada y con los valores añadidos.*
+
+➜ **[Leer qué dice](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4779)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -707,7 +717,7 @@ Un francés recién llegado de Constantinopla organiza en Ancona barcas y correo
 
 ### 1650-1653 · La república de Cromwell, semana a semana
 
-**Alonso de Cárdenas** → **el duque del Infantado**  
+**Alonso de Cárdenas, embajador en Londres** → **El duque del Infantado**  
 *Londres, 7 de septiembre de 1650 a 26 de diciembre de 1653; 37 cartas, recibidas en Roma, Palermo y Mesina. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37).*
 
 El embajador de Felipe IV se ha quedado en la Inglaterra sin rey. Cada semana cuenta a otro embajador español lo que pasa en Londres, y lo más delicado va en cifra.
@@ -722,13 +732,23 @@ El embajador de Felipe IV se ha quedado en la Inglaterra sin rey. Cada semana cu
 
 **Quién es quién**
 
-- *Escribe:* **[Alonso de Cárdenas](https://es.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(embajador))**, embajador de Felipe IV en Londres.
-- *Recibe:* el **[duque del Infantado](https://es.wikipedia.org/wiki/Ducado_del_Infantado)**, Rodrigo de Sandoval y Mendoza.
-- *Se menciona a:* **[Oliver Cromwell](https://es.wikipedia.org/wiki/Oliver_Cromwell)**; **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Inglaterra)**, rey en Escocia; **[Anthony Ascham](https://es.wikipedia.org/wiki/Anthony_Ascham)**, el residente inglés muerto en Madrid; Mazarino; los diputados de Holanda; los enviados de Portugal.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>rey; Cárdenas es su embajador</sub></td>
+</tr>
+</table>
 
-**Cómo se cifró.** *Sílabas cambiadas, filas de números, lista de palabras y nulos.* La sílaba escrita se lee con otra consonante y la misma vocal: `no` es «co» y `pe`, «de». Los números de dos cifras van en filas de cinco (50 a 54 son na, ne, ni, no, nu), y otros valen palabras enteras: 173 es «rey» y 60, «que». La embajada cambió de tabla entre el 4 y el 11 de noviembre de 1650. Las dos claves salieron de los descifrados de la época y se comprobaron en cartas apartadas.
+- *Escribe:* **[Alonso de Cárdenas](https://es.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_%28embajador%29)** (h. 1592-1664), embajador de Felipe IV en Londres, donde siguió después de la ejecución de Carlos I.
+- *Recibe:* el **[duque del Infantado](https://es.wikipedia.org/wiki/Ducado_del_Infantado)** (el título), Rodrigo de Sandoval y Mendoza: en 1650, como embajador en Roma; en 1653, en Palermo y Mesina (inferido por las cubiertas).
+- *Se menciona a:* **[Oliver Cromwell](https://es.wikipedia.org/wiki/Oliver_Cromwell)**, de la campaña de Escocia de 1650 a la disolución del Parlamento en 1653; **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Inglaterra)**, rey en Escocia; **[Anthony Ascham](https://es.wikipedia.org/wiki/Anthony_Ascham)**, el residente inglés muerto en Madrid en 1650; el «tirano de Portugal», Juan IV de Braganza; Mazarino; los diputados de Holanda; los enviados de Portugal.
 
-➜ **[Leer las cartas](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.md)** · [Ver las claves](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.es.md) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4794)
+**Cómo se cifró.** *Sílabas cambiadas, filas de números, lista de palabras y nulos, con dos tablas.* La sílaba escrita se lee con otra consonante y la misma vocal: `no` es «co» y `pe`, «de». Los números de dos cifras van en filas de cinco (50 a 54 son na, ne, ni, no, nu), y otros valen palabras enteras: 173 es «rey» y 60, «que». El 8 cruzado no vale nada y abre y cierra los pasajes. La embajada cambió de tabla entre el 4 y el 11 de noviembre de 1650. Las dos claves salieron de los descifrados de la época y se comprobaron en cartas apartadas: la primera lee el 89-90 % de las letras de tres cartas, y la segunda, el 81 % de las dos apartadas.
+
+![Un renglón de números y sílabas y, debajo en rojo, lo que vale cada uno](docs/img/1650_ejemplo.jpg)
+
+*Carta del 11 de noviembre de 1650, con la segunda tabla: «es que el Rey no ha salido de Escocia, según los…». En rojo, lo que da la clave, signo a signo. Foto: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; recortada y con los valores añadidos.*
+
+➜ **[Leer las cartas](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.md)** · [Ver la clave](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4794)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -829,11 +849,11 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Once de estas diecisiete cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610 las de Gondomar de 1620, la de Roma de 1580 y las de Cárdenas de 1650 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Trece tienen ya ficha, con las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) y las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), añadidas el 27 y el 28 de diciembre de 2026. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Once de estas diecisiete cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610, las de Gondomar de 1620, la de Roma de 1580 y las de Cárdenas de 1650 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Trece tienen ya ficha, con las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) y las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), añadidas el 27 y el 28 de diciembre de 2026. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
-**La Biblioteca Nacional de España, que guarda las cartas.** Todas están en su colección de manuscritos. Cuando una queda leída, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
+**La Biblioteca Nacional de España, que guarda las cartas.** Todas, menos las de Cárdenas, están en su colección de manuscritos; esas las guarda el Archivo Histórico de la Nobleza, en Toledo, y se ven en [PARES](https://pares.cultura.gob.es/). Cuando una queda leída, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
 
 **Nada de esto habría sido posible sin la digitalización.** La Biblioteca Nacional ofrece estos manuscritos en la [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), en buena resolución, gratis y con licencia abierta. Gracias a eso, cualquiera puede ampliar desde su casa un signo de 1530, comprobar si la lectura es correcta y corregirla. Es un trabajo discreto y muy valioso, y merece reconocimiento: cada tomo digitalizado abre la puerta a leer cartas que nadie había podido leer en siglos.
 
@@ -850,12 +870,14 @@ Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nues
 - **1573:** [Holy League (1571)](https://en.wikipedia.org/wiki/Holy_League_(1571)) · [G. De Caro, «Barelli, Giovanni», DBI](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/)
 - **1575, París:** [Fifth War of Religion](https://www.historyofwar.org/articles/wars_fifth_war_religion.html) · [Truce of Champigny](https://www.historyofwar.org/articles/truce_champigny.html)
 - **1575, Génova:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)
+- **1580:** [Pope Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII) · [Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni) · [War of the Portuguese Succession](https://en.wikipedia.org/wiki/War_of_the_Portuguese_Succession)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
 - **1610:** [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) · [Pedro Henriquez de Acevedo, Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes) · [Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)
 - **1620:** [Frederick V of the Palatinate](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate) · [Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola) · [Diego Sarmiento de Acuña, 1st Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
 - **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)
+- **1650-1653:** [Commonwealth of England](https://en.wikipedia.org/wiki/Commonwealth_of_England) · [Alonso de Cárdenas (ambassador)](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador)) · [Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham) · [Battle of Dunbar (1650)](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)) · [First Anglo-Dutch War](https://en.wikipedia.org/wiki/First_Anglo-Dutch_War)
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 
@@ -922,7 +944,7 @@ Quien no tiene retrato aquí es porque no lo hemos encontrado con origen claro o
 
 ## Créditos y licencia
 
-- **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0.
+- **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; las cartas de Cárdenas, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367), de libre reproducción citando la fuente.
 - **Los retratos:** Wikimedia Commons, cada uno con la licencia que se indica arriba.
 - **Los textos y las demás figuras de esta página:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). El código, [MIT](LICENSE).
 - Esta página se genera con `python3 -I analisis/generar.py .` a partir de [`analisis/cartas.py`](analisis/cartas.py). Se añadirán cartas a medida que se lean.

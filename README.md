@@ -26,7 +26,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Six of the twelve keys we worked out ourselves came from letters like that; two of them had already been published without our knowing: that of 1610, by Alberto Garvía García, and that of 1620, by José Luis Rodríguez Gómez. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Seven of the thirteen keys we worked out ourselves came from letters like that; two of them had already been published without our knowing: that of 1610, by Alberto Garvía García, and that of 1620, by José Luis Rodríguez Gómez. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -41,6 +41,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1573 | [Can the spy be trusted?](#carta-1573) | Juan de Zúñiga, ambassador in Rome → Don John of Austria | A report on a knight of Malta who promises too much | All | [See entry](https://cyphersolver.com/zuniga1573.html) |
 | 1575, October | [The French peace that frightened Spain](#carta-1575-paris) | Diego de Zúñiga, ambassador in France → Don John of Austria | Catherine de' Medici negotiates with her rebel son | Almost all | [See entry](https://cyphersolver.com/zuniga1575.html) |
 | 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
+| 1580 | [England, Portugal and the pope's subsidy](#carta-1580) | The Marquis of Alcañices, in Rome → Philip II | Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England | Deciphered at the time; key reconstructed | [Notice](https://github.com/dbourdeau/cyphersolver/issues/4779) |
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Half | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other in part | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [Spínola's army and the King of England's son-in-law](#carta-1620) | The Marquis of Bedmar and others, from Brussels → the Count of Gondomar, ambassador in London | Brussels tells London what is happening with the army bound for the Palatinate | Glossed at the time; two more blocks read | [See entry](https://github.com/dbourdeau/cyphersolver/issues/4580) |
@@ -54,7 +55,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 - **Spies and secret couriers:** [Can the spy be trusted?](#carta-1573) · [Carlos Roca, under the king's protection](#carta-1610) · [The secret post from Constantinople](#carta-1632)
 - **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [Plotting around a fourteen-year-old king](#carta-1675)
-- **Rome and the popes:** [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
+- **Rome and the popes:** [England, Portugal and the pope's subsidy](#carta-1580) · [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
 - **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632)
 - **England seen from the embassy:** [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
@@ -69,9 +70,9 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 | **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
-| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) |
+| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
@@ -391,6 +392,37 @@ Philip II's envoys have at last left Genoa and brought the pope's legate away wi
 *A line from the letter of 9 October 1575 that gave the key: “quiso bolver a verse mas con su madre” (wished to meet his mother again). Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, with the values added.*
 
 ➜ **[Read the letter](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.en.md)** · [See the key](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-gandia-1575/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/gandia1575.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4171)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1580"></a>
+
+### 1580 · England, Portugal and the pope's subsidy
+
+**The Marquis of Alcañices** → **Philip II**  
+*Rome, 3 October 1580 (endorsement); received at Badajoz on 6 November. MSS/18181, ff. 36-39.*
+
+Philip II has just taken Portugal. From Rome, his envoy tells him what is being discussed with the pope, and the most delicate part goes in cipher.
+
+[![On the left, lines of numbers with marks; on the right, in ordinary handwriting, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/README.md)
+
+*Left, the beginning of the cipher (f. 36v); right, the decipherment made by the King's secretariat, on a separate sheet (f. 37r). Photo: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; cropped.*
+
+**Why it was written.** In 1580 Philip II became King of Portugal, and in the autumn he was at Badajoz. His envoy in Rome reports on the treatment of the legate, a dispute over jurisdictions with the pope, and a proposal of the Dean of Calahorra that he had discussed with the Viceroy of Naples.
+
+**What was worrying them.** Not spoiling the «road that is now open» for negotiating with Gregory XIII. And money: Giacomo Boncompagni, the pope's son, had suggested to his father offering the King the subsidy for an expedition to England. The pope answered that, now that he was King of Portugal, Philip would not need so much help.
+
+**Who is who**
+
+- *Writer:* don **Álvaro de Borja, Marquis of Alcañices**, in Rome on Philip II's business (signature and endorsement).
+- *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
+- *Mentioned:* **[Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII)**; his son **[Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni)**; the Viceroy of Naples; the Dean of Calahorra; the Cardinal of Como; the legate; Ruy Gómez de Silva, Portugal's ambassador in Rome.
+
+**How it was enciphered.** *Syllables with a mark and a list of words.* The number gives the consonant that opens the syllable, a mark after it gives the vowel and another above, the closing consonant: 24 with a tail is “to”; with a cross, “ta”; 16 with a loop, “mi”. Bare numbers are vowels, and some words have signs of their own, such as 72 with a cross above, “Portugal”. It is the same idea as the Rome letter of 1573, with another table. The key came from the period decipherment and was checked on a held-out paragraph.
+
+➜ **[Full study and key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md)** · [See the key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#the-key-and-the-cipher-system) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4779)
 
 [↑ All the letters](#all-the-letters)
 

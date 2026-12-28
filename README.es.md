@@ -26,7 +26,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Seis de las doce claves que hemos sacado nosotros salieron de cartas así; dos de ellas ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García, y la de 1620, por José Luis Rodríguez Gómez. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Siete de las trece claves que hemos sacado nosotros salieron de cartas así; dos de ellas ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García, y la de 1620, por José Luis Rodríguez Gómez. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -41,6 +41,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1573 | [¿Es de fiar el espía?](#carta-1573) | Juan de Zúñiga, embajador en Roma → don Juan de Austria | Informe sobre un caballero de Malta que promete demasiado | Entera | [Ver ficha](https://cyphersolver.com/zuniga1573.html) |
 | 1575, octubre | [La paz de los franceses que asustaba a España](#carta-1575-paris) | Diego de Zúñiga, embajador en Francia → don Juan de Austria | Catalina de Médicis negocia con su hijo rebelde | Casi entera | [Ver ficha](https://cyphersolver.com/zuniga1575.html) |
 | 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera | [Ver ficha](https://cyphersolver.com/gandia1575.html) |
+| 1580 | [Inglaterra, Portugal y el subsidio del papa](#carta-1580) | El marqués de Alcañices, en Roma → Felipe II | Qué se trata con Gregorio XIII: el legado, las jurisdicciones y una empresa contra Inglaterra | Descifrada en la época; clave reconstruida | [Aviso](https://github.com/dbourdeau/cyphersolver/issues/4779) |
 | 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | La mitad | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, bajo la protección del rey](#carta-1610) | Felipe III → Carlos Roca | El rey promete protección a Carlos Roca y lo manda al gobernador de Milán | Una entera; la otra, en parte | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) | El marqués de Bedmar y otros, desde Bruselas → el conde de Gondomar, embajador en Londres | Bruselas cuenta a Londres qué pasa con el ejército que va al Palatinado | Glosadas en la época; dos bloques más, leídos | [Ver ficha](https://github.com/dbourdeau/cyphersolver/issues/4580) |
@@ -54,7 +55,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 - **Espías y correos secretos:** [¿Es de fiar el espía?](#carta-1573) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El correo secreto de Constantinopla](#carta-1632)
 - **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675)
-- **Roma y los papas:** [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
+- **Roma y los papas:** [Inglaterra, Portugal y el subsidio del papa](#carta-1580) · [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
 - **La rivalidad con Francia:** [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632)
 - **Inglaterra vista desde la embajada:** [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La rebelión que se veía venir](#carta-1687)
 - **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
@@ -69,9 +70,9 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 | **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 | **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
-| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) |
+| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
@@ -391,6 +392,37 @@ Los enviados de Felipe II han salido por fin de Génova y se han llevado al lega
 *Línea de la carta del 9 de octubre de 1575 que dio la clave: «quiso bolver a verse mas con su madre». Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada y con los valores añadidos.*
 
 ➜ **[Leer la carta](https://github.com/coforfe/carta-gandia-1575/blob/main/lectura_carta_gandia_1575.md)** · [Ver la clave](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-gandia-1575/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/gandia1575.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4171)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1580"></a>
+
+### 1580 · Inglaterra, Portugal y el subsidio del papa
+
+**El marqués de Alcañices** → **Felipe II**  
+*Roma, 3 de octubre de 1580 (sobrescrito); recibida en Badajoz el 6 de noviembre. MSS/18181, h. 36-39.*
+
+Felipe II acaba de hacerse con Portugal. Desde Roma, su enviado le cuenta lo que se trata con el papa, y lo más delicado va en cifra.
+
+[![A la izquierda, renglones de números con marcas; a la derecha, en letra corriente, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md)
+
+*A la izquierda, el principio de la cifra (h. 36v); a la derecha, el descifrado que hizo la secretaría del Rey, en hoja aparte (h. 37r). Foto: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; recortada.*
+
+**Por qué se escribió.** En 1580 Felipe II se hizo rey de Portugal, y en otoño estaba en Badajoz. Su enviado en Roma le informa del trato dado al legado, de un pleito de jurisdicciones con el papa y de una propuesta del deán de Calahorra que había consultado con el virrey de Nápoles.
+
+**Qué preocupaba.** No estropear el «camino que agora está abierto» para negociar con Gregorio XIII. Y el dinero: Jacobo Boncompagni, hijo del papa, le había propuesto a su padre ofrecer al Rey el subsidio para una «jornada a Ingalaterra». El papa respondió que, siendo ya rey de Portugal, Felipe no necesitaría tanta ayuda.
+
+**Quién es quién**
+
+- *Escribe:* don **Álvaro de Borja, marqués de Alcañices**, en Roma por encargo de Felipe II (firma y sobrescrito).
+- *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
+- *Se menciona a:* **[Gregorio XIII](https://es.wikipedia.org/wiki/Gregorio_XIII)**; su hijo **[Jacobo Boncompagni](https://es.wikipedia.org/wiki/Giacomo_Boncompagni)**; el virrey de Nápoles; el deán de Calahorra; el cardenal de Como; el legado; Ruy Gómez de Silva, embajador de Portugal en Roma.
+
+**Cómo se cifró.** *Sílabas con marca y lista de palabras.* El número da la consonante con que empieza la sílaba, una marca detrás da la vocal y otra encima, la consonante final: 24 con cola es «to»; con cruz, «ta»; 16 con lazo, «mi». Los números solos son vocales, y algunas palabras tienen signo propio, como 72 con cruz encima, «Portugal». Es la misma idea que la carta de Roma de 1573, con otra tabla. La clave salió del descifrado de la época, y se comprobó en un párrafo apartado.
+
+➜ **[Estudio completo y clave](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md)** · [Ver la clave](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4779)
 
 [↑ Todas las cartas](#todas-las-cartas)
 

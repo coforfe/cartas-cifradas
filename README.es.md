@@ -26,7 +26,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Siete de las trece claves que hemos sacado nosotros salieron de cartas así; dos de ellas ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García, y la de 1620, por José Luis Rodríguez Gómez. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Nueve de las quince claves que hemos sacado nosotros salieron de cartas así; dos de ellas ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García, y la de 1620, por José Luis Rodríguez Gómez. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -48,6 +48,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España | Frases sueltas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [El Palatinado como moneda de cambio](#carta-1629) | Felipe IV → el marqués de Aytona, embajador en Flandes | Gracias al Emperador por su ayuda, y qué sacar del Palatinado | Una entera; de la otra, dos tercios | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera | [Ver ficha](https://cyphersolver.com/siruela1632.html) |
+| 1650-1653 | [La república de Cromwell, semana a semana](#carta-1650) | Alonso de Cárdenas, embajador en Londres → el duque del Infantado | Escocia, Portugal, Francia y la guerra con Holanda, vistos desde Londres | Descifradas en la época; dos claves reconstruidas | [Aviso](https://github.com/dbourdeau/cyphersolver/issues/4794) |
 | Hacia 1675 | [Conspirar en torno a un rey de catorce años](#carta-1675) | El cardenal Pascual de Aragón ↔ el conde de Medellín | Quién mandará cuando Carlos II sea mayor de edad | Casi todo | [Ver ficha](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [La rebelión que se veía venir](#carta-1687) | Pedro Ronquillo, embajador en Londres → el conde de Oropesa | Un aviso, un año antes de la caída de Jacobo II | Casi entera | [Ver ficha](https://cyphersolver.com/ronquillo1687.html) |
 
@@ -57,7 +58,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 - **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675)
 - **Roma y los papas:** [Inglaterra, Portugal y el subsidio del papa](#carta-1580) · [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632)
 - **La rivalidad con Francia:** [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632)
-- **Inglaterra vista desde la embajada:** [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La rebelión que se veía venir](#carta-1687)
+- **Inglaterra vista desde la embajada:** [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La república de Cromwell, semana a semana](#carta-1650) · [La rebelión que se veía venir](#carta-1687)
 - **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
 
@@ -71,8 +72,8 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 | **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 | **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
 | **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) |
-| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1687](#carta-1687) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
@@ -702,6 +703,37 @@ Un francés recién llegado de Constantinopla organiza en Ancona barcas y correo
 
 ---
 
+<a id="carta-1650"></a>
+
+### 1650-1653 · La república de Cromwell, semana a semana
+
+**Alonso de Cárdenas** → **el duque del Infantado**  
+*Londres, 7 de septiembre de 1650 a 26 de diciembre de 1653; 37 cartas, recibidas en Roma, Palermo y Mesina. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37).*
+
+El embajador de Felipe IV se ha quedado en la Inglaterra sin rey. Cada semana cuenta a otro embajador español lo que pasa en Londres, y lo más delicado va en cifra.
+
+[![A la izquierda, renglones de cifra con números y sílabas; a la derecha, en letra corriente, «De aqui lo que se offrece decir a V.E. es que el Rey no ha salido de Escocia»](docs/img/1650_londres.jpg)](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.md)
+
+*Carta del 11 de noviembre de 1650: a la izquierda, la cifra; a la derecha, el descifrado que se hizo al recibirla. Foto: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; recortada.*
+
+**Por qué se escribió.** Tras la ejecución de Carlos I, Inglaterra era una república, y España fue de las primeras potencias en tratar con ella. Cárdenas informa al duque del Infantado, embajador en Roma y luego virrey de Sicilia, de la guerra de Escocia, de los tratos con Portugal y Francia y, en 1653, de la guerra con Holanda.
+
+**Qué preocupaba.** Que Londres reconociera al «tirano de Portugal» y se arreglara con Francia mientras España perdía la ocasión. Al principio el Parlamento ni siquiera admitía a Cárdenas como embajador: le abría el correo. Y la muerte en Madrid del residente inglés, sin castigo, lo enturbiaba todo.
+
+**Quién es quién**
+
+- *Escribe:* **[Alonso de Cárdenas](https://es.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(embajador))**, embajador de Felipe IV en Londres.
+- *Recibe:* el **[duque del Infantado](https://es.wikipedia.org/wiki/Ducado_del_Infantado)**, Rodrigo de Sandoval y Mendoza.
+- *Se menciona a:* **[Oliver Cromwell](https://es.wikipedia.org/wiki/Oliver_Cromwell)**; **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Inglaterra)**, rey en Escocia; **[Anthony Ascham](https://es.wikipedia.org/wiki/Anthony_Ascham)**, el residente inglés muerto en Madrid; Mazarino; los diputados de Holanda; los enviados de Portugal.
+
+**Cómo se cifró.** *Sílabas cambiadas, filas de números, lista de palabras y nulos.* La sílaba escrita se lee con otra consonante y la misma vocal: `no` es «co» y `pe`, «de». Los números de dos cifras van en filas de cinco (50 a 54 son na, ne, ni, no, nu), y otros valen palabras enteras: 173 es «rey» y 60, «que». La embajada cambió de tabla entre el 4 y el 11 de noviembre de 1650. Las dos claves salieron de los descifrados de la época y se comprobaron en cartas apartadas.
+
+➜ **[Leer las cartas](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.md)** · [Ver las claves](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.es.md) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4794)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
 <a id="carta-1675"></a>
 
 ### Hacia 1675 · Conspirar en torno a un rey de catorce años
@@ -797,7 +829,7 @@ Todos aseguran al embajador que en Inglaterra no habrá rebelión. Él ha empeza
 
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Once de estas quince cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610 y las de Gondomar de 1620 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Trece tienen ya ficha, con las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) y las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), añadidas el 27 y el 28 de diciembre de 2026. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Once de estas diecisiete cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610 las de Gondomar de 1620, la de Roma de 1580 y las de Cárdenas de 1650 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Trece tienen ya ficha, con las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) y las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), añadidas el 27 y el 28 de diciembre de 2026. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 

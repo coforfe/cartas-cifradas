@@ -26,7 +26,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Seven of the thirteen keys we worked out ourselves came from letters like that; two of them had already been published without our knowing: that of 1610, by Alberto Garvía García, and that of 1620, by José Luis Rodríguez Gómez. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Nine of the fifteen keys we worked out ourselves came from letters like that; two of them had already been published without our knowing: that of 1610, by Alberto Garvía García, and that of 1620, by José Luis Rodríguez Gómez. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -48,6 +48,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [The Palatinate as a bargaining chip](#carta-1629) | Philip IV → the Marquis of Aytona, ambassador in Flanders | Thanks to the Emperor for his help, and what to get for the Palatinate | All of one; two thirds of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
+| 1650-1653 | [Cromwell's republic, week by week](#carta-1650) | Alonso de Cárdenas, ambassador in London → the Duke of the Infantado | Scotland, Portugal, France and the war with Holland, seen from London | Deciphered at the time; two keys reconstructed | [Notice](https://github.com/dbourdeau/cyphersolver/issues/4794) |
 | About 1675 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín | Who will rule when Charles II comes of age | Almost all | [See entry](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all | [See entry](https://cyphersolver.com/ronquillo1687.html) |
 
@@ -57,7 +58,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 - **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [Plotting around a fourteen-year-old king](#carta-1675)
 - **Rome and the popes:** [England, Portugal and the pope's subsidy](#carta-1580) · [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
 - **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632)
-- **England seen from the embassy:** [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [The rebellion he saw coming](#carta-1687)
+- **England seen from the embassy:** [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [Cromwell's republic, week by week](#carta-1650) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
 
@@ -71,8 +72,8 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
 | **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1675](#carta-1675) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) |
-| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
+| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1687](#carta-1687) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
@@ -702,6 +703,37 @@ A Frenchman just arrived from Constantinople is organising secret boats and cour
 
 ---
 
+<a id="carta-1650"></a>
+
+### 1650-1653 · Cromwell's republic, week by week
+
+**Alonso de Cárdenas** → **the Duke of the Infantado**  
+*London, 7 September 1650 to 26 December 1653; 37 letters, received in Rome, Palermo and Messina. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37).*
+
+Philip IV's ambassador has stayed on in an England without a king. Every week he tells another Spanish ambassador what is happening in London, and the most delicate part goes in cipher.
+
+[![On the left, lines of cipher with numbers and syllables; on the right, in ordinary handwriting, «De aqui lo que se offrece decir a V.E. es que el Rey no ha salido de Escocia»](docs/img/1650_londres.jpg)](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.en.md)
+
+*Letter of 11 November 1650: left, the cipher; right, the decipherment made when it arrived. Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; cropped.*
+
+**Why it was written.** After the execution of Charles I, England was a republic, and Spain was among the first powers to deal with it. Cárdenas reports to the Duke of the Infantado, ambassador in Rome and later Viceroy of Sicily, on the Scottish war, on the dealings with Portugal and France and, in 1653, on the war with Holland.
+
+**What was worrying them.** That London would recognise the «tyrant of Portugal» and settle with France while Spain let the chance slip. At first Parliament would not even admit Cárdenas as ambassador: it opened his post. And the unpunished killing of the English resident in Madrid clouded everything.
+
+**Who is who**
+
+- *Writer:* **[Alonso de Cárdenas](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador))**, Philip IV's ambassador in London.
+- *Recipient:* the **[Duke of the Infantado](https://en.wikipedia.org/wiki/Duke_of_the_Infantado)**, Rodrigo de Sandoval y Mendoza.
+- *Mentioned:* **[Oliver Cromwell](https://en.wikipedia.org/wiki/Oliver_Cromwell)**; **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England)**, king in Scotland; **[Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham)**, the English resident killed in Madrid; Mazarin; the Dutch deputies; the Portuguese envoys.
+
+**How it was enciphered.** *Swapped syllables, rows of numbers, a list of words and nulls.* A written syllable is read with another consonant and the same vowel: `no` is “co” and `pe`, “de”. Two-digit numbers go in rows of five (50 to 54 are na, ne, ni, no, nu), and others stand for whole words: 173 is “rey” (king) and 60, “que” (that). The embassy changed table between 4 and 11 November 1650. Both keys came from the period decipherments and were checked on held-out letters.
+
+➜ **[Read the letters](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.en.md)** · [See the keys](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4794)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1675"></a>
 
 ### About 1675 · Plotting around a fourteen-year-old king
@@ -797,7 +829,7 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Eleven of these fifteen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610 and the Gondomar letters of 1620 to them. When each one is finished we send the key and the reading there, so that others can check them. Thirteen now have an entry, with the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) and [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), added on 27 and 28 December 2026. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Eleven of these seventeen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610 the Gondomar letters of 1620, the Rome letter of 1580 and the Cárdenas letters of 1650 to them. When each one is finished we send the key and the reading there, so that others can check them. Thirteen now have an entry, with the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) and [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629), added on 27 and 28 December 2026. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 

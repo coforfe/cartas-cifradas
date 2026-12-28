@@ -26,7 +26,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Six of the twelve keys we worked out ourselves came from letters like that; one of them, that of 1610, had already been published by Alberto Garvía García without our knowing. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Six of the twelve keys we worked out ourselves came from letters like that; two of them had already been published without our knowing: that of 1610, by Alberto Garvía García, and that of 1620, by José Luis Rodríguez Gómez. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -528,7 +528,7 @@ The ambassador in London received from Brussels the news of the army Spínola wa
 
 > **A translation of the time that confirms it.** The key comes from the glosses of Gondomar's secretariat and passed two tests with the prediction sealed. We then read Bedmar's letter to the King, which has no gloss, and its translation turned up two pages further on. The key, untouched and without having seen that text, recovers 70% of its letters; 200 shuffled keys, 19%. Compared afterwards with the printed key of [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), 88 of 102 letter and syllable values agree; read with both together, the translation comes out at 81%.
 
-➜ **[Read the blocks](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_sin_glosa.en.md)** · [See the key](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.md#recent-changes-and-conclusions) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4580) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4580)
+➜ **[Read the blocks](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_sin_glosa.en.md)** · [See the key](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.md#recent-changes-and-conclusions) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4580)
 
 [↑ All the letters](#all-the-letters)
 

@@ -26,7 +26,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Seis de las doce claves que hemos sacado nosotros salieron de cartas así; una de ellas, la de 1610, ya la había publicado Alberto Garvía García sin que lo supiéramos. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Seis de las doce claves que hemos sacado nosotros salieron de cartas así; dos de ellas ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García, y la de 1620, por José Luis Rodríguez Gómez. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -528,7 +528,7 @@ El embajador en Londres recibía de Bruselas las noticias del ejército que prep
 
 > **Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y pasó dos pruebas con la predicción sellada. Después leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %. Comparada después con la clave impresa de [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), coinciden 88 de 102 valores de letras y sílabas; leída con las dos juntas, la traducción sale al 81 %.
 
-➜ **[Leer los bloques](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_sin_glosa.md)** · [Ver la clave](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4580) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4580)
+➜ **[Leer los bloques](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_sin_glosa.md)** · [Ver la clave](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Aviso en Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4580)
 
 [↑ Todas las cartas](#todas-las-cartas)
 

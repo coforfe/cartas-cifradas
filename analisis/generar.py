@@ -62,7 +62,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Seis de las doce claves que hemos sacado nosotros salieron de cartas así; una de ellas, la de 1610, ya la había publicado Alberto Garvía García sin que lo supiéramos. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Seis de las doce claves que hemos sacado nosotros salieron de cartas así; dos de ellas ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García, y la de 1620, por José Luis Rodríguez Gómez. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.""",
   aviso="> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España.",
@@ -122,7 +122,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Six of the twelve keys we worked out ourselves came from letters like that; one of them, that of 1610, had already been published by Alberto Garvía García without our knowing. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Six of the twelve keys we worked out ourselves came from letters like that; two of them had already been published without our knowing: that of 1610, by Alberto Garvía García, and that of 1620, by José Luis Rodríguez Gómez. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.""",
   aviso="> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain.",
@@ -207,7 +207,7 @@ for L, t in T.items():
               f"{t['porque']} {d['contexto']}", "", f"{t['preocupa']} {d['problema']}", "", t["quien"], ""] + galeria(g.RETRATOS[c["id"]], L) + [""]
         nombre, texto, alt, pie = q.TECNICAS[c["id"]][L]
         numeros = q.TECNICAS[c["id"]]["aviso"]
-        avisos = " · ".join(f"[{t['aviso_cy']}{f' ({k})' if len(numeros) > 1 else ''}]({q.AVISOS}{n})" for k, n in enumerate(numeros, 1))
+        avisos = " · ".join(f"[{t['aviso_cy']}{f' ({k})' if len(numeros) > 1 else ''}]({q.AVISOS}{n})" for k, n in enumerate(numeros, 1) if f"{q.AVISOS}{n}" != q.TECNICAS[c["id"]]["ficha"])
         cola = list(b.CARTAS[c["id"]])
         o += [f"- *{rol}:* {enlazar(txt, cola, L)}" for rol, txt in d["personas"]] + [""]
         assert not cola, c["id"]
@@ -215,7 +215,7 @@ for L, t in T.items():
               f"*{pie} {t['foto'].format(mss.split(',')[0], t['valores'])}*", ""]
         if d.get("nota"):
             o += ["> " + d["nota"], ""]
-        o += [f"➜ **[{d.get('leer', t['leer'])}]({lect})** · [{t['clave']}]({est}#{t['ancla']}) · [{t['estudio']}]({est}{'#' + d['apartado'] if d.get('apartado') else ''}) · [{d.get('ficha_cy', t['ficha_cy'])}]({q.TECNICAS[c['id']]['ficha']}) · {avisos}", "", t["volver"], "", "---", ""]
+        o += [f"➜ **[{d.get('leer', t['leer'])}]({lect})** · [{t['clave']}]({est}#{t['ancla']}) · [{t['estudio']}]({est}{'#' + d['apartado'] if d.get('apartado') else ''}) · [{d.get('ficha_cy', t['ficha_cy'])}]({q.TECNICAS[c['id']]['ficha']}){' · ' + avisos if avisos else ''}", "", t["volver"], "", "---", ""]
     o += [t["destino"], "", t["fuentes"], ""]
     o += [f"- **{f[L]}:** " + " · ".join(f"[{n}]({u})" for n, u in v) for f, v in m.FUENTES]
     cr = t["creditos"]; k = 0 if L == "es" else 1

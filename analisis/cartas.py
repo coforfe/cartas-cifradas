@@ -491,7 +491,7 @@ CARTAS = [
   es=dict(
    fecha="1645", titulo="Un papel francés para el papa", de="Felipe IV", a="Antonio Briceño Ronquillo, en Roma",
    corto="Cómo hacer ver a Inocencio X que Francia no quiere la paz", estado="Descifrada en la época; clave reconstruida",
-   lect="README.es.md#lo-que-sabemos", leer="Leer qué dice", ficha_cy="Aviso en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
+   lect="README.es.md#lo-que-sabemos", leer="Leer qué dice", ficha_cy="Ficha en Cyphersolver", apartado="cambios-recientes-y-conclusiones",
    datos="Madrid, 31 de diciembre de 1645; con su descifrado de la época en hoja aparte",
    alt="A la izquierda, renglones de cifra con números y sílabas; a la derecha, en letra corriente, «de un papel que se halló en poder de un Ministro de Francia que se hizo prisionero en Flandes…»",
    pie="A la izquierda, el principio de la cifra; a la derecha, el descifrado que se hizo en la época, en hoja aparte.",
@@ -506,7 +506,7 @@ CARTAS = [
   en=dict(
    fecha="1645", titulo="A French paper for the pope", de="Philip IV", a="Antonio Briceño Ronquillo, in Rome",
    corto="How to show Innocent X that France does not want peace", estado="Deciphered at the time; key reconstructed",
-   lect="README.md#what-we-know", leer="Read what it says", ficha_cy="Notice on Cyphersolver", apartado="recent-changes-and-conclusions",
+   lect="README.md#what-we-know", leer="Read what it says", ficha_cy="Entry on Cyphersolver", apartado="recent-changes-and-conclusions",
    datos="Madrid, 31 December 1645; with its period decipherment on a separate sheet",
    alt="On the left, lines of cipher with numbers and syllables; on the right, in ordinary handwriting, «de un papel que se halló en poder de un Ministro de Francia que se hizo prisionero en Flandes…»",
    pie="Left, the beginning of the cipher; right, the decipherment made at the time, on a separate sheet.",

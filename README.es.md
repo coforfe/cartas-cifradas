@@ -26,7 +26,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Diez de las dieciséis claves que hemos sacado nosotros salieron de cartas así; dos de ellas ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García, y la de 1620, por José Luis Rodríguez Gómez. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Diez de las dieciséis claves que hemos sacado nosotros salieron de cartas así; tres ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 

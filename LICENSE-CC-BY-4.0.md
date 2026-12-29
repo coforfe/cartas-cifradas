@@ -18,9 +18,11 @@ Suggested credit:
   Biblioteca Nacional de España: Mss/991, Mss/1757, Mss/783, Mss/1492, Mss/775, MSS/18181, MSS/18421, Mss/9373, Mss/2364, Mss/2043, Mss/2361, Mss/20214/42 and Mss/9400. The library
   states that the works are in the public domain and offers its images under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the Biblioteca Nacional de España when you reuse them.
-- **Photographs of the Cárdenas letters.** `docs/img/1650_londres.jpg` and `docs/img/1650_ejemplo.jpg` are crops, with values
+- **Photographs from the Archivo Histórico de la Nobleza.** `docs/img/1650_londres.jpg` and `docs/img/1650_ejemplo.jpg` are crops, with values
   added, of photographs of «Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37)»,
-  https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367. PARES states that images of public-domain documents kept
+  https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367; `docs/img/1645_briceno.jpg` and `docs/img/1645_ejemplo.jpg`,
+  of «OSUNA,CT.7,D.17(1-3)», https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447; `docs/img/1690_fuensalida.jpg`
+  and `docs/img/1690_ejemplo.jpg`, of «FRIAS,C.61,D.137-162», https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173. PARES states that images of public-domain documents kept
   in State Archives «may be reproduced and used without prior permission», mentioning the Ministerio de Cultura and citing the source.
   They are not covered by the CC BY 4.0 licence above.
 - **Portraits.** The files in `docs/img/retratos/` come from Wikimedia Commons, cropped and reduced, and are not covered by the

@@ -41,11 +41,13 @@ RETRATOS = {
   ("Wallenstein", "Wallenstein", "«el duque de Fritland»", "Wallenstein", "“the Duke of Fritland”")],
  "1632": [("Cardenal Borja", "El cardenal Borja", "recibe", "Cardinal Borja", "recipient"), ("Fernando II", "Fernando II", "emperador", "Ferdinand II", "Emperor"),
   ("Urbano VIII", "Urbano VIII", "el papa", "Urban VIII", "the pope"), ("Luis XIII", "Luis XIII", "rey de Francia", "Louis XIII", "King of France")],
+ "1645": [("Felipe IV", "Felipe IV", "escribe", "Philip IV", "writer")],
  "1650": [("Felipe IV", "Felipe IV", "rey; Cárdenas es su embajador", "Philip IV", "king; Cárdenas is his ambassador")],
  "1675": [("Pascual de Aragón", "Pascual de Aragón", "escribe y recibe", "Pascual de Aragón", "writer and recipient"), ("Carlos II", "Carlos II", "el rey de catorce años; aquí, mayor", "Charles II", "the fourteen-year-old king; here, older"),
   ("Juan José de Austria", "Juan José de Austria", "hermanastro del rey", "Juan José of Austria", "the king's half-brother"), ("Valenzuela", "Fernando de Valenzuela", "favorito de la reina", "Fernando de Valenzuela", "the queen's favourite"),
   ("Ramos del Manzano", "Ramos del Manzano", "maestro del rey", "Ramos del Manzano", "the king's tutor"), ("Medinaceli", "El duque de Medinaceli", "mencionado", "The Duke of Medinaceli", "mentioned"),
   ("Osuna", "El duque de Osuna", "mencionado", "The Duke of Osuna", "mentioned"), ("Alburquerque", "El duque de Alburquerque", "mencionado", "The Duke of Alburquerque", "mentioned")],
+ "1690": [("Carlos II", "Carlos II", "escribe", "Charles II", "writer")],
  "1687": [("Pedro Ronquillo", "Pedro Ronquillo", "escribe", "Pedro Ronquillo", "writer"), ("María de Módena", "María de Módena", "reina de Inglaterra", "Mary of Modena", "Queen of England")],
 }
 CREDITOS = {

@@ -1,4 +1,4 @@
-# Letters in cipher, 1524-1687
+# Letters in cipher, 1524-1690
 
 **English** · [Español](README.es.md)
 
@@ -8,11 +8,11 @@
 
 A royal ransom, a paper that should have been burned, a spy nobody trusts, a dying pope. Kings, ambassadors and cardinals wrote in cipher what nobody else was meant to read, and many of those letters are still in the archives without anyone knowing what they say.
 
-This page gathers the ones we have read so far, in historical order. For each one we tell **why it was written**, **what was worrying the Court**, **who is who** and **which technique was used to hide it**, with a link to the full reading.
+This page gathers the ones we have read so far, and one that still cannot be read, in historical order. For each one we tell **why it was written**, **what was worrying the Court**, **who is who** and **which technique was used to hide it**, with a link to the full reading.
 
 **Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)
 
-> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain, except the Cárdenas letters, which are kept by the Archivo Histórico de la Nobleza.
+> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain, except the Cárdenas, Briceño and Fuensalida letters, which are kept by the Archivo Histórico de la Nobleza.
 
 ## What a letter in cipher is
 
@@ -26,7 +26,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Nine of the fifteen keys we worked out ourselves came from letters like that; two of them had already been published without our knowing: that of 1610, by Alberto Garvía García, and that of 1620, by José Luis Rodríguez Gómez. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Ten of the sixteen keys we worked out ourselves came from letters like that; two of them had already been published without our knowing: that of 1610, by Alberto Garvía García, and that of 1620, by José Luis Rodríguez Gómez. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -41,23 +41,25 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1573 | [Can the spy be trusted?](#carta-1573) | Juan de Zúñiga, ambassador in Rome → Don John of Austria | A report on a knight of Malta who promises too much | All | [See entry](https://cyphersolver.com/zuniga1573.html) |
 | 1575, October | [The French peace that frightened Spain](#carta-1575-paris) | Diego de Zúñiga, ambassador in France → Don John of Austria | Catherine de' Medici negotiates with her rebel son | Almost all | [See entry](https://cyphersolver.com/zuniga1575.html) |
 | 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
-| 1580 | [England, Portugal and the pope's subsidy](#carta-1580) | The Marquis of Alcañices, in Rome → Philip II | Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England | Deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/issues/4779) |
+| 1580 | [England, Portugal and the pope's subsidy](#carta-1580) | The Marquis of Alcañices, in Rome → Philip II | Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England | Deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) |
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Half | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other in part | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [Spínola's army and the King of England's son-in-law](#carta-1620) | The Marquis of Bedmar and others, from Brussels → the Count of Gondomar, ambassador in London | Brussels tells London what is happening with the army bound for the Palatinate | Glossed at the time; two more blocks read | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) |
 | 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [The Palatinate as a bargaining chip](#carta-1629) | Philip IV → the Marquis of Aytona, ambassador in Flanders | Thanks to the Emperor for his help, and what to get for the Palatinate | All of one; two thirds of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
-| 1650-1653 | [Cromwell's republic, week by week](#carta-1650) | Alonso de Cárdenas, ambassador in London → the Duke of the Infantado | Scotland, Portugal, France and the war with Holland, seen from London | Deciphered at the time; two keys reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/issues/4794) |
+| 1645 | [A French paper for the pope](#carta-1645) | Philip IV → Antonio Briceño Ronquillo, in Rome | How to show Innocent X that France does not want peace | Deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/issues/4892) |
+| 1650-1653 | [Cromwell's republic, week by week](#carta-1650) | Alonso de Cárdenas, ambassador in London → the Duke of the Infantado | Scotland, Portugal, France and the war with Holland, seen from London | Deciphered at the time; two keys reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) |
 | About 1675 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín | Who will rule when Charles II comes of age | Almost all | [See entry](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all | [See entry](https://cyphersolver.com/ronquillo1687.html) |
+| 1690 | [A three-digit cipher that cannot yet be read](#carta-1690) | Charles II → the Count of Fuensalida, Governor of Milan | The war in Piedmont: the imperial troops, the Duke of Savoy and the soldiers' bread | Unread: the table fails the test | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) |
 
 ## Choose by theme
 
 - **Spies and secret couriers:** [Can the spy be trusted?](#carta-1573) · [Carlos Roca, under the king's protection](#carta-1610) · [The secret post from Constantinople](#carta-1632)
 - **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [Plotting around a fourteen-year-old king](#carta-1675)
-- **Rome and the popes:** [England, Portugal and the pope's subsidy](#carta-1580) · [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632)
-- **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632)
+- **Rome and the popes:** [England, Portugal and the pope's subsidy](#carta-1580) · [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632) · [A French paper for the pope](#carta-1645)
+- **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632) · [A three-digit cipher that cannot yet be read](#carta-1690)
 - **England seen from the embassy:** [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [Cromwell's republic, week by week](#carta-1650) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
@@ -69,11 +71,11 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | Technique | How it works | Example | Letters |
 |:---|:---|:---|:---:|
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
-| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) |
-| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1650](#carta-1650) · [1675](#carta-1675) |
+| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) |
-| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1650](#carta-1650) · [1687](#carta-1687) |
+| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
@@ -433,7 +435,7 @@ Philip II has just taken Portugal. From Rome, his envoy tells him what is being 
 
 *Second line of the cipher: “tratamiento del legado, sino toda satisfación” (the treatment of the legate, but full satisfaction). In red, what the key gives: 1H, which it reads “gal”, here stands for “ga”. Photo: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read what it says](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#what-it-says-in-spanish-and-english)** · [See the key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#recent-changes-and-conclusions) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4779)
+➜ **[Read what it says](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#what-it-says-in-spanish-and-english)** · [See the key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#recent-changes-and-conclusions) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4779)
 
 [↑ All the letters](#all-the-letters)
 
@@ -713,6 +715,47 @@ A Frenchman just arrived from Constantinople is organising secret boats and cour
 
 ---
 
+<a id="carta-1645"></a>
+
+### 1645 · A French paper for the pope
+
+**Philip IV** → **Antonio Briceño Ronquillo, in Rome**  
+*Madrid, 31 December 1645; with its period decipherment on a separate sheet. Archivo Histórico de la Nobleza, OSUNA,CT.7,D.17(1-3).*
+
+Philip IV has in his hands a paper from a French minister captured in Flanders. He extracts what suits him best and sends it to Rome, in cipher, so that the pope can see who does not want peace.
+
+[![On the left, lines of cipher with numbers and syllables; on the right, in ordinary handwriting, «de un papel que se halló en poder de un Ministro de Francia que se hizo prisionero en Flandes…»](docs/img/1645_briceno.jpg)](https://github.com/coforfe/carta-briceno-1645/blob/main/README.md#what-we-know)
+
+*Left, the beginning of the cipher; right, the decipherment made at the time, on a separate sheet. Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.7,D.17(1-3), PARES 3939447; cropped.*
+
+**Why it was written.** In 1645 Spain and France had been at war for ten years, and a general peace was being negotiated at Münster with the pope as mediator. Innocent X had been elected the year before. The king writes to his man in Rome with a weapon of propaganda: the points of the French paper most likely to worry the pope and Venice.
+
+**What was worrying them.** Winning over the pope. Briceño was to let His Holiness understand, “on suitable occasions”, the intention of the French and how they refused peace, “while I desire it so earnestly”, says the king. And to confirm that the dispatch had arrived.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>writer</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Philip IV](https://en.wikipedia.org/wiki/Philip_IV_of_Spain)**, from Madrid (“Yo el Rey”).
+- *Recipient:* don **Antonio Briceño Ronquillo**, of the Council of Castile, who handled the king's business in Rome (from the letter).
+- *Mentioned:* Pope **[Innocent X](https://en.wikipedia.org/wiki/Pope_Innocent_X)** (“His Holiness”, “His Beatitude”); a French minister taken prisoner in Flanders (NOT VERIFIED who); the Venetians.
+
+**How it was enciphered.** *Swapped syllables and numbers in rows, of the same family as Cárdenas's.* One syllable is written and another is read: the consonant changes and the vowel stays (vo = “co”, xa = “la”, me = “de”). Vowel plus l is read vowel plus n (el = “en”), and vowel plus t, reversed and with r (at = “ra”). The numbers go in rows of five, one per consonant (53 = “po”); some numbers and single letters stand for one letter; there is a short nomenclator (60 = “que”, mul = “un ministro”) and two null signs. Cárdenas's tables, of the same family, do not read this letter. The key came from the period decipherment: a table taken from the first half only reads the second half better than 1,000 shuffled tables (0.545 against 0.365 at most), though narrowly.
+
+![A line of syllables and numbers and, below in red, what each one stands for](docs/img/1645_ejemplo.jpg)
+
+*Second line of the cipher: “[de un] papel que se halló en poder de” (of a paper found in the possession of). In red, what table v2 gives. Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.7,D.17(1-3), PARES 3939447; cropped, with the values added.*
+
+➜ **[Read what it says](https://github.com/coforfe/carta-briceno-1645/blob/main/README.md#what-we-know)** · [See the key](https://github.com/coforfe/carta-briceno-1645/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-briceno-1645/blob/main/README.md#recent-changes-and-conclusions) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4892)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1650"></a>
 
 ### 1650-1653 · Cromwell's republic, week by week
@@ -748,7 +791,7 @@ Philip IV's ambassador has stayed on in an England without a king. Every week he
 
 *Letter of 11 November 1650, in the second table: “es que el Rey no ha salido de Escocia, según los…” (that the King has not left Scotland, according to the…). In red, what the key gives, sign by sign. Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; cropped, with the values added.*
 
-➜ **[Read the letters](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.en.md)** · [See the key](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#recent-changes-and-conclusions) · [Notice on Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4794)
+➜ **[Read the letters](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.en.md)** · [See the key](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#recent-changes-and-conclusions) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4794)
 
 [↑ All the letters](#all-the-letters)
 
@@ -847,13 +890,56 @@ Everyone assures the ambassador that there will be no rebellion in England. He h
 
 ---
 
+<a id="carta-1690"></a>
+
+### 1690 · A three-digit cipher that cannot yet be read
+
+**Charles II** → **The Count of Fuensalida, Governor of Milan**  
+*Madrid, 9 November 1690, the two we examined; the catalogue dates them to 1688. Archivo Histórico de la Nobleza, FRIAS,C.61,D.137-162.*
+
+In the middle of the war against France, Charles II gives confidential orders to his Governor of Milan. Four of those letters use a cipher of three-digit numbers only, which nobody can read yet.
+
+[![On the left, lines of three-digit numbers after «Enterado de lo que referís en carta de 25»; on the right, the period translation, which opens with the same words](docs/img/1690_fuensalida.jpg)](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.md#what-we-know)
+
+*Left, the beginning of the cipher D.145; right, its period translation, D.146. Both open with the same words in clear. Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, FRIAS,C.61,D.137-162, PARES 3962173; cropped.*
+
+**Why it was written.** In 1690 the Nine Years' War pitted Louis XIV against a grand alliance. That year the Duke of Savoy went over to the side of Spain and the Emperor, and the French beat him at Staffarda in August. The Spanish troops of Milan and the imperial troops of Prince Eugene came to Piedmont, and the king writes to his governor on how to march with them.
+
+**What was worrying them.** Commanding together without breaking the alliance. Fuensalida had yielded the right to the imperial troops, and the king tells him it would have been better to keep to the alternation proposed by Prince Eugene, without endangering “the Duke's confidence” or stirring distrust among the imperial troops. The other translated letter deals with the soldiers' bread and the quartering of those troops.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>writer</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**, from Madrid; countersigned by his secretary, don Alonso Carnero.
+- *Recipient:* the **Count of Fuensalida**, Governor and Captain General of the State of Milan (heading of the letter).
+- *Mentioned:* **[Prince Eugene](https://en.wikipedia.org/wiki/Prince_Eugene_of_Savoy)** of Savoy, in command of the imperial troops (inferred); the **[Duke of Savoy](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)**, Victor Amadeus II (inferred from the date).
+
+**How it was enciphered.** *Three-digit groups: syllables with homophones, whole words and nulls (inferred).* Each three-digit number seems to stand for a syllable, and the frequent syllables have several numbers; others stand for whole words (393 = “imperial”), one works as a plural (190 = “es”) and some mean nothing (382, 305 and 4). All this comes from a single letter with its translation, D.145. On the other letter with a translation, D.142, that table fails: it covers 23 % of its numbers and does no better than 1,000 shuffled tables. More letters are needed to read the system.
+
+![Three lines of three-digit numbers, with two stretches boxed in red and, below, “con fi an za”](docs/img/1690_ejemplo.jpg)
+
+*“Confianza” twice: 477 371 415 750 and, in the line above, 477 382 371 415 750, with a null in the middle. In red, what each number stands for according to the period translation. Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, FRIAS,C.61,D.137-162, PARES 3962173; cropped, with the values added.*
+
+> **A negative result.** It is the only letter in the series that cannot be read. Two have their period translation, but the table taken from one does not read the other: between them they use 277 different numbers and only 55 appear in both. We publish the copies and the translations for anyone who wants to go on.
+
+➜ **[What is known](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.md#what-we-know)** · [See the key](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.md#recent-changes-and-conclusions) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4743#issuecomment-8167421134)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Eleven of these seventeen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610, the Gondomar letters of 1620, the Rome letter of 1580 and the Cárdenas letters of 1650 to them. When each one is finished we send the key and the reading there, so that others can check them. Fourteen now have an entry, with the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) and [Gondomar, 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), added on 27 and 28 December 2026. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Twelve of these nineteen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610, the Gondomar letters of 1620, the Rome letter of 1580, the Briceño letter of 1645 and the Cárdenas letters of 1650 to them. When each one is finished we send the key and the reading there, so that others can check them. Sixteen now have an entry with their solution, with the letter of [Rome, 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), the letters of [Cárdenas, 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) and [Gondomar, 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), added on 27 and 28 December 2026. The Briceño letter of 1645 has been reported and is pending. The Fuensalida letters of 1690 belong to an open entry, without a solution: we sent them the two translations we found and the negative result. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
-**The Biblioteca Nacional de España, which keeps the letters.** All of them except the Cárdenas letters are in the manuscript collection of the national library of Spain; those are kept by the Archivo Histórico de la Nobleza, in Toledo, and can be seen on [PARES](https://pares.cultura.gob.es/). When one has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
+**The Biblioteca Nacional de España, which keeps the letters.** All of them except the Cárdenas, Briceño and Fuensalida letters are in the manuscript collection of the national library of Spain; those are kept by the Archivo Histórico de la Nobleza, in Toledo, and can be seen on [PARES](https://pares.cultura.gob.es/). When one has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
 
 **None of this would have been possible without digitisation.** The library offers these manuscripts in the [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), in good resolution, free of charge and under an open licence. Thanks to that, anyone can enlarge a sign from 1530 at home, check whether the reading is right and correct it. It is quiet and very valuable work, and it deserves recognition: every volume digitised opens the door to letters that nobody had been able to read for centuries.
 
@@ -877,9 +963,11 @@ What each letter says comes from its own study. The context is our summary, from
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
 - **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)
+- **1645:** [Pope Innocent X](https://en.wikipedia.org/wiki/Pope_Innocent_X) · [Peace of Westphalia](https://en.wikipedia.org/wiki/Peace_of_Westphalia) · [Franco-Spanish War (1635-1659)](https://en.wikipedia.org/wiki/Franco-Spanish_War_(1635%E2%80%931659))
 - **1650-1653:** [Commonwealth of England](https://en.wikipedia.org/wiki/Commonwealth_of_England) · [Alonso de Cárdenas (ambassador)](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador)) · [Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham) · [Battle of Dunbar (1650)](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)) · [First Anglo-Dutch War](https://en.wikipedia.org/wiki/First_Anglo-Dutch_War)
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
+- **1690:** [Nine Years' War](https://en.wikipedia.org/wiki/Nine_Years%27_War) · [Battle of Staffarda](https://en.wikipedia.org/wiki/Battle_of_Staffarda) · [Victor Amadeus II](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)
 
 <details><summary><b>Portraits: artists, dates and licences</b></summary>
 
@@ -944,7 +1032,7 @@ People without a portrait here are those for whom we have not found one with a c
 
 ## Credits and licence
 
-- **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; the Cárdenas letters, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367), free to reproduce citing the source.
+- **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; the Cárdenas letters, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); the Briceño letter, OSUNA,CT.7,D.17(1-3), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); the Fuensalida letters, FRIAS,C.61,D.137-162, on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); all free to reproduce citing the source.
 - **The portraits:** Wikimedia Commons, each under the licence given above.
 - **The text and the other figures on this page:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). The code, [MIT](LICENSE).
 - This page is generated with `python3 -I analisis/generar.py .` from [`analisis/cartas.py`](analisis/cartas.py). Letters will be added as they are read.

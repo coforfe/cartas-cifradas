@@ -3,6 +3,9 @@ CARTAS: carta -> biografía de cada nombre en negrita de «Quién es quién», e
 RETRATOS: persona de registro.json -> biografía."""
 
 BIO = {
+ 'inocencio10': {'es': 'Inocencio X', 'en': 'Pope Innocent X'},
+ 'eugenio': {'es': 'Eugenio de Saboya', 'en': 'Prince Eugene of Savoy'},
+ 'victoramadeo2': {'es': 'Víctor Amadeo II de Saboya', 'en': 'Victor Amadeus II of Sardinia'},
  'gregorio13': {'es': 'Gregorio XIII', 'en': 'Pope Gregory XIII'},
  'boncompagni': {'es': 'Giacomo Boncompagni', 'en': 'Giacomo Boncompagni'},
  'cardenas': {'es': 'Alonso de Cárdenas (embajador)', 'en': 'Alonso de Cárdenas (ambassador)'},
@@ -106,6 +109,8 @@ CARTAS = {
  '1610': ['Q34464', None, 'fuentes', 'prada'],
  '1620': ['bedmar', 'gondomar', 'Q34464', 'jacobo1', 'federico5', 'alberto', 'isabelclara', 'spinola'],
  '1624': ['Q2176092', 'Q371833', 'Q5480626'],
+ '1645': ['felipe4', None, 'inocencio10'],
+ '1690': ['Q36174', None, 'eugenio', 'victoramadeo2'],
  '1629': ['felipe4', 'aytona3', 'Q150599', 'fernando3', 'isabelclara', 'wallenstein'],
  '1632': ['Q5782092', 'Q615673', None, None, 'Q150599', 'Q3845070', 'Q131579', 'Q737533'],
  '1650': ['cardenas', 'infantado', 'cromwell', 'carlos2ing', 'ascham'],

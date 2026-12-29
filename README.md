@@ -1,4 +1,4 @@
-# Letters in cipher, 1524-1690
+# Letters in cipher, 1523-1690
 
 **English** · [Español](README.es.md)
 
@@ -26,7 +26,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Ten of the sixteen keys we worked out ourselves came from letters like that; three had already been published without our knowing: that of 1610, by Alberto Garvía García; that of 1620, by José Luis Rodríguez Gómez; and the first table of 1650, by Brice Dudout, on Cyphersolver. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Eleven of the seventeen keys we worked out ourselves (that of Nájera only in part) came from letters like that; three had already been published without our knowing: that of 1610, by Alberto Garvía García; that of 1620, by José Luis Rodríguez Gómez; and the first table of 1650, by Brice Dudout, on Cyphersolver. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -34,6 +34,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 | Date | Letter | From and to | Subject | How much can be read | Solution on Cyphersolver |
 |:---:|:---|:---|:---|:---:|:---:|
+| 1523-1526 | [The Abbot of Nájera, between Pavia and Morone](#carta-1525) | Fernando Marín, Abbot of Nájera, commissioner of the imperial army → Charles V | From the army in Lombardy: Pavia, the troops' pay and Morone's plot | In part: the table falls short of the threshold | [See entry](https://cyphersolver.com/solve/2876.html) |
 | 1524 | [Venice, a reluctant ally](#carta-1524) | Alonso Sánchez, ambassador in Venice → Charles V | Asking Venice for money and men to defend Italy against France | All of one; a third of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524) |
 | 1530 | [Two princes in exchange for a treasure](#carta-1530) | Charles V → the Constable of Castile | How to exchange the King of France's sons for their ransom | Almost all | [See entry](https://cyphersolver.com/carlosv1530.html) |
 | 1536 | [The paper that should have been burned](#carta-1536) | The Count of Nieva → the Constable of Castile (probable) | A bribe of a hundred thousand ducats and the start of a war | All | [See entry](https://cyphersolver.com/nieva1536.html) |
@@ -59,7 +60,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 - **Spies and secret couriers:** [Can the spy be trusted?](#carta-1573) · [Carlos Roca, under the king's protection](#carta-1610) · [The secret post from Constantinople](#carta-1632)
 - **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [Plotting around a fourteen-year-old king](#carta-1675)
 - **Rome and the popes:** [England, Portugal and the pope's subsidy](#carta-1580) · [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632) · [A French paper for the pope](#carta-1645)
-- **The rivalry with France:** [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632) · [A three-digit cipher that cannot yet be read](#carta-1690)
+- **The rivalry with France:** [The Abbot of Nájera, between Pavia and Morone](#carta-1525) · [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632) · [A three-digit cipher that cannot yet be read](#carta-1690)
 - **England seen from the embassy:** [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [Cromwell's republic, week by week](#carta-1650) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
@@ -70,18 +71,61 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 
 | Technique | How it works | Example | Letters |
 |:---|:---|:---|:---:|
-| **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
+| **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1523-1526](#carta-1525) · [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) |
-| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
 ## One by one
 
 *Under “Who is who”, each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<a id="carta-1525"></a>
+
+### 1523-1526 · The Abbot of Nájera, between Pavia and Morone
+
+**Fernando Marín, Abbot of Nájera, commissioner of the imperial army** → **Charles V**  
+*Milan, Pavia and Lodi, 1523-1526. MSS/20213/21, MSS/18697/46.*
+
+Letters from the commissioner of the imperial army in Lombardy to Charles V. The sensitive parts are in cipher: the siege of Pavia in February 1525, days before the battle; the trial of Girolamo Morone in October; the pay owed to the troops.
+
+[![On the left, lines of cipher with signs and letters and a gloss between the lines; on the right, in ordinary handwriting, “Confesso que todo lo hauia fecho…”](docs/img/1525_najera.jpg)](https://github.com/coforfe/cartas-najera-1523/blob/main/README.md#what-we-know)
+
+*Letter from Milan, October 1525. On the left, the cipher, with a gloss of the time between the lines; on the right, the “A Claro” sheet with the same passage: Morone's confession. Photo: Biblioteca Nacional de España, MSS/20213/21, CC BY 4.0; cropped.*
+
+**Why it was written.** In the war of 1521-1526 Charles V and Francis I fought over the Duchy of Milan. On 24 February 1525 the imperial army defeated the French at Pavia and Francis I was taken prisoner. That autumn the chancellor of Milan tried to turn the Emperor's own general against him, and in 1526 the Pope, Venice, France and the Duke of Milan joined in the League of Cognac.
+
+**What was worrying them.** Holding Lombardy with a badly paid army and a duke nobody trusted. In October 1525 the abbot reports the trial of Girolamo Morone, the chancellor of Milan, who had sounded out the Marquis of Pescara about turning against the Emperor. According to the clear sheet, Morone confessed that he had done everything “with the knowledge, dealings and consent of the Duke of Milan”, and that he wanted to bring Maximilian Sforza, the duke's brother, back to the duchy. In the same letter, the troops were owed “a whole pay”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Fernando Marín**, Abbot of Nájera, commissioner of the imperial army in Lombardy.
+- *Recipient:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**, Emperor and King of Spain.
+- *Mentioned:* **[Girolamo Morone](https://es.wikipedia.org/wiki/Girolamo_Morone)** (in Spanish), chancellor of the Duchy of Milan, arrested in October 1525; **[Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)**, Duke of Milan; the **[Marquis of Pescara](https://en.wikipedia.org/wiki/Fernando_d%27%C3%81valos)**, general of the imperial army; and the **[Viceroy of Naples](https://en.wikipedia.org/wiki/Charles_de_Lannoy,_1st_Prince_of_Sulmona)**, Charles de Lannoy.
+
+**How it was enciphered.** *Almost one letter per sign, with a few code words.* Each figure or sign stands for one letter: S = e, 7 = a, 4 = s, 6 = o, P = n. A small “a” written above adds an r (7 with an “a” above = “ar”), and a few letter groups stand for whole words: “crud” = *que* (that), “tip” = *duque* (duke). Passages open and close with ornamental words (“Amplius” … “cotidie”). The table was worked out from three letters of 1525 with their decipherment of the time; it reads others of 1523 and 1526 far above chance, but falls short of the threshold set beforehand.
+
+![A line of signs and figures and, below in red, the letter each one stands for](docs/img/1525_ejemplo.jpg)
+
+*The start of the cipher of the October 1525 letter. Below, what each sign stands for according to the 1525 table: “confeso que todo lo” (he confessed that all of it), the same as the gloss of the time written above it in the original. Photo: Biblioteca Nacional de España, MSS/20213/21, CC BY 4.0; cropped, with the values added.*
+
+> **A partial result.** Almost all these letters carry their decipherment of the time, so we are not the first to read them: they serve to work out the table and test it. The table taken from three letters of 1525 reads two others, of 1523 and 1526, far above chance, but falls short of the threshold set before looking. The letters without a decipherment, of July 1525 and May 1526, remain unread. Olga Kolosova studied the abbot's cipher in her thesis (2017), with letters of 1521 and 1522.
+
+➜ **[What is known](https://github.com/coforfe/cartas-najera-1523/blob/main/README.md#what-we-know)** · [See the key](https://github.com/coforfe/cartas-najera-1523/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-najera-1523/blob/main/README.md#recent-changes-and-conclusions) · [Entry on Cyphersolver (other letters by the abbot)](https://cyphersolver.com/solve/2876.html)
+
+[↑ All the letters](#all-the-letters)
+
+---
 
 <a id="carta-1524"></a>
 
@@ -935,7 +979,7 @@ In the middle of the war against France, Charles II gives confidential orders to
 
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Twelve of these nineteen letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610, the Gondomar letters of 1620, the Rome letter of 1580, the Briceño letter of 1645 and the Cárdenas letters of 1650 to them. When each one is finished we send the key and the reading there, so that others can check them. Sixteen now have an entry with their solution, with the letter of [Rome, 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), the letters of [Cárdenas, 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) and [Gondomar, 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), added on 27 and 28 December 2026. The Briceño letter of 1645 has been reported and is pending. The Fuensalida letters of 1690 belong to an open entry, without a solution: we sent them the two translations we found and the negative result. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Twelve of these twenty letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610, the Gondomar letters of 1620, the Rome letter of 1580, the Briceño letter of 1645 and the Cárdenas letters of 1650 to them. When each one is finished we send the key and the reading there, so that others can check them. Sixteen now have an entry with their solution, with the letter of [Rome, 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), the letters of [Cárdenas, 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) and [Gondomar, 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), added on 27 and 28 December 2026. The Briceño letter of 1645 has been reported and is pending. We have not sent the Abbot of Nájera's letters: their table has not passed its test; Cyphersolver lists [other letters by the abbot](https://cyphersolver.com/solve/2876.html), kept by the Real Academia de la Historia. The Fuensalida letters of 1690 belong to an open entry, without a solution: we sent them the two translations we found and the negative result. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
@@ -949,6 +993,7 @@ Their count is stricter than ours: a word only counts if the key gives it whole 
 
 What each letter says comes from its own study. The context is our summary, from general knowledge of the period and these supporting pages. What is inferred is marked as such.
 
+- **1523-1526:** [Battle of Pavia](https://en.wikipedia.org/wiki/Battle_of_Pavia) · [Girolamo Morone](https://it.wikipedia.org/wiki/Girolamo_Morone) · [O. Kolosova, tesis, 2017](http://hdl.handle.net/10550/66216)
 - **1524:** [Italian War of 1521-1526](https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526) · [Charles III, Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)
 - **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1536:** [Italian War of 1536-1538](https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538) · [Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)

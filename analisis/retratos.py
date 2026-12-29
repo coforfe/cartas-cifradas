@@ -3,6 +3,7 @@ CREDITOS: clave -> (autor y fecha es, autor y fecha en). La clave es la persona 
 
 J = ("Don Juan de Austria", "Don Juan de Austria", "recibe la carta", "Don John of Austria", "recipient")
 RETRATOS = {
+ "1525": [("Carlos V", "Carlos V", "recibe las cartas", "Charles V", "recipient")],
  "1530": [("Carlos V", "Carlos V", "escribe", "Charles V", "writer"),
   ("Delfín Francisco", "Francisco, el delfín", "rehén", "Francis, the Dauphin", "hostage"),
   ("Enrique II", "Enrique, futuro Enrique II", "rehén; aquí, ya rey", "Henry, the future Henry II", "hostage; here, already king"),

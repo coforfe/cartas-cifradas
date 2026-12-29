@@ -5,7 +5,7 @@ import importlib.util, pathlib, re, shutil, sys
 raiz = pathlib.Path(sys.argv[1]).resolve(); pedidas = sys.argv[2:]
 spec = importlib.util.spec_from_file_location("generar", raiz / "analisis/generar.py"); G = importlib.util.module_from_spec(spec); spec.loader.exec_module(G)
 
-CARPETAS = {"1524": "CartaVenecia1523", "1530": "CartaCarlosV1530", "1536": "CartaNieva1536", "1573": "CartaRoma1573", "1575-paris": "CartaParis1575", "1575-genova": "CartaGandia1575", "1580": "CartasZuniga1579", "1645": "CartaBriceno1645",
+CARPETAS = {"1525": "CartasNajera1521", "1524": "CartaVenecia1523", "1530": "CartaCarlosV1530", "1536": "CartaNieva1536", "1573": "CartaRoma1573", "1575-paris": "CartaParis1575", "1575-genova": "CartaGandia1575", "1580": "CartasZuniga1579", "1645": "CartaBriceno1645",
             "1605": "CartaSaboya1607", "1610": "CartaMilan1610", "1620": "CartaGondomar1620", "1624": "CartaLondres1624", "1629": "CartaAytona1629", "1632": "CartaLaxenburg1632", "1650": "CartasCardenas1650", "1675": "CartaAragon1675", "1687": "CartaLondres1687", "1690": "CartasFuensalida1688"}
 X = {"es": dict(h="Contexto histórico y personajes", ir="[Contexto y personajes](#contexto-histórico-y-personajes)", ir_a="**Ir a:** ",
         bio="*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*",

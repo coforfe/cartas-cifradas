@@ -3,6 +3,10 @@ CARTAS: carta -> biografía de cada nombre en negrita de «Quién es quién», e
 RETRATOS: persona de registro.json -> biografía."""
 
 BIO = {
+ 'girolamomorone': {'es': 'Girolamo Morone', 'it': 'Girolamo Morone'},
+ 'francesco2sforza': {'es': 'Francisco II Sforza', 'en': 'Francesco II Sforza'},
+ 'pescara': {'es': 'Fernando de Ávalos', 'en': "Fernando d'Ávalos"},
+ 'lannoy': {'es': 'Carlos de Lannoy', 'en': 'Charles de Lannoy, 1st Prince of Sulmona'},
  'Q2462528': {'es': 'Antonio de Velasco y Ayala', 'en': 'Antonio López de Ayala y Velasco, Count of Fuensalida'},
  'inocencio10': {'es': 'Inocencio X', 'en': 'Pope Innocent X'},
  'eugenio': {'es': 'Eugenio de Saboya', 'en': 'Prince Eugene of Savoy'},
@@ -98,6 +102,7 @@ BIO = {
 }
 
 CARTAS = {
+ '1525': [None, 'Q32500', 'girolamomorone', 'francesco2sforza', 'pescara', 'lannoy'],
  '1530': ['Q32500', 'Q6068802', 'Q936744', 'Q378825', 'Q132545', 'Q156045', 'Q356952', None, 'Q6777759'],
  '1524': [None, 'Q32500', 'borbon', 'claudia', 'fernando1'],
  '1536': ['Q110859558', 'Q6068802', 'Q80847', 'Q546413', 'Q1355746', 'Q555015', 'Q5392148', 'Q444189', 'Q129857'],

@@ -1,4 +1,4 @@
-# Cartas en clave, 1524-1690
+# Cartas en clave, 1523-1690
 
 [English](README.md) · **Español**
 
@@ -26,7 +26,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Diez de las dieciséis claves que hemos sacado nosotros salieron de cartas así; tres ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Once de las diecisiete claves que hemos sacado nosotros (la de Nájera, solo en parte) salieron de cartas así; tres ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -34,6 +34,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 | Fecha | Carta | De quién a quién | Asunto | Qué se lee | Solución en Cyphersolver |
 |:---:|:---|:---|:---|:---:|:---:|
+| 1523-1526 | [El abad de Nájera, entre Pavía y Morone](#carta-1525) | Fernando Marín, abad de Nájera, comisario del ejército imperial → Carlos V | Desde el ejército de Lombardía: Pavía, la paga de las tropas y la conjura de Morone | En parte: la tabla no llega al umbral | [Ver ficha](https://cyphersolver.com/solve/2876.html) |
 | 1524 | [Venecia, aliada a regañadientes](#carta-1524) | Alonso Sánchez, embajador en Venecia → Carlos V | Pedir a Venecia dinero y gente para defender Italia de Francia | Una entera; de la otra, un tercio | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524) |
 | 1530 | [Dos príncipes a cambio de un tesoro](#carta-1530) | Carlos V → el condestable de Castilla | Cómo cambiar a los hijos del rey de Francia por su rescate | Casi entera | [Ver ficha](https://cyphersolver.com/carlosv1530.html) |
 | 1536 | [El papel que había que quemar](#carta-1536) | El conde de Nieva → el condestable de Castilla (probable) | Un soborno de cien mil ducados y una guerra que empieza | Entera | [Ver ficha](https://cyphersolver.com/nieva1536.html) |
@@ -59,7 +60,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 - **Espías y correos secretos:** [¿Es de fiar el espía?](#carta-1573) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El correo secreto de Constantinopla](#carta-1632)
 - **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675)
 - **Roma y los papas:** [Inglaterra, Portugal y el subsidio del papa](#carta-1580) · [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632) · [Un papel francés para el papa](#carta-1645)
-- **La rivalidad con Francia:** [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632) · [Una cifra de tres números que aún no se lee](#carta-1690)
+- **La rivalidad con Francia:** [El abad de Nájera, entre Pavía y Morone](#carta-1525) · [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632) · [Una cifra de tres números que aún no se lee](#carta-1690)
 - **Inglaterra vista desde la embajada:** [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La república de Cromwell, semana a semana](#carta-1650) · [La rebelión que se veía venir](#carta-1687)
 - **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
@@ -70,18 +71,61 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 
 | Técnica | En qué consiste | Ejemplo | Cartas |
 |:---|:---|:---|:---:|
-| **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
+| **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1523-1526](#carta-1525) · [1536](#carta-1536) · [1632](#carta-1632) |
 | **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) |
-| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) |
+| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) |
 | **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
 ## Una a una
 
 *En «Quién es quién», cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<a id="carta-1525"></a>
+
+### 1523-1526 · El abad de Nájera, entre Pavía y Morone
+
+**Fernando Marín, abad de Nájera, comisario del ejército imperial** → **Carlos V**  
+*Milán, Pavía y Lodi, 1523-1526. MSS/20213/21, MSS/18697/46.*
+
+Cartas del comisario del ejército imperial en Lombardía a Carlos V. Lo delicado va en cifra: el cerco de Pavía en febrero de 1525, días antes de la batalla; el proceso de Girolamo Morone en octubre; la paga que se debía a las tropas.
+
+[![A la izquierda, renglones de cifra con signos y letras y una glosa entre líneas; a la derecha, en letra corriente, «Confesso que todo lo hauia fecho…»](docs/img/1525_najera.jpg)](https://github.com/coforfe/cartas-najera-1523/blob/main/README.es.md#lo-que-sabemos)
+
+*Carta de Milán, octubre de 1525. A la izquierda, la cifra, con una glosa de la época entre líneas; a la derecha, la hoja de «A Claro» con el mismo pasaje: la confesión de Morone. Foto: Biblioteca Nacional de España, MSS/20213/21, CC BY 4.0; recortada.*
+
+**Por qué se escribió.** En la guerra de 1521-1526 Carlos V y Francisco I se disputaban el ducado de Milán. El 24 de febrero de 1525 el ejército imperial derrotó a los franceses en Pavía y Francisco I cayó preso. Ese otoño, el canciller de Milán intentó volver contra el Emperador a su propio general, y en 1526 el papa, Venecia, Francia y el duque de Milán se unieron en la Liga de Cognac.
+
+**Qué preocupaba.** Mantener Lombardía con un ejército mal pagado y un duque del que no se fiaban. En octubre de 1525 el abad cuenta el proceso de Girolamo Morone, el canciller de Milán, que había tanteado al marqués de Pescara para que se volviera contra el Emperador. Según la hoja de claro, Morone confesó que todo lo había hecho «con saber y pratica y consentimiento del duque de milan», y que quería traer al ducado a Maximiliano Sforza, hermano del duque. En la misma carta, a las tropas se les debía «una paga entera».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe las cartas</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Fernando Marín**, abad de Nájera, comisario del ejército imperial en Lombardía.
+- *Recibe:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**, emperador y rey de España.
+- *Se menciona a:* **[Girolamo Morone](https://es.wikipedia.org/wiki/Girolamo_Morone)**, canciller del ducado de Milán, preso en octubre de 1525; **[Francesco II Sforza](https://es.wikipedia.org/wiki/Francisco_II_Sforza)**, duque de Milán; el **[marqués de Pescara](https://es.wikipedia.org/wiki/Fernando_de_%C3%81valos)**, general del ejército imperial; y el **[virrey de Nápoles](https://es.wikipedia.org/wiki/Carlos_de_Lannoy)**, Carlos de Lannoy.
+
+**Cómo se cifró.** *Casi una letra por signo, con algunas palabras en clave.* Cada cifra o signo vale una letra: S = e, 7 = a, 4 = s, 6 = o, P = n. Una «a» pequeña escrita encima añade una r (7 con «a» encima = «ar»), y unos pocos grupos de letras valen palabras enteras: «crud» = *que*, «tip» = *duque*. Los pasajes se abren y se cierran con palabras de adorno («Amplius» … «cotidie»). La tabla se sacó de tres cartas de 1525 con su descifrado de la época; lee otras de 1523 y 1526 muy por encima del azar, pero no llega al umbral fijado antes.
+
+![Un renglón de signos y cifras y, debajo en rojo, la letra que vale cada uno](docs/img/1525_ejemplo.jpg)
+
+*El principio de la cifra de la carta de octubre de 1525. Debajo, lo que vale cada signo según la tabla de 1525: «confeso que todo lo», lo mismo que la glosa de la época escrita encima en el original. Foto: Biblioteca Nacional de España, MSS/20213/21, CC BY 4.0; recortada y con los valores añadidos.*
+
+> **Un resultado parcial.** Casi todas estas cartas traen su descifrado de la época, así que no las leemos nosotros por primera vez: sirven para sacar la tabla y comprobarla. La tabla sacada de tres cartas de 1525 lee otras dos, de 1523 y 1526, muy por encima del azar, pero no llega al umbral fijado antes de mirar. Las cartas sin descifrado, de julio de 1525 y mayo de 1526, siguen sin leer. Olga Kolosova estudió la cifra del abad en su tesis (2017), con cartas de 1521 y 1522.
+
+➜ **[Qué se sabe](https://github.com/coforfe/cartas-najera-1523/blob/main/README.es.md#lo-que-sabemos)** · [Ver la clave](https://github.com/coforfe/cartas-najera-1523/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-najera-1523/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Ficha en Cyphersolver (otras cartas del abad)](https://cyphersolver.com/solve/2876.html)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
 
 <a id="carta-1524"></a>
 
@@ -935,7 +979,7 @@ En plena guerra contra Francia, Carlos II da órdenes reservadas a su gobernador
 
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Doce de estas diecinueve cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610, las de Gondomar de 1620, la de Roma de 1580, la de Briceño de 1645 y las de Cárdenas de 1650 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Dieciséis tienen ya ficha con su solución, con la de [Roma de 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), las de [Cárdenas de 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) y las de [Gondomar de 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), añadidas el 27 y el 28 de diciembre de 2026. La de Briceño de 1645 está avisada y pendiente. Las de Fuensalida de 1690 forman parte de una ficha abierta, sin solución: les enviamos las dos traducciones que encontramos y el resultado negativo. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Doce de estas veinte cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610, las de Gondomar de 1620, la de Roma de 1580, la de Briceño de 1645 y las de Cárdenas de 1650 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Dieciséis tienen ya ficha con su solución, con la de [Roma de 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), las de [Cárdenas de 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) y las de [Gondomar de 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), añadidas el 27 y el 28 de diciembre de 2026. La de Briceño de 1645 está avisada y pendiente. Las del abad de Nájera no las hemos enviado: su tabla no ha pasado la prueba; Cyphersolver tiene en su catálogo [otras cartas del abad](https://cyphersolver.com/solve/2876.html), que guarda la Real Academia de la Historia. Las de Fuensalida de 1690 forman parte de una ficha abierta, sin solución: les enviamos las dos traducciones que encontramos y el resultado negativo. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
@@ -949,6 +993,7 @@ Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da 
 
 Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nuestro, con datos generales de la época y estas páginas de apoyo. Lo inferido va señalado.
 
+- **1523-1526:** [Battle of Pavia](https://en.wikipedia.org/wiki/Battle_of_Pavia) · [Girolamo Morone](https://it.wikipedia.org/wiki/Girolamo_Morone) · [O. Kolosova, tesis, 2017](http://hdl.handle.net/10550/66216)
 - **1524:** [Italian War of 1521-1526](https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526) · [Charles III, Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)
 - **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1536:** [Italian War of 1536-1538](https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538) · [Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)

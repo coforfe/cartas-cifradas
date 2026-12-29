@@ -550,7 +550,7 @@ Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da
 
 **Por qué se escribió.** En la primavera de 1610 Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el tratado de Bruzolo, contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada.
 
-**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca. Por lo que se le promete, temía que lo entregaran al rey de Francia y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte, por miedo a que lo interceptaran.
+**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca, que estaba entonces en Francia. Por lo que se le promete, temía que lo entregaran al rey de Francia y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte: si lo cogían, el riesgo lo correría él.
 
 **Quién es quién**
 

@@ -550,7 +550,7 @@ One Carlos Roca has sent a man to court with a message. The king thanks him and 
 
 **Why it was written.** In the spring of 1610 Henry IV of France was preparing for war, and in April he signed the Treaty of Brussol with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing.
 
-**What was worrying them.** The letters do not say what Carlos Roca was offering. Judging by what he is promised, he feared being handed over to the King of France and being called to account by the Inquisition (inferred). The signed original stayed at court, for fear that it might be seized.
+**What was worrying them.** The letters do not say what Carlos Roca, who was then in France, was offering. Judging by what he is promised, he feared being handed over to the King of France and being called to account by the Inquisition (inferred). The signed original stayed at court: if it were seized, he would be the one at risk.
 
 **Who is who**
 

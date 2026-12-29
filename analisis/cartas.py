@@ -331,7 +331,7 @@ CARTAS = [
    pie="La segunda carta. A la izquierda, su copia en claro de la época; a la derecha, la cifra. Las dos empiezan «La copia de la carta de Su Magestad para Carlos Roca».",
    intro="Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da las gracias y le manda acudir al conde de Fuentes, gobernador de Milán, y contárselo todo. El otro papel es la respuesta a ese enviado, punto por punto: el rey protegerá a Roca, no lo entregará aunque lo pida el rey de Francia, y la Inquisición no le preguntará por lo que hizo fuera.",
    contexto="En la primavera de 1610 Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el tratado de Bruzolo, contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada.",
-   problema="Las cartas no dicen qué ofrecía Carlos Roca. Por lo que se le promete, temía que lo entregaran al rey de Francia y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte, por miedo a que lo interceptaran.",
+   problema="Las cartas no dicen qué ofrecía Carlos Roca, que estaba entonces en Francia. Por lo que se le promete, temía que lo entregaran al rey de Francia y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte: si lo cogían, el riesgo lo correría él.",
    personas=[
     ("Escribe", "**Felipe III**, rey de España."),
     ("Recibe", "**Carlos Roca**, de quien no hemos encontrado una biografía."),
@@ -348,7 +348,7 @@ CARTAS = [
    pie="The second letter. Left, its clear copy of the time; right, the cipher. Both begin “La copia de la carta de Su Magestad para Carlos Roca” (Copy of His Majesty's letter to Carlos Roca).",
    intro="One Carlos Roca has sent a man to court with a message. The king thanks him and tells him to go to the Count of Fuentes, governor of Milan, and tell him everything. The other paper is the answer to that envoy, point by point: the king will protect Roca, will not hand him over even if the King of France asks, and the Inquisition will not question him about what he did abroad.",
    contexto="In the spring of 1610 Henry IV of France was preparing for war, and in April he signed the Treaty of Brussol with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing.",
-   problema="The letters do not say what Carlos Roca was offering. Judging by what he is promised, he feared being handed over to the King of France and being called to account by the Inquisition (inferred). The signed original stayed at court, for fear that it might be seized.",
+   problema="The letters do not say what Carlos Roca, who was then in France, was offering. Judging by what he is promised, he feared being handed over to the King of France and being called to account by the Inquisition (inferred). The signed original stayed at court: if it were seized, he would be the one at risk.",
    personas=[
     ("Writer", "**Philip III**, King of Spain."),
     ("Recipient", "**Carlos Roca**, for whom we have found no biography."),

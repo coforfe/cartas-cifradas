@@ -916,7 +916,7 @@ In the middle of the war against France, Charles II gives confidential orders to
 </table>
 
 - *Writer:* **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**, from Madrid; countersigned by his secretary, don Alonso Carnero.
-- *Recipient:* the **Count of Fuensalida**, Governor and Captain General of the State of Milan (heading of the letter).
+- *Recipient:* the **[Count of Fuensalida](https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_de_Ayala_y_Velasco,_Count_of_Fuensalida)**, Governor and Captain General of the State of Milan (heading of the letter).
 - *Mentioned:* **[Prince Eugene](https://en.wikipedia.org/wiki/Prince_Eugene_of_Savoy)** of Savoy, in command of the imperial troops (inferred); the **[Duke of Savoy](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)**, Victor Amadeus II (inferred from the date).
 
 **How it was enciphered.** *Three-digit groups: syllables with homophones, whole words and nulls (inferred).* Each three-digit number seems to stand for a syllable, and the frequent syllables have several numbers; others stand for whole words (393 = “imperial”), one works as a plural (190 = “es”) and some mean nothing (382, 305 and 4). All this comes from a single letter with its translation, D.145. On the other letter with a translation, D.142, that table fails: it covers 23 % of its numbers and does no better than 1,000 shuffled tables. More letters are needed to read the system.

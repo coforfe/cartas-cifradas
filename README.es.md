@@ -916,7 +916,7 @@ En plena guerra contra Francia, Carlos II da órdenes reservadas a su gobernador
 </table>
 
 - *Escribe:* **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a)**, desde Madrid; refrenda su secretario, don Alonso Carnero.
-- *Recibe:* el **conde de Fuensalida**, gobernador y capitán general del Estado de Milán (encabezamiento de la carta).
+- *Recibe:* el **[conde de Fuensalida](https://es.wikipedia.org/wiki/Antonio_de_Velasco_y_Ayala)**, gobernador y capitán general del Estado de Milán (encabezamiento de la carta).
 - *Se menciona a:* el **[príncipe Eugenio](https://es.wikipedia.org/wiki/Eugenio_de_Saboya)** de Saboya, al mando de las tropas imperiales (inferido); el **[duque de Saboya](https://es.wikipedia.org/wiki/V%C3%ADctor_Amadeo_II_de_Saboya)**, Víctor Amadeo II (inferido por la fecha).
 
 **Cómo se cifró.** *Grupos de tres cifras: sílabas con homófonos, palabras enteras y nulos (inferido).* Cada número de tres cifras parece valer una sílaba, y las sílabas frecuentes tienen varios números; otros valen palabras enteras (393 = «imperial»), uno hace de plural (190 = «es») y algunos no valen nada (382, 305 y 4). Todo esto sale de una sola carta con su traducción, la D.145. Con la otra que tiene traducción, la D.142, esa tabla falla: cubre el 23 % de sus números y no acierta más que 1.000 tablas barajadas. Faltan cartas para leer el sistema.

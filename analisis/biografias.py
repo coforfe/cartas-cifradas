@@ -3,6 +3,7 @@ CARTAS: carta -> biografía de cada nombre en negrita de «Quién es quién», e
 RETRATOS: persona de registro.json -> biografía."""
 
 BIO = {
+ 'Q2462528': {'es': 'Antonio de Velasco y Ayala', 'en': 'Antonio López de Ayala y Velasco, Count of Fuensalida'},
  'inocencio10': {'es': 'Inocencio X', 'en': 'Pope Innocent X'},
  'eugenio': {'es': 'Eugenio de Saboya', 'en': 'Prince Eugene of Savoy'},
  'victoramadeo2': {'es': 'Víctor Amadeo II de Saboya', 'en': 'Victor Amadeus II of Sardinia'},
@@ -110,7 +111,7 @@ CARTAS = {
  '1620': ['bedmar', 'gondomar', 'Q34464', 'jacobo1', 'federico5', 'alberto', 'isabelclara', 'spinola'],
  '1624': ['Q2176092', 'Q371833', 'Q5480626'],
  '1645': ['felipe4', None, 'inocencio10'],
- '1690': ['Q36174', None, 'eugenio', 'victoramadeo2'],
+ '1690': ['Q36174', 'Q2462528', 'eugenio', 'victoramadeo2'],
  '1629': ['felipe4', 'aytona3', 'Q150599', 'fernando3', 'isabelclara', 'wallenstein'],
  '1632': ['Q5782092', 'Q615673', None, None, 'Q150599', 'Q3845070', 'Q131579', 'Q737533'],
  '1650': ['cardenas', 'infantado', 'cromwell', 'carlos2ing', 'ascham'],

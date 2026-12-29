@@ -4,15 +4,15 @@ G = "https://github.com/coforfe/"
 
 CARTAS = [
  dict(
-  id="1525", repo="cartas-najera-1523", lectura=None, img="1525_najera.jpg", mss="MSS/20213/21, MSS/18697/46", mss_en="MSS/20213/21, MSS/18697/46",
+  id="1525", repo="cartas-najera-1523", lectura="lectura_najera", img="1525_najera.jpg", mss="MSS/20213/21, MSS/18697/46", mss_en="MSS/20213/21, MSS/18697/46",
   es=dict(
    fecha="1523-1526", titulo="El abad de Nájera, entre Pavía y Morone", de="Fernando Marín, abad de Nájera, comisario del ejército imperial", a="Carlos V",
-   corto="Desde el ejército de Lombardía: Pavía, la paga de las tropas y la conjura de Morone", estado="En parte: la tabla no llega al umbral",
-   lect="README.es.md#lo-que-sabemos", leer="Qué se sabe", ficha_cy="Ficha en Cyphersolver (otras cartas del abad)", apartado="cambios-recientes-y-conclusiones",
+   corto="Desde el ejército de Lombardía: Pavía, la paga de las tropas y la conjura de Morone", estado="Casi todas, descifradas en la época; clave reconstruida",
+   ficha_cy="Ficha en Cyphersolver (otras cartas del abad)", apartado="cambios-recientes-y-conclusiones",
    datos="Milán, Pavía y Lodi, 1523-1526",
    alt="A la izquierda, renglones de cifra con signos y letras y una glosa entre líneas; a la derecha, en letra corriente, «Confesso que todo lo hauia fecho…»",
    pie="Carta de Milán, octubre de 1525. A la izquierda, la cifra, con una glosa de la época entre líneas; a la derecha, la hoja de «A Claro» con el mismo pasaje: la confesión de Morone.",
-   intro="Cartas del comisario del ejército imperial en Lombardía a Carlos V. Lo delicado va en cifra: el cerco de Pavía en febrero de 1525, días antes de la batalla; el proceso de Girolamo Morone en octubre; la paga que se debía a las tropas.",
+   intro="Cartas del comisario del ejército imperial en Lombardía a Carlos V. Lo delicado va en cifra: el cerco de Pavía en febrero de 1525, días antes de la batalla; el descontento del papa y las pagas atrasadas en julio; el proceso de Girolamo Morone en octubre; el consejo de hacer paz con Francia en mayo de 1526.",
    contexto="En la guerra de 1521-1526 Carlos V y Francisco I se disputaban el ducado de Milán. El 24 de febrero de 1525 el ejército imperial derrotó a los franceses en Pavía y Francisco I cayó preso. Ese otoño, el canciller de Milán intentó volver contra el Emperador a su propio general, y en 1526 el papa, Venecia, Francia y el duque de Milán se unieron en la Liga de Cognac.",
    problema="Mantener Lombardía con un ejército mal pagado y un duque del que no se fiaban. En octubre de 1525 el abad cuenta el proceso de Girolamo Morone, el canciller de Milán, que había tanteado al marqués de Pescara para que se volviera contra el Emperador. Según la hoja de claro, Morone confesó que todo lo había hecho «con saber y pratica y consentimiento del duque de milan», y que quería traer al ducado a Maximiliano Sforza, hermano del duque. En la misma carta, a las tropas se les debía «una paga entera».",
    personas=[
@@ -20,15 +20,15 @@ CARTAS = [
     ("Recibe", "**Carlos V**, emperador y rey de España."),
     ("Se menciona a", "**Girolamo Morone**, canciller del ducado de Milán, preso en octubre de 1525; **Francesco II Sforza**, duque de Milán; el **marqués de Pescara**, general del ejército imperial; y el **virrey de Nápoles**, Carlos de Lannoy."),
    ],
-   nota="**Un resultado parcial.** Casi todas estas cartas traen su descifrado de la época, así que no las leemos nosotros por primera vez: sirven para sacar la tabla y comprobarla. La tabla sacada de tres cartas de 1525 lee otras dos, de 1523 y 1526, muy por encima del azar, pero no llega al umbral fijado antes de mirar. Las cartas sin descifrado, de julio de 1525 y mayo de 1526, siguen sin leer. Olga Kolosova estudió la cifra del abad en su tesis (2017), con cartas de 1521 y 1522."),
+   nota="**Lo que es nuestro y lo que no.** Casi todas estas cartas traen su descifrado de la época. De los dos pasajes de julio de 1525 no hemos encontrado ninguna lectura anterior: «opinión hay que el Papa no está muy contento de la aprobación de la liga», y el ejército «está muy al cabo» si no se le paga. La de mayo de 1526 ya la resumió Pascual de Gayangos en 1873, desde una copia en claro que guarda la Real Academia de la Historia. El alfabeto de esta cifra lo publicó antes Olga Kolosova en su tesis (2017), con cartas de 1521 y 1522, y el nuestro coincide. La tabla pasa dos pruebas en cartas apartadas."),
   en=dict(
    fecha="1523-1526", titulo="The Abbot of Nájera, between Pavia and Morone", de="Fernando Marín, Abbot of Nájera, commissioner of the imperial army", a="Charles V",
-   corto="From the army in Lombardy: Pavia, the troops' pay and Morone's plot", estado="In part: the table falls short of the threshold",
-   lect="README.md#what-we-know", leer="What is known", ficha_cy="Entry on Cyphersolver (other letters by the abbot)", apartado="recent-changes-and-conclusions",
+   corto="From the army in Lombardy: Pavia, the troops' pay and Morone's plot", estado="Almost all deciphered at the time; key reconstructed",
+   ficha_cy="Entry on Cyphersolver (other letters by the abbot)", apartado="recent-changes-and-conclusions",
    datos="Milan, Pavia and Lodi, 1523-1526",
    alt="On the left, lines of cipher with signs and letters and a gloss between the lines; on the right, in ordinary handwriting, “Confesso que todo lo hauia fecho…”",
    pie="Letter from Milan, October 1525. On the left, the cipher, with a gloss of the time between the lines; on the right, the “A Claro” sheet with the same passage: Morone's confession.",
-   intro="Letters from the commissioner of the imperial army in Lombardy to Charles V. The sensitive parts are in cipher: the siege of Pavia in February 1525, days before the battle; the trial of Girolamo Morone in October; the pay owed to the troops.",
+   intro="Letters from the commissioner of the imperial army in Lombardy to Charles V. The sensitive parts are in cipher: the siege of Pavia in February 1525, days before the battle; the Pope's displeasure and the overdue pay in July; the trial of Girolamo Morone in October; the advice to make peace with France in May 1526.",
    contexto="In the war of 1521-1526 Charles V and Francis I fought over the Duchy of Milan. On 24 February 1525 the imperial army defeated the French at Pavia and Francis I was taken prisoner. That autumn the chancellor of Milan tried to turn the Emperor's own general against him, and in 1526 the Pope, Venice, France and the Duke of Milan joined in the League of Cognac.",
    problema="Holding Lombardy with a badly paid army and a duke nobody trusted. In October 1525 the abbot reports the trial of Girolamo Morone, the chancellor of Milan, who had sounded out the Marquis of Pescara about turning against the Emperor. According to the clear sheet, Morone confessed that he had done everything “with the knowledge, dealings and consent of the Duke of Milan”, and that he wanted to bring Maximilian Sforza, the duke's brother, back to the duchy. In the same letter, the troops were owed “a whole pay”.",
    personas=[
@@ -36,7 +36,7 @@ CARTAS = [
     ("Recipient", "**Charles V**, Emperor and King of Spain."),
     ("Mentioned", "**Girolamo Morone**, chancellor of the Duchy of Milan, arrested in October 1525; **Francesco II Sforza**, Duke of Milan; the **Marquis of Pescara**, general of the imperial army; and the **Viceroy of Naples**, Charles de Lannoy."),
    ],
-   nota="**A partial result.** Almost all these letters carry their decipherment of the time, so we are not the first to read them: they serve to work out the table and test it. The table taken from three letters of 1525 reads two others, of 1523 and 1526, far above chance, but falls short of the threshold set before looking. The letters without a decipherment, of July 1525 and May 1526, remain unread. Olga Kolosova studied the abbot's cipher in her thesis (2017), with letters of 1521 and 1522.")),
+   nota="**What is ours and what is not.** Almost all these letters carry their decipherment of the time. For the two passages of July 1525 we have found no earlier reading: “it is thought that the Pope is not very pleased with the approval of the league”, and the army “is close to its end” unless it is paid. The letter of May 1526 was summarised by Pascual de Gayangos in 1873, from a clear copy kept in the Real Academia de la Historia. The alphabet of this cipher was first published by Olga Kolosova in her thesis (2017), from letters of 1521 and 1522, and ours agrees with it. The table passes two tests on held-out letters.")),
  dict(
   id="1524", repo="cartas-venecia-1524", lectura=None, img="1524_venecia.jpg", mss="Mss/20214/42", mss_en="Mss/20214/42",
   es=dict(

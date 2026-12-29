@@ -5,12 +5,12 @@ AVISOS = "https://github.com/dbourdeau/cyphersolver/issues/"
 # id: ficha de la solución en Cyphersolver (su web; si aún no tiene página, la carpeta de su repositorio), aviso enviado, nombre de la técnica, explicación, texto alternativo y pie del ejemplo
 TECNICAS = {
  "1525": dict(ficha="https://cyphersolver.com/solve/2876.html", aviso=[], ver=dict(es="Otras cartas del abad", en="Other letters by the abbot"),
-  es=("Casi una letra por signo, con algunas palabras en clave",
-      "Cada cifra o signo vale una letra: S = e, 7 = a, 4 = s, 6 = o, P = n. Una «a» pequeña escrita encima añade una r (7 con «a» encima = «ar»), y unos pocos grupos de letras valen palabras enteras: «crud» = *que*, «tip» = *duque*. Los pasajes se abren y se cierran con palabras de adorno («Amplius» … «cotidie»). La tabla se sacó de tres cartas de 1525 con su descifrado de la época; lee otras de 1523 y 1526 muy por encima del azar, pero no llega al umbral fijado antes.",
+  es=("Varios signos por letra, con una lista de palabras en clave",
+      "Cada cifra o signo vale una letra: 7 = a, 4 = s, 6 = o, π = n, a° = r. Las letras frecuentes tienen varios signos, y más de cien grupos de letras valen palabras enteras: «crud» = *que*, «too» = *de*, «froo» = *mil*. Los pasajes se abren y se cierran con palabras de adorno («Amplius» … «cotidie»). La tabla se sacó de las cartas que traen su descifrado de la época y se comprobó en dos que se habían apartado.",
       "Un renglón de signos y cifras y, debajo en rojo, la letra que vale cada uno",
       "El principio de la cifra de la carta de octubre de 1525. Debajo, lo que vale cada signo según la tabla de 1525: «confeso que todo lo», lo mismo que la glosa de la época escrita encima en el original."),
-  en=("Almost one letter per sign, with a few code words",
-      "Each figure or sign stands for one letter: S = e, 7 = a, 4 = s, 6 = o, P = n. A small “a” written above adds an r (7 with an “a” above = “ar”), and a few letter groups stand for whole words: “crud” = *que* (that), “tip” = *duque* (duke). Passages open and close with ornamental words (“Amplius” … “cotidie”). The table was worked out from three letters of 1525 with their decipherment of the time; it reads others of 1523 and 1526 far above chance, but falls short of the threshold set beforehand.",
+  en=("Several signs per letter, with a list of code words",
+      "Each figure or sign stands for one letter: 7 = a, 4 = s, 6 = o, π = n, a° = r. Common letters have several signs, and more than a hundred letter groups stand for whole words: “crud” = *que* (that), “too” = *de* (of), “froo” = *mil* (thousand). Passages open and close with ornamental words (“Amplius” … “cotidie”). The table was worked out from the letters that carry their decipherment of the time and tested on two that had been set apart.",
       "A line of signs and figures and, below in red, the letter each one stands for",
       "The start of the cipher of the October 1525 letter. Below, what each sign stands for according to the 1525 table: “confeso que todo lo” (he confessed that all of it), the same as the gloss of the time written above it in the original.")),
  "1530": dict(ficha="https://cyphersolver.com/carlosv1530.html", aviso=[4158],

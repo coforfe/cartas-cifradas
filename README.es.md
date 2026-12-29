@@ -44,7 +44,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera | [Ver ficha](https://cyphersolver.com/gandia1575.html) |
 | 1580 | [Inglaterra, Portugal y el subsidio del papa](#carta-1580) | El marqués de Alcañices, en Roma → Felipe II | Qué se trata con Gregorio XIII: el legado, las jurisdicciones y una empresa contra Inglaterra | Descifrada en la época; clave reconstruida | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) |
 | 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | La mitad | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
-| 1610 | [Carlos Roca, bajo la protección del rey](#carta-1610) | Felipe III → Carlos Roca | El rey promete protección a Carlos Roca y lo manda al gobernador de Milán | Una entera; la otra, en parte | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
+| 1610 | [Carlos Roca, bajo la protección del rey](#carta-1610) | Felipe III → Carlos Roca | El rey promete protección a Carlos Roca y lo manda al gobernador de Milán | Una entera; la otra, casi entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) | El marqués de Bedmar y otros, desde Bruselas → el conde de Gondomar, embajador en Londres | Bruselas cuenta a Londres qué pasa con el ejército que va al Palatinado | Glosadas en la época; dos bloques más, leídos | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) |
 | 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España | Frases sueltas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [El Palatinado como moneda de cambio](#carta-1629) | Felipe IV → el marqués de Aytona, embajador en Flandes | Gracias al Emperador por su ayuda, y qué sacar del Palatinado | Una entera; de la otra, dos tercios | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
@@ -542,7 +542,7 @@ El papa ha estado muy grave. El duque de Saboya aconseja a su cuñado, el rey de
 **Felipe III** → **Carlos Roca**  
 *Valladolid, 10 de abril de 1610: dos cartas sobre el mismo asunto. Mss/775, ff. 294r-v y 296r-298v.*
 
-Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da las gracias y le manda acudir al conde de Fuentes, gobernador de Milán, y contárselo todo. Otra carta explica cómo recibirlo: tendrá la protección del rey y no lo entregarán.
+Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da las gracias y le manda acudir al conde de Fuentes, gobernador de Milán, y contárselo todo. El otro papel es la respuesta a ese enviado, punto por punto: el rey protegerá a Roca, no lo entregará aunque lo pida el rey de Francia, y la Inquisición no le preguntará por lo que hizo fuera.
 
 [![A la izquierda, una copia en letra corriente; a la derecha, la misma carta en números y sílabas](docs/img/1610_milan.jpg)](https://github.com/coforfe/cartas-milan-1610/blob/main/lectura_carta_milan_1610.md)
 
@@ -550,7 +550,7 @@ Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da
 
 **Por qué se escribió.** En la primavera de 1610 Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el tratado de Bruzolo, contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada.
 
-**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca. Por lo que se le promete, temía que lo entregaran, quizá a Francia, y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte, por miedo a que lo interceptaran.
+**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca. Por lo que se le promete, temía que lo entregaran al rey de Francia y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte, por miedo a que lo interceptaran.
 
 **Quién es quién**
 
@@ -561,7 +561,7 @@ Un tal Carlos Roca ha mandado a un hombre a la Corte con un recado. El rey le da
 </table>
 
 - *Escribe:* **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**, rey de España.
-- *Recibe:* **Carlos Roca** («Carles Roca» en la otra carta), de quien no hemos encontrado una biografía.
+- *Recibe:* **Carlos Roca**, de quien no hemos encontrado una biografía.
 - *Se menciona a:* el **[conde de Fuentes](https://es.wikipedia.org/wiki/Pedro_Enr%C3%ADquez_de_Acevedo)**, Pedro Enríquez de Acevedo, gobernador de Milán, que murió en julio de 1610; y el Emperador, «mi señor, que haya gloria», a quien sirvieron los antepasados de Roca.
 - *Firma la nota:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)**, secretario de Estado.
 

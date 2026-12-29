@@ -44,7 +44,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
 | 1580 | [England, Portugal and the pope's subsidy](#carta-1580) | The Marquis of Alcañices, in Rome → Philip II | Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England | Deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) |
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Half | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
-| 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other in part | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
+| 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other almost in full | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [Spínola's army and the King of England's son-in-law](#carta-1620) | The Marquis of Bedmar and others, from Brussels → the Count of Gondomar, ambassador in London | Brussels tells London what is happening with the army bound for the Palatinate | Glossed at the time; two more blocks read | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) |
 | 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [The Palatinate as a bargaining chip](#carta-1629) | Philip IV → the Marquis of Aytona, ambassador in Flanders | Thanks to the Emperor for his help, and what to get for the Palatinate | All of one; two thirds of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
@@ -542,7 +542,7 @@ The pope has been gravely ill. The Duke of Savoy advises his brother-in-law, the
 **Philip III** → **Carlos Roca**  
 *Valladolid, 10 April 1610: two letters on the same matter. Mss/775, ff. 294r-v and 296r-298v.*
 
-One Carlos Roca has sent a man to court with a message. The king thanks him and tells him to go to the Count of Fuentes, governor of Milan, and tell him everything. Another letter explains how to receive him: he will have the king's protection and will not be handed over.
+One Carlos Roca has sent a man to court with a message. The king thanks him and tells him to go to the Count of Fuentes, governor of Milan, and tell him everything. The other paper is the answer to that envoy, point by point: the king will protect Roca, will not hand him over even if the King of France asks, and the Inquisition will not question him about what he did abroad.
 
 [![Left, a copy in ordinary handwriting; right, the same letter in numbers and syllables](docs/img/1610_milan.jpg)](https://github.com/coforfe/cartas-milan-1610/blob/main/lectura_carta_milan_1610.en.md)
 
@@ -550,7 +550,7 @@ One Carlos Roca has sent a man to court with a message. The king thanks him and 
 
 **Why it was written.** In the spring of 1610 Henry IV of France was preparing for war, and in April he signed the Treaty of Brussol with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing.
 
-**What was worrying them.** The letters do not say what Carlos Roca was offering. Judging by what he is promised, he feared being handed over, perhaps to France, and being called to account by the Inquisition (inferred). The signed original stayed at court, for fear that it might be seized.
+**What was worrying them.** The letters do not say what Carlos Roca was offering. Judging by what he is promised, he feared being handed over to the King of France and being called to account by the Inquisition (inferred). The signed original stayed at court, for fear that it might be seized.
 
 **Who is who**
 
@@ -561,7 +561,7 @@ One Carlos Roca has sent a man to court with a message. The king thanks him and 
 </table>
 
 - *Writer:* **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**, King of Spain.
-- *Recipient:* **Carlos Roca** (“Carles Roca” in the other letter), for whom we have found no biography.
+- *Recipient:* **Carlos Roca**, for whom we have found no biography.
 - *Mentioned:* the **[Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes)**, Pedro Enríquez de Acevedo, governor of Milan, who died in July 1610; and the Emperor, “my lord, may he be in glory”, whom Roca's forebears served.
 - *Signs the note:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)** (in Spanish), secretary of state.
 

@@ -194,7 +194,7 @@ for L, t in T.items():
         a = d["a"]
         if a.split()[0] in ("El", "The", "Don") and not (L == "en" and a.startswith("Don")):
             a = a[0].lower() + a[1:]
-        o.append(f"| {d['fecha']} | [{d['titulo']}](#carta-{c['id']}) | {d['de']} {'↔' if d.get('mutua') else '→'} {a} | {d['corto']} | {d['estado']} | [{t['ver']}]({q.TECNICAS[c['id']]['ficha']}) |")
+        o.append(f"| {d['fecha']} | [{d['titulo']}](#carta-{c['id']}) | {d['de']} {'↔' if d.get('mutua') else '→'} {a} | {d['corto']} | {d['estado']} | [{q.TECNICAS[c['id']].get('ver', {}).get(L, t['ver'])}]({q.TECNICAS[c['id']]['ficha']}) |")
     o += ["", t["temas"], ""]
     for x in m.TEMAS:
         o.append(f"- **{x[L]}:** " + " · ".join(f"[{por_id[i]['titulo']}](#carta-{i})" for i in x["ids"]))

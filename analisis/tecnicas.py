@@ -4,7 +4,7 @@ AVISOS = "https://github.com/dbourdeau/cyphersolver/issues/"
 
 # id: ficha de la solución en Cyphersolver (su web; si aún no tiene página, la carpeta de su repositorio), aviso enviado, nombre de la técnica, explicación, texto alternativo y pie del ejemplo
 TECNICAS = {
- "1525": dict(ficha="https://cyphersolver.com/solve/2876.html", aviso=[4985], ver=dict(es="Otras cartas del abad", en="Other letters by the abbot"),
+ "1525": dict(ficha="https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525", aviso=[4985], otras=[dict(url="https://cyphersolver.com/solve/2876.html", es="Otras cartas del abad", en="Other letters by the abbot")],
   es=("Varios signos por letra, con una lista de palabras en clave",
       "Cada cifra o signo vale una letra: 7 = a, 4 = s, 6 = o, π = n, a° = r. Las letras frecuentes tienen varios signos, y más de cien grupos de letras valen palabras enteras: «crud» = *que*, «too» = *de*, «froo» = *mil*. Los pasajes se abren y se cierran con palabras de adorno («Amplius» … «cotidie»). La tabla se sacó de las cartas que traen su descifrado de la época y se comprobó en dos que se habían apartado.",
       "Un renglón de signos y cifras y, debajo en rojo, la letra que vale cada uno",

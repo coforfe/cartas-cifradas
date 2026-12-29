@@ -257,11 +257,11 @@ CARTAS = [
     ("Mentioned", "**Cardinal Giovanni Morone**, the pope's legate; **Philip II**; “those inside”, the new nobles, and “those outside”, the old ones."),
    ])),
  dict(
-  id="1580", repo="carta-roma-1580", lectura=None, img="1580_roma.jpg", mss="MSS/18181, h. 36-39", mss_en="MSS/18181, ff. 36-39",
+  id="1580", repo="carta-roma-1580", lectura="lectura_carta_1580", img="1580_roma.jpg", mss="MSS/18181, h. 36-39", mss_en="MSS/18181, ff. 36-39",
   es=dict(
    fecha="1580", titulo="Inglaterra, Portugal y el subsidio del papa", de="El marqués de Alcañices, en Roma", a="Felipe II",
    corto="Qué se trata con Gregorio XIII: el legado, las jurisdicciones y una empresa contra Inglaterra", estado="Descifrada en la época; clave reconstruida",
-   lect="README.es.md#qué-dice-en-español-y-en-inglés", leer="Leer qué dice", apartado="cambios-recientes-y-conclusiones",
+   apartado="cambios-recientes-y-conclusiones",
    datos="Roma, 3 de octubre de 1580 (en la carta y en el sobrescrito); recibida en Badajoz el 6 de noviembre",
    alt="A la izquierda, renglones de números con marcas; a la derecha, en letra corriente, «Acerca del sentimiento acerca del tratamiento del legado…»",
    pie="A la izquierda, el principio de la cifra (h. 36v); a la derecha, el descifrado que hizo la secretaría del Rey, en hoja aparte (h. 37r).",
@@ -271,12 +271,12 @@ CARTAS = [
    personas=[
     ("Escribe", "don **Álvaro de Borja, marqués de Alcañices**, en Roma por encargo de Felipe II (firma y sobrescrito)."),
     ("Recibe", "**Felipe II**."),
-    ("Se menciona a", "**Gregorio XIII**; su hijo **Jacobo Boncompagni**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, Ruy Gómez de Silva, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey."),
+    ("Se menciona a", "**Gregorio XIII**; su hijo **Jacobo Boncompagni**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, **Juan (João) Gómez de Silva**, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey; su pariente **Ruy Gómez de Silva**, príncipe de Éboli, ya muerto; y **don Antonio**, prior de Crato, el otro pretendiente a la corona de Portugal."),
    ]),
   en=dict(
    fecha="1580", titulo="England, Portugal and the pope's subsidy", de="The Marquis of Alcañices, in Rome", a="Philip II",
    corto="Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England", estado="Deciphered at the time; key reconstructed",
-   lect="README.md#what-it-says-in-spanish-and-english", leer="Read what it says", apartado="recent-changes-and-conclusions",
+   apartado="recent-changes-and-conclusions",
    datos="Rome, 3 October 1580 (in the letter and in the endorsement); received at Badajoz on 6 November",
    alt="On the left, lines of numbers with marks; on the right, in ordinary handwriting, «Acerca del sentimiento acerca del tratamiento del legado…»",
    pie="Left, the beginning of the cipher (f. 36v); right, the decipherment made by the King's secretariat, on a separate sheet (f. 37r).",
@@ -286,7 +286,7 @@ CARTAS = [
    personas=[
     ("Writer", "don **Álvaro de Borja, Marquis of Alcañices**, in Rome on Philip II's business (signature and endorsement)."),
     ("Recipient", "**Philip II**."),
-    ("Mentioned", "**Gregory XIII**; his son **Giacomo Boncompagni**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, Ruy Gómez de Silva, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand."),
+    ("Mentioned", "**Gregory XIII**; his son **Giacomo Boncompagni**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, **Juan (João) Gómez de Silva**, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand; his kinsman **Ruy Gómez de Silva**, Prince of Éboli, already dead; and **Don António**, Prior of Crato, the other claimant to the crown of Portugal."),
    ])),
  dict(
   id="1605", repo="carta-saboya-1607", lectura="lectura_carta_saboya_1607", img="1605_saboya.jpg", mss="Mss/1492, f. 299", mss_en="Mss/1492, f. 299",

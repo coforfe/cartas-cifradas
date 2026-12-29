@@ -453,7 +453,7 @@ Philip II's envoys have at last left Genoa and brought the pope's legate away wi
 
 Philip II has just taken Portugal. From Rome, his envoy tells him what is being discussed with the pope, and the most delicate part goes in cipher.
 
-[![On the left, lines of numbers with marks; on the right, in ordinary handwriting, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#what-it-says-in-spanish-and-english)
+[![On the left, lines of numbers with marks; on the right, in ordinary handwriting, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/lectura_carta_1580.en.md)
 
 *Left, the beginning of the cipher (f. 36v); right, the decipherment made by the King's secretariat, on a separate sheet (f. 37r). Photo: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; cropped.*
 
@@ -471,7 +471,7 @@ Philip II has just taken Portugal. From Rome, his envoy tells him what is being 
 
 - *Writer:* don **Álvaro de Borja, Marquis of Alcañices**, in Rome on Philip II's business (signature and endorsement).
 - *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
-- *Mentioned:* **[Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII)**; his son **[Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni)**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, Ruy Gómez de Silva, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand.
+- *Mentioned:* **[Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII)**; his son **[Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni)**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, **[Juan (João) Gómez de Silva](https://fuggerzeitungen.univie.ac.at/en/personen/gomes-da-silva-joao)**, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand; his kinsman **[Ruy Gómez de Silva](https://en.wikipedia.org/wiki/Ruy_G%C3%B3mez_de_Silva,_1st_Prince_of_%C3%89boli)**, Prince of Éboli, already dead; and **[Don António](https://en.wikipedia.org/wiki/Ant%C3%B3nio,_Prior_of_Crato)**, Prior of Crato, the other claimant to the crown of Portugal.
 
 **How it was enciphered.** *Three-piece syllables: a number, a mark after it and another above.* The number gives the consonant that opens the syllable, a mark after it gives the vowel and another above, the closing consonant: 24 with a tail is “to”; with a cross, “ta”; 16 with a loop, “mi”; an angle above adds an n. Bare numbers are vowels, and some words have signs of their own, such as 72 with a cross above, “Portugal”. It is the same idea as the Rome letter of 1573, with another table. The key came from the period decipherment and was checked on a held-out paragraph: it reads 59.5 % of its letters, and shuffled tables 16.5 % at most.
 
@@ -479,7 +479,7 @@ Philip II has just taken Portugal. From Rome, his envoy tells him what is being 
 
 *Second line of the cipher: “tratamiento del legado, sino toda satisfación” (the treatment of the legate, but full satisfaction). In red, what the key gives: 1H, which it reads “gal”, here stands for “ga”. Photo: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; cropped, with the values added.*
 
-➜ **[Read what it says](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#what-it-says-in-spanish-and-english)** · [See the key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#recent-changes-and-conclusions) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4779)
+➜ **[Read the letter](https://github.com/coforfe/carta-roma-1580/blob/main/lectura_carta_1580.en.md)** · [See the key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#recent-changes-and-conclusions) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4779)
 
 [↑ All the letters](#all-the-letters)
 

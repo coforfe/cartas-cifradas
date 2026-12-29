@@ -453,7 +453,7 @@ Los enviados de Felipe II han salido por fin de Génova y se han llevado al lega
 
 Felipe II acaba de hacerse con Portugal. Desde Roma, su enviado le cuenta lo que se trata con el papa, y lo más delicado va en cifra.
 
-[![A la izquierda, renglones de números con marcas; a la derecha, en letra corriente, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)
+[![A la izquierda, renglones de números con marcas; a la derecha, en letra corriente, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/1580_roma.jpg)](https://github.com/coforfe/carta-roma-1580/blob/main/lectura_carta_1580.md)
 
 *A la izquierda, el principio de la cifra (h. 36v); a la derecha, el descifrado que hizo la secretaría del Rey, en hoja aparte (h. 37r). Foto: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; recortada.*
 
@@ -471,7 +471,7 @@ Felipe II acaba de hacerse con Portugal. Desde Roma, su enviado le cuenta lo que
 
 - *Escribe:* don **Álvaro de Borja, marqués de Alcañices**, en Roma por encargo de Felipe II (firma y sobrescrito).
 - *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
-- *Se menciona a:* **[Gregorio XIII](https://es.wikipedia.org/wiki/Gregorio_XIII)**; su hijo **[Jacobo Boncompagni](https://es.wikipedia.org/wiki/Giacomo_Boncompagni)**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, Ruy Gómez de Silva, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey.
+- *Se menciona a:* **[Gregorio XIII](https://es.wikipedia.org/wiki/Gregorio_XIII)**; su hijo **[Jacobo Boncompagni](https://es.wikipedia.org/wiki/Giacomo_Boncompagni)**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, **[Juan (João) Gómez de Silva](https://fuggerzeitungen.univie.ac.at/en/personen/gomes-da-silva-joao)**, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey; su pariente **[Ruy Gómez de Silva](https://es.wikipedia.org/wiki/Ruy_G%C3%B3mez_de_Silva)**, príncipe de Éboli, ya muerto; y **[don Antonio](https://es.wikipedia.org/wiki/Antonio,_prior_de_Crato)**, prior de Crato, el otro pretendiente a la corona de Portugal.
 
 **Cómo se cifró.** *Sílabas de tres piezas: un número, una marca detrás y otra encima.* El número da la consonante con que empieza la sílaba, una marca detrás da la vocal y otra encima, la consonante final: 24 con cola es «to»; con cruz, «ta»; 16 con lazo, «mi»; un ángulo encima añade una n. Los números solos son vocales, y algunas palabras tienen signo propio, como 72 con cruz encima, «Portugal». Es la misma idea que la carta de Roma de 1573, con otra tabla. La clave salió del descifrado de la época y se comprobó en un párrafo apartado: lee el 59,5 % de sus letras, y las tablas barajadas, el 16,5 % como mucho.
 
@@ -479,7 +479,7 @@ Felipe II acaba de hacerse con Portugal. Desde Roma, su enviado le cuenta lo que
 
 *Segundo renglón de la cifra: «tratamiento del legado, sino toda satisfación». En rojo, lo que da la clave: el 1H, que lee «gal», aquí vale «ga». Foto: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; recortada y con los valores añadidos.*
 
-➜ **[Leer qué dice](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Solución en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4779)
+➜ **[Leer la carta](https://github.com/coforfe/carta-roma-1580/blob/main/lectura_carta_1580.md)** · [Ver la clave](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Solución en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4779)
 
 [↑ Todas las cartas](#todas-las-cartas)
 

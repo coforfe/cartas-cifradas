@@ -94,6 +94,7 @@ BIO = {
  'Q5992806': {'en': 'Ignatius White'},
  'Q6068802': {'es': 'Pedro Fernández de Velasco y Tovar', 'en': 'Pedro Fernández de Velasco, 3rd Duke of Frías'},
  'Q6069853': {'es': 'Pedro Portocarrero y Aragón'},
+ 'Q4894465': {'es': 'Pedro Antonio de Aragón', 'en': 'Pedro Antonio de Aragón'},
  'Q615673': {'es': 'Gaspar de Borja y Velasco', 'en': 'Gaspar de Borja y Velasco'},
  'Q617259': {'es': 'Ducado de Gandía', 'en': 'Duchy of Gandía', 'titulo': True},
  'Q6299717': {'es': 'Juan Fernández Pacheco y Toledo', 'en': 'Juan Fernandez Pacheco, 5th Duke of Escalona'},
@@ -127,7 +128,7 @@ CARTAS = {
  '1629': ['felipe4', 'aytona3', 'Q150599', 'fernando3', 'isabelclara', 'wallenstein'],
  '1632': ['Q5782092', 'Q615673', None, None, 'Q150599', 'Q3845070', 'Q131579', 'Q737533'],
  '1650': ['cardenas', 'infantado', 'cromwell', 'carlos2ing', 'ascham'],
- '1675': ['Q3367747', 'Q6069853', 'Q36174', 'Q442594', 'Q5445009', 'Q5867218', 'Q141204388', 'Q3067105', 'Q2065844', 'Q2540320'],
+ '1675': ['Q3367747', 'Q6069853', 'Q4894465', 'Q36174', 'Q442594', 'Q5445009', 'Q5867218', 'Q141204388', 'Q3067105', 'Q2065844', 'Q2540320'],
  '1687': ['Q2066763', 'Q5677096', 'Q126188', 'Q232475', None, 'Q5992806', 'Q55676954', 'Q57623'],
 }
 

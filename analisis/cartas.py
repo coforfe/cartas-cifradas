@@ -373,7 +373,7 @@ CARTAS = [
     ("Recibe", "el **conde de Gondomar**, Diego Sarmiento de Acuña, embajador en Londres; la copia de la carta del 5 de agosto va dirigida a **Felipe III**."),
     ("Se menciona a", "**Jacobo I** de Inglaterra; su yerno **Federico V**, el elector palatino; «Sus Altezas», el **archiduque Alberto** e **Isabel Clara Eugenia**; y el **duque Maximiliano de Baviera**, jefe de la Liga Católica."),
    ],
-   nota="**Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y ha pasado tres pruebas con la predicción sellada. Tras las dos primeras leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %. Comparada después con la clave impresa de [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), coinciden 88 de 102 valores de letras y sílabas; leída con las dos juntas, la traducción sale al 81 %."),
+   nota="**Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y ha pasado cuatro pruebas con la predicción sellada. Tras las dos primeras leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %. Comparada después con la clave impresa de [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), coinciden 88 de 102 valores de letras y sílabas; leída con las dos juntas, la traducción sale al 81 %."),
   en=dict(
    fecha="1620", titulo="Spínola's army and the King of England's son-in-law", de="The Marquis of Bedmar, Ambrogio Spínola and others, from Brussels", a="The Count of Gondomar, ambassador in London",
    corto="Brussels tells London what is happening with the army bound for the Palatinate", estado="Glossed at the time; four more letters read",
@@ -389,7 +389,7 @@ CARTAS = [
     ("Recipient", "the **Count of Gondomar**, Diego Sarmiento de Acuña, ambassador in London; the copy of the letter of 5 August is addressed to **Philip III**."),
     ("Mentioned", "**James I** of England; his son-in-law **Frederick V**, the Elector Palatine; “Their Highnesses”, **Archduke Albert** and **Isabella Clara Eugenia**; and **Maximilian of Bavaria**, head of the Catholic League."),
    ],
-   nota="**A translation of the time that confirms it.** The key comes from the glosses of Gondomar's secretariat and has passed three tests with the prediction sealed. After the first two we read Bedmar's letter to the King, which has no gloss, and its translation turned up two pages further on. The key, untouched and without having seen that text, recovers 70% of its letters; 200 shuffled keys, 19%. Compared afterwards with the printed key of [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), 88 of 102 letter and syllable values agree; read with both together, the translation comes out at 81%.")),
+   nota="**A translation of the time that confirms it.** The key comes from the glosses of Gondomar's secretariat and has passed four tests with the prediction sealed. After the first two we read Bedmar's letter to the King, which has no gloss, and its translation turned up two pages further on. The key, untouched and without having seen that text, recovers 70% of its letters; 200 shuffled keys, 19%. Compared afterwards with the printed key of [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), 88 of 102 letter and syllable values agree; read with both together, the translation comes out at 81%.")),
  dict(
   id="1624", repo="carta-londres-1624", lectura="lectura_carta_1624", img="1624_londres.jpg", mss="Mss/9373, ff. 235-236v", mss_en="Mss/9373, ff. 235-236v",
   es=dict(
@@ -553,35 +553,37 @@ CARTAS = [
     ("Mentioned", "**Oliver Cromwell**, from the Scottish campaign of 1650 to the dissolution of Parliament in 1653; **Charles II**, king in Scotland; **Anthony Ascham**, the English resident killed in Madrid in 1650; the “tyrant of Portugal”, John IV of Braganza; Mazarin; the Dutch deputies; the Portuguese envoys."),
    ])),
  dict(
-  id="1675", repo="cartas-aragon-1675", lectura="lectura_cartas_aragon_1675", img="1675_aragon.jpg", mss="Mss/2043, ff. 28-52, 72-73 y 660", mss_en="Mss/2043, ff. 28-52, 72-73 and 660",
+  id="1675", repo="cartas-aragon-1675", lectura="lectura_cartas_aragon_1675", img="1675_aragon.jpg", mss="Mss/2043, ff. 28-52, 72-73 y, sueltas, del 79 al 675", mss_en="Mss/2043, ff. 28-52, 72-73 and, scattered, from 79 to 675",
   es=dict(
-   fecha="Hacia 1675", titulo="Conspirar en torno a un rey de catorce años", de="El cardenal Pascual de Aragón", a="El conde de Medellín", mutua=True,
-   corto="Quién mandará cuando Carlos II sea mayor de edad", estado="Casi todo",
-   datos="sin fecha; los dos primeros papeles parecen de finales de octubre de 1675 (inferido)",
+   fecha="1675-1677", titulo="Conspirar en torno a un rey de catorce años", de="El cardenal Pascual de Aragón", a="El conde de Medellín, D. Pedro de Aragón y el duque de Segorbe", mutua=True,
+   mas=[("Las trece cartas sin copia", "lectura_trece_cartas_1675_1677.md")],
+   corto="Quién manda en la corte de Carlos II: Valenzuela o don Juan José de Austria", estado="Casi todo; trece cartas, en borrador",
+   datos="los primeros papeles no llevan fecha; los dos primeros parecen de finales de octubre de 1675 (inferido). Las trece cartas sin copia van de diciembre de 1675 a marzo de 1677",
    alt="Arriba, renglones de números y signos; debajo, el mismo texto en castellano",
    pie="Arriba, la cifra. Debajo, la copia en claro que se hizo en la época. Los recuadros marcan el mismo principio: «He visto lo que V. E. me dice, y yo he…».",
-   intro="Papeles cruzados entre dos hombres de la corte. En los primeros preparan la llegada del cardenal a Madrid para apoyar al rey. En los siguientes, el plan ha fracasado (inferido).",
+   intro="Primero, papeles cruzados entre dos hombres de la corte. En los del principio preparan la llegada del cardenal a Madrid para apoyar al rey; en los siguientes, el plan ha fracasado (inferido).\n\nDespués, **trece cartas a las que no hemos encontrado copia en claro**: once del cardenal a su hermano D. Pedro y dos cruzadas con el duque de Segorbe. En el invierno de 1675 a 1676 teme que vuelva Valenzuela y comenta con quién casar al rey. En marzo de 1677 ya manda don Juan José de Austria: el cardenal cuenta lo mal que tratan a la reina madre y se queja de que lo usan «como correo». Esta lectura es un borrador de un solo lector, y el pliegue del tomo tapa algunos finales de renglón.",
    contexto="Carlos II cumplía catorce años el 6 de noviembre de 1675, y con eso acababa la regencia de su madre, Mariana de Austria. Muchos nobles querían apartar al favorito de la reina, Fernando de Valenzuela, y traer a don Juan José de Austria, hermanastro del rey. Don Juan llegó a palacio ese mismo día y tuvo que marcharse.",
    problema="La voluntad del rey: «de su constancia pende el todo». Había que ganarse a su maestro y a su confesor, y moverse sin que nadie se enterase. En los papeles posteriores ya triunfa Valenzuela, a los obispos les piden dinero y el cardenal confiesa que todo es «cosa vergonzosa».",
    personas=[
-    ("Escriben y reciben", "**Pascual de Aragón**, cardenal y arzobispo de Toledo, y el **conde de Medellín**, que atiende al rey en palacio."),
+    ("Escriben y reciben", "**Pascual de Aragón**, cardenal y arzobispo de Toledo; el **conde de Medellín**, que atiende al rey en palacio; **D. Pedro Antonio de Aragón**, hermano del cardenal; y el «duque de Segorbe», que no hemos identificado: D. Pedro reclamaba ese título, pero no hemos comprobado si es él."),
     ("Se menciona a", "**Carlos II**; **don Juan José de Austria**, distinto del don Juan de Austria de Lepanto; **Fernando de Valenzuela**; el maestro del rey, **Francisco Ramos del Manzano**; el confesor; «don **Pedro Fernández**», quizá el secretario Fernández del Campo; y los duques de **Medinaceli**, **Osuna** y **Alburquerque**."),
    ],
-   nota="**Trabajo anterior.** Brice Dudout publicó antes una clave parcial de esta cifra. El propio tomo guarda copias en claro de la época de casi todos estos papeles."),
+   nota="**Trabajo anterior.** Brice Dudout publicó antes una clave parcial de esta cifra. El propio tomo guarda copias en claro, hechas en la época, de los papeles cruzados con Medellín. De las trece cartas sin copia, una (f. 660r) ya la había leído casi entera Cyphersolver, con nuestra clave; de las otras doce no hemos encontrado ninguna lectura anterior."),
   en=dict(
-   fecha="About 1675", titulo="Plotting around a fourteen-year-old king", de="Cardinal Pascual de Aragón", a="The Count of Medellín", mutua=True,
-   corto="Who will rule when Charles II comes of age", estado="Almost all",
-   datos="undated; the first two papers seem to be from late October 1675 (inferred)",
+   fecha="1675-1677", titulo="Plotting around a fourteen-year-old king", de="Cardinal Pascual de Aragón", a="The Count of Medellín, Don Pedro de Aragón and the Duke of Segorbe", mutua=True,
+   mas=[("The thirteen letters with no copy", "lectura_trece_cartas_1675_1677.en.md")],
+   corto="Who rules at the court of Charles II: Valenzuela or Don Juan José of Austria", estado="Almost all; thirteen letters, in draft",
+   datos="the first papers are undated; the first two seem to be from late October 1675 (inferred). The thirteen letters with no copy run from December 1675 to March 1677",
    alt="Above, lines of numbers and signs; below, the same text in Spanish",
    pie="Above, the cipher. Below, the copy in clear made at the time. The boxes mark the same beginning: “I have seen what Your Excellency tells me, and I have…”.",
-   intro="Papers exchanged by two men of the court. In the first ones they are preparing the cardinal's arrival in Madrid to support the king. In the later ones the plan has failed (inferred).",
+   intro="First, papers exchanged by two men of the court. In the earliest they are preparing the cardinal's arrival in Madrid to support the king; in the next ones the plan has failed (inferred).\n\nThen, **thirteen letters for which we have found no copy in clear**: eleven from the cardinal to his brother Don Pedro, and two exchanged with the Duke of Segorbe. In the winter of 1675 to 1676 he fears that Valenzuela may return and discusses whom the king should marry. By March 1677 Don Juan José of Austria is in power: the cardinal tells how badly the queen mother is treated and complains that he is used “as a courier”. This reading is a draft by a single reader, and the fold of the volume hides some line ends.",
    contexto="Charles II turned fourteen on 6 November 1675, which ended the regency of his mother, Mariana of Austria. Many nobles wanted to remove the queen's favourite, Fernando de Valenzuela, and bring in Don Juan José of Austria, the king's half-brother. Don Juan came to the palace that very day and had to leave.",
    problema="The king's will: “everything hangs on his constancy”. They had to win over his tutor and his confessor, and to move without anyone finding out. In the later papers Valenzuela is triumphant, the bishops are being asked for money, and the cardinal confesses that it is all “a shameful thing”.",
    personas=[
-    ("Writers and recipients", "**Pascual de Aragón**, cardinal and Archbishop of Toledo, and the **Count of Medellín**, who attends the king in the palace."),
+    ("Writers and recipients", "**Pascual de Aragón**, cardinal and Archbishop of Toledo; the **Count of Medellín**, who attends the king in the palace; **Don Pedro Antonio de Aragón**, the cardinal's brother; and the “Duke of Segorbe”, whom we have not identified: Don Pedro claimed that title, but we have not checked whether it is he."),
     ("Mentioned", "**Charles II**; **Don Juan José of Austria**, not the Don John of Austria of Lepanto; **Fernando de Valenzuela**; the king's tutor, **Francisco Ramos del Manzano**; the confessor; “don **Pedro Fernández**”, perhaps the secretary Fernández del Campo; and the dukes of **Medinaceli**, **Osuna** and **Alburquerque**."),
    ],
-   nota="**Earlier work.** Brice Dudout published a partial key to this cipher before us. The volume itself keeps copies in clear, made at the time, of almost all these papers.")),
+   nota="**Earlier work.** Brice Dudout published a partial key to this cipher before us. The volume itself keeps copies in clear, made at the time, of the papers exchanged with Medellín. Of the thirteen letters with no copy, one (f. 660r) had already been read almost whole by Cyphersolver, with our key; of the other twelve we have found no earlier reading.")),
  dict(
   id="1687", repo="carta-londres-1687", lectura="lectura_carta_1687", img="1687_londres.jpg", mss="Mss/9400, ff. 20-26v", mss_en="Mss/9400, ff. 20-26v",
   es=dict(

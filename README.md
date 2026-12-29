@@ -10,6 +10,8 @@ A royal ransom, a paper that should have been burned, a spy nobody trusts, a dyi
 
 This page gathers the ones we have read so far, and one that still cannot be read, in historical order. For each one we tell **why it was written**, **what was worrying the Court**, **who is who** and **which technique was used to hide it**, with a link to the full reading.
 
+**Sister page:** [Notices in cipher in the Spanish press before the Civil War](https://github.com/coforfe/anuncios-en-clave/blob/main/README.md), disguised messages that were published in the newspapers, in plain sight.
+
 **Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)
 
 > **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain, except the Cárdenas, Briceño and Fuensalida letters, which are kept by the Archivo Histórico de la Nobleza.
@@ -51,7 +53,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
 | 1645 | [A French paper for the pope](#carta-1645) | Philip IV → Antonio Briceño Ronquillo, in Rome | How to show Innocent X that France does not want peace | Deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) |
 | 1650-1653 | [Cromwell's republic, week by week](#carta-1650) | Alonso de Cárdenas, ambassador in London → the Duke of the Infantado | Scotland, Portugal, France and the war with Holland, seen from London | Deciphered at the time; two keys reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) |
-| About 1675 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín | Who will rule when Charles II comes of age | Almost all | [See entry](https://cyphersolver.com/aragon1676.html) |
+| 1675-1677 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín, Don Pedro de Aragón and the Duke of Segorbe | Who rules at the court of Charles II: Valenzuela or Don Juan José of Austria | Almost all; thirteen letters, in draft | [See entry](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all | [See entry](https://cyphersolver.com/ronquillo1687.html) |
 | 1690 | [A three-digit cipher that cannot yet be read](#carta-1690) | Charles II → the Count of Fuensalida, Governor of Milan | The war in Piedmont: the imperial troops, the Duke of Savoy and the soldiers' bread | Unread: the table fails the test | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) |
 
@@ -609,13 +611,13 @@ The ambassador in London received from Brussels the news of the army Spínola wa
 - *Recipient:* the **[Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)**, Diego Sarmiento de Acuña, ambassador in London; the copy of the letter of 5 August is addressed to **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**.
 - *Mentioned:* **[James I](https://en.wikipedia.org/wiki/James_VI_and_I)** of England; his son-in-law **[Frederick V](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate)**, the Elector Palatine; “Their Highnesses”, **[Archduke Albert](https://en.wikipedia.org/wiki/Albert_VII_of_Austria)** and **[Isabella Clara Eugenia](https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia)**; and **[Maximilian of Bavaria](https://en.wikipedia.org/wiki/Maximilian_I,_Elector_of_Bavaria)**, head of the Catholic League.
 
-**How it was enciphered.** *Syllables swapped or reversed, numbers and a list of words.* One syllable is written and another with the same vowel is read: “fan, fen, fin” are “sa, se, si”, and “gan, gen, gon” are “ta, te, to”. Others are reversed: “os” is “no” and “as” “na”. Single letters are written as numbers, several for the commonest ones (10, 12 and 13 are “a”), and some words have a three-digit number: 446 is “venecianos” (Venetians) and 177 “rey” (king). Gondomar's secretariat wrote in the margin what the cipher said; from those glosses we built the key, which passed two tests with the prediction sealed. It is the *general cipher* of 1620, whose key José Luis Rodríguez Gómez had already published (*Avisos* 98, 2022); we learnt of it afterwards.
+**How it was enciphered.** *Syllables swapped or reversed, numbers and a list of words.* One syllable is written and another with the same vowel is read: “fan, fen, fin” are “sa, se, si”, and “gan, gen, gon” are “ta, te, to”. Others are reversed: “os” is “no” and “as” “na”. Single letters are written as numbers, several for the commonest ones (10, 12 and 13 are “a”), and some words have a three-digit number: 446 is “venecianos” (Venetians) and 177 “rey” (king). Gondomar's secretariat wrote in the margin what the cipher said; from those glosses we built the key, which has passed four tests with the prediction sealed. It is the *general cipher* of 1620, whose key José Luis Rodríguez Gómez had already published (*Avisos* 98, 2022); we learnt of it afterwards.
 
 ![A line of numbers and syllables and, below in red, what each one stands for](docs/img/1620_ejemplo.jpg)
 
 *“…[h]ierno del rei, que es un término…” (son-in-law of the king, which is a term…): the English did not call Frederick King of Bohemia, but “the King's son-in-law”. Photo: Biblioteca Nacional de España, MSS/18421, CC BY 4.0; cropped, with the values added.*
 
-> **A translation of the time that confirms it.** The key comes from the glosses of Gondomar's secretariat and has passed three tests with the prediction sealed. After the first two we read Bedmar's letter to the King, which has no gloss, and its translation turned up two pages further on. The key, untouched and without having seen that text, recovers 70% of its letters; 200 shuffled keys, 19%. Compared afterwards with the printed key of [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), 88 of 102 letter and syllable values agree; read with both together, the translation comes out at 81%.
+> **A translation of the time that confirms it.** The key comes from the glosses of Gondomar's secretariat and has passed four tests with the prediction sealed. After the first two we read Bedmar's letter to the King, which has no gloss, and its translation turned up two pages further on. The key, untouched and without having seen that text, recovers 70% of its letters; 200 shuffled keys, 19%. Compared afterwards with the printed key of [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), 88 of 102 letter and syllable values agree; read with both together, the translation comes out at 81%.
 
 ➜ **[Read the blocks](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_sin_glosa.en.md)** · **[Spínola's letter](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_spinola_1620.md#in-english)** · **[Bucquoy's letter](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_bucquoy_1620.md#in-english)** · [See the key](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.md#recent-changes-and-conclusions) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4580)
 
@@ -843,12 +845,14 @@ Philip IV's ambassador has stayed on in an England without a king. Every week he
 
 <a id="carta-1675"></a>
 
-### About 1675 · Plotting around a fourteen-year-old king
+### 1675-1677 · Plotting around a fourteen-year-old king
 
-**Cardinal Pascual de Aragón** ↔ **The Count of Medellín**  
-*Undated; the first two papers seem to be from late October 1675 (inferred). Mss/2043, ff. 28-52, 72-73 and 660.*
+**Cardinal Pascual de Aragón** ↔ **The Count of Medellín, Don Pedro de Aragón and the Duke of Segorbe**  
+*The first papers are undated; the first two seem to be from late October 1675 (inferred). The thirteen letters with no copy run from December 1675 to March 1677. Mss/2043, ff. 28-52, 72-73 and, scattered, from 79 to 675.*
 
-Papers exchanged by two men of the court. In the first ones they are preparing the cardinal's arrival in Madrid to support the king. In the later ones the plan has failed (inferred).
+First, papers exchanged by two men of the court. In the earliest they are preparing the cardinal's arrival in Madrid to support the king; in the next ones the plan has failed (inferred).
+
+Then, **thirteen letters for which we have found no copy in clear**: eleven from the cardinal to his brother Don Pedro, and two exchanged with the Duke of Segorbe. In the winter of 1675 to 1676 he fears that Valenzuela may return and discusses whom the king should marry. By March 1677 Don Juan José of Austria is in power: the cardinal tells how badly the queen mother is treated and complains that he is used “as a courier”. This reading is a draft by a single reader, and the fold of the volume hides some line ends.
 
 [![Above, lines of numbers and signs; below, the same text in Spanish](docs/img/1675_aragon.jpg)](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.en.md)
 
@@ -875,7 +879,7 @@ Papers exchanged by two men of the court. In the first ones they are preparing t
 </tr>
 </table>
 
-- *Writers and recipients:* **[Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)**, cardinal and Archbishop of Toledo, and the **[Count of Medellín](https://es.wikipedia.org/wiki/Pedro_Portocarrero_y_Arag%C3%B3n)** (in Spanish), who attends the king in the palace.
+- *Writers and recipients:* **[Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)**, cardinal and Archbishop of Toledo; the **[Count of Medellín](https://es.wikipedia.org/wiki/Pedro_Portocarrero_y_Arag%C3%B3n)** (in Spanish), who attends the king in the palace; **[Don Pedro Antonio de Aragón](https://en.wikipedia.org/wiki/Pedro_Antonio_de_Arag%C3%B3n)**, the cardinal's brother; and the “Duke of Segorbe”, whom we have not identified: Don Pedro claimed that title, but we have not checked whether it is he.
 - *Mentioned:* **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**; **[Don Juan José of Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)**, not the Don John of Austria of Lepanto; **[Fernando de Valenzuela](https://en.wikipedia.org/wiki/Fernando_de_Valenzuela,_1st_Marquis_of_Villasierra)**; the king's tutor, **[Francisco Ramos del Manzano](https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano)** (in Spanish); the confessor; “don **[Pedro Fernández](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_del_Campo_y_Angulo)** (in Spanish)”, perhaps the secretary Fernández del Campo; and the dukes of **[Medinaceli](https://en.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda,_8th_Duke_of_Medinaceli)**, **[Osuna](https://en.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n,_5th_Duke_of_Osuna)** and **[Alburquerque](https://en.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva,_8th_Duke_of_Alburquerque)**.
 
 **How it was enciphered.** *A table of syllables in rows, with empty numbers.* The numbers go in fives, with the vowels in order: 21 to 25 are “pa, pe, pi, po, pu”; 26 to 30, “sa, se, si, so, su”. Other syllables are written with a different consonant: “ta” is written and “da” is read. “Your excellency” is 281, and several three-figure numbers mean nothing. The key came from a letter in the same volume that has its solution in the margin.
@@ -884,9 +888,9 @@ Papers exchanged by two men of the court. In the first ones they are preparing t
 
 *“He visto lo que V. E. me dice, y yo h[e]…” (I have seen what Your Excellency tells me, and I have…). Photo: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; cropped, with the values added.*
 
-> **Earlier work.** Brice Dudout published a partial key to this cipher before us. The volume itself keeps copies in clear, made at the time, of almost all these papers.
+> **Earlier work.** Brice Dudout published a partial key to this cipher before us. The volume itself keeps copies in clear, made at the time, of the papers exchanged with Medellín. Of the thirteen letters with no copy, one (f. 660r) had already been read almost whole by Cyphersolver, with our key; of the other twelve we have found no earlier reading.
 
-➜ **[Read the letter](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.en.md)** · [See the key](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/aragon1676.html) · [Notice sent (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Notice sent (2)](https://github.com/dbourdeau/cyphersolver/issues/4392)
+➜ **[Read the letter](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.en.md)** · **[The thirteen letters with no copy](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_trece_cartas_1675_1677.en.md)** · [See the key](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/aragon1676.html) · [Notice sent (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Notice sent (2)](https://github.com/dbourdeau/cyphersolver/issues/4392) · [Notice sent (3)](https://github.com/dbourdeau/cyphersolver/issues/5195)
 
 [↑ All the letters](#all-the-letters)
 

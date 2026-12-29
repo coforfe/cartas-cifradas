@@ -10,6 +10,8 @@ Un rescate real, un papel que había que quemar, un espía del que nadie se fía
 
 Aquí están reunidas las que ya hemos leído, y una que todavía no se deja leer, por orden histórico. De cada una se cuenta **por qué se escribió**, **qué preocupaba en la Corte**, **quién es quién** y **con qué técnica se ocultó**, con un enlace a la lectura completa.
 
+**Página hermana:** [Anuncios en clave en la prensa española antes de la Guerra Civil](https://github.com/coforfe/anuncios-en-clave/blob/main/README.es.md), mensajes disfrazados que se publicaban en los periódicos, a la vista de todos.
+
 **Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)
 
 > **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España, salvo las de Cárdenas, Briceño y Fuensalida, que guarda el Archivo Histórico de la Nobleza.
@@ -51,7 +53,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera | [Ver ficha](https://cyphersolver.com/siruela1632.html) |
 | 1645 | [Un papel francés para el papa](#carta-1645) | Felipe IV → Antonio Briceño Ronquillo, en Roma | Cómo hacer ver a Inocencio X que Francia no quiere la paz | Descifrada en la época; clave reconstruida | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) |
 | 1650-1653 | [La república de Cromwell, semana a semana](#carta-1650) | Alonso de Cárdenas, embajador en Londres → el duque del Infantado | Escocia, Portugal, Francia y la guerra con Holanda, vistos desde Londres | Descifradas en la época; dos claves reconstruidas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) |
-| Hacia 1675 | [Conspirar en torno a un rey de catorce años](#carta-1675) | El cardenal Pascual de Aragón ↔ el conde de Medellín | Quién mandará cuando Carlos II sea mayor de edad | Casi todo | [Ver ficha](https://cyphersolver.com/aragon1676.html) |
+| 1675-1677 | [Conspirar en torno a un rey de catorce años](#carta-1675) | El cardenal Pascual de Aragón ↔ el conde de Medellín, D. Pedro de Aragón y el duque de Segorbe | Quién manda en la corte de Carlos II: Valenzuela o don Juan José de Austria | Casi todo; trece cartas, en borrador | [Ver ficha](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [La rebelión que se veía venir](#carta-1687) | Pedro Ronquillo, embajador en Londres → el conde de Oropesa | Un aviso, un año antes de la caída de Jacobo II | Casi entera | [Ver ficha](https://cyphersolver.com/ronquillo1687.html) |
 | 1690 | [Una cifra de tres números que aún no se lee](#carta-1690) | Carlos II → el conde de Fuensalida, gobernador de Milán | La guerra en el Piamonte: las tropas imperiales, el duque de Saboya y el pan de munición | Sin leer: la tabla no pasa la prueba | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) |
 
@@ -609,13 +611,13 @@ El embajador en Londres recibía de Bruselas las noticias del ejército que prep
 - *Recibe:* el **[conde de Gondomar](https://es.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a)**, Diego Sarmiento de Acuña, embajador en Londres; la copia de la carta del 5 de agosto va dirigida a **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**.
 - *Se menciona a:* **[Jacobo I](https://es.wikipedia.org/wiki/Jacobo_I_de_Inglaterra_y_VI_de_Escocia)** de Inglaterra; su yerno **[Federico V](https://es.wikipedia.org/wiki/Federico_V_del_Palatinado)**, el elector palatino; «Sus Altezas», el **[archiduque Alberto](https://es.wikipedia.org/wiki/Alberto_de_Austria)** e **[Isabel Clara Eugenia](https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria)**; y el **[duque Maximiliano de Baviera](https://es.wikipedia.org/wiki/Maximiliano_I_de_Baviera)**, jefe de la Liga Católica.
 
-**Cómo se cifró.** *Sílabas cambiadas o al revés, números y lista de palabras.* Se escribe una sílaba y se lee otra con la misma vocal: «fan, fen, fin» son «sa, se, si», y «gan, gen, gon», «ta, te, to». Otras van al revés: «os» es «no» y «as», «na». Las letras sueltas van con números, varios para las más usadas (10, 12 y 13 son «a»), y algunas palabras tienen número de tres cifras: 446 es «venecianos» y 177, «rey». La secretaría de Gondomar escribió al margen lo que decía la cifra; con esas glosas sacamos la tabla, que pasó dos pruebas con la predicción sellada. Es la *cifra general* de 1620, cuya clave ya había publicado José Luis Rodríguez Gómez (*Avisos* 98, 2022); la conocimos después.
+**Cómo se cifró.** *Sílabas cambiadas o al revés, números y lista de palabras.* Se escribe una sílaba y se lee otra con la misma vocal: «fan, fen, fin» son «sa, se, si», y «gan, gen, gon», «ta, te, to». Otras van al revés: «os» es «no» y «as», «na». Las letras sueltas van con números, varios para las más usadas (10, 12 y 13 son «a»), y algunas palabras tienen número de tres cifras: 446 es «venecianos» y 177, «rey». La secretaría de Gondomar escribió al margen lo que decía la cifra; con esas glosas sacamos la tabla, que ha pasado cuatro pruebas con la predicción sellada. Es la *cifra general* de 1620, cuya clave ya había publicado José Luis Rodríguez Gómez (*Avisos* 98, 2022); la conocimos después.
 
 ![Un renglón de números y sílabas y, debajo en rojo, lo que vale cada uno](docs/img/1620_ejemplo.jpg)
 
 *«…[h]ierno del rei, que es un término…»: los ingleses no llamaban rey de Bohemia a Federico, sino «el yerno del rey». Foto: Biblioteca Nacional de España, MSS/18421, CC BY 4.0; recortada y con los valores añadidos.*
 
-> **Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y ha pasado tres pruebas con la predicción sellada. Tras las dos primeras leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %. Comparada después con la clave impresa de [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), coinciden 88 de 102 valores de letras y sílabas; leída con las dos juntas, la traducción sale al 81 %.
+> **Una traducción de la época que lo confirma.** La tabla sale de las glosas de la secretaría de Gondomar y ha pasado cuatro pruebas con la predicción sellada. Tras las dos primeras leímos la carta de Bedmar al Rey, que no tiene glosa, y apareció su traducción dos páginas más allá. La tabla, sin tocarla y sin haber visto ese texto, recupera el 70 % de sus letras; 200 tablas barajadas, el 19 %. Comparada después con la clave impresa de [Rodríguez Gómez](https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705) (*Avisos* 98, 2022), coinciden 88 de 102 valores de letras y sílabas; leída con las dos juntas, la traducción sale al 81 %.
 
 ➜ **[Leer los bloques](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_sin_glosa.md)** · **[La carta de Spínola](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_spinola_1620.md)** · **[La de Bucquoy](https://github.com/coforfe/cartas-gondomar-1620/blob/main/lectura_bucquoy_1620.md)** · [Ver la clave](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-gondomar-1620/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4580)
 
@@ -843,12 +845,14 @@ El embajador de Felipe IV se ha quedado en la Inglaterra sin rey. Cada semana cu
 
 <a id="carta-1675"></a>
 
-### Hacia 1675 · Conspirar en torno a un rey de catorce años
+### 1675-1677 · Conspirar en torno a un rey de catorce años
 
-**El cardenal Pascual de Aragón** ↔ **El conde de Medellín**  
-*Sin fecha; los dos primeros papeles parecen de finales de octubre de 1675 (inferido). Mss/2043, ff. 28-52, 72-73 y 660.*
+**El cardenal Pascual de Aragón** ↔ **El conde de Medellín, D. Pedro de Aragón y el duque de Segorbe**  
+*Los primeros papeles no llevan fecha; los dos primeros parecen de finales de octubre de 1675 (inferido). Las trece cartas sin copia van de diciembre de 1675 a marzo de 1677. Mss/2043, ff. 28-52, 72-73 y, sueltas, del 79 al 675.*
 
-Papeles cruzados entre dos hombres de la corte. En los primeros preparan la llegada del cardenal a Madrid para apoyar al rey. En los siguientes, el plan ha fracasado (inferido).
+Primero, papeles cruzados entre dos hombres de la corte. En los del principio preparan la llegada del cardenal a Madrid para apoyar al rey; en los siguientes, el plan ha fracasado (inferido).
+
+Después, **trece cartas a las que no hemos encontrado copia en claro**: once del cardenal a su hermano D. Pedro y dos cruzadas con el duque de Segorbe. En el invierno de 1675 a 1676 teme que vuelva Valenzuela y comenta con quién casar al rey. En marzo de 1677 ya manda don Juan José de Austria: el cardenal cuenta lo mal que tratan a la reina madre y se queja de que lo usan «como correo». Esta lectura es un borrador de un solo lector, y el pliegue del tomo tapa algunos finales de renglón.
 
 [![Arriba, renglones de números y signos; debajo, el mismo texto en castellano](docs/img/1675_aragon.jpg)](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.md)
 
@@ -875,7 +879,7 @@ Papeles cruzados entre dos hombres de la corte. En los primeros preparan la lleg
 </tr>
 </table>
 
-- *Escriben y reciben:* **[Pascual de Aragón](https://es.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)**, cardenal y arzobispo de Toledo, y el **[conde de Medellín](https://es.wikipedia.org/wiki/Pedro_Portocarrero_y_Arag%C3%B3n)**, que atiende al rey en palacio.
+- *Escriben y reciben:* **[Pascual de Aragón](https://es.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)**, cardenal y arzobispo de Toledo; el **[conde de Medellín](https://es.wikipedia.org/wiki/Pedro_Portocarrero_y_Arag%C3%B3n)**, que atiende al rey en palacio; **[D. Pedro Antonio de Aragón](https://es.wikipedia.org/wiki/Pedro_Antonio_de_Arag%C3%B3n)**, hermano del cardenal; y el «duque de Segorbe», que no hemos identificado: D. Pedro reclamaba ese título, pero no hemos comprobado si es él.
 - *Se menciona a:* **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a)**; **[don Juan José de Austria](https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria)**, distinto del don Juan de Austria de Lepanto; **[Fernando de Valenzuela](https://es.wikipedia.org/wiki/Fernando_de_Valenzuela)**; el maestro del rey, **[Francisco Ramos del Manzano](https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano)**; el confesor; «don **[Pedro Fernández](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_del_Campo_y_Angulo)**», quizá el secretario Fernández del Campo; y los duques de **[Medinaceli](https://es.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda)**, **[Osuna](https://es.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval)** y **[Alburquerque](https://es.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva_y_Enr%C3%ADquez_de_Cabrera)**.
 
 **Cómo se cifró.** *Tabla de sílabas en filas, con números vacíos.* Los números van de cinco en cinco, con las vocales en orden: del 21 al 25, «pa, pe, pi, po, pu»; del 26 al 30, «sa, se, si, so, su». Otras sílabas se escriben cambiando la consonante: se pone «ta» y se lee «da». «Vuestra excelencia» es el 281, y varios números de tres cifras no valen nada. La clave salió de una carta del mismo tomo que lleva la solución al margen.
@@ -884,9 +888,9 @@ Papeles cruzados entre dos hombres de la corte. En los primeros preparan la lleg
 
 *«He visto lo que V. E. me dice, y yo h[e]…». Foto: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; recortada y con los valores añadidos.*
 
-> **Trabajo anterior.** Brice Dudout publicó antes una clave parcial de esta cifra. El propio tomo guarda copias en claro de la época de casi todos estos papeles.
+> **Trabajo anterior.** Brice Dudout publicó antes una clave parcial de esta cifra. El propio tomo guarda copias en claro, hechas en la época, de los papeles cruzados con Medellín. De las trece cartas sin copia, una (f. 660r) ya la había leído casi entera Cyphersolver, con nuestra clave; de las otras doce no hemos encontrado ninguna lectura anterior.
 
-➜ **[Leer la carta](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.md)** · [Ver la clave](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/aragon1676.html) · [Aviso enviado (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Aviso enviado (2)](https://github.com/dbourdeau/cyphersolver/issues/4392)
+➜ **[Leer la carta](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.md)** · **[Las trece cartas sin copia](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_trece_cartas_1675_1677.md)** · [Ver la clave](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/aragon1676.html) · [Aviso enviado (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Aviso enviado (2)](https://github.com/dbourdeau/cyphersolver/issues/4392) · [Aviso enviado (3)](https://github.com/dbourdeau/cyphersolver/issues/5195)
 
 [↑ Todas las cartas](#todas-las-cartas)
 

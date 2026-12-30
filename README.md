@@ -28,7 +28,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Twelve of the eighteen keys we worked out ourselves (that of Nájera only in part) came from letters like that; three had already been published without our knowing: that of 1610, by Alberto Garvía García; that of 1620, by José Luis Rodríguez Gómez; and the first table of 1650, by Brice Dudout, on Cyphersolver. Three more are the work of Cyphersolver contributors: those of 1524 and 1629, and Alcudia's, of 1837. That of 1841 was in the same file as the letters.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Twelve of the eighteen keys we worked out ourselves (that of Nájera only in part) came from letters like that; four had already been published without our knowing: that of 1610, by Alberto Garvía García; that of 1620, by José Luis Rodríguez Gómez; and that of 1624 and the first table of 1650, by Brice Dudout, on Cyphersolver. Three more are the work of Cyphersolver contributors: those of 1524 and 1629, and Alcudia's, of 1837. That of 1841 was in the same file as the letters.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -48,7 +48,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Almost all | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other almost in full | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [Spínola's army and the King of England's son-in-law](#carta-1620) | The Marquis of Bedmar, Ambrogio Spínola and others, from Brussels → the Count of Gondomar, ambassador in London | Brussels tells London what is happening with the army bound for the Palatinate | Glossed at the time; four more letters read | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) |
-| 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain | Separate phrases | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
+| 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain, and the ambassador advises attacking first | Almost all of it | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [The Palatinate as a bargaining chip](#carta-1629) | Philip IV → the Marquis of Aytona, ambassador in Flanders | Thanks to the Emperor for his help, and what to get for the Palatinate | All of one; two thirds of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
 | 1645 | [A French paper for the pope](#carta-1645) | Philip IV → Antonio Briceño Ronquillo, in Rome | How to show Innocent X that France does not want peace | Deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) |
@@ -638,7 +638,7 @@ The ambassador in London received from Brussels the news of the army Spínola wa
 **Carlos Coloma, ambassador in London** → **The Count-Duke of Olivares**  
 *London, 2 July 1624. Mss/9373, ff. 235-236v.*
 
-The Spanish ambassador complains of the insolence with which people write in London and offers himself for another post. The ciphered part can be followed in separate phrases, not as continuous prose.
+The Spanish ambassador complains of the way they have been treated in London. In cipher he advises not letting the opportunity pass and attacking England while it is “without strength, without means to defend itself”, although he says he does not want to bear “on his shoulders the weight of advising a war”.
 
 [![Lines in Spanish and, in the middle, inside a red box, three lines of syllables and numbers](docs/img/1624_londres.jpg)](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.en.md)
 
@@ -646,7 +646,7 @@ The Spanish ambassador complains of the insolence with which people write in Lon
 
 **Why it was written.** The plan to marry the Prince of Wales to the Infanta María had failed in 1623. In the spring of 1624 Parliament voted money for a war, and King James I declared the treaties with Spain broken.
 
-**What was worrying them.** War seemed near, and the Spanish ambassadors lived amid hostility, at odds with the favourite, the Duke of Buckingham. The cipher speaks of subsidies, of the clergy, of “ingratitude and insolence” and of people “without means to defend themselves”. That all of it refers to that break is inferred.
+**What was worrying them.** War seemed near, and the Spanish ambassadors lived amid hostility, at odds with the favourite, the Duke of Buckingham. The cipher adds up the subsidies, criticises the King for following “the dangerous counsels of his son and favourite” and proposes forestalling them. That the son and the favourite are Prince Charles and Buckingham is inferred.
 
 **Who is who**
 
@@ -657,11 +657,11 @@ The Spanish ambassador complains of the insolence with which people write in Lon
 </tr>
 </table>
 
-- *Writer:* **[Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)**, soldier and ambassador, according to the library's record.
+- *Writer:* **[Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)**, soldier and ambassador; his signature is at the end.
 - *Recipient:* the **[Count-Duke of Olivares](https://en.wikipedia.org/wiki/Gaspar_de_Guzm%C3%A1n,_Count-Duke_of_Olivares)**, Philip IV's chief minister.
-- *Mentioned:* **[Francis Cottington](https://en.wikipedia.org/wiki/Francis_Cottington,_1st_Baron_Cottington)**, an English diplomat who knew Spain well (doubtful reading).
+- *Mentioned:* the **[Marquis of la Hinojosa](https://en.wikipedia.org/wiki/Juan_de_Mendoza,_Marquis_de_la_Hinojosa)**, who had just left London; **[James I](https://en.wikipedia.org/wiki/James_VI_and_I)** of England, “this king”; his son **[Charles](https://en.wikipedia.org/wiki/Charles_I_of_England)**, Prince of Wales, and the favourite, the **[Duke of Buckingham](https://en.wikipedia.org/wiki/George_Villiers,_1st_Duke_of_Buckingham)** (inferred); and **[Francis Cottington](https://en.wikipedia.org/wiki/Francis_Cottington,_1st_Baron_Cottington)**, an English diplomat who knew Spain well (in the cipher, “don Francisco Cotinton”, with one doubtful sign).
 
-**How it was enciphered.** *Syllables swapped for other syllables, and a list of words.* One syllable is written and another with the same vowel is read: “san, sen, sin, son, sun” are “la, le, li, lo, lu”. At first sight it almost looks like a language. Single letters are written as numbers, several for the commonest ones, and many words have a number of their own. Since those words occur only once, 49 signs remain unread, and that is why only separate phrases can be understood.
+**How it was enciphered.** *Syllables swapped for other syllables, and a list of words.* One syllable is written and another with the same vowel is read: “san, sen, sin, son, sun” are “la, le, li, lo, lu”. At first sight it almost looks like a language. Single letters are written as numbers, several for the commonest ones, and many words have a number of their own, in alphabetical order. Small marks change the sign: two dots after it turn “consejo” into “conseja”. It is Philip IV's royal cipher of 1624-1625, whose table had already been rebuilt by [Brice Dudout](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1624/dudout). We worked ours out without knowing, from this letter alone; [Andrew Sabo](https://github.com/dbourdeau/cyphersolver/issues/4449) saw that it was the same one, and with it almost everything can be read: 317 of 371 words are sure.
 
 ![A line of syllables and, below in red, the syllable each one stands for](docs/img/1624_ejemplo.jpg)
 

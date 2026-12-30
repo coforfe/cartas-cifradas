@@ -28,7 +28,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Doce de las dieciocho claves que hemos sacado nosotros (la de Nájera, solo en parte) salieron de cartas así; tres ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras tres son de colaboradores de Cyphersolver: las de 1524 y 1629 y la de Alcudia, de 1837. La de 1841 estaba en el mismo expediente que las cartas.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Doce de las dieciocho claves que hemos sacado nosotros (la de Nájera, solo en parte) salieron de cartas así; cuatro ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la de 1624 y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras tres son de colaboradores de Cyphersolver: las de 1524 y 1629 y la de Alcudia, de 1837. La de 1841 estaba en el mismo expediente que las cartas.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -48,7 +48,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | Casi entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, bajo la protección del rey](#carta-1610) | Felipe III → Carlos Roca | El rey promete protección a Carlos Roca y lo manda al gobernador de Milán | Una entera; la otra, casi entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) | El marqués de Bedmar, Ambrosio Spínola y otros, desde Bruselas → el conde de Gondomar, embajador en Londres | Bruselas cuenta a Londres qué pasa con el ejército que va al Palatinado | Glosadas en la época; cuatro cartas más, leídas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) |
-| 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España | Frases sueltas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
+| 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España, y el embajador aconseja atacar primero | Casi entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [El Palatinado como moneda de cambio](#carta-1629) | Felipe IV → el marqués de Aytona, embajador en Flandes | Gracias al Emperador por su ayuda, y qué sacar del Palatinado | Una entera; de la otra, dos tercios | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera | [Ver ficha](https://cyphersolver.com/siruela1632.html) |
 | 1645 | [Un papel francés para el papa](#carta-1645) | Felipe IV → Antonio Briceño Ronquillo, en Roma | Cómo hacer ver a Inocencio X que Francia no quiere la paz | Descifrada en la época; clave reconstruida | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) |
@@ -638,7 +638,7 @@ El embajador en Londres recibía de Bruselas las noticias del ejército que prep
 **Carlos Coloma, embajador en Londres** → **El conde-duque de Olivares**  
 *Londres, 2 de julio de 1624. Mss/9373, ff. 235-236v.*
 
-El embajador español se queja de la insolencia con que se escribe en Londres y se ofrece para otro destino. La parte cifrada se entiende por frases sueltas, no como un discurso seguido.
+El embajador español se queja de cómo se les ha tratado en Londres. En cifra aconseja no dejar pasar la ocasión y atacar a Inglaterra mientras está «sin fuerzas, sin medios para defenderse», aunque dice que no quiere cargar «sobre [h]ombros el peso de aconsejar una guerra».
 
 [![Líneas en castellano y, en medio, dentro de un recuadro rojo, tres líneas de sílabas y números](docs/img/1624_londres.jpg)](https://github.com/coforfe/carta-londres-1624/blob/main/lectura_carta_1624.md)
 
@@ -646,7 +646,7 @@ El embajador español se queja de la insolencia con que se escribe en Londres y 
 
 **Por qué se escribió.** El plan de casar al príncipe de Gales con la infanta María había fracasado en 1623. En la primavera de 1624 el Parlamento aprobó dinero para una guerra y el rey Jacobo I dio por rotos los tratados con España.
 
-**Qué preocupaba.** La guerra parecía cercana y los embajadores españoles vivían rodeados de hostilidad, enfrentados al favorito, el duque de Buckingham. La cifra habla de subsidios, del clero, de «la ingratitud y atrevimiento» y de gente «sin medios para defenderse». Que todo se refiera a esa ruptura es inferido.
+**Qué preocupaba.** La guerra parecía cercana y los embajadores españoles vivían rodeados de hostilidad, enfrentados al favorito, el duque de Buckingham. La cifra echa cuentas de los subsidios, critica al rey por seguir «los consejos peligrosos de su hijo y privado» y propone «ganarles por la mano». Que el hijo y el privado sean el príncipe Carlos y Buckingham es inferido.
 
 **Quién es quién**
 
@@ -657,11 +657,11 @@ El embajador español se queja de la insolencia con que se escribe en Londres y 
 </tr>
 </table>
 
-- *Escribe:* **[Carlos Coloma](https://es.wikipedia.org/wiki/Carlos_Coloma)**, militar y embajador, según la ficha de la Biblioteca.
+- *Escribe:* **[Carlos Coloma](https://es.wikipedia.org/wiki/Carlos_Coloma)**, militar y embajador; su firma está al final.
 - *Recibe:* el **[conde-duque de Olivares](https://es.wikipedia.org/wiki/Conde-duque_de_Olivares)**, ministro principal de Felipe IV.
-- *Se menciona a:* **[Francis Cottington](https://es.wikipedia.org/wiki/Francis_Cottington)**, diplomático inglés que conocía bien España (lectura dudosa).
+- *Se menciona a:* el **[marqués de la Hinojosa](https://es.wikipedia.org/wiki/Juan_de_Mendoza_y_Velasco)**, que acababa de salir de Londres; **[Jacobo I](https://es.wikipedia.org/wiki/Jacobo_I_de_Inglaterra_y_VI_de_Escocia)** de Inglaterra, «este rey»; su hijo **[Carlos](https://es.wikipedia.org/wiki/Carlos_I_de_Inglaterra)**, príncipe de Gales, y el privado, el **[duque de Buckingham](https://es.wikipedia.org/wiki/George_Villiers,_I_duque_de_Buckingham)** (inferido); y **[Francis Cottington](https://es.wikipedia.org/wiki/Francis_Cottington)**, diplomático inglés que conocía bien España (en la cifra, «don Francisco Cotinton», con un signo dudoso).
 
-**Cómo se cifró.** *Sílabas cambiadas por otras sílabas, y lista de palabras.* Se escribe una sílaba y se lee otra con la misma vocal: «san, sen, sin, son, sun» son «la, le, li, lo, lu». A primera vista casi parece un idioma. Las letras sueltas van con números, varios para las más usadas, y muchas palabras tienen número propio. Como esas palabras salen una sola vez, 49 signos siguen sin leer, y por eso solo se entienden frases sueltas.
+**Cómo se cifró.** *Sílabas cambiadas por otras sílabas, y lista de palabras.* Se escribe una sílaba y se lee otra con la misma vocal: «san, sen, sin, son, sun» son «la, le, li, lo, lu». A primera vista casi parece un idioma. Las letras sueltas van con números, varios para las más usadas, y muchas palabras tienen número propio, por orden alfabético. Unas marcas pequeñas cambian el signo: dos puntos detrás hacen de «consejo», «conseja». Es la cifra real de Felipe IV de 1624-1625, cuya tabla ya había reconstruido [Brice Dudout](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1624/dudout). Nosotros sacamos la nuestra sin saberlo, solo con esta carta; [Andrew Sabo](https://github.com/dbourdeau/cyphersolver/issues/4449) vio que era la misma, y con ella se lee casi todo: 317 de 371 palabras seguras.
 
 ![Una línea de sílabas y, debajo en rojo, la sílaba que vale cada una](docs/img/1624_ejemplo.jpg)
 

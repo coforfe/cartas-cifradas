@@ -718,11 +718,47 @@ CARTAS = [
     ("For whom the note is meant", "**Maria Christina of the Two Sicilies**, Queen Regent of Spain."),
     ("Mentioned", "**Ferdinand II**, King of the Two Sicilies, Maria Christina's brother; the uncle of both, **Don Carlos** (inferred); and the Infante **Francisco de Paula**."),
    ])),
+ dict(
+  id="1841", repo="carta-brook-1841", lectura="lectura_brook_1841", img="1841_brook.jpg", mss="Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3359,LEG.21,Exp.2", mss_en="Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3359,LEG.21,Exp.2",
+  foto=dict(es="Dibujo nuestro con los números copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352533), imágenes 14, 23 y 24.",
+            en="Our own drawing from the numbers we copied, not a photograph. The original can be seen on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352533), images 14, 23 and 24."),
+  es=dict(
+   fecha="1841, Madrid", titulo="Va a romperse", de="«Brook», uno de los conjurados de Madrid", a="el grupo de París que rodeaba a la reina María Cristina (inferido)",
+   corto="El golpe contra Espartero se retrasa porque los generales no se ponen de acuerdo en el momento", estado="Enteras", ficha_cy="Aviso enviado a Cyphersolver",
+   datos="Madrid, entre agosto y septiembre, y 7 de octubre de 1841 (el año es inferido)",
+   alt="Tres renglones de números y, debajo de cada uno, en rojo, su letra: «están ya de acuerdo los generales y va a romperse»",
+   pie="El final de la carta del 7 de octubre, con la letra de cada número en rojo: «están ya de acuerdo los generales y va a romperse». La raya separa las palabras.",
+   intro="La noche del 7 de octubre de 1841 dos generales asaltaron el Palacio Real de Madrid para llevarse a la reina Isabel II, que tenía diez años. Una de estas dos cartas, casi toda en números, lleva la fecha de ese mismo día y termina anunciando que el golpe va a empezar. La otra, de unas semanas antes, pide dinero y armas.",
+   contexto="María Cristina, la madre de la reina, había dejado la regencia en 1840 y vivía fuera de España. En 1841 la regencia pasó al general Espartero. Los moderados prepararon un levantamiento para quitársela, dirigido desde París, con ayuda en Bayona y en Madrid. O'Donnell se levantó en Pamplona el 1 de octubre; Madrid no se movió hasta el día 7. El asalto al palacio fracasó, y Diego de León fue fusilado el 15.",
+   problema="El retraso. León, Pezuela y Azpiroz querían actuar a la vez que las provincias; Concha y los demás, cuando se supiera que otros se habían levantado. Por eso, dice la carta, el golpe se había frustrado «hasta ahora». En la otra, el dinero no llega y nada se sabe de Pavía.",
+   nota="**La clave no la hemos sacado nosotros: está en el mismo expediente.** Es una tabla que se para en el 141, y estas cartas usan números hasta el 162. El final sale de otra hoja, que trae la frase entera. Se probó con otra carta de Brook que lleva las letras escritas encima en la época: coinciden 272 de 275.",
+   personas=[
+    ("Escribe", "**Brook**, nombre supuesto. El catálogo del archivo dice que es el conspirador **Eugenio de Aviraneta**; no lo hemos podido comprobar, y hay motivos para dudar."),
+    ("Los generales de la conjura", "**Diego de León**, **Juan de la Pezuela**, **Manuel Gutiérrez de la Concha** y Azpiroz."),
+    ("El jefe civil", "**Francisco Javier de Istúriz**."),
+    ("Contra quién iba", "**Baldomero Espartero**, regente de España."),
+   ]),
+  en=dict(
+   fecha="1841, Madrid", titulo="It is about to break out", de="“Brook”, one of the Madrid conspirators", a="the Paris group around Queen Maria Christina (inferred)",
+   corto="The blow against Espartero is delayed because the generals cannot agree on the moment", estado="All", ficha_cy="Report sent to Cyphersolver",
+   datos="Madrid, between August and September, and 7 October 1841 (the year is inferred)",
+   alt="Three lines of numbers and, below each one, in red, its letter: “están ya de acuerdo los generales y va a romperse”",
+   pie="The end of the letter of 7 October, with the letter for each number in red: “están ya de acuerdo los generales y va a romperse” (the generals are now agreed, and it is about to break out). The dash separates the words.",
+   intro="On the night of 7 October 1841 two generals stormed the Royal Palace in Madrid to carry off Queen Isabella II, who was ten years old. One of these two letters, almost entirely in numbers, bears the date of that very day and ends by announcing that the blow is about to begin. The other, some weeks earlier, asks for money and weapons.",
+   contexto="Maria Christina, the queen's mother, had given up the regency in 1840 and was living outside Spain. In 1841 the regency passed to General Espartero. The Moderates prepared a rising to take it from him, run from Paris, with help in Bayonne and in Madrid. O'Donnell rose in Pamplona on 1 October; Madrid did not move until the 7th. The assault on the palace failed, and Diego de León was shot on the 15th.",
+   problema="The delay. León, Pezuela and Azpiroz wanted to act at the same time as the provinces; Concha and the others, once it was known that others had risen. That is why, the letter says, the blow had failed “so far”. In the other one, the money does not arrive and there is no news of Pavía.",
+   nota="**We did not work out the key: it is in the same file.** It is a table that stops at 141, and these letters use numbers up to 162. The end comes from another sheet, which has the whole sentence. It was tested on another letter by Brook with the letters written above the numbers at the time: 272 of 275 agree.",
+   personas=[
+    ("Writer", "**Brook**, an assumed name. The archive's catalogue says it is the conspirator **Eugenio de Aviraneta**; we have not been able to confirm it, and there are reasons for doubt."),
+    ("The generals in the plot", "**Diego de León**, **Juan de la Pezuela**, **Manuel Gutiérrez de la Concha** and Azpiroz."),
+    ("The civilian leader", "**Francisco Javier de Istúriz**."),
+    ("Against whom", "**Baldomero Espartero**, Regent of Spain."),
+   ])),
 ]
 
 TEMAS = [
  dict(es="Espías y correos secretos", en="Spies and secret couriers", ids=["1573", "1610", "1632"]),
- dict(es="Intrigas en la corte española", en="Intrigue at the Spanish court", ids=["1536", "1675"]),
+ dict(es="Intrigas en la corte española", en="Intrigue at the Spanish court", ids=["1536", "1675", "1841"]),
  dict(es="Roma y los papas", en="Rome and the popes", ids=["1580", "1605", "1573", "1632", "1645"]),
  dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1525", "1524", "1530", "1536", "1575-paris", "1610", "1629", "1632", "1690"]),
  dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1620", "1624", "1650", "1687"]),
@@ -754,4 +790,5 @@ FUENTES = [
  (dict(es="1687", en="1687"), [("C. Bravo Lozano, Culture & History, 2017", "https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115"), ("Mary of Modena", W + "Mary_of_Modena"), ("Conde de Oropesa", "https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal"), ("Pope Innocent XI", "https://www.newadvent.org/cathen/08021a.htm")]),
  (dict(es="1690", en="1690"), [("Nine Years' War", W + "Nine_Years%27_War"), ("Battle of Staffarda", W + "Battle_of_Staffarda"), ("Victor Amadeus II", W + "Victor_Amadeus_II_of_Sardinia")]),
  (dict(es="1837", en="1837"), [("First Carlist War", W + "First_Carlist_War"), ("Expedición Real", "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Real"), ("J. R. Urquijo Goitia, Spagna contemporanea, 1993, n.º 3", "https://spagnacontemporanea.it/index.php/spacon/article/download/859/796/1658")]),
+ (dict(es="1841", en="1841"), [("Pronunciamiento de 1841", "https://es.wikipedia.org/wiki/Pronunciamiento_de_1841_en_Espa%C3%B1a"), ("F. Mikelarena, Historia Contemporánea, n.º 38", "https://ojs.ehu.eus/index.php/HC/article/download/2740/2328/8936")]),
 ]

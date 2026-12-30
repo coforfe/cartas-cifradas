@@ -3,6 +3,12 @@ CARTAS: carta -> biografía de cada nombre en negrita de «Quién es quién», e
 RETRATOS: persona de registro.json -> biografía."""
 
 BIO = {
+ 'aviraneta': {'es': 'https://historia-hispanica.rah.es/biografias/5312-eugenio-de-aviraneta-e-ibargoyen', 'en': 'https://historia-hispanica.rah.es/biografias/5312-eugenio-de-aviraneta-e-ibargoyen'},
+ 'diegoleon': {'es': 'Diego de León', 'en': 'Diego de León, 1st Count of Belascoáin'},
+ 'pezuela': {'es': 'Juan de la Pezuela', 'en': 'Juan de la Pezuela y Cevallos'},
+ 'concha': {'es': 'Manuel Gutiérrez de la Concha e Irigoyen', 'en': 'Manuel Gutiérrez de la Concha, Marquis of the Duero'},
+ 'isturiz': {'es': 'Francisco Javier de Istúriz', 'en': 'Francisco Javier de Istúriz'},
+ 'espartero': {'es': 'Baldomero Espartero', 'en': 'Baldomero Espartero'},
  'alcudia': {'es': 'Antonio de Saavedra y Jofré'},
  'ariasteijeiro': {'es': 'José Arias Teijeiro'},
  'metternich': {'es': 'Klemens von Metternich', 'en': 'Klemens von Metternich'},
@@ -141,6 +147,7 @@ CARTAS = {
  '1650': ['cardenas', 'infantado', 'cromwell', 'carlos2ing', 'ascham'],
  '1675': ['Q3367747', 'Q6069853', 'Q4894465', 'Q36174', 'Q442594', 'Q5445009', 'Q5867218', 'Q141204388', 'Q3067105', 'Q2065844', 'Q2540320'],
  '1837-alcudia': ['alcudia', None, 'ariasteijeiro', 'metternich', 'tatischeff', 'luisfelipe', 'mole', 'thiers', 'mariacristina'],
+ '1841': [None, 'aviraneta', 'diegoleon', 'pezuela', 'concha', 'isturiz', 'espartero'],
  '1837-burdeos': [None, 'mariacristina', 'fernando2sic', 'doncarlos', 'franciscopaula'],
  '1687': ['Q2066763', 'Q5677096', 'Q126188', 'Q232475', None, 'Q5992806', 'Q55676954', 'Q57623'],
 }

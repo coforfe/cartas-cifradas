@@ -1,4 +1,4 @@
-# Cartas en clave, 1523-1837
+# Cartas en clave, 1523-1841
 
 [English](README.md) · **Español**
 
@@ -14,11 +14,11 @@ Aquí están reunidas las que ya hemos leído, y una que todavía no se deja lee
 
 **Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)
 
-> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España, salvo las de Cárdenas, Briceño y Fuensalida, que guarda el Archivo Histórico de la Nobleza, y las de 1837, que están en el Archivo Histórico Nacional.
+> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España, salvo las de Cárdenas, Briceño y Fuensalida, que guarda el Archivo Histórico de la Nobleza, y las de 1837 y 1841, que están en el Archivo Histórico Nacional.
 
 ## Qué es una carta en cifra
 
-En los siglos XVI y XVII una carta de Londres o de Roma a Madrid viajaba durante días o semanas en manos de un correo, y por el camino la podían robar, abrir o copiar. Por eso lo delicado se escribía con signos. Quien enviaba y quien recibía tenían la misma **tabla de equivalencias**, la *clave*: este signo es una letra, aquel es una sílaba, este número es «el rey de Francia». Un secretario cifraba, y otro descifraba al llegar. En 1837, la fecha de las dos últimas de la serie, se seguía haciendo de forma parecida.
+En los siglos XVI y XVII una carta de Londres o de Roma a Madrid viajaba durante días o semanas en manos de un correo, y por el camino la podían robar, abrir o copiar. Por eso lo delicado se escribía con signos. Quien enviaba y quien recibía tenían la misma **tabla de equivalencias**, la *clave*: este signo es una letra, aquel es una sílaba, este número es «el rey de Francia». Un secretario cifraba, y otro descifraba al llegar. En 1837 y 1841, las fechas de las tres últimas de la serie, se seguía haciendo de forma parecida.
 
 A menudo solo va en cifra una parte, y el resto está en castellano corriente. Eso deja ver qué temían que se supiera.
 
@@ -28,7 +28,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Doce de las dieciocho claves que hemos sacado nosotros (la de Nájera, solo en parte) salieron de cartas así; tres ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras tres son de colaboradores de Cyphersolver: las de 1524 y 1629 y la de Alcudia, de 1837.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Doce de las dieciocho claves que hemos sacado nosotros (la de Nájera, solo en parte) salieron de cartas así; tres ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras tres son de colaboradores de Cyphersolver: las de 1524 y 1629 y la de Alcudia, de 1837. La de 1841 estaba en el mismo expediente que las cartas.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -58,11 +58,12 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1690 | [Una cifra de tres números que aún no se lee](#carta-1690) | Carlos II → el conde de Fuensalida, gobernador de Milán | La guerra en el Piamonte: las tropas imperiales, el duque de Saboya y el pan de munición | Sin leer: la tabla no pasa la prueba | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) |
 | 1837, Viena | [El hombre del día después](#carta-1837-alcudia) | El conde de la Alcudia, embajador de don Carlos en Viena → la Secretaría de Estado de don Carlos | Por qué Metternich no acaba de reconocer a don Carlos como rey | Enteras | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) |
 | 1837, Burdeos | [El consejo del rey de Nápoles](#carta-1837-burdeos) | Alguien cuyo nombre no sabemos → un «Monsieur» que puede hablar con la reina gobernadora, María Cristina | Fernando II aconseja a su hermana pactar con el tío de ambos y acabar la guerra | Casi entera | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5251) |
+| 1841, Madrid | [Va a romperse](#carta-1841) | «Brook», uno de los conjurados de Madrid → el grupo de París que rodeaba a la reina María Cristina (inferido) | El golpe contra Espartero se retrasa porque los generales no se ponen de acuerdo en el momento | Enteras | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5264) |
 
 ## Elegir por tema
 
 - **Espías y correos secretos:** [¿Es de fiar el espía?](#carta-1573) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El correo secreto de Constantinopla](#carta-1632)
-- **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675)
+- **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675) · [Va a romperse](#carta-1841)
 - **Roma y los papas:** [Inglaterra, Portugal y el subsidio del papa](#carta-1580) · [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632) · [Un papel francés para el papa](#carta-1645)
 - **La rivalidad con Francia:** [El abad de Nájera, entre Pavía y Morone](#carta-1525) · [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632) · [Una cifra de tres números que aún no se lee](#carta-1690)
 - **Inglaterra vista desde la embajada:** [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La república de Cromwell, semana a semana](#carta-1650) · [La rebelión que se veía venir](#carta-1687)
@@ -77,12 +78,13 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 | Técnica | En qué consiste | Ejemplo | Cartas |
 |:---|:---|:---|:---:|
 | **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
-| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
+| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) · [1841](#carta-1841) |
 | **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
 | **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
 | **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
 | **Palabra clave (Vigenère)** | El abecedario se corre en cada letra según una palabra secreta que se repite | clave «babilonico»: fsqmdd → «espero» | [Viena, 1837](#carta-1837-alcudia) |
+| **Frase numerada** | Se numeran las letras de una frase, y cada número vale la letra de ese puesto | 1, 2, 3 → «las» | [1841](#carta-1841) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
@@ -1061,13 +1063,52 @@ Pocos días después de que don Carlos se retire de Madrid, alguien escribe desd
 
 ---
 
+<a id="carta-1841"></a>
+
+### 1841, Madrid · Va a romperse
+
+**«Brook», uno de los conjurados de Madrid** → **el grupo de París que rodeaba a la reina María Cristina (inferido)**  
+*Madrid, entre agosto y septiembre, y 7 de octubre de 1841 (el año es inferido). Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3359,LEG.21,Exp.2.*
+
+La noche del 7 de octubre de 1841 dos generales asaltaron el Palacio Real de Madrid para llevarse a la reina Isabel II, que tenía diez años. Una de estas dos cartas, casi toda en números, lleva la fecha de ese mismo día y termina anunciando que el golpe va a empezar. La otra, de unas semanas antes, pide dinero y armas.
+
+[![Tres renglones de números y, debajo de cada uno, en rojo, su letra: «están ya de acuerdo los generales y va a romperse»](docs/img/1841_brook.jpg)](https://github.com/coforfe/carta-brook-1841/blob/main/lectura_brook_1841.md)
+
+*El final de la carta del 7 de octubre, con la letra de cada número en rojo: «están ya de acuerdo los generales y va a romperse». La raya separa las palabras. Dibujo nuestro con los números copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352533), imágenes 14, 23 y 24.*
+
+**Por qué se escribió.** María Cristina, la madre de la reina, había dejado la regencia en 1840 y vivía fuera de España. En 1841 la regencia pasó al general Espartero. Los moderados prepararon un levantamiento para quitársela, dirigido desde París, con ayuda en Bayona y en Madrid. O'Donnell se levantó en Pamplona el 1 de octubre; Madrid no se movió hasta el día 7. El asalto al palacio fracasó, y Diego de León fue fusilado el 15.
+
+**Qué preocupaba.** El retraso. León, Pezuela y Azpiroz querían actuar a la vez que las provincias; Concha y los demás, cuando se supiera que otros se habían levantado. Por eso, dice la carta, el golpe se había frustrado «hasta ahora». En la otra, el dinero no llega y nada se sabe de Pavía.
+
+**Quién es quién**
+
+
+- *Escribe:* **Brook**, nombre supuesto. El catálogo del archivo dice que es el conspirador **[Eugenio de Aviraneta](https://historia-hispanica.rah.es/biografias/5312-eugenio-de-aviraneta-e-ibargoyen)**; no lo hemos podido comprobar, y hay motivos para dudar.
+- *Los generales de la conjura:* **[Diego de León](https://es.wikipedia.org/wiki/Diego_de_Le%C3%B3n)**, **[Juan de la Pezuela](https://es.wikipedia.org/wiki/Juan_de_la_Pezuela)**, **[Manuel Gutiérrez de la Concha](https://es.wikipedia.org/wiki/Manuel_Guti%C3%A9rrez_de_la_Concha_e_Irigoyen)** y Azpiroz.
+- *El jefe civil:* **[Francisco Javier de Istúriz](https://es.wikipedia.org/wiki/Francisco_Javier_de_Ist%C3%BAriz)**.
+- *Contra quién iba:* **[Baldomero Espartero](https://es.wikipedia.org/wiki/Baldomero_Espartero)**, regente de España.
+
+**Cómo se cifró.** *Una frase con las letras numeradas.* La frase es inventada y empieza así: «Las mamarrachadas y bestialidades del zafio de tu cuñado me han puesto al borde del precipicio…». Se numeran sus letras, del 1 al 163, y cada número vale la letra que cae en ese puesto. Como la frase repite letras, cada una tiene varios números: la «a», veinticinco. La «ch», la «rr» y la «ñ» cuentan como una sola letra. Un punto separa las letras, y una raya, las palabras. Las palabras corrientes pueden ir en claro.
+
+![Nueve números y, debajo en rojo, la letra de cada uno: «herrera y yo»](docs/img/1841_ejemplo.jpg)
+
+*«Herrera y yo». El 8 es la «rr», y las dos «e» llevan números distintos, 48 y 38. Dibujo nuestro con los números copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352533), imágenes 14, 23 y 24.*
+
+> **La clave no la hemos sacado nosotros: está en el mismo expediente.** Es una tabla que se para en el 141, y estas cartas usan números hasta el 162. El final sale de otra hoja, que trae la frase entera. Se probó con otra carta de Brook que lleva las letras escritas encima en la época: coinciden 272 de 275.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-brook-1841/blob/main/lectura_brook_1841.md)** · [Ver la clave](https://github.com/coforfe/carta-brook-1841/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-brook-1841/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5264)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Trece de estas veintidós cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610, las de Gondomar de 1620, la de Roma de 1580, la de Briceño de 1645, las de Cárdenas de 1650 y la de Burdeos de 1837 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Diecisiete tienen ya ficha con su solución, con la de [Roma de 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), las de [Cárdenas de 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) y las de [Gondomar de 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), añadidas el 27 y el 28 de diciembre de 2026. También tienen ficha la de [Briceño de 1645](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) y las del [abad de Nájera](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525), esta del 29 de diciembre; Cyphersolver tiene además en su catálogo [otras cartas del abad](https://cyphersolver.com/solve/2876.html), que guarda la Real Academia de la Historia. Las de Fuensalida de 1690 forman parte de una ficha abierta, sin solución: les enviamos las dos traducciones que encontramos y el resultado negativo. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Las del conde de la [Alcudia, de 1837](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837), tenían allí la clave y parte del texto; hemos enviado las hojas que faltaban. La de Burdeos, del mismo año, está avisada y espera respuesta. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Trece de estas veintitrés cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610, las de Gondomar de 1620, la de Roma de 1580, la de Briceño de 1645, las de Cárdenas de 1650, la de Burdeos de 1837 y las de Madrid de 1841 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Diecisiete tienen ya ficha con su solución, con la de [Roma de 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), las de [Cárdenas de 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) y las de [Gondomar de 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), añadidas el 27 y el 28 de diciembre de 2026. También tienen ficha la de [Briceño de 1645](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) y las del [abad de Nájera](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525), esta del 29 de diciembre; Cyphersolver tiene además en su catálogo [otras cartas del abad](https://cyphersolver.com/solve/2876.html), que guarda la Real Academia de la Historia. Las de Fuensalida de 1690 forman parte de una ficha abierta, sin solución: les enviamos las dos traducciones que encontramos y el resultado negativo. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Las del conde de la [Alcudia, de 1837](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837), tenían allí la clave y parte del texto; hemos enviado las hojas que faltaban. La de Burdeos, del mismo año, está avisada y espera respuesta. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
-**La Biblioteca Nacional de España, que guarda las cartas.** Casi todas están en su colección de manuscritos. Las de Cárdenas, Briceño y Fuensalida las guarda el Archivo Histórico de la Nobleza, en Toledo, y las dos de 1837, el Archivo Histórico Nacional, en Madrid; todas esas se ven en [PARES](https://pares.cultura.gob.es/). Cuando queda leída una de las suyas, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
+**La Biblioteca Nacional de España, que guarda las cartas.** Casi todas están en su colección de manuscritos. Las de Cárdenas, Briceño y Fuensalida las guarda el Archivo Histórico de la Nobleza, en Toledo, y las de 1837 y 1841, el Archivo Histórico Nacional, en Madrid; todas esas se ven en [PARES](https://pares.cultura.gob.es/). Cuando queda leída una de las suyas, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
 
 **Nada de esto habría sido posible sin la digitalización.** La Biblioteca Nacional ofrece estos manuscritos en la [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), en buena resolución, gratis y con licencia abierta. Gracias a eso, cualquiera puede ampliar desde su casa un signo de 1530, comprobar si la lectura es correcta y corregirla. Es un trabajo discreto y muy valioso, y merece reconocimiento: cada tomo digitalizado abre la puerta a leer cartas que nadie había podido leer en siglos.
 
@@ -1098,6 +1139,7 @@ Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nues
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 - **1690:** [Nine Years' War](https://en.wikipedia.org/wiki/Nine_Years%27_War) · [Battle of Staffarda](https://en.wikipedia.org/wiki/Battle_of_Staffarda) · [Victor Amadeus II](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)
 - **1837:** [First Carlist War](https://en.wikipedia.org/wiki/First_Carlist_War) · [Expedición Real](https://es.wikipedia.org/wiki/Expedici%C3%B3n_Real) · [J. R. Urquijo Goitia, Spagna contemporanea, 1993, n.º 3](https://spagnacontemporanea.it/index.php/spacon/article/download/859/796/1658)
+- **1841:** [Pronunciamiento de 1841](https://es.wikipedia.org/wiki/Pronunciamiento_de_1841_en_Espa%C3%B1a) · [F. Mikelarena, Historia Contemporánea, n.º 38](https://ojs.ehu.eus/index.php/HC/article/download/2740/2328/8936)
 
 <details><summary><b>Retratos: autores, fechas y licencias</b></summary>
 
@@ -1162,7 +1204,7 @@ Quien no tiene retrato aquí es porque no lo hemos encontrado con origen claro o
 
 ## Créditos y licencia
 
-- **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; las cartas de Cárdenas, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); la de Briceño, OSUNA,CT.7,D.17(1-3), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); las de Fuensalida, FRIAS,C.61,D.137-162, en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); todas de libre reproducción citando la fuente. De las dos de 1837, del Archivo Histórico Nacional, no se reproduce ninguna foto: sus figuras son dibujos nuestros.
+- **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; las cartas de Cárdenas, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); la de Briceño, OSUNA,CT.7,D.17(1-3), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); las de Fuensalida, FRIAS,C.61,D.137-162, en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); todas de libre reproducción citando la fuente. De las de 1837 y 1841, del Archivo Histórico Nacional, no se reproduce ninguna foto: sus figuras son dibujos nuestros.
 - **Los retratos:** Wikimedia Commons, cada uno con la licencia que se indica arriba.
 - **Los textos y las demás figuras de esta página:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). El código, [MIT](LICENSE).
 - Esta página se genera con `python3 -I analisis/generar.py .` a partir de [`analisis/cartas.py`](analisis/cartas.py). Se añadirán cartas a medida que se lean.

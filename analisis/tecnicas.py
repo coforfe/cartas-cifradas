@@ -202,4 +202,13 @@ TECNICAS = {
       "The numbers run in alphabetical order: 75 to 99, 101 to 125 and 551 to 575. The fourth choice is another letter, the same alphabet shifted five places: “f” stands for “a”, “g” for “b”. A plain “i” stands for “d”, and the real one is written underlined; the letter itself says so in its first line. A few words have a number: 13, “Queen Christina”; 42, “Naples”; 214, “la”. The numbers 126, 127 and 129 mean nothing (inferred).",
       "Seventeen signs, numbers and letters, and below in red what each one stands for: “qui plus tard fixera”",
       "“Qui plus tard fixera” (which will later settle). The “i” of “fixera” has the line under it.")),
+ "1841": dict(ficha="https://github.com/dbourdeau/cyphersolver/issues/5264", aviso=[5264], ver=dict(es="Ver aviso", en="See report"),
+  es=("Una frase con las letras numeradas",
+      "La frase es inventada y empieza así: «Las mamarrachadas y bestialidades del zafio de tu cuñado me han puesto al borde del precipicio…». Se numeran sus letras, del 1 al 163, y cada número vale la letra que cae en ese puesto. Como la frase repite letras, cada una tiene varios números: la «a», veinticinco. La «ch», la «rr» y la «ñ» cuentan como una sola letra. Un punto separa las letras, y una raya, las palabras. Las palabras corrientes pueden ir en claro.",
+      "Nueve números y, debajo en rojo, la letra de cada uno: «herrera y yo»",
+      "«Herrera y yo». El 8 es la «rr», y las dos «e» llevan números distintos, 48 y 38."),
+  en=("A sentence with its letters numbered",
+      "The sentence is invented and begins “Las mamarrachadas y bestialidades del zafio de tu cuñado me han puesto al borde del precipicio…” (The buffooneries and brutalities of your oaf of a brother-in-law have brought me to the edge of the precipice…). Its letters are numbered from 1 to 163, and each number stands for the letter in that position. As the sentence repeats letters, each letter has several numbers: the “a”, twenty-five. “ch”, “rr” and “ñ” count as a single letter. A dot separates the letters, and a dash, the words. Common words may be in clear.",
+      "Nine numbers and, below in red, the letter for each one: “herrera y yo”",
+      "“Herrera y yo” (Herrera and I). The 8 is the “rr”, and the two “e” have different numbers, 48 and 38.")),
 }

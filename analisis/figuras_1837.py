@@ -1,6 +1,6 @@
-"""Dibujos del índice para las dos entradas de 1837 (Alcudia y Burdeos). No son fotos: no se han descargado ni se reproducen.
+"""Dibujos del índice para las entradas de 1837 (Alcudia y Burdeos) y 1841 (Brook). No son fotos: no se han descargado ni se reproducen.
 Los signos son los copiados en sus repositorios: CartaAlcudia1837/resultados/literal.txt (renglones 23,1-23,3 y 12,1) y
-CartaBurdeos1837/transcripcion/img62_revision.txt (renglones 20-23). Lo que vale cada signo va en rojo.
+CartaBurdeos1837/transcripcion/img62_revision.txt (renglones 20-23). Los números de Brook, de CartaBrook1841/resultados/texto_unico.txt. Lo que vale cada signo va en rojo.
 Uso: python3 -I analisis/figuras_1837.py ."""
 import pathlib, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -35,3 +35,12 @@ sys.path.insert(0, str(H / "CartaBurdeos1837/analisis")); sys.dont_write_bytecod
 import tabla_v1 as t
 def b(k): return [(s.rstrip("?"), t.T[s.rstrip("?")].strip("()")) for s in bur[k].split()]
 dibujo([b("20"), b("21"), b("22"), b("23")], "1837_burdeos.jpg"); dibujo([b("22")[2:]], "1837_burdeos_ejemplo.jpg")
+
+sys.path.insert(0, str(H / "CartaBrook1841/analisis"))
+from clave import CLAVE
+bro = [l.rstrip("_") for l in (H / "CartaBrook1841/resultados/texto_unico.txt").read_text(encoding="utf-8").splitlines()]
+def k(ini):
+    l = next(x for x in bro if x.startswith(ini)); o = []
+    for w in l.strip(" —").split(" — "): o += ([("—", "")] if o else []) + [(n, CLAVE[int(n)]) for n in w.strip(".").split(".")]
+    return o
+dibujo([k("124.103"), k("118.100"), k("152.139")], "1841_brook.jpg"); dibujo([k("49.48.8")[:11]], "1841_ejemplo.jpg")

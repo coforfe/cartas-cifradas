@@ -553,7 +553,7 @@ CARTAS = [
     ("Mentioned", "**Oliver Cromwell**, from the Scottish campaign of 1650 to the dissolution of Parliament in 1653; **Charles II**, king in Scotland; **Anthony Ascham**, the English resident killed in Madrid in 1650; the “tyrant of Portugal”, John IV of Braganza; Mazarin; the Dutch deputies; the Portuguese envoys."),
    ])),
  dict(
-  id="1675", repo="cartas-aragon-1675", lectura="lectura_cartas_aragon_1675", img="1675_aragon.jpg", mss="Mss/2043, ff. 28-52, 72-73 y, sueltas, del 79 al 675", mss_en="Mss/2043, ff. 28-52, 72-73 and, scattered, from 79 to 675",
+  id="1675", repo="cartas-aragon-1675", lectura="lectura_cartas_aragon_1675", img="1675_aragon.jpg", mss="Mss/2043, ff. 28-52, 72-73, 558 y, sueltas, del 79 al 675", mss_en="Mss/2043, ff. 28-52, 72-73, 558 and, scattered, from 79 to 675",
   es=dict(
    fecha="1675-1677", titulo="Conspirar en torno a un rey de catorce años", de="El cardenal Pascual de Aragón", a="El conde de Medellín, D. Pedro de Aragón y el duque de Segorbe", mutua=True,
    mas=[("Las trece cartas sin copia", "lectura_trece_cartas_1675_1677.md")],

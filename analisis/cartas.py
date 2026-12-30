@@ -650,6 +650,74 @@ CARTAS = [
     ("Recipient", "the **Count of Fuensalida**, Governor and Captain General of the State of Milan (heading of the letter)."),
     ("Mentioned", "**Prince Eugene** of Savoy, in command of the imperial troops (inferred); the **Duke of Savoy**, Victor Amadeus II (inferred from the date)."),
    ])),
+ dict(
+  id="1837-alcudia", repo="cartas-alcudia-1837", lectura="lectura_alcudia_1837", img="1837_alcudia.jpg", mss="Archivo Histórico Nacional, DIVERSOS-COLECCIONES,161,N.1", mss_en="Archivo Histórico Nacional, DIVERSOS-COLECCIONES,161,N.1",
+  foto=dict(es="Dibujo nuestro con los signos copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3735700).",
+            en="Our own drawing from the signs we copied, not a photograph. The original can be seen on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3735700)."),
+  es=dict(
+   fecha="1837, Viena", titulo="El hombre del día después", de="El conde de la Alcudia, embajador de don Carlos en Viena", a="la Secretaría de Estado de don Carlos",
+   corto="Por qué Metternich no acaba de reconocer a don Carlos como rey", estado="Enteras",
+   datos="Viena, 29 de mayo y del 2 al 15 de septiembre de 1837",
+   alt="Tres renglones de letras cifradas; debajo de cada letra, la de la clave en gris y la del texto en rojo: «…e ha dicho je ne suis pas le homme de la veille je suis le homme du jo…»",
+   pie="Carta 746, imagen 23: arriba la cifra, en gris la clave AMABILISIMO y en rojo el texto. Metternich habla en francés: «Je ne suis pas le homme de la veille, je suis le homme du jour après» («No soy el hombre de la víspera, soy el hombre del día después»).",
+   intro="Don Carlos está a las puertas de Madrid y su embajador en Viena cuenta, en cifra, por qué nadie se decide a reconocerlo. Son seis cartas, y la primera anuncia la palabra que servirá de clave en las demás.",
+   contexto="Al morir Fernando VII en 1833, su hermano don Carlos disputó el trono a su sobrina Isabel II. Fue la primera guerra carlista. Francia e Inglaterra apoyaban a Isabel; Austria, Prusia y Rusia simpatizaban con don Carlos, pero sin reconocerlo. En septiembre de 1837 la Expedición Real llegó ante Madrid, no la atacó y se retiró. Alcudia escribe esos mismos días, cuando en Viena todavía parecía posible que ganara.",
+   problema="Que Metternich jugaba con dos barajas. A Alcudia le habla de órdenes ya dadas para reconocer a don Carlos; al embajador de Francia le dice que no basta con que entre en Madrid. Rusia no se movía sin Austria, y Luis Felipe temía perder su propio trono si ganaba don Carlos. Todo ello según Alcudia, y a veces de tercera mano.",
+   nota="**La clave no es nuestra.** La encontraron Brice Dudout y Viktor Kvant, y Thomas J. Sablyar había publicado ya buena parte del texto, con lagunas. Lo nuestro es otra copia de la cifra, la lectura seguida de las cartas 746 y 751 y un hueco de la 752.",
+   personas=[
+    ("Escribe", "**Antonio de Saavedra, conde de la Alcudia**, antes ministro de Estado de Fernando VII."),
+    ("Reciben", "**Wenceslao María de Sierra**, en mayo, y **José Arias Teijeiro**, en septiembre."),
+    ("Se menciona a", "el **príncipe de Metternich**, canciller de Austria; **Tatistschef**, embajador de Rusia; **Luis Felipe**, rey de los franceses; **Molé**, jefe de su gobierno, y **Thiers**, que lo había sido; y **María Cristina**, la «Reyna viuda»."),
+   ]),
+  en=dict(
+   fecha="1837, Vienna", titulo="The man of the day after", de="The Count of la Alcudia, Don Carlos's ambassador in Vienna", a="Don Carlos's Secretariat of State",
+   corto="Why Metternich will not quite recognise Don Carlos as king", estado="All",
+   datos="Vienna, 29 May and 2 to 15 September 1837",
+   alt="Three lines of cipher letters; under each one, the key letter in grey and the text letter in red: “…e ha dicho je ne suis pas le homme de la veille je suis le homme du jo…”",
+   pie="Letter 746, image 23: the cipher above, the key AMABILISIMO in grey and the text in red. Metternich speaks in French: “Je ne suis pas le homme de la veille, je suis le homme du jour après” (I am not the man of the day before, I am the man of the day after).",
+   intro="Don Carlos is at the gates of Madrid, and his ambassador in Vienna explains, in cipher, why nobody makes up their mind to recognise him. There are six letters, and the first announces the word that will be the key to the others.",
+   contexto="When Ferdinand VII died in 1833, his brother Don Carlos disputed the throne with his niece Isabella II. This was the First Carlist War. France and England supported Isabella; Austria, Prussia and Russia sympathised with Don Carlos, but did not recognise him. In September 1837 the Royal Expedition reached Madrid, did not attack it and withdrew. Alcudia writes in those very days, when in Vienna it still seemed possible that he would win.",
+   problema="That Metternich was playing both sides. To Alcudia he speaks of orders already given to recognise Don Carlos; he tells the French ambassador that entering Madrid is not enough. Russia would not move without Austria, and Louis Philippe feared losing his own throne if Don Carlos won. All this according to Alcudia, and sometimes at third hand.",
+   nota="**The key is not ours.** Brice Dudout and Viktor Kvant found it, and Thomas J. Sablyar had already published much of the text, with gaps. Ours are another copy of the cipher, the continuous reading of letters 746 and 751, and a gap in 752.",
+   personas=[
+    ("Writer", "**Antonio de Saavedra, Count of la Alcudia**, formerly minister of State of Ferdinand VII."),
+    ("Recipients", "**Wenceslao María de Sierra**, in May, and **José Arias Teijeiro**, in September."),
+    ("Mentioned", "**Prince Metternich**, chancellor of Austria; **Tatishchev**, ambassador of Russia; **Louis Philippe**, king of the French; **Molé**, head of his government, and **Thiers**, who had been head of it; and **Maria Christina**, the “Queen Dowager”."),
+   ])),
+ dict(
+  id="1837-burdeos", repo="carta-burdeos-1837", lectura="lectura_burdeos_1837", img="1837_burdeos.jpg", mss="Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3388,LEG.88,Exp.1", mss_en="Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3388,LEG.88,Exp.1",
+  foto=dict(es="Dibujo nuestro con los signos copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752), imágenes 62 y 63.",
+            en="Our own drawing from the signs we copied, not a photograph. The original can be seen on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752), images 62 and 63."),
+  es=dict(
+   fecha="1837, Burdeos", titulo="El consejo del rey de Nápoles", de="Alguien cuyo nombre no sabemos", a="un «Monsieur» que puede hablar con la reina gobernadora, María Cristina",
+   corto="Fernando II aconseja a su hermana pactar con el tío de ambos y acabar la guerra", estado="Casi entera", ficha_cy="Aviso enviado a Cyphersolver",
+   datos="Burdeos, 24 de septiembre de 1837. En francés",
+   alt="Cuatro renglones de números y letras y, debajo en rojo, lo que vale cada signo: «royale mais conserve aux augustes filles… la reine Christine un rang qui plus tard fixera l'avenir de la manière la pl…»",
+   pie="Renglones 20 a 23 de la cara, con lo que vale cada signo en rojo: «…mais conserve aux augustes filles [de] la Reine Christine un rang qui plus tard fixera l'avenir…» («…pero conserva a las augustas hijas [de] la Reina Cristina un rango que más tarde fijará el porvenir…»). En «augustes» quien cifró puso 89, una «p», donde tocaba una «u».",
+   intro="Pocos días después de que don Carlos se retire de Madrid, alguien escribe desde Burdeos, casi todo en números, para que se le enseñe una nota a la reina María Cristina. Su hermano, el rey de Nápoles, le aconseja «de nuevo» que trate con su tío.",
+   contexto="María Cristina gobernaba en nombre de su hija Isabel II, en guerra con don Carlos. Un memorial napolitano, publicado por José Ramón Urquijo Goitia, cuenta que en 1836 el rey de Nápoles envió a don Carlos un agente secreto, el barón de Milanges, y que la oferta llegó a María Cristina en agosto de 1837: a ella se la trataría como reina viuda, y a sus hijas, como infantas de Castilla. La carta encaja con esa gestión (inferido), pero el memorial no la menciona.",
+   problema="Cómo acabar la guerra sin que las hijas de María Cristina lo perdieran todo. La nota propone un «plan de jonction» que les conserve un rango, y le deja a ella decidir si conviene contárselo al infante don Francisco de Paula. En la carta el tío es solo el número 28; creemos que es don Carlos (inferido).",
+   nota="**La clave salió de otra carta del mismo expediente.** Está escrita en Toulouse el 9 de diciembre de 1837, y alguien de la época puso las letras encima de los números. Con ella y con la cara de esta se cerró la tabla, y después se probó en la vuelta: tienen valor 368 de 381 signos. Quedan tres huecos, cuatro números de palabra y el sobrescrito.",
+   personas=[
+    ("Escribe", "no se sabe; quizá el **barón de Milanges** (inferido)."),
+    ("Para quién es la nota", "**María Cristina de Borbón-Dos Sicilias**, reina gobernadora de España."),
+    ("Se menciona a", "**Fernando II**, rey de las Dos Sicilias, hermano de María Cristina; el tío de ambos, **don Carlos** (inferido); y el infante **Francisco de Paula**."),
+   ]),
+  en=dict(
+   fecha="1837, Bordeaux", titulo="The King of Naples's advice", de="Someone whose name we do not know", a="a “Monsieur” who can speak to the Queen Regent, Maria Christina",
+   corto="Ferdinand II advises his sister to come to terms with their uncle and end the war", estado="Almost all", ficha_cy="Report sent to Cyphersolver",
+   datos="Bordeaux, 24 September 1837. In French",
+   alt="Four lines of numbers and letters and, below in red, what each sign stands for: “royale mais conserve aux augustes filles… la reine Christine un rang qui plus tard fixera l'avenir de la manière la pl…”",
+   pie="Lines 20 to 23 of the front, with what each sign stands for in red: “…mais conserve aux augustes filles [de] la Reine Christine un rang qui plus tard fixera l'avenir…” (…but keeps for the august daughters [of] Queen Christina a rank which will later settle the future…). In “augustes” the writer put 89, a “p”, where a “u” was needed.",
+   intro="A few days after Don Carlos withdraws from Madrid, someone writes from Bordeaux, almost entirely in numbers, asking for a note to be shown to Queen Maria Christina. Her brother, the King of Naples, advises her “once more” to treat with her uncle.",
+   contexto="Maria Christina ruled in the name of her daughter Isabella II, at war with Don Carlos. A Neapolitan memorandum, published by José Ramón Urquijo Goitia, says that in 1836 the King of Naples sent Don Carlos a secret agent, the Baron de Milanges, and that the offer reached Maria Christina in August 1837: she would be treated as queen dowager, and her daughters as infantas of Castile. The letter fits that mission (inferred), but the memorandum does not mention it.",
+   problema="How to end the war without Maria Christina's daughters losing everything. The note proposes a “plan de jonction” that would keep a rank for them, and leaves her to decide whether to tell the Infante Don Francisco de Paula. In the letter the uncle is only the number 28; we think he is Don Carlos (inferred).",
+   nota="**The key came from another letter in the same file.** It was written in Toulouse on 9 December 1837, and someone at the time put the letters above the numbers. The table was closed with it and with the front of this one, and then tested on the back: 368 of 381 signs have a value. Three gaps, four word numbers and the address remain.",
+   personas=[
+    ("Writer", "not known; perhaps the **Baron de Milanges** (inferred)."),
+    ("For whom the note is meant", "**Maria Christina of the Two Sicilies**, Queen Regent of Spain."),
+    ("Mentioned", "**Ferdinand II**, King of the Two Sicilies, Maria Christina's brother; the uncle of both, **Don Carlos** (inferred); and the Infante **Francisco de Paula**."),
+   ])),
 ]
 
 TEMAS = [
@@ -659,6 +727,7 @@ TEMAS = [
  dict(es="La rivalidad con Francia", en="The rivalry with France", ids=["1525", "1524", "1530", "1536", "1575-paris", "1610", "1629", "1632", "1690"]),
  dict(es="Inglaterra vista desde la embajada", en="England seen from the embassy", ids=["1620", "1624", "1650", "1687"]),
  dict(es="Las cartas a don Juan de Austria, tras Lepanto", en="The letters to Don John of Austria, after Lepanto", ids=["1572", "1573", "1575-paris", "1575-genova"]),
+ dict(es="La primera guerra carlista", en="The First Carlist War", ids=["1837-alcudia", "1837-burdeos"]),
  dict(es="Para empezar: la más corta y completa", en="To begin with: the shortest and most complete", ids=["1536"]),
 ]
 
@@ -684,4 +753,5 @@ FUENTES = [
  (dict(es="1675", en="1675"), [("L. Oliván Santaliestra, 2006", "https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf"), ("Pascual de Aragón", W + "Pascual_de_Arag%C3%B3n")]),
  (dict(es="1687", en="1687"), [("C. Bravo Lozano, Culture & History, 2017", "https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115"), ("Mary of Modena", W + "Mary_of_Modena"), ("Conde de Oropesa", "https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal"), ("Pope Innocent XI", "https://www.newadvent.org/cathen/08021a.htm")]),
  (dict(es="1690", en="1690"), [("Nine Years' War", W + "Nine_Years%27_War"), ("Battle of Staffarda", W + "Battle_of_Staffarda"), ("Victor Amadeus II", W + "Victor_Amadeus_II_of_Sardinia")]),
+ (dict(es="1837", en="1837"), [("First Carlist War", W + "First_Carlist_War"), ("Expedición Real", "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Real"), ("J. R. Urquijo Goitia, Spagna contemporanea, 1993, n.º 3", "https://spagnacontemporanea.it/index.php/spacon/article/download/859/796/1658")]),
 ]

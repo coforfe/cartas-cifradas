@@ -20,6 +20,9 @@ ANTES = {"1605": {
  "es": "**Sobre el año.** Esta página fecha la carta en 1607, como parece leerse al final de la copia. El contexto que sigue supone que es de 1605, que nos parece más probable (inferido): el encabezado de la misma copia parece decir 1605; la carta habla del «postrer cónclave»; el cardenal Valier murió en mayo de 1606, y Villena dejó la embajada de Roma ese mismo año. Además, la carta dice que en Francia solo queda el cardenal Gondi y que otros siguen en España, como cuenta la [historia de Pastor](https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/LUDWIG-VON-PASTOR/1-PAUL-V_The-Conclaves-in-the-Spring-of-1605-Leo-XI-and-Paul-V.html) de la primavera de 1605.",
  "en": "**On the year.** This page dates the letter 1607, as the end of the copy seems to read. The context below assumes it is from 1605, which we think more likely (inferred): the heading of the same copy seems to say 1605; the letter speaks of the “last conclave”; Cardinal Valier died in May 1606, and Villena left the embassy in Rome that same year. The letter also says that only Cardinal Gondi is left in France and that others are still in Spain, as [Pastor's history](https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/LUDWIG-VON-PASTOR/1-PAUL-V_The-Conclaves-in-the-Spring-of-1605-Leo-XI-and-Paul-V.html) tells of the spring of 1605."}}
 
+# Páginas con su propio apartado de contexto: este programa no las toca.
+CON_SU_CONTEXTO = {"1837-alcudia", "1837-burdeos"}
+
 # Cartas sin página propia: van en la página de otra, dentro de su mismo apartado.
 OTRA = {"1573": "1572"}
 OTRA_H = {"es": "### La otra carta de esta página", "en": "### The other letter on this page"}
@@ -53,7 +56,7 @@ def seccion(c, L):
     return "\n".join(o + ["", "</details>"])
 
 def main():
-    cartas = {c["id"]: c for c in G.m.CARTAS}; assert set(cartas) == set(CARPETAS) | set(OTRA.values())
+    cartas = {c["id"]: c for c in G.m.CARTAS}; assert set(cartas) == set(CARPETAS) | set(OTRA.values()) | CON_SU_CONTEXTO
     for i, carpeta in CARPETAS.items():
         if pedidas and i not in pedidas: continue
         R = raiz.parent / carpeta; dest = R / "docs/img/retratos"; dest.mkdir(parents=True, exist_ok=True)

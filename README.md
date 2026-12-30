@@ -1,4 +1,4 @@
-# Letters in cipher, 1523-1690
+# Letters in cipher, 1523-1837
 
 **English** · [Español](README.es.md)
 
@@ -14,11 +14,11 @@ This page gathers the ones we have read so far, and one that still cannot be rea
 
 **Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)
 
-> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain, except the Cárdenas, Briceño and Fuensalida letters, which are kept by the Archivo Histórico de la Nobleza.
+> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain, except the Cárdenas, Briceño and Fuensalida letters, which are kept by the Archivo Histórico de la Nobleza, and those of 1837, which are in the Archivo Histórico Nacional.
 
 ## What a letter in cipher is
 
-In the sixteenth and seventeenth centuries a letter from London or Rome to Madrid spent days or weeks in the hands of a courier, and on the way it could be stolen, opened or copied. So the delicate parts were written in signs. Sender and recipient had the same **table of equivalents**, the *key*: this sign is a letter, that one is a syllable, this number is “the King of France”. One secretary enciphered, and another deciphered on arrival.
+In the sixteenth and seventeenth centuries a letter from London or Rome to Madrid spent days or weeks in the hands of a courier, and on the way it could be stolen, opened or copied. So the delicate parts were written in signs. Sender and recipient had the same **table of equivalents**, the *key*: this sign is a letter, that one is a syllable, this number is “the King of France”. One secretary enciphered, and another deciphered on arrival. In 1837, the date of the last two in the series, it was still done in much the same way.
 
 Often only part of the letter is in cipher, and the rest is in ordinary Spanish. That shows what they were afraid might become known.
 
@@ -28,7 +28,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Eleven of the seventeen keys we worked out ourselves (that of Nájera only in part) came from letters like that; three had already been published without our knowing: that of 1610, by Alberto Garvía García; that of 1620, by José Luis Rodríguez Gómez; and the first table of 1650, by Brice Dudout, on Cyphersolver. Two more, those of 1524 and 1629, were reconstructed by Cyphersolver.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Twelve of the eighteen keys we worked out ourselves (that of Nájera only in part) came from letters like that; three had already been published without our knowing: that of 1610, by Alberto Garvía García; that of 1620, by José Luis Rodríguez Gómez; and the first table of 1650, by Brice Dudout, on Cyphersolver. Three more are the work of Cyphersolver contributors: those of 1524 and 1629, and Alcudia's, of 1837.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -56,6 +56,8 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1675-1677 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín, Don Pedro de Aragón and the Duke of Segorbe | Who rules at the court of Charles II: Valenzuela or Don Juan José of Austria | Almost all; thirteen letters, in draft | [See entry](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all | [See entry](https://cyphersolver.com/ronquillo1687.html) |
 | 1690 | [A three-digit cipher that cannot yet be read](#carta-1690) | Charles II → the Count of Fuensalida, Governor of Milan | The war in Piedmont: the imperial troops, the Duke of Savoy and the soldiers' bread | Unread: the table fails the test | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) |
+| 1837, Vienna | [The man of the day after](#carta-1837-alcudia) | The Count of la Alcudia, Don Carlos's ambassador in Vienna → Don Carlos's Secretariat of State | Why Metternich will not quite recognise Don Carlos as king | All | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) |
+| 1837, Bordeaux | [The King of Naples's advice](#carta-1837-burdeos) | Someone whose name we do not know → a “Monsieur” who can speak to the Queen Regent, Maria Christina | Ferdinand II advises his sister to come to terms with their uncle and end the war | Almost all | [See report](https://github.com/dbourdeau/cyphersolver/issues/5251) |
 
 ## Choose by theme
 
@@ -65,6 +67,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 - **The rivalry with France:** [The Abbot of Nájera, between Pavia and Morone](#carta-1525) · [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632) · [A three-digit cipher that cannot yet be read](#carta-1690)
 - **England seen from the embassy:** [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [Cromwell's republic, week by week](#carta-1650) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
+- **The First Carlist War:** [The man of the day after](#carta-1837-alcudia) · [The King of Naples's advice](#carta-1837-burdeos)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
 
 ## The techniques at a glance
@@ -74,11 +77,12 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | Technique | How it works | Example | Letters |
 |:---|:---|:---|:---:|
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
-| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) |
-| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) |
+| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
+| **Key word (Vigenère)** | The alphabet is shifted at each letter according to a secret word that repeats | key “babilonico”: fsqmdd → “espero” | [Vienna, 1837](#carta-1837-alcudia) |
 
 The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
@@ -981,13 +985,89 @@ In the middle of the war against France, Charles II gives confidential orders to
 
 ---
 
+<a id="carta-1837-alcudia"></a>
+
+### 1837, Vienna · The man of the day after
+
+**The Count of la Alcudia, Don Carlos's ambassador in Vienna** → **Don Carlos's Secretariat of State**  
+*Vienna, 29 May and 2 to 15 September 1837. Archivo Histórico Nacional, DIVERSOS-COLECCIONES,161,N.1.*
+
+Don Carlos is at the gates of Madrid, and his ambassador in Vienna explains, in cipher, why nobody makes up their mind to recognise him. There are six letters, and the first announces the word that will be the key to the others.
+
+[![Three lines of cipher letters; under each one, the key letter in grey and the text letter in red: “…e ha dicho je ne suis pas le homme de la veille je suis le homme du jo…”](docs/img/1837_alcudia.jpg)](https://github.com/coforfe/cartas-alcudia-1837/blob/main/lectura_alcudia_1837.en.md)
+
+*Letter 746, image 23: the cipher above, the key AMABILISIMO in grey and the text in red. Metternich speaks in French: “Je ne suis pas le homme de la veille, je suis le homme du jour après” (I am not the man of the day before, I am the man of the day after). Our own drawing from the signs we copied, not a photograph. The original can be seen on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3735700).*
+
+**Why it was written.** When Ferdinand VII died in 1833, his brother Don Carlos disputed the throne with his niece Isabella II. This was the First Carlist War. France and England supported Isabella; Austria, Prussia and Russia sympathised with Don Carlos, but did not recognise him. In September 1837 the Royal Expedition reached Madrid, did not attack it and withdrew. Alcudia writes in those very days, when in Vienna it still seemed possible that he would win.
+
+**What was worrying them.** That Metternich was playing both sides. To Alcudia he speaks of orders already given to recognise Don Carlos; he tells the French ambassador that entering Madrid is not enough. Russia would not move without Austria, and Louis Philippe feared losing his own throne if Don Carlos won. All this according to Alcudia, and sometimes at third hand.
+
+**Who is who**
+
+
+- *Writer:* **[Antonio de Saavedra, Count of la Alcudia](https://es.wikipedia.org/wiki/Antonio_de_Saavedra_y_Jofr%C3%A9)** (in Spanish), formerly minister of State of Ferdinand VII.
+- *Recipients:* **Wenceslao María de Sierra**, in May, and **[José Arias Teijeiro](https://es.wikipedia.org/wiki/Jos%C3%A9_Arias_Teijeiro)** (in Spanish), in September.
+- *Mentioned:* **[Prince Metternich](https://en.wikipedia.org/wiki/Klemens_von_Metternich)**, chancellor of Austria; **[Tatishchev](https://en.wikipedia.org/wiki/Dmitry_Tatishchev)**, ambassador of Russia; **[Louis Philippe](https://en.wikipedia.org/wiki/Louis_Philippe_I)**, king of the French; **[Molé](https://en.wikipedia.org/wiki/Louis-Mathieu_Mol%C3%A9)**, head of his government, and **[Thiers](https://en.wikipedia.org/wiki/Adolphe_Thiers)**, who had been head of it; and **[Maria Christina](https://en.wikipedia.org/wiki/Maria_Christina_of_the_Two_Sicilies)**, the “Queen Dowager”.
+
+**How it was enciphered.** *Vigenère: an alphabet shifted according to a secret word.* There are no numbers, syllables or words with a sign of their own. The secret word is written under the cipher, over and over, and each of its letters says how many places to count back. The first letter uses BABILONICO and announces the next key: “La palabra que me propongo en lo succesivo usar para clave de la cifra es AMABILISIMO” (The word I propose to use from now on as the key of the cipher is AMABILISIMO). The clerk had a fixed fault in his table: when “u” met the “m” of the key, he wrote “i” and not “h”, 59 times out of 59.
+
+![Thirteen cipher letters with the key below in grey and the text in red: “espero en breve”](docs/img/1837_alcudia_ejemplo.jpg)
+
+*The cipher of letter 728 begins like this: “Espero en breve” (I hope that shortly). In grey, the key BABILONICO. Our own drawing from the signs we copied, not a photograph. The original can be seen on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3735700).*
+
+> **The key is not ours.** Brice Dudout and Viktor Kvant found it, and Thomas J. Sablyar had already published much of the text, with gaps. Ours are another copy of the cipher, the continuous reading of letters 746 and 751, and a gap in 752.
+
+➜ **[Read the letter](https://github.com/coforfe/cartas-alcudia-1837/blob/main/lectura_alcudia_1837.en.md)** · [See the key](https://github.com/coforfe/cartas-alcudia-1837/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-alcudia-1837/blob/main/README.md) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5213)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1837-burdeos"></a>
+
+### 1837, Bordeaux · The King of Naples's advice
+
+**Someone whose name we do not know** → **a “Monsieur” who can speak to the Queen Regent, Maria Christina**  
+*Bordeaux, 24 September 1837. In French. Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3388,LEG.88,Exp.1.*
+
+A few days after Don Carlos withdraws from Madrid, someone writes from Bordeaux, almost entirely in numbers, asking for a note to be shown to Queen Maria Christina. Her brother, the King of Naples, advises her “once more” to treat with her uncle.
+
+[![Four lines of numbers and letters and, below in red, what each sign stands for: “royale mais conserve aux augustes filles… la reine Christine un rang qui plus tard fixera l'avenir de la manière la pl…”](docs/img/1837_burdeos.jpg)](https://github.com/coforfe/carta-burdeos-1837/blob/main/lectura_burdeos_1837.en.md)
+
+*Lines 20 to 23 of the front, with what each sign stands for in red: “…mais conserve aux augustes filles [de] la Reine Christine un rang qui plus tard fixera l'avenir…” (…but keeps for the august daughters [of] Queen Christina a rank which will later settle the future…). In “augustes” the writer put 89, a “p”, where a “u” was needed. Our own drawing from the signs we copied, not a photograph. The original can be seen on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752), images 62 and 63.*
+
+**Why it was written.** Maria Christina ruled in the name of her daughter Isabella II, at war with Don Carlos. A Neapolitan memorandum, published by José Ramón Urquijo Goitia, says that in 1836 the King of Naples sent Don Carlos a secret agent, the Baron de Milanges, and that the offer reached Maria Christina in August 1837: she would be treated as queen dowager, and her daughters as infantas of Castile. The letter fits that mission (inferred), but the memorandum does not mention it.
+
+**What was worrying them.** How to end the war without Maria Christina's daughters losing everything. The note proposes a “plan de jonction” that would keep a rank for them, and leaves her to decide whether to tell the Infante Don Francisco de Paula. In the letter the uncle is only the number 28; we think he is Don Carlos (inferred).
+
+**Who is who**
+
+
+- *Writer:* not known; perhaps the **Baron de Milanges** (inferred).
+- *For whom the note is meant:* **[Maria Christina of the Two Sicilies](https://en.wikipedia.org/wiki/Maria_Christina_of_the_Two_Sicilies)**, Queen Regent of Spain.
+- *Mentioned:* **[Ferdinand II](https://en.wikipedia.org/wiki/Ferdinand_II_of_the_Two_Sicilies)**, King of the Two Sicilies, Maria Christina's brother; the uncle of both, **[Don Carlos](https://en.wikipedia.org/wiki/Infante_Carlos_Mar%C3%ADa_Isidro_of_Spain)** (inferred); and the Infante **[Francisco de Paula](https://en.wikipedia.org/wiki/Infante_Francisco_de_Paula_of_Spain)**.
+
+**How it was enciphered.** *Three numbers and a letter for each letter, in order, and a few words.* The numbers run in alphabetical order: 75 to 99, 101 to 125 and 551 to 575. The fourth choice is another letter, the same alphabet shifted five places: “f” stands for “a”, “g” for “b”. A plain “i” stands for “d”, and the real one is written underlined; the letter itself says so in its first line. A few words have a number: 13, “Queen Christina”; 42, “Naples”; 214, “la”. The numbers 126, 127 and 129 mean nothing (inferred).
+
+![Seventeen signs, numbers and letters, and below in red what each one stands for: “qui plus tard fixera”](docs/img/1837_burdeos_ejemplo.jpg)
+
+*“Qui plus tard fixera” (which will later settle). The “i” of “fixera” has the line under it. Our own drawing from the signs we copied, not a photograph. The original can be seen on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752), images 62 and 63.*
+
+> **The key came from another letter in the same file.** It was written in Toulouse on 9 December 1837, and someone at the time put the letters above the numbers. The table was closed with it and with the front of this one, and then tested on the back: 368 of 381 signs have a value. Three gaps, four word numbers and the address remain.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-burdeos-1837/blob/main/lectura_burdeos_1837.en.md)** · [See the key](https://github.com/coforfe/carta-burdeos-1837/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-burdeos-1837/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5251)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Twelve of these twenty letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610, the Gondomar letters of 1620, the Rome letter of 1580, the Briceño letter of 1645 and the Cárdenas letters of 1650 to them. When each one is finished we send the key and the reading there, so that others can check them. Sixteen now have an entry with their solution, with the letter of [Rome, 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), the letters of [Cárdenas, 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) and [Gondomar, 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), added on 27 and 28 December 2026. The [Briceño letter of 1645](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) and the [Abbot of Nájera's letters](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525) also have entries, the latter since 29 December; Cyphersolver also lists [other letters by the abbot](https://cyphersolver.com/solve/2876.html), kept by the Real Academia de la Historia. The Fuensalida letters of 1690 belong to an open entry, without a solution: we sent them the two translations we found and the negative result. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Thirteen of these twenty-two letters were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610, the Gondomar letters of 1620, the Rome letter of 1580, the Briceño letter of 1645, the Cárdenas letters of 1650 and the Bordeaux letter of 1837 to them. When each one is finished we send the key and the reading there, so that others can check them. Seventeen now have an entry with their solution, with the letter of [Rome, 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), the letters of [Cárdenas, 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) and [Gondomar, 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), added on 27 and 28 December 2026. The [Briceño letter of 1645](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) and the [Abbot of Nájera's letters](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525) also have entries, the latter since 29 December; Cyphersolver also lists [other letters by the abbot](https://cyphersolver.com/solve/2876.html), kept by the Real Academia de la Historia. The Fuensalida letters of 1690 belong to an open entry, without a solution: we sent them the two translations we found and the negative result. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. For the [Alcudia letters of 1837](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) it already had the key and part of the text; we have sent the missing leaves. The Bordeaux letter, of the same year, has been reported and awaits an answer. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
-**The Biblioteca Nacional de España, which keeps the letters.** All of them except the Cárdenas, Briceño and Fuensalida letters are in the manuscript collection of the national library of Spain; those are kept by the Archivo Histórico de la Nobleza, in Toledo, and can be seen on [PARES](https://pares.cultura.gob.es/). When one has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
+**The Biblioteca Nacional de España, which keeps the letters.** Almost all of them are in the manuscript collection of the national library of Spain. The Cárdenas, Briceño and Fuensalida letters are kept by the Archivo Histórico de la Nobleza, in Toledo, and the two of 1837 by the Archivo Histórico Nacional, in Madrid; all of those can be seen on [PARES](https://pares.cultura.gob.es/). When one of its letters has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
 
 **None of this would have been possible without digitisation.** The library offers these manuscripts in the [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), in good resolution, free of charge and under an open licence. Thanks to that, anyone can enlarge a sign from 1530 at home, check whether the reading is right and correct it. It is quiet and very valuable work, and it deserves recognition: every volume digitised opens the door to letters that nobody had been able to read for centuries.
 
@@ -1017,6 +1097,7 @@ What each letter says comes from its own study. The context is our summary, from
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 - **1690:** [Nine Years' War](https://en.wikipedia.org/wiki/Nine_Years%27_War) · [Battle of Staffarda](https://en.wikipedia.org/wiki/Battle_of_Staffarda) · [Victor Amadeus II](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)
+- **1837:** [First Carlist War](https://en.wikipedia.org/wiki/First_Carlist_War) · [Expedición Real](https://es.wikipedia.org/wiki/Expedici%C3%B3n_Real) · [J. R. Urquijo Goitia, Spagna contemporanea, 1993, n.º 3](https://spagnacontemporanea.it/index.php/spacon/article/download/859/796/1658)
 
 <details><summary><b>Portraits: artists, dates and licences</b></summary>
 
@@ -1081,7 +1162,7 @@ People without a portrait here are those for whom we have not found one with a c
 
 ## Credits and licence
 
-- **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; the Cárdenas letters, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); the Briceño letter, OSUNA,CT.7,D.17(1-3), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); the Fuensalida letters, FRIAS,C.61,D.137-162, on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); all free to reproduce citing the source.
+- **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; the Cárdenas letters, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); the Briceño letter, OSUNA,CT.7,D.17(1-3), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); the Fuensalida letters, FRIAS,C.61,D.137-162, on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); all free to reproduce citing the source. No photograph is reproduced of the two of 1837, from the Archivo Histórico Nacional: their figures are our own drawings.
 - **The portraits:** Wikimedia Commons, each under the licence given above.
 - **The text and the other figures on this page:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). The code, [MIT](LICENSE).
 - This page is generated with `python3 -I analisis/generar.py .` from [`analisis/cartas.py`](analisis/cartas.py). Letters will be added as they are read.

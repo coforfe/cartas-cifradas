@@ -3,6 +3,17 @@ CARTAS: carta -> biografía de cada nombre en negrita de «Quién es quién», e
 RETRATOS: persona de registro.json -> biografía."""
 
 BIO = {
+ 'alcudia': {'es': 'Antonio de Saavedra y Jofré'},
+ 'ariasteijeiro': {'es': 'José Arias Teijeiro'},
+ 'metternich': {'es': 'Klemens von Metternich', 'en': 'Klemens von Metternich'},
+ 'tatischeff': {'es': 'Dmitri Pavlovich Tatischeff', 'en': 'Dmitry Tatishchev'},
+ 'luisfelipe': {'es': 'Luis Felipe I de Francia', 'en': 'Louis Philippe I'},
+ 'mole': {'es': 'Louis-Mathieu Molé', 'en': 'Louis-Mathieu Molé'},
+ 'thiers': {'es': 'Adolphe Thiers', 'en': 'Adolphe Thiers'},
+ 'mariacristina': {'es': 'María Cristina de Borbón-Dos Sicilias', 'en': 'Maria Christina of the Two Sicilies'},
+ 'fernando2sic': {'es': 'Fernando II de las Dos Sicilias', 'en': 'Ferdinand II of the Two Sicilies'},
+ 'doncarlos': {'es': 'Carlos María Isidro de Borbón', 'en': 'Infante Carlos María Isidro of Spain'},
+ 'franciscopaula': {'es': 'Francisco de Paula de Borbón', 'en': 'Infante Francisco de Paula of Spain'},
  'girolamomorone': {'es': 'Girolamo Morone', 'it': 'Girolamo Morone'},
  'francesco2sforza': {'es': 'Francisco II Sforza', 'en': 'Francesco II Sforza'},
  'pescara': {'es': 'Fernando de Ávalos', 'en': "Fernando d'Ávalos"},
@@ -129,6 +140,8 @@ CARTAS = {
  '1632': ['Q5782092', 'Q615673', None, None, 'Q150599', 'Q3845070', 'Q131579', 'Q737533'],
  '1650': ['cardenas', 'infantado', 'cromwell', 'carlos2ing', 'ascham'],
  '1675': ['Q3367747', 'Q6069853', 'Q4894465', 'Q36174', 'Q442594', 'Q5445009', 'Q5867218', 'Q141204388', 'Q3067105', 'Q2065844', 'Q2540320'],
+ '1837-alcudia': ['alcudia', None, 'ariasteijeiro', 'metternich', 'tatischeff', 'luisfelipe', 'mole', 'thiers', 'mariacristina'],
+ '1837-burdeos': [None, 'mariacristina', 'fernando2sic', 'doncarlos', 'franciscopaula'],
  '1687': ['Q2066763', 'Q5677096', 'Q126188', 'Q232475', None, 'Q5992806', 'Q55676954', 'Q57623'],
 }
 

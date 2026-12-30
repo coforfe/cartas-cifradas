@@ -10,7 +10,7 @@ Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 Suggested credit:
 
-> Carlos Ortega, *Letters in cipher, 1523-1690*, CC BY 4.0.
+> Carlos Ortega, *Letters in cipher, 1523-1837*, CC BY 4.0.
 
 ## Third-party material
 
@@ -25,6 +25,8 @@ Suggested credit:
   and `docs/img/1690_ejemplo.jpg`, of «FRIAS,C.61,D.137-162», https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173. PARES states that images of public-domain documents kept
   in State Archives «may be reproduced and used without prior permission», mentioning the Ministerio de Cultura and citing the source.
   They are not covered by the CC BY 4.0 licence above.
+- **The two entries of 1837.** `docs/img/1837_*.jpg` are our own drawings, made from the signs we copied; no photograph of the Archivo Histórico
+  Nacional is reproduced. They are covered by the licence above.
 - **Portraits.** The files in `docs/img/retratos/` come from Wikimedia Commons, cropped and reduced, and are not covered by the
   licence above. Each one keeps its own licence, given in the portrait credits of the README files. Most are in the public domain; those marked
   CC BY-SA 4.0 stay under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), crop included.

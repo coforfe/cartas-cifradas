@@ -1,4 +1,4 @@
-# Cartas en clave, 1523-1690
+# Cartas en clave, 1523-1837
 
 [English](README.md) · **Español**
 
@@ -14,11 +14,11 @@ Aquí están reunidas las que ya hemos leído, y una que todavía no se deja lee
 
 **Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)
 
-> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España, salvo las de Cárdenas, Briceño y Fuensalida, que guarda el Archivo Histórico de la Nobleza.
+> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España, salvo las de Cárdenas, Briceño y Fuensalida, que guarda el Archivo Histórico de la Nobleza, y las de 1837, que están en el Archivo Histórico Nacional.
 
 ## Qué es una carta en cifra
 
-En los siglos XVI y XVII una carta de Londres o de Roma a Madrid viajaba durante días o semanas en manos de un correo, y por el camino la podían robar, abrir o copiar. Por eso lo delicado se escribía con signos. Quien enviaba y quien recibía tenían la misma **tabla de equivalencias**, la *clave*: este signo es una letra, aquel es una sílaba, este número es «el rey de Francia». Un secretario cifraba, y otro descifraba al llegar.
+En los siglos XVI y XVII una carta de Londres o de Roma a Madrid viajaba durante días o semanas en manos de un correo, y por el camino la podían robar, abrir o copiar. Por eso lo delicado se escribía con signos. Quien enviaba y quien recibía tenían la misma **tabla de equivalencias**, la *clave*: este signo es una letra, aquel es una sílaba, este número es «el rey de Francia». Un secretario cifraba, y otro descifraba al llegar. En 1837, la fecha de las dos últimas de la serie, se seguía haciendo de forma parecida.
 
 A menudo solo va en cifra una parte, y el resto está en castellano corriente. Eso deja ver qué temían que se supiera.
 
@@ -28,7 +28,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Once de las diecisiete claves que hemos sacado nosotros (la de Nájera, solo en parte) salieron de cartas así; tres ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras dos, las de 1524 y 1629, las reconstruyó Cyphersolver.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Doce de las dieciocho claves que hemos sacado nosotros (la de Nájera, solo en parte) salieron de cartas así; tres ya estaban publicadas sin que lo supiéramos: la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras tres son de colaboradores de Cyphersolver: las de 1524 y 1629 y la de Alcudia, de 1837.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -56,6 +56,8 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 | 1675-1677 | [Conspirar en torno a un rey de catorce años](#carta-1675) | El cardenal Pascual de Aragón ↔ el conde de Medellín, D. Pedro de Aragón y el duque de Segorbe | Quién manda en la corte de Carlos II: Valenzuela o don Juan José de Austria | Casi todo; trece cartas, en borrador | [Ver ficha](https://cyphersolver.com/aragon1676.html) |
 | 1687 | [La rebelión que se veía venir](#carta-1687) | Pedro Ronquillo, embajador en Londres → el conde de Oropesa | Un aviso, un año antes de la caída de Jacobo II | Casi entera | [Ver ficha](https://cyphersolver.com/ronquillo1687.html) |
 | 1690 | [Una cifra de tres números que aún no se lee](#carta-1690) | Carlos II → el conde de Fuensalida, gobernador de Milán | La guerra en el Piamonte: las tropas imperiales, el duque de Saboya y el pan de munición | Sin leer: la tabla no pasa la prueba | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) |
+| 1837, Viena | [El hombre del día después](#carta-1837-alcudia) | El conde de la Alcudia, embajador de don Carlos en Viena → la Secretaría de Estado de don Carlos | Por qué Metternich no acaba de reconocer a don Carlos como rey | Enteras | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) |
+| 1837, Burdeos | [El consejo del rey de Nápoles](#carta-1837-burdeos) | Alguien cuyo nombre no sabemos → un «Monsieur» que puede hablar con la reina gobernadora, María Cristina | Fernando II aconseja a su hermana pactar con el tío de ambos y acabar la guerra | Casi entera | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5251) |
 
 ## Elegir por tema
 
@@ -65,6 +67,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 - **La rivalidad con Francia:** [El abad de Nájera, entre Pavía y Morone](#carta-1525) · [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632) · [Una cifra de tres números que aún no se lee](#carta-1690)
 - **Inglaterra vista desde la embajada:** [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La república de Cromwell, semana a semana](#carta-1650) · [La rebelión que se veía venir](#carta-1687)
 - **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
+- **La primera guerra carlista:** [El hombre del día después](#carta-1837-alcudia) · [El consejo del rey de Nápoles](#carta-1837-burdeos)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
 
 ## Las técnicas, de un vistazo
@@ -74,11 +77,12 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 | Técnica | En qué consiste | Ejemplo | Cartas |
 |:---|:---|:---|:---:|
 | **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
-| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) |
-| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) |
+| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
+| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
 | **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) |
 | **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
+| **Palabra clave (Vigenère)** | El abecedario se corre en cada letra según una palabra secreta que se repite | clave «babilonico»: fsqmdd → «espero» | [Viena, 1837](#carta-1837-alcudia) |
 
 La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
@@ -981,13 +985,89 @@ En plena guerra contra Francia, Carlos II da órdenes reservadas a su gobernador
 
 ---
 
+<a id="carta-1837-alcudia"></a>
+
+### 1837, Viena · El hombre del día después
+
+**El conde de la Alcudia, embajador de don Carlos en Viena** → **la Secretaría de Estado de don Carlos**  
+*Viena, 29 de mayo y del 2 al 15 de septiembre de 1837. Archivo Histórico Nacional, DIVERSOS-COLECCIONES,161,N.1.*
+
+Don Carlos está a las puertas de Madrid y su embajador en Viena cuenta, en cifra, por qué nadie se decide a reconocerlo. Son seis cartas, y la primera anuncia la palabra que servirá de clave en las demás.
+
+[![Tres renglones de letras cifradas; debajo de cada letra, la de la clave en gris y la del texto en rojo: «…e ha dicho je ne suis pas le homme de la veille je suis le homme du jo…»](docs/img/1837_alcudia.jpg)](https://github.com/coforfe/cartas-alcudia-1837/blob/main/lectura_alcudia_1837.md)
+
+*Carta 746, imagen 23: arriba la cifra, en gris la clave AMABILISIMO y en rojo el texto. Metternich habla en francés: «Je ne suis pas le homme de la veille, je suis le homme du jour après» («No soy el hombre de la víspera, soy el hombre del día después»). Dibujo nuestro con los signos copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3735700).*
+
+**Por qué se escribió.** Al morir Fernando VII en 1833, su hermano don Carlos disputó el trono a su sobrina Isabel II. Fue la primera guerra carlista. Francia e Inglaterra apoyaban a Isabel; Austria, Prusia y Rusia simpatizaban con don Carlos, pero sin reconocerlo. En septiembre de 1837 la Expedición Real llegó ante Madrid, no la atacó y se retiró. Alcudia escribe esos mismos días, cuando en Viena todavía parecía posible que ganara.
+
+**Qué preocupaba.** Que Metternich jugaba con dos barajas. A Alcudia le habla de órdenes ya dadas para reconocer a don Carlos; al embajador de Francia le dice que no basta con que entre en Madrid. Rusia no se movía sin Austria, y Luis Felipe temía perder su propio trono si ganaba don Carlos. Todo ello según Alcudia, y a veces de tercera mano.
+
+**Quién es quién**
+
+
+- *Escribe:* **[Antonio de Saavedra, conde de la Alcudia](https://es.wikipedia.org/wiki/Antonio_de_Saavedra_y_Jofr%C3%A9)**, antes ministro de Estado de Fernando VII.
+- *Reciben:* **Wenceslao María de Sierra**, en mayo, y **[José Arias Teijeiro](https://es.wikipedia.org/wiki/Jos%C3%A9_Arias_Teijeiro)**, en septiembre.
+- *Se menciona a:* el **[príncipe de Metternich](https://es.wikipedia.org/wiki/Klemens_von_Metternich)**, canciller de Austria; **[Tatistschef](https://es.wikipedia.org/wiki/Dmitri_Pavlovich_Tatischeff)**, embajador de Rusia; **[Luis Felipe](https://es.wikipedia.org/wiki/Luis_Felipe_I_de_Francia)**, rey de los franceses; **[Molé](https://es.wikipedia.org/wiki/Louis-Mathieu_Mol%C3%A9)**, jefe de su gobierno, y **[Thiers](https://es.wikipedia.org/wiki/Adolphe_Thiers)**, que lo había sido; y **[María Cristina](https://es.wikipedia.org/wiki/Mar%C3%ADa_Cristina_de_Borb%C3%B3n-Dos_Sicilias)**, la «Reyna viuda».
+
+**Cómo se cifró.** *Vigenère: un abecedario que se corre según una palabra secreta.* No hay números, sílabas ni palabras con signo propio. Se escribe la palabra secreta debajo de la cifra, repetida sin parar, y cada letra suya dice cuántas casillas hay que retroceder. La primera carta usa BABILONICO y anuncia la siguiente: «La palabra que me propongo en lo succesivo usar para clave de la cifra es AMABILISIMO». El que cifraba tenía un fallo fijo en su tabla: cuando a la «u» le tocaba la «m» de la clave, escribía «i» y no «h», 59 veces de 59.
+
+![Trece letras cifradas con la clave debajo, en gris, y el texto en rojo: «espero en breve»](docs/img/1837_alcudia_ejemplo.jpg)
+
+*Así empieza la cifra de la carta 728: «Espero en breve». En gris, la clave BABILONICO. Dibujo nuestro con los signos copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3735700).*
+
+> **La clave no es nuestra.** La encontraron Brice Dudout y Viktor Kvant, y Thomas J. Sablyar había publicado ya buena parte del texto, con lagunas. Lo nuestro es otra copia de la cifra, la lectura seguida de las cartas 746 y 751 y un hueco de la 752.
+
+➜ **[Leer la carta](https://github.com/coforfe/cartas-alcudia-1837/blob/main/lectura_alcudia_1837.md)** · [Ver la clave](https://github.com/coforfe/cartas-alcudia-1837/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-alcudia-1837/blob/main/README.es.md) · [Solución en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5213)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1837-burdeos"></a>
+
+### 1837, Burdeos · El consejo del rey de Nápoles
+
+**Alguien cuyo nombre no sabemos** → **un «Monsieur» que puede hablar con la reina gobernadora, María Cristina**  
+*Burdeos, 24 de septiembre de 1837. En francés. Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3388,LEG.88,Exp.1.*
+
+Pocos días después de que don Carlos se retire de Madrid, alguien escribe desde Burdeos, casi todo en números, para que se le enseñe una nota a la reina María Cristina. Su hermano, el rey de Nápoles, le aconseja «de nuevo» que trate con su tío.
+
+[![Cuatro renglones de números y letras y, debajo en rojo, lo que vale cada signo: «royale mais conserve aux augustes filles… la reine Christine un rang qui plus tard fixera l'avenir de la manière la pl…»](docs/img/1837_burdeos.jpg)](https://github.com/coforfe/carta-burdeos-1837/blob/main/lectura_burdeos_1837.md)
+
+*Renglones 20 a 23 de la cara, con lo que vale cada signo en rojo: «…mais conserve aux augustes filles [de] la Reine Christine un rang qui plus tard fixera l'avenir…» («…pero conserva a las augustas hijas [de] la Reina Cristina un rango que más tarde fijará el porvenir…»). En «augustes» quien cifró puso 89, una «p», donde tocaba una «u». Dibujo nuestro con los signos copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752), imágenes 62 y 63.*
+
+**Por qué se escribió.** María Cristina gobernaba en nombre de su hija Isabel II, en guerra con don Carlos. Un memorial napolitano, publicado por José Ramón Urquijo Goitia, cuenta que en 1836 el rey de Nápoles envió a don Carlos un agente secreto, el barón de Milanges, y que la oferta llegó a María Cristina en agosto de 1837: a ella se la trataría como reina viuda, y a sus hijas, como infantas de Castilla. La carta encaja con esa gestión (inferido), pero el memorial no la menciona.
+
+**Qué preocupaba.** Cómo acabar la guerra sin que las hijas de María Cristina lo perdieran todo. La nota propone un «plan de jonction» que les conserve un rango, y le deja a ella decidir si conviene contárselo al infante don Francisco de Paula. En la carta el tío es solo el número 28; creemos que es don Carlos (inferido).
+
+**Quién es quién**
+
+
+- *Escribe:* no se sabe; quizá el **barón de Milanges** (inferido).
+- *Para quién es la nota:* **[María Cristina de Borbón-Dos Sicilias](https://es.wikipedia.org/wiki/Mar%C3%ADa_Cristina_de_Borb%C3%B3n-Dos_Sicilias)**, reina gobernadora de España.
+- *Se menciona a:* **[Fernando II](https://es.wikipedia.org/wiki/Fernando_II_de_las_Dos_Sicilias)**, rey de las Dos Sicilias, hermano de María Cristina; el tío de ambos, **[don Carlos](https://es.wikipedia.org/wiki/Carlos_Mar%C3%ADa_Isidro_de_Borb%C3%B3n)** (inferido); y el infante **[Francisco de Paula](https://es.wikipedia.org/wiki/Francisco_de_Paula_de_Borb%C3%B3n)**.
+
+**Cómo se cifró.** *Tres números y una letra para cada letra, por orden, y unas pocas palabras.* Los números van en orden alfabético: del 75 al 99, del 101 al 125 y del 551 al 575. La cuarta opción es otra letra, el mismo abecedario corrido cinco puestos: «f» vale «a», «g» vale «b». La «i» sin raya vale «d», y la de verdad se escribe subrayada; lo avisa la propia carta en su primera línea. Unas pocas palabras tienen número: 13, «Reina Cristina»; 42, «Nápoles»; 214, «la». El 126, el 127 y el 129 no valen nada (inferido).
+
+![Diecisiete signos, números y letras, y debajo en rojo lo que vale cada uno: «qui plus tard fixera»](docs/img/1837_burdeos_ejemplo.jpg)
+
+*«Qui plus tard fixera» («que más tarde fijará»). La «i» de «fixera» lleva la raya debajo. Dibujo nuestro con los signos copiados, no una foto. El original se ve en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752), imágenes 62 y 63.*
+
+> **La clave salió de otra carta del mismo expediente.** Está escrita en Toulouse el 9 de diciembre de 1837, y alguien de la época puso las letras encima de los números. Con ella y con la cara de esta se cerró la tabla, y después se probó en la vuelta: tienen valor 368 de 381 signos. Quedan tres huecos, cuatro números de palabra y el sobrescrito.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-burdeos-1837/blob/main/lectura_burdeos_1837.md)** · [Ver la clave](https://github.com/coforfe/carta-burdeos-1837/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-burdeos-1837/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5251)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Doce de estas veinte cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610, las de Gondomar de 1620, la de Roma de 1580, la de Briceño de 1645 y las de Cárdenas de 1650 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Dieciséis tienen ya ficha con su solución, con la de [Roma de 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), las de [Cárdenas de 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) y las de [Gondomar de 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), añadidas el 27 y el 28 de diciembre de 2026. También tienen ficha la de [Briceño de 1645](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) y las del [abad de Nájera](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525), esta del 29 de diciembre; Cyphersolver tiene además en su catálogo [otras cartas del abad](https://cyphersolver.com/solve/2876.html), que guarda la Real Academia de la Historia. Las de Fuensalida de 1690 forman parte de una ficha abierta, sin solución: les enviamos las dos traducciones que encontramos y el resultado negativo. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Trece de estas veintidós cartas estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610, las de Gondomar de 1620, la de Roma de 1580, la de Briceño de 1645, las de Cárdenas de 1650 y la de Burdeos de 1837 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Diecisiete tienen ya ficha con su solución, con la de [Roma de 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), las de [Cárdenas de 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) y las de [Gondomar de 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), añadidas el 27 y el 28 de diciembre de 2026. También tienen ficha la de [Briceño de 1645](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) y las del [abad de Nájera](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525), esta del 29 de diciembre; Cyphersolver tiene además en su catálogo [otras cartas del abad](https://cyphersolver.com/solve/2876.html), que guarda la Real Academia de la Historia. Las de Fuensalida de 1690 forman parte de una ficha abierta, sin solución: les enviamos las dos traducciones que encontramos y el resultado negativo. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Las del conde de la [Alcudia, de 1837](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837), tenían allí la clave y parte del texto; hemos enviado las hojas que faltaban. La de Burdeos, del mismo año, está avisada y espera respuesta. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
-**La Biblioteca Nacional de España, que guarda las cartas.** Todas, menos las de Cárdenas, Briceño y Fuensalida, están en su colección de manuscritos; esas las guarda el Archivo Histórico de la Nobleza, en Toledo, y se ven en [PARES](https://pares.cultura.gob.es/). Cuando una queda leída, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
+**La Biblioteca Nacional de España, que guarda las cartas.** Casi todas están en su colección de manuscritos. Las de Cárdenas, Briceño y Fuensalida las guarda el Archivo Histórico de la Nobleza, en Toledo, y las dos de 1837, el Archivo Histórico Nacional, en Madrid; todas esas se ven en [PARES](https://pares.cultura.gob.es/). Cuando queda leída una de las suyas, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
 
 **Nada de esto habría sido posible sin la digitalización.** La Biblioteca Nacional ofrece estos manuscritos en la [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), en buena resolución, gratis y con licencia abierta. Gracias a eso, cualquiera puede ampliar desde su casa un signo de 1530, comprobar si la lectura es correcta y corregirla. Es un trabajo discreto y muy valioso, y merece reconocimiento: cada tomo digitalizado abre la puerta a leer cartas que nadie había podido leer en siglos.
 
@@ -1017,6 +1097,7 @@ Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nues
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 - **1690:** [Nine Years' War](https://en.wikipedia.org/wiki/Nine_Years%27_War) · [Battle of Staffarda](https://en.wikipedia.org/wiki/Battle_of_Staffarda) · [Victor Amadeus II](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)
+- **1837:** [First Carlist War](https://en.wikipedia.org/wiki/First_Carlist_War) · [Expedición Real](https://es.wikipedia.org/wiki/Expedici%C3%B3n_Real) · [J. R. Urquijo Goitia, Spagna contemporanea, 1993, n.º 3](https://spagnacontemporanea.it/index.php/spacon/article/download/859/796/1658)
 
 <details><summary><b>Retratos: autores, fechas y licencias</b></summary>
 
@@ -1081,7 +1162,7 @@ Quien no tiene retrato aquí es porque no lo hemos encontrado con origen claro o
 
 ## Créditos y licencia
 
-- **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; las cartas de Cárdenas, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); la de Briceño, OSUNA,CT.7,D.17(1-3), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); las de Fuensalida, FRIAS,C.61,D.137-162, en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); todas de libre reproducción citando la fuente.
+- **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; las cartas de Cárdenas, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); la de Briceño, OSUNA,CT.7,D.17(1-3), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); las de Fuensalida, FRIAS,C.61,D.137-162, en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); todas de libre reproducción citando la fuente. De las dos de 1837, del Archivo Histórico Nacional, no se reproduce ninguna foto: sus figuras son dibujos nuestros.
 - **Los retratos:** Wikimedia Commons, cada uno con la licencia que se indica arriba.
 - **Los textos y las demás figuras de esta página:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). El código, [MIT](LICENSE).
 - Esta página se genera con `python3 -I analisis/generar.py .` a partir de [`analisis/cartas.py`](analisis/cartas.py). Se añadirán cartas a medida que se lean.

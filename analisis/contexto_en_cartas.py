@@ -21,7 +21,7 @@ ANTES = {"1605": {
  "en": "**On the year.** This page dates the letter 1607, as the end of the copy seems to read. The context below assumes it is from 1605, which we think more likely (inferred): the heading of the same copy seems to say 1605; the letter speaks of the “last conclave”; Cardinal Valier died in May 1606, and Villena left the embassy in Rome that same year. The letter also says that only Cardinal Gondi is left in France and that others are still in Spain, as [Pastor's history](https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/LUDWIG-VON-PASTOR/1-PAUL-V_The-Conclaves-in-the-Spring-of-1605-Leo-XI-and-Paul-V.html) tells of the spring of 1605."}}
 
 # Páginas con su propio apartado de contexto: este programa no las toca.
-CON_SU_CONTEXTO = {"1837-alcudia", "1837-burdeos", "1841"}
+CON_SU_CONTEXTO = {"1580-farnesio", "1837-alcudia", "1837-burdeos", "1841"}
 
 # Cartas sin página propia: van en la página de otra, dentro de su mismo apartado.
 OTRA = {"1573": "1572"}

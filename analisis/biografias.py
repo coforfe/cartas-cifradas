@@ -3,6 +3,12 @@ CARTAS: carta -> biografía de cada nombre en negrita de «Quién es quién», e
 RETRATOS: persona de registro.json -> biografía."""
 
 BIO = {
+ 'farnesio': {'es': 'Alejandro Farnesio', 'en': 'Alexander Farnese, Duke of Parma'},
+ 'heze': {'nl': 'Willem van Horne (1550-1580)'},
+ 'montigny': {'en': 'Emanuel Philibert de Lalaing'},
+ 'richebourg': {'en': 'Robert de Melun'},
+ 'egmontfelipe': {'fr': "Philippe d'Egmont", 'en': 'Philip, Count of Egmont'},
+ 'orange': {'es': 'Guillermo de Orange', 'en': 'William the Silent'},
  'aviraneta': {'es': 'https://historia-hispanica.rah.es/biografias/5312-eugenio-de-aviraneta-e-ibargoyen', 'en': 'https://historia-hispanica.rah.es/biografias/5312-eugenio-de-aviraneta-e-ibargoyen'},
  'diegoleon': {'es': 'Diego de León', 'en': 'Diego de León, 1st Count of Belascoáin'},
  'pezuela': {'es': 'Juan de la Pezuela', 'en': 'Juan de la Pezuela y Cevallos'},
@@ -138,6 +144,7 @@ CARTAS = {
  '1573': ['Q6301354', 'Q157107', 'barelli', None],
  '1575-paris': [None, 'Q157107', 'Q131552', 'Q318380', 'Q53448', 'Q580292', 'Q921075', 'Q1968726', 'Q3380037'],
  '1575-genova': ['Q617259', 'Q157107', 'Q82697', 'Q34417'],
+ '1580-farnesio': ['farnesio', 'Q34417', 'heze', 'montigny', 'richebourg', 'Q318380', 'orange', 'egmontfelipe', None],
  '1580': [None, 'Q34417', 'gregorio13', 'boncompagni', 'gomessilva', 'ruygomez', 'crato'],
  '1605': ['Q318091', 'Q34464', 'Q3511116', 'Q1768433', 'Q317900', 'Q691894', 'Q1237172', 'Q964348', 'Q952012', 'Q6299717'],
  '1610': ['Q34464', None, 'fuentes', 'prada'],

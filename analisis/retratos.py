@@ -28,6 +28,7 @@ RETRATOS = {
   ("Mariscal de Montmorency", "El mariscal de Montmorency", "preso", "Marshal Montmorency", "in prison"),
   ("Birague", "Birague", "consejero", "Birague", "counsellor"), ("Retz", "Retz", "consejero", "Retz", "counsellor"), ("Cheverny", "Cheverny", "consejero", "Cheverny", "counsellor")],
  "1575-genova": [J, ("Cardenal Morone", "El cardenal Morone", "legado del papa", "Cardinal Morone", "papal legate"), ("Felipe II", "Felipe II", "rey de España", "Philip II", "King of Spain")],
+ "1580-farnesio": [("Felipe II", "Felipe II", "recibe la carta", "Philip II", "recipient"), ("Duque de Alençon", "El duque de Alençon", "a quien iban a entregar la plaza", "The Duke of Alençon", "who was to receive the stronghold")],
  "1580": [("Felipe II", "Felipe II", "recibe la carta", "Philip II", "recipient")],
  "1605": [("Carlos Manuel I", "Carlos Manuel I de Saboya", "escribe", "Charles Emmanuel I of Savoy", "writer"), ("Felipe III", "Felipe III", "recibe", "Philip III", "recipient"),
   ("Serafino", "Serafino Olivier-Razali", "contrario, según el duque", "Séraphin Olivier-Razali", "hostile, says the duke"),

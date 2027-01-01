@@ -15,7 +15,7 @@ G1577 = {"_": "raya", "^": "angulo", "'": "agudo", "`": "grave", ":": "dos"}
 CG12 = {"'": "agudo", "^": "angulo", "*": "cruz", ":": "dos", "=": "raya", "!": "cruz", ",": "_coma", ";": "_tilde"}
 SIMB = ImageFont.truetype("/System/Library/Fonts/Apple Symbols.ttf", 46)
 def fuente(t): return SIMB if any(ord(c) > 0x2100 or c == "§" for c in t) else SIG      # los signos de planetas, flechas y cuadrados no están en la letra corriente
-FAM = {"llano": {}, "simbolos": {}, "curiel": {"~": "_onda", "^": "angulo", ",": "_aspa", ".": "punto"}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
+FAM = {"llano": {}, "simbolos": {}, "mendoza": {"=": "raya", "-": "tacha", ",": "_cruz"}, "curiel": {"~": "_onda", "^": "angulo", ",": "_aspa", ".": "punto"}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
        "1571": {";": "_agudo", "*": "punto", "'": "agudo", "=": "raya"}, "1572": {"*": "punto", ",": "_punto", "'": "agudo", ";": "_agudo", "_": "_raya"},
        "1576": {"~": "breve", "*": "punto"}, "paris": {"'": "agudo", ".": "punto"}, "1577": G1577, "cg12": CG12, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
 
@@ -82,6 +82,8 @@ F = {
  "1578-curiel": ("curiel", [("⊢~ / ▽^ / ○^ e~ $^ / ρ~ / σ7 ∠·⊢ 9 / ſ^ 6, / 3 e", "de / la / ma ne ra / que / po dri a / ha ver / e n"), ("⊢~ / ▽^ / σ·^ ⊣^ / ρ~ / ∞^ ⊕~ ⅃ ∞", "de / la / pla ca / que / sa be y s")],
                  ("▽^ / σ, ∞7 e^ / ⊢~ / ○7 ∞ / ⊢~ / ▽^ / ○7 Λ^", "la / per so na / de / mo s / de / la / mo ta")),
  "1578-mendoza": ("simbolos", [("g ○ / 4 m Ɔ 4 / q 10 ⊙ / 1 3 10 ⊙", "u m / a b r a / l o s / o i o s"), ("q ♁ / ⊙ ∝ ⊙ ſ 7 △ × 4", "l a / s o s p e c h a")], ("g ○ / 4 m Ɔ 4 / q 10 ⊙ / 1 3 10 ⊙", "u m / a b r a / l o s / o i o s")),
+ "1579-mendoza": ("mendoza", [("qu= / 25 7, / 19 7, / 13 9 3 22 18 7,", "que / y o / n o / d u e r m o"), ("3= 19 / 3 8- 23 3= / 20 ƶ 22 23 6 12 9 17 ƶ 22", "e n / e s t e / p a r t i c u l a r")],
+                  ("25 7, / 19 7, / 13 9 3 22 18 7,", "y o / n o / d u e r m o")),
  "1581-sfondrato": ("1577", [("60 16i' / 4_ 7u do_ / 24.^ 32i 10 / Vi V+ / 15+ / 11.u 22:+ / 4^ / pel", "60 mil / es cu dos / ten dri a / vi va / la / geu rra / en / Francia"), ("10 m. 23._", "10 me ses")][:1],
                     ("Vi V+ / 15+ / 11.u 22:+ / 4^ / pel", "vi va / la / geu rra / en / Francia")),
  "1581-doria": ("1577", [("20+ g+v / 20 mi' / 6u 7+ 6o_ / 10' / m._ / 28 / 6. / 4 / 4^ / 4 / m. 23._", "pa gar / 20 mil / du ca dos / al / mes / y / de / 4 / en / 4 / me ses"),

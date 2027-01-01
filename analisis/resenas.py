@@ -7,7 +7,7 @@ def cargar(n):
     s = importlib.util.spec_from_file_location(n, AQUI / f"{n}.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 
 ORDEN = ["1521", "1525", "1524", "1530", "1536", "1546", "1551", "1555-savoya", "1555-flota", "1571", "1572-doria", "1572", "1573", "1575-idiaquez", "1575-paris", "1575-genova", "1576", "1578", "1580-farnesio", "1580", "1581-sfondrato", "1581-doria",
-         "1585-olivares", "1585-doria", "1587", "1588", "1605", "1610", "1620", "1624", "1629", "1632", "1633", "1645", "1650-longone", "1650", "1652", "1675-borja", "1675-mendieta", "1675", "1676-mendieta", "1676-bergeyck", "1677", "1681", "1685", "1687", "1690",
+         "1585-olivares", "1585-doria", "1587", "1588", "1605", "1610", "1620", "1624", "1629", "1632", "1633", "1645", "1650-longone", "1650", "1650-caracena", "1652", "1675-borja", "1675-mendieta", "1675", "1676-mendieta", "1676-bergeyck", "1677", "1681", "1685", "1687", "1690",
          "1818", "1837-alcudia", "1837-burdeos", "1841"]
 
 # Biografías que ya estaban, con el nombre corto que usan las reseñas.
@@ -92,6 +92,7 @@ CARAS = {
     "1588": [("Juan Andrea Doria", *ESC), ("Felipe II", "el rey que tendría que decidir", "the king who would have to decide")],
     "1633": [("Francisco de Melo", "guardaba el papel", "kept the paper"), ("Luis XIII", "el rey de Francia", "the King of France"), ("Cristina de Francia", "«Madama» (inferido)", "“Madama” (inferred)"), ("Felipe IV", "el rey cuya clave se usa", "the King whose key is used")],
     "1650-longone": [("Juan José de Austria", *ESC)],
+    "1650-caracena": [("Felipe IV", "el rey al que sirven los dos", "the king both serve")],
     "1652": [("Luis de Haro", *ESC), ("Felipe IV", *ELREY)],
     "1675-borja": [("Villahermosa", *REC), ("Carlos II", *ELREY), ("Juan José de Austria", "«el señor don Juan»", "“el señor don Juan”")],
     "1675-mendieta": [("Villahermosa", *REC), ("Carlos II", *ELREY)],
@@ -107,7 +108,7 @@ CY = "https://github.com/dbourdeau/cyphersolver/"
 FICHA = {"1521": "munozcordoba1521", "1546": "hungary1546", "1555-savoya": "savoia1555", "1555-flota": "sosa1554/letters2-5", "1571": "oviedo1571", "1572-doria": "doria1572", "1581-sfondrato": "genova1580/idiaquez1577/sfondrato1581", "1585-doria": "sfondrati1583/doria1585",
          "1650-longone": "juanjose1650", "1652": "juanjose1650", "1681": "trolope1680", "1685": "pena1685"}
 # El anclaje de la clave en el README de cada carta, cuando no es el corriente.
-CLAVE = {"1575-idiaquez": ("la-clave-y-cómo-se-aplicó", "the-key-and-how-it-was-applied"), "1633": ("la-clave-y-cómo-se-aplicó", "the-key-and-how-it-was-applied")}
+CLAVE = {"1650-caracena": ("la-clave", "the-key"), "1575-idiaquez": ("la-clave-y-cómo-se-aplicó", "the-key-and-how-it-was-applied"), "1633": ("la-clave-y-cómo-se-aplicó", "the-key-and-how-it-was-applied")}
 CARACTER = {"1521", "1546", "1551", "1555-savoya", "1555-flota"}
 SITIO = {"pares": "PARES", "bnedigital": "Biblioteca Nacional"}
 
@@ -129,16 +130,16 @@ def limpiar(personas):
 # Nombre corto de cada carta en la tabla de técnicas.
 CORTO = {"1521": ("1521", "1521"), "1525": ("1523-1526",) * 2, "1546": ("1546",) * 2, "1551": ("1551",) * 2, "1555-savoya": ("Londres, 1555", "London, 1555"), "1555-flota": ("Sevilla, 1555", "Seville, 1555"), "1571": ("1571",) * 2,
     "1572-doria": ("Génova, 1572", "Genoa, 1572"), "1572": ("Venecia, 1572", "Venice, 1572"), "1575-idiaquez": ("Idiáquez, 1575",) * 2, "1575-paris": ("París, 1575", "Paris, 1575"), "1575-genova": ("Génova, 1575", "Genoa, 1575"), "1580-farnesio": ("Mons, 1580",) * 2, "1580": ("Roma, 1580", "Rome, 1580"),
-    "1581-sfondrato": ("Turín, 1581", "Turin, 1581"), "1581-doria": ("Doria, 1581",) * 2, "1585-olivares": ("Roma, 1585", "Rome, 1585"), "1585-doria": ("Loano, 1585",) * 2, "1650-longone": ("Porto Longone, 1650",) * 2, "1650": ("Londres, 1650", "London, 1650"),
+    "1581-sfondrato": ("Turín, 1581", "Turin, 1581"), "1581-doria": ("Doria, 1581",) * 2, "1585-olivares": ("Roma, 1585", "Rome, 1585"), "1585-doria": ("Loano, 1585",) * 2, "1650-longone": ("Porto Longone, 1650",) * 2, "1650": ("Londres, 1650", "London, 1650"), "1650-caracena": ("Milán y Nápoles, 1650", "Milan and Naples, 1650"),
     "1675-borja": ("Borja, 1675",) * 2, "1675-mendieta": ("Mendieta, 1675",) * 2, "1675": ("Aragón, 1675",) * 2, "1676-mendieta": ("Mendieta, 1676",) * 2, "1676-bergeyck": ("Bergeyck, 1676",) * 2, "1837-alcudia": ("Viena, 1837", "Vienna, 1837"), "1837-burdeos": ("Burdeos, 1837", "Bordeaux, 1837")}
 USA = dict(
     simple="1521 1536 1632 1681 1818",
     homofonos="1525 1530 1546 1555-savoya 1605 1620 1624 1629 1675-borja 1676-bergeyck 1677 1685 1687 1690 1837-burdeos 1841",
-    nulos="1525 1524 1530 1555-savoya 1555-flota 1575-idiaquez 1575-paris 1575-genova 1576 1580-farnesio 1581-sfondrato 1629 1633 1645 1650 1675 1690 1837-burdeos",
+    nulos="1525 1524 1530 1555-savoya 1555-flota 1575-idiaquez 1575-paris 1575-genova 1576 1580-farnesio 1581-sfondrato 1629 1633 1645 1650 1650-caracena 1675 1690 1837-burdeos",
     marca="1551 1555-flota 1571 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587",
-    cambiadas="1610 1620 1624 1629 1633 1645 1650-longone 1650 1652 1675-borja 1675-mendieta 1675 1676-mendieta 1676-bergeyck 1687",
-    filas="1588 1650-longone 1652 1675-borja 1676-bergeyck 1677 1685 1687",
-    nomenclator="1525 1524 1551 1555-savoya 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1588 1610 1620 1624 1629 1633 1645 1650 1652 1675-borja 1675-mendieta 1676-mendieta 1676-bergeyck 1677 1687 1690 1837-burdeos")
+    cambiadas="1610 1620 1624 1629 1633 1645 1650-longone 1650 1650-caracena 1652 1675-borja 1675-mendieta 1675 1676-mendieta 1676-bergeyck 1687",
+    filas="1588 1650-longone 1650-caracena 1652 1675-borja 1676-bergeyck 1677 1685 1687",
+    nomenclator="1525 1524 1551 1555-savoya 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1588 1610 1620 1624 1629 1633 1645 1650 1650-caracena 1652 1675-borja 1675-mendieta 1676-mendieta 1676-bergeyck 1677 1687 1690 1837-burdeos")
 
 def tecnicas(texto, L):
     """Pone en la tabla de técnicas los enlaces de USA, por orden de fecha."""
@@ -152,7 +153,7 @@ def tecnicas(texto, L):
 # Temas: lo que se añade a los de cartas.py, y los nuevos.
 TEMAS = {"Espías y correos secretos": "1555-savoya 1681 1685", "Intrigas en la corte española": "1675-borja", "Roma y los papas": "1585-olivares 1585-doria",
          "La rivalidad con Francia": "1551 1571 1572-doria 1575-idiaquez 1581-sfondrato 1581-doria 1633 1650-longone 1652", "La guerra en los Países Bajos": "1675-borja 1675-mendieta 1676-mendieta 1676-bergeyck 1677 1685", "Inglaterra vista desde la embajada": "1587"}
-TEMAS_NUEVOS = [(0, "Carlos V, sus guerras y sus hijos", "Charles V, his wars and his children", "1521 1525 1524 1530 1546 1551"), (5, "Génova, la república amiga", "Genoa, the friendly republic", "1571 1572-doria 1575-idiaquez 1576 1578 1585-doria 1587"),
+TEMAS_NUEVOS = [(0, "Carlos V, sus guerras y sus hijos", "Charles V, his wars and his children", "1521 1525 1524 1530 1546 1551"), (5, "Génova, la república amiga", "Genoa, the friendly republic", "1571 1572-doria 1575-idiaquez 1576 1578 1585-doria 1587 1650-caracena"),
                 (6, "El mar, el Turco y Argel", "The sea, the Turk and Algiers", "1585-doria 1588"), (7, "La plata y las deudas", "Silver and debts", "1555-flota 1581-doria 1675-mendieta 1676-mendieta 1681"), (8, "América", "America", "1555-flota 1818")]
 # Páginas consultadas para el contexto: (idioma, título en Wikipedia) o (nombre, dirección).
 FUENTES = {"1521": [("en", "Revolt of the Comuneros"), ("en", "Battle of Villalar")], "1546": [("en", "Schmalkaldic War"), ("en", "Mary of Hungary (governor of the Netherlands)")], "1551": [("en", "Maria of Austria, Holy Roman Empress"), ("en", "Italian War of 1551–1559")],

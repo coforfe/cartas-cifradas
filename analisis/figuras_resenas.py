@@ -91,6 +91,8 @@ F = {
  "1633": ("llano", [("H 13 / 113", "e l / rey_de_francia"), ("for p / pan / sel id ha / he 17 / 146", "co n / la / be ni da / de l / señor_cardenal")], ("pan / sel id ha", "la / be ni da")),
  "1650-longone": ("llano", [("q+ / at / so 60 / 223 92 4 / 75 / 30 90 8 / at / 122", "a / la / po ca / infante ri a / que / t ra e / la / armada"), ("er / up / ud q+ 25 im 62 zo / om / ep / 4 / xo 60 or", "de / su / gu a r ni ci on / no / se / a / to ca do")],
                   ("er / up / ud q+ 25 im 62 zo", "de / su / gu a r ni ci on")),
+ "1650-caracena": ("llano", [("fo / 53 / 3 se x / 60 / 56 o", "yo / no / c re o / que / se a"), ("56 u 32 ni x / pe / 180", "se r bi ci o / de / su_Majestad")],
+                  ("ga / p pa / pe / cu o 51 ri 22", "la / i da / de / ju a ne ti n")),
  "1652": ("llano", [("ot 29 / 190 29 / 34 22 17 34 16 8 ep 19 / 4 / sa ap 25 / ot 29", "lo s / enemigo s / v o l v i e se n / a / pa sa r / lo s"), ("ob 19 xe 29 / 63 19 / 12 25 4 19 / za xi 62 sa 62 zo", "mo n te s / co n / g r a n / an ti ci pa ci on")],
           ("ob 19 xe 29 / 63 19 / 12 25 4 19 / za xi 62 sa 62 zo", "mo n te s / co n / g r a n / an ti ci pa ci on")),
  "1675-borja": ("llano", [("45 17 100 / 41 / 71 42 3 10", "fa l ta / de / me di o s"), ("83 11 / 41 10 81 11 42 37 14 n / 6 / 70 65", "po r / de s pe r di ci o s / i / ma la")], ("83 11 / 41 10 81 11 42 37 14 n", "po r / de s pe r di ci o s")),

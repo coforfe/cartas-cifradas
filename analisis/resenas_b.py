@@ -136,6 +136,27 @@ N("1650-longone", "carta-juan-jose-austria-1650", B + "df2dc64c-53ea-4709-9d32-b
   tec=("Syllables in disguise and rows of five", "Syllables are written, but with another consonant: “sa” is “pa”, “xo” is “to”. If the vowel comes first it is read backwards: “at” is “la”, “er” is “de”. The numbers go in fives: 90 to 94 are “ra, re, ri, ro, ru”."),
   pie_ej="“De su guarnicion” (as its garrison): “er” reads “de”, and “up”, “su”."))
 
+N("1650-caracena", "cartas-caracena-onate-1650", P + "3641213", ("README.es.md#las-cartas", "README.md#the-letters"),
+ es=dict(mss="Archivo General de Simancas, EST,LEG,3637,33 y 39", mss_en="Archivo General de Simancas, EST,LEG,3637,33 and 39", fecha="1650-1651, Milán y Nápoles", datos="Milán, 31 de diciembre de 1650, y Nápoles, 9 de enero de 1651",
+  frase="yo no creo que sea servicio de su majestad", ej="la ida de juanetin",
+  pie="El virrey de Nápoles dice que no: «yo no creo que sea servicio de su Majestad».",
+  intro="Dos cartas entre Milán y Nápoles. Génova procesa a Juanetín Doria, servidor del rey de España, y él se refugia en Milán. El gobernador pide en cifra un gesto contra la república. El virrey le contesta, también en cifra, que no merece la pena.",
+  contexto="Alguien ha prendido fuego a una galera francesa en la Bastia, en Córcega, que era de Génova. La república llama a declarar a Juanetín Doria, hijo del duque de Tursi. El padre acaba de morir, y con él, los amigos que lo protegían.",
+  problema="Hasta dónde defenderlo. El conde de Oñate cree que Juanetín fue a Génova por negocios suyos y que habla de más: tiene «mucha virtud, poca maña y sobrada condición». No quiere que unas quejas de familia se venguen «con el brazo de Su Majestad».",
+  nota="**La clave es la misma que usaba en Londres Alonso de Cárdenas,** también nuestra: se aplicó sin cambiar nada y coincide en un 88 % con la copia en claro que se hizo en la época. Servía, por tanto, para Londres, Milán y Nápoles a la vez. De paso, estas dos cartas completan unos 35 signos de aquella tabla.",
+  personas=[("Escriben", "El **marqués de Caracena**, gobernador de Milán, y el **conde de Oñate**, virrey de Nápoles."), ("Se menciona a", "**Juanetín Doria**; su padre, el duque de Tursi, ya muerto, y la república de Génova.")],
+  tec=("Sílabas disfrazadas y filas de cinco", "Se escriben sílabas con otra consonante: «pa» es «da», «na» es «ca», «ga» es «la». Los números van de cinco en cinco: 55 a 59 son «sa, se, si, so, su». Un 8 con una raya no vale nada, y puesto encima de un signo lo anula. Dos rayas encima lo repiten."),
+  pie_ej="«La ida de Juanetín»: «ga» se lee «la»; «pa», «da», y «cu», «ju»."),
+ en=dict(mss="Archivo General de Simancas, EST,LEG,3637,33 and 39", fecha="1650-1651, Milan and Naples", datos="Milan, 31 December 1650, and Naples, 9 January 1651",
+  pie="The viceroy of Naples says no: “I do not believe it to be His Majesty's service”.",
+  intro="Two letters between Milan and Naples. Genoa is prosecuting Juanetín Doria, a servant of the King of Spain, and he takes refuge in Milan. The governor asks in cipher for a show of strength against the republic. The viceroy answers, also in cipher, that it is not worth it.",
+  contexto="Someone has set fire to a French galley at Bastia, in Corsica, which belonged to Genoa. The republic summons Juanetín Doria, son of the Duke of Tursi. His father has just died, and with him, the friends who protected him.",
+  problema="How far to defend him. The Count of Oñate believes that Juanetín went to Genoa on his own business and that he talks too much: he has “great merit, little tact and excessive temper”. He does not want family quarrels avenged “with His Majesty's arm”.",
+  nota="**The key is the one Alonso de Cárdenas used in London,** also ours: it was applied with nothing changed and agrees 88% with the plain copy made at the time. It therefore served London, Milan and Naples at once. These two letters also complete some 35 signs of that table.",
+  personas=[("Writers", "The **Marquis of Caracena**, governor of Milan, and the **Count of Oñate**, viceroy of Naples."), ("Mentioned", "**Juanetín Doria**; his father, the Duke of Tursi, already dead; and the republic of Genoa.")],
+  tec=("Syllables in disguise and rows of five", "Syllables are written with another consonant: “pa” is “da”, “na” is “ca”, “ga” is “la”. The numbers go in fives: 55 to 59 are “sa, se, si, so, su”. An 8 with a bar means nothing, and placed above a sign it cancels it. Two bars above repeat it."),
+  pie_ej="“La ida de Juanetín” (Juanetín's journey): “ga” reads “la”; “pa”, “da”; and “cu”, “ju”."))
+
 N("1652", "cartas-haro-1652", P + "3939370", ("README.es.md#lectura", "README.md#reading"), ancla=False,
  es=dict(mss="Archivo Histórico de la Nobleza, OSUNA,CT.17,D.1(1-36)", fecha="1652-1653, Madrid", datos="Madrid, 1652 y 1653; la principal, del 12 de diciembre de 1653",
   frase="los enemigos volviesen a pasar los montes con gran anticipacion", ej="montes con gran anticipacion",

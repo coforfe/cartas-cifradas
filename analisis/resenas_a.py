@@ -161,6 +161,28 @@ N("1572-doria", "carta-doria-1572", P + "4638894", ("lectura_carta_1572_doria.md
   tec=("Clear words and cipher in the same sentence", "The numbers run in alphabetical order, 5 *b*, 6 *c*, 7 *d*, and the mark gives the vowel. Whole words have high numbers, also in order: from 39, “embaxador” (ambassador), to 87, “Vuestra Majestad”. Doria leaves clear words among the cipher, and that was the way in: they gave the subject. One sign, the “N”, deletes the one before it."),
   pie_ej="“Mucho recato” (great caution): 16 with a dot above is “re”; 6 with a dot below, “ca”."))
 
+N("1575-idiaquez", "carta-idiaquez-1575", P + "3661947", ("README.es.md#lo-que-dice", "README.md#what-it-says"),
+ es=dict(mss="Archivo General de Simancas, EST,LEG,1405,119", fecha="1575, septiembre", datos="Génova, 20 de septiembre de 1575",
+  frase="han tomado la especie y portovenere", ej="portovenere",
+  pie="La noticia de la carta: los nobles que se habían ido de Génova «han tomado la Especie», es decir, La Spezia, «y Portovenere».",
+  intro="Génova está en guerra consigo misma. El embajador español cuenta a su compañero de París que los de fuera, los nobles viejos, han tomado dos puertos mientras se negociaba la paz. Y le pide noticias de lo que se trata en Francia.",
+  contexto="En marzo de 1575 una revuelta dio el poder en Génova a los nobles nuevos, y los viejos se marcharon. El 12 de septiembre, ocho días antes de esta carta, los viejos abrieron la guerra con Juan Andrea Doria al mando y ocuparon la costa de Levante, la de La Spezia.",
+  problema="Que la guerra metiera a Francia en Génova. La república ha nombrado enviados para pedir «socorro y ayuda» fuera; a Francia, «a lo menos en público», no. Idiáquez despacha este correo hasta Lyon para que París reciba pronto una carta del señor don Juan.",
+  nota="**La clave es la de la carta de París de 1575**, también nuestra, sin cambiar nada. Da seguras 225 de las 324 palabras; con su propia regla, 265. Quedan 27 sin leer, entre ellas palabras de la lista que no conocemos. No hemos encontrado copia en claro de la época.",
+  personas=[("Escribe", "**Juan de Idiáquez**@idiaquez, embajador en Génova."), ("Recibe", "**Diego de Zúñiga**, embajador en París."), ("Se menciona a", "«El señor don Juan», casi seguro **don Juan de Austria**@juanaustria (inferido); «los de fuera», los nobles viejos, y la república, en manos de los nuevos.")],
+  tec=("Sílabas con regla, signos vacíos y lista de palabras", "Es la tabla de París de 1575. El signo da la consonante, y la marca, la vocal: un acento es la *a*; una cruz, la *e*; un punto, la *i*; una b detrás, la *o*, y una cola, la *u*. Una raya que cruza el signo mete una *r*, y dos puntos encima lo anulan. Algunas palabras van con un número bajo una raya."),
+  pie_ej="«Portovenere»: el primer signo, dos tes cruzadas con una b detrás, vale «por»."),
+ en=dict(mss="Archivo General de Simancas, EST,LEG,1405,119", fecha="1575, September", datos="Genoa, 20 September 1575",
+  pie="The news in the letter: the nobles who had left Genoa “have taken la Especie”, that is, La Spezia, “and Portovenere”.",
+  intro="Genoa is at war with itself. The Spanish ambassador tells his colleague in Paris that those outside, the old nobles, have taken two ports while peace was being negotiated. And he asks him for news of what is being discussed in France.",
+  contexto="In March 1575 a revolt gave power in Genoa to the new nobles, and the old ones left. On 12 September, eight days before this letter, the old nobles opened the war under the command of Juan Andrea Doria and occupied the eastern coast, that of La Spezia.",
+  problema="That the war might bring France into Genoa. The republic has named envoys to ask for “relief and help” abroad; not to France, “at least in public”. Idiáquez sends this courier as far as Lyon so that a letter from Don John reaches Paris quickly.",
+  nota="**The key is that of the Paris letter of 1575**, also ours, with nothing changed. It gives 225 of the 324 words for certain; with its own rule, 265. 27 remain unread, among them words of the list that we do not know. We have found no plain copy of the time.",
+  personas=[("Writer", "**Juan de Idiáquez**@idiaquez, ambassador in Genoa."), ("Recipient", "**Diego de Zúñiga**, ambassador in Paris."), ("Mentioned", "“El señor don Juan”, almost certainly **Don John of Austria**@juanaustria (inferred); “those outside”, the old nobles; and the republic, in the hands of the new ones.")],
+  tec=("Syllables by rule, empty signs and a list of words", "It is the Paris table of 1575. The sign gives the consonant, and the mark, the vowel: an accent is *a*; a cross, *e*; a dot, *i*; a b after it, *o*; and a tail, *u*. A stroke across the sign inserts an *r*, and two dots above cancel it. Some words are written as a number under a line."),
+  pie_ej="“Portovenere”: the first sign, two crossed t's followed by a b, stands for “por”."))
+
+
 N("1576", "carta-mendoza-1576", P + "3580524", (QD, WS),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1408,159", fecha="1576, Génova", datos="Génova, 30 de diciembre de 1576",
   frase="haran qualquier resolucion por librarse del", ej="por librarse del",

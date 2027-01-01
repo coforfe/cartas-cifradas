@@ -1,4 +1,4 @@
-"""Dibujos del índice para las 26 cartas que entraron con reseña el 1-1-2027. No son fotos: los signos salen de la copia de cada repositorio.
+"""Dibujos del índice para las cartas que entraron con reseña desde el 1-1-2027. No son fotos: los signos salen de la copia de cada repositorio.
 Cada renglón son dos textos con el mismo número de piezas: los signos, con la notación de la copia, y lo que vale cada uno; « / » separa palabras.
 Las formas son esquemáticas. Las marcas de encima y de debajo se ponen en su sitio cuando el protocolo de la carta lo dice. Lo que vale cada signo va en rojo.
 Uso: python3 -I analisis/figuras_resenas.py . [id …]"""
@@ -15,7 +15,7 @@ G1577 = {"_": "raya", "^": "angulo", "'": "agudo", "`": "grave", ":": "dos"}
 CG12 = {"'": "agudo", "^": "angulo", "*": "cruz", ":": "dos", "=": "raya", "!": "cruz", ",": "_coma", ";": "_tilde"}
 FAM = {"llano": {}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
        "1571": {";": "_agudo", "*": "punto", "'": "agudo", "=": "raya"}, "1572": {"*": "punto", ",": "_punto", "'": "agudo", ";": "_agudo", "_": "_raya"},
-       "1576": {"~": "breve", "*": "punto"}, "1577": G1577, "cg12": CG12, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
+       "1576": {"~": "breve", "*": "punto"}, "paris": {"'": "agudo", ".": "punto"}, "1577": G1577, "cg12": CG12, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
 
 
 def partir(s, fam):
@@ -73,6 +73,7 @@ F = {
                    ("17 / A / 28' 15+ 14 / 14; 21; 15+ 14", "a / y / tra to s / se cre to s")], ("17 / A / 28' 15+ 14 / 14; 21; 15+ 14", "a / y / tra to s / se cre to s")),
  "1572-doria": ("1572", [("X / S, 18, 13 7' / 11' / 6' 13 / 12; L' / 16* 6, 18'", "y / tra ta n do / lo / co n / mu cho / re ca to"), ("13* 9' 6. / n+ 17;", "ne go ci / o su")][:1],
                 ("12; L' / 16* 6, 18'", "mu cho / re ca to")),
+ "1575-idiaquez": ("paris", [("s' 2 / eb 3' 8b / 4' / v+ a+ 9. τ / h / #b eb f+ 2+ c+", "ha n / to ma do / la / es pe ci e / y / por to ve ne re")], ("#b eb f+ 2+ c+", "por to ve ne re")),
  "1576": ("1576", [("d6 h6 f / 8. oe 8e 3 h / ht 9+ e. ze 7 f / g+ h / ee a~6 h 9t / bt e", "ha ra n / qu al qui e r / re so lu ci o n / po r / li bra r se / de l")], ("g+ h / ee a~6 h 9t / bt e", "po r / li bra r se / de l")),
  "1578": ("1577", [("Zum / 23. 10^ / 7+_ 24i 11+ 6o_ / 15o_ / 7u' 20+ 6o_", "para_que / se an / cas ti ga dos / los / cul pa dos"),
                    ("7o^ 25i 17i 4 22.^ / 7o^ / 15o_ / 6. 23:+ / 22. 20u 30i= 7+", "con vi ni e ren / con / los / de ssa / re pu bli ca")], ("7+_ 24i 11+ 6o_ / 15o_ / 7u' 20+ 6o_", "cas ti ga dos / los / cul pa dos")),

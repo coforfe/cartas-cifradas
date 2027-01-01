@@ -91,6 +91,8 @@ F = {
  "1633": ("llano", [("H 13 / 113", "e l / rey_de_francia"), ("for p / pan / sel id ha / he 17 / 146", "co n / la / be ni da / de l / señor_cardenal")], ("pan / sel id ha", "la / be ni da")),
  "1647": ("1685", [("z / em ab / bac / 65 / 73 m ib q 51", "a / es ta / república / que / asi s ti e se"), ("z / az / et / V= / 28 s / 54 18 / zin m", "a / la / de / Venecia / co n / su s / galera s")],
           ("z / az / et / V=", "a / la / de / Venecia")),
+ "1650-laura": ("llano", [("el 53 4 / 207 el / ne re r da 2 / 144 / na s", "es to s / señor es / de se a ba n / mucho / da r"), ("34 4 53 / at / 207 / 140", "gu s to / al / señor / marqués")],
+          ("at / 207 / 140", "al / señor / marqués")),
  "1650-longone": ("llano", [("q+ / at / so 60 / 223 92 4 / 75 / 30 90 8 / at / 122", "a / la / po ca / infante ri a / que / t ra e / la / armada"), ("er / up / ud q+ 25 im 62 zo / om / ep / 4 / xo 60 or", "de / su / gu a r ni ci on / no / se / a / to ca do")],
                   ("er / up / ud q+ 25 im 62 zo", "de / su / gu a r ni ci on")),
  "1650-caracena": ("llano", [("fo / 53 / 3 se x / 60 / 56 o", "yo / no / c re o / que / se a"), ("56 u 32 ni x / pe / 180", "se r bi ci o / de / su_Majestad")],

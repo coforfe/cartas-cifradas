@@ -136,6 +136,27 @@ N("1647", "carta-briceno-1647", P + "3685417", ("README.es.md#lo-que-dicen", "RE
   tec=("Changed syllables, rows of five and a list of words", "The vowel comes first: “ab, eb, ib, ob, ub” are “ta, te, ti, to, tu”; “ot” is “do” and “at”, “da”. The numbers go in fives: 50 to 54 are “sa, se, si, so, su”. Some words have a number or three letters: 65 is “que”; “bac”, “república”; “zin”, “galera”."),
   pie_ej="“A la de Venecia” (that of Venice): “az” is “la”, “et” is “de”, and a V with a bar above, “Venecia”."))
 
+N("1650-laura", "carta-laura-1650", P + "3679283", ("README.es.md#lectura-de-103", "README.md#reading-of-103"),
+ es=dict(mss="Archivo General de Simancas, EST,LEG,3605,103", mss_en="Archivo General de Simancas, EST,LEG,3605,103", fecha="1650, marzo", datos="Génova, 18 de marzo de 1650",
+  frase="estos señores deseaban mucho dar gusto al señor marqués", ej="al señor marqués",
+  pie="Lo que contestó Génova: «estos señores deseaban mucho dar gusto al señor marqués».",
+  intro="Un soldado del castillo de Tortona ha muerto a manos de unos hombres que están en tierra de Génova. El gobernador de Milán quiere que los prendan. Génova dice que sí, con mucho gusto, pero se queja de que el gobernador no se lo pida él mismo por carta.",
+  contexto="Génova es una república aliada de España, y quiere que se la trate como a un gran Estado. En una carta, el tratamiento va en la primera línea. Por eso el gobernador no escribe: lo encarga al secretario de la embajada.",
+  problema="Quién cede en el tratamiento. El marqués de Caracena contesta que hace lo mismo que los gobernadores anteriores y que no cambiará nada sin orden del rey.",
+  nota="**La clave no es nueva: es la primera tabla de las [cartas de Londres](#carta-1650), la misma que Brice Dudout sacó de la embajada de Roma.** La rehicimos con esta carta y su copia en claro, sin saberlo. De la cifra hemos copiado la primera página; el resto de la carta se lee en la copia en claro. Cinco signos que allí no tenían valor se han confirmado después en las cartas de Londres.",
+  personas=[("Escribe", "**Diego de Laura**, secretario de la embajada de España en Génova."), ("Recibe", "**Pedro Coloma**, secretario del Consejo de Estado, en Madrid."), ("Se menciona a", "el **marqués de Caracena**, gobernador de Milán, que es quien escribe las [cartas a Nápoles](#carta-1650-caracena) de ese mismo año.")],
+  tec=("Sílabas cambiadas, filas de cinco y lista de palabras", "La sílaba escrita cambia la consonante y guarda la vocal: «ne» es «de», «re» es «se», «da» es «ba». Los números van de cinco en cinco: 50 a 53 son «ta, te, ti, to». Hay palabras con número o con tres letras: 207 es «señor»; 140, «marqués»; «run», «república»."),
+  pie_ej="«Al señor marqués»: «at» es «al», 207 es «señor» y 140, «marqués»."),
+ en=dict(mss="Archivo General de Simancas, EST,LEG,3605,103", fecha="1650, March", datos="Genoa, 18 March 1650",
+  pie="What Genoa answered: “these gentlemen wished very much to please the lord marquis”.",
+  intro="A soldier of the castle of Tortona has been killed by some men who are on Genoese soil. The governor of Milan wants them arrested. Genoa says yes, with great pleasure, but complains that the governor does not ask for it himself by letter.",
+  contexto="Genoa is a republic allied to Spain, and wants to be treated as a great state. In a letter, the form of address goes in the first line. That is why the governor does not write: he leaves it to the secretary of the embassy.",
+  problema="Who gives way on the form of address. The Marquis of Caracena answers that he does the same as the governors before him, and that he will change nothing without an order from the king.",
+  nota="**The key is not new: it is the first table of the [letters from London](#carta-1650), the same one Brice Dudout worked out from the embassy in Rome.** We rebuilt it from this letter and its plain copy, without knowing it. Of the cipher we have copied the first page; the rest of the letter is read in the plain copy. Five signs that had no value there were later confirmed in the letters from London.",
+  personas=[("Writer", "**Diego de Laura**, secretary of the Spanish embassy in Genoa."), ("Recipient", "**Pedro Coloma**, secretary of the Council of State, in Madrid."), ("Mentioned", "the **Marquis of Caracena**, governor of Milan, who is the writer of the [letters to Naples](#carta-1650-caracena) of that same year.")],
+  tec=("Changed syllables, rows of five and a list of words", "The written syllable changes its consonant and keeps its vowel: “ne” is “de”, “re” is “se”, “da” is “ba”. The numbers go in fives: 50 to 53 are “ta, te, ti, to”. Some words have a number or three letters: 207 is “señor”; 140, “marqués”; “run”, “república”."),
+  pie_ej="“Al señor marqués” (to the lord marquis): “at” is “al”, 207 is “señor” and 140, “marqués”."))
+
 N("1650-longone", "carta-juan-jose-austria-1650", B + "df2dc64c-53ea-4709-9d32-b21bcf776ea8&page=17", ("README.es.md#lectura-de-la-parte-cifrada", "README.md#reading-of-the-cipher"), ancla=False,
  es=dict(mss="MSS/20212/37, carta 7", mss_en="MSS/20212/37, letter 7", fecha="1650, Porto Longone", datos="Porto Longone, 27 de mayo de 1650",
   frase="a la poca infanteria que trae la armada de su guarnicion no se a tocado", ej="de su guarnicion",

@@ -115,6 +115,27 @@ N("1633", "carta-turin-1633", "https://pares.cultura.gob.es/ParesBusquedas20/cat
   tec=("Swapped syllables that keep the vowel", "Each syllable is written with a group of two or three letters, and the vowel does not change: “pan, pen, pin, pon” are “la, le, li, lo”; “xar, xer, xir, xor”, “ta, te, ti, to”. Some single letters have a sign, and names, a number: 113 is “King of France”."),
   pie_ej="“La venida” (the coming): “pan” reads “la”; “sel”, “be”; and “id”, “ni”."))
 
+N("1647", "carta-briceno-1647", P + "3685417", ("README.es.md#lo-que-dicen", "README.md#what-they-say"),
+ es=dict(mss="Archivo General de Simancas, EST,LEG,3602,52 y 84", mss_en="Archivo General de Simancas, EST,LEG,3602,52 and 84", fecha="1647, marzo", datos="Génova, 26 de marzo de 1647 (las dos)",
+  frase="a esta republica que asistiese a la de venecia con sus galeras", ej="a la de venecia",
+  pie="Lo que se pide a Génova: «a esta República que asistiese a la de Venecia con sus galeras».",
+  intro="Dos cartas del embajador de España en Génova, del mismo día. En una, Venecia pide galeras a Génova y a cambio la llama «Serenísima». En la otra, lo que se sabe de Francia: qué hará el príncipe de Condé y cómo va la armada de Tolón.",
+  contexto="Venecia lleva dos años en guerra con los turcos por la isla de Candia, hoy Creta. Génova quiere que la traten como a una corona. Por eso importan el título y la Sala Regia, donde el papa recibía a los embajadores de los reyes.",
+  problema="Que el trato acabe en pelea. Génova se echa atrás: no tiene dinero ni gente, y armar las galeras la dejaría sin defensa. El embajador prevé que quede «más rota la correspondencia» entre las dos repúblicas.",
+  nota="**La clave no es nueva: es la que Craig Vander Galien sacó de las cartas del conde de Oñate, de Nápoles, 1648.** La rehicimos con una sola carta, sin saberlo, y coincide en 71 de 74 signos. En la otra carta, apartada antes, el resultado fue débil: 0,77, y habíamos pedido 0,80. Con los valores añadidos después se leen 406 de 453 palabras. Hay copia en claro de la época.",
+  personas=[("Escribe", "**Antonio Briceño Ronquillo**, embajador interino en Génova. Es quien recibió en Roma la [carta de 1645](#carta-1645)."), ("Recibe", "**Felipe IV**."), ("Se menciona a", "**Rafael Giustiniani**, que lleva la propuesta de Venecia, y el **príncipe de Condé**, que pasa a Cataluña.")],
+  tec=("Sílabas cambiadas, filas de cinco y lista de palabras", "La vocal va delante: «ab, eb, ib, ob, ub» son «ta, te, ti, to, tu»; «ot» es «do» y «at», «da». Los números van de cinco en cinco: 50 a 54 son «sa, se, si, so, su». Hay palabras con número o con tres letras: 65 es «que»; «bac», «república»; «zin», «galera»."),
+  pie_ej="«A la de Venecia»: «az» es «la», «et» es «de», y una V con una raya encima, «Venecia»."),
+ en=dict(mss="Archivo General de Simancas, EST,LEG,3602,52 and 84", fecha="1647, March", datos="Genoa, 26 March 1647 (both)",
+  pie="What is asked of Genoa: “this Republic to help that of Venice with its galleys”.",
+  intro="Two letters from the Spanish ambassador in Genoa, of the same day. In one, Venice asks Genoa for galleys and in return calls her “Serenísima”. In the other, what is known of France: what the Prince of Condé will do and how the fleet at Toulon is getting on.",
+  contexto="Venice has been at war with the Turks for two years over the island of Candia, now Crete. Genoa wants to be treated like a crown. That is why the title matters, and the Sala Regia, where the pope received the ambassadors of kings.",
+  problema="That the deal may end in a quarrel. Genoa is drawing back: she has neither money nor men, and arming the galleys would leave her without defence. The ambassador foresees relations between the two republics “more broken”.",
+  nota="**The key is not new: it is the one Craig Vander Galien worked out from the Count of Oñate's letters, Naples, 1648.** We rebuilt it from a single letter, without knowing it, and it agrees in 71 of 74 signs. On the other letter, set aside beforehand, the result was weak: 0.77, and we had asked for 0.80. With the values added afterwards, 406 of 453 words are read. There is a plain copy of the time.",
+  personas=[("Writer", "**Antonio Briceño Ronquillo**, acting ambassador in Genoa. He is the one who received the [letter of 1645](#carta-1645) in Rome."), ("Recipient", "**Philip IV**."), ("Mentioned", "**Rafael Giustiniani**, who carries the Venetian proposal, and the **Prince of Condé**, who is moving to Catalonia.")],
+  tec=("Changed syllables, rows of five and a list of words", "The vowel comes first: “ab, eb, ib, ob, ub” are “ta, te, ti, to, tu”; “ot” is “do” and “at”, “da”. The numbers go in fives: 50 to 54 are “sa, se, si, so, su”. Some words have a number or three letters: 65 is “que”; “bac”, “república”; “zin”, “galera”."),
+  pie_ej="“A la de Venecia” (that of Venice): “az” is “la”, “et” is “de”, and a V with a bar above, “Venecia”."))
+
 N("1650-longone", "carta-juan-jose-austria-1650", B + "df2dc64c-53ea-4709-9d32-b21bcf776ea8&page=17", ("README.es.md#lectura-de-la-parte-cifrada", "README.md#reading-of-the-cipher"), ancla=False,
  es=dict(mss="MSS/20212/37, carta 7", mss_en="MSS/20212/37, letter 7", fecha="1650, Porto Longone", datos="Porto Longone, 27 de mayo de 1650",
   frase="a la poca infanteria que trae la armada de su guarnicion no se a tocado", ej="de su guarnicion",

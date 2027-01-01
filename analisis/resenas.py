@@ -6,7 +6,7 @@ AQUI = pathlib.Path(__file__).resolve().parent
 def cargar(n):
     s = importlib.util.spec_from_file_location(n, AQUI / f"{n}.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 
-ORDEN = ["1521", "1525", "1524", "1530", "1536", "1546", "1551", "1555-savoya", "1555-flota", "1571", "1572-doria", "1572", "1573", "1575-idiaquez", "1575-paris", "1575-genova", "1576", "1578", "1578-curiel", "1578-mendoza", "1579-mendoza", "1580-farnesio", "1580", "1581-sfondrato", "1581-doria",
+ORDEN = ["1521", "1522", "1525", "1524", "1530", "1536", "1546", "1551", "1555-savoya", "1555-flota", "1571", "1572-doria", "1572", "1573", "1575-idiaquez", "1575-paris", "1575-genova", "1576", "1578", "1578-curiel", "1578-mendoza", "1579-mendoza", "1580-farnesio", "1580", "1581-sfondrato", "1581-doria",
          "1585-olivares", "1585-doria", "1587", "1588", "1595", "1595-champagney", "1595-champlitte", "1605", "1610", "1615", "1620", "1624", "1629", "1632", "1633", "1645", "1647", "1650-laura", "1650-longone", "1650", "1650-caracena", "1652", "1674", "1675-borja", "1675-mendieta", "1675", "1676-monterrey", "1676-mendieta", "1676-bergeyck", "1677", "1681", "1685", "1687", "1690",
          "1818", "1837-alcudia", "1837-burdeos", "1841", "1897"]
 
@@ -14,7 +14,7 @@ ORDEN = ["1521", "1525", "1524", "1530", "1536", "1546", "1551", "1555-savoya", 
 YA = dict(carlos5="Q32500", felipe2="Q34417", juanaustria="Q157107", enrique3="Q53448", alencon="Q318380", carlosmanuel="Q318091", granvela="Q1355746", felipe4rey="felipe4", juanjose="Q442594", carlos2="Q36174", ronquillo="Q2066763", farnesio="farnesio", luis13="Q737533")
 def e(es=None, en=None, **k): return {**({"es": es} if es else {}), **({"en": en} if en else {}), **k}
 BIO = dict(
-    arcos=e("Rodrigo Ponce de León (m. 1530)"), adriano6=e("Adriano VI", "Pope Adrian VI"), almirante=e("Fadrique Enríquez de Velasco", "Fadrique Enríquez de Velasco"),
+    arcos=e("Rodrigo Ponce de León (m. 1530)"), adriano6=e("Adriano VI", "Pope Adrian VI"), colonna=e("Próspero Colonna", "Prospero Colonna"), almirante=e("Fadrique Enríquez de Velasco", "Fadrique Enríquez de Velasco"),
     condestable=e("Íñigo Fernández de Velasco y Mendoza", "Íñigo Fernández de Velasco, 2nd Duke of Frías"), mariahungria=e("María de Hungría (1505-1558)", "Mary of Hungary (governor of the Netherlands)"),
     viglius=e("Viglius van Aytta", "Viglius"), granvela2=e("Antonio Perrenot de Granvela", "Antoine Perrenot de Granvelle"), andreadoria=e("Andrea Doria", "Andrea Doria"), gonzaga=e("Ferrante I Gonzaga", "Ferrante Gonzaga"),
     mariaaustria=e("María de Austria y Portugal", "Maria of Austria, Holy Roman Empress"), maximiliano2=e("Maximiliano II de Habsburgo", "Maximilian II, Holy Roman Emperor"), filiberto=e("Manuel Filiberto de Saboya", "Emmanuel Philibert, Duke of Savoy"),
@@ -78,6 +78,7 @@ ESC, REC, ELREY = ("escribe", "writer"), ("recibe", "recipient"), ("el rey", "th
 # Retratos de cada carta, en orden: quien escribe, quien recibe y los nombrados.
 CARAS = {
     "1521": [("Adriano VI", "el cardenal, gobernador (inferido)", "the cardinal, governor (inferred)"), ("Fadrique Enríquez", "el almirante, gobernador (inferido)", "the admiral, governor (inferred)"), ("Carlos V", "rey, ausente de España", "King, away from Spain")],
+    "1522": [("Carlos V", *REC), ("Adriano VI", "el papa, que duda", "the pope, who hesitates")],
     "1546": [("Viglius", "quizá, quien escribe", "perhaps the writer"), ("María de Hungría", *REC), ("Carlos V", "el Emperador, su hermano", "the Emperor, her brother"), ("Granvela", "a quien esperaban", "whom they were waiting for")],
     "1551": [("Carlos V", *ESC), ("Andrea Doria", *REC), ("Ferrante Gonzaga", *REC), ("María de Austria", "a quien hay que recoger", "to be fetched"), ("Maximiliano II", "a quien hay que recoger", "to be fetched")],
     "1555-savoya": [("Antonio de Granvela", *REC), ("Manuel Filiberto", "duque de Saboya", "Duke of Savoy")],
@@ -124,7 +125,7 @@ FICHA = {"1521": "munozcordoba1521", "1546": "hungary1546", "1555-savoya": "savo
          "1650-longone": "juanjose1650", "1652": "juanjose1650", "1681": "trolope1680", "1685": "pena1685"}
 # El anclaje de la clave en el README de cada carta, cuando no es el corriente.
 CLAVE = {"1595-champlitte": ("la-cifra", "the-cipher"), "1674": ("la-clave", "the-key"), "1676-monterrey": ("cómo-es-la-clave-de-cyphersolver", "the-key-cyphersolvers"), "1650-laura": ("cómo-es-la-clave", "what-the-key-is-like"), "1647": ("la-clave", "the-key"), "1650-caracena": ("la-clave", "the-key"), "1575-idiaquez": ("la-clave-y-cómo-se-aplicó", "the-key-and-how-it-was-applied"), "1633": ("la-clave-y-cómo-se-aplicó", "the-key-and-how-it-was-applied")}
-CARACTER = {"1595-champlitte", "1578-curiel", "1578-mendoza", "1579-mendoza", "1595-champagney", "1521", "1546", "1551", "1555-savoya", "1555-flota"}
+CARACTER = {"1522", "1595-champlitte", "1578-curiel", "1578-mendoza", "1579-mendoza", "1595-champagney", "1521", "1546", "1551", "1555-savoya", "1555-flota"}
 SITIO = {"pares": "PARES", "bnedigital": "Biblioteca Nacional"}
 
 def texto_foto(c, L):
@@ -149,12 +150,12 @@ CORTO = {"1521": ("1521", "1521"), "1525": ("1523-1526",) * 2, "1546": ("1546",)
     "1675-borja": ("Borja, 1675",) * 2, "1675-mendieta": ("Mendieta, 1675",) * 2, "1675": ("Aragón, 1675",) * 2, "1676-monterrey": ("Monterrey, 1676",) * 2, "1676-mendieta": ("Mendieta, 1676",) * 2, "1676-bergeyck": ("Bergeyck, 1676",) * 2, "1837-alcudia": ("Viena, 1837", "Vienna, 1837"), "1837-burdeos": ("Burdeos, 1837", "Bordeaux, 1837")}
 USA = dict(
     simple="1521 1536 1632 1681 1818",
-    homofonos="1525 1530 1546 1555-savoya 1578-mendoza 1579-mendoza 1595-champagney 1595-champlitte 1605 1615 1620 1624 1629 1675-borja 1676-bergeyck 1677 1685 1687 1690 1837-burdeos 1841 1897",
-    nulos="1525 1524 1530 1555-savoya 1555-flota 1575-idiaquez 1575-paris 1575-genova 1576 1580-farnesio 1581-sfondrato 1595-champlitte 1615 1629 1633 1645 1647 1650 1650-caracena 1675 1690 1837-burdeos",
-    marca="1551 1555-flota 1571 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1578-curiel 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1595 1615",
+    homofonos="1522 1525 1530 1546 1555-savoya 1578-mendoza 1579-mendoza 1595-champagney 1595-champlitte 1605 1615 1620 1624 1629 1675-borja 1676-bergeyck 1677 1685 1687 1690 1837-burdeos 1841 1897",
+    nulos="1522 1525 1524 1530 1555-savoya 1555-flota 1575-idiaquez 1575-paris 1575-genova 1576 1580-farnesio 1581-sfondrato 1595-champlitte 1615 1629 1633 1645 1647 1650 1650-caracena 1675 1690 1837-burdeos",
+    marca="1522 1551 1555-flota 1571 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1578-curiel 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1595 1615",
     cambiadas="1610 1615 1620 1624 1629 1633 1645 1647 1650-laura 1650-longone 1650 1650-caracena 1652 1674 1675-borja 1675-mendieta 1675 1676-monterrey 1676-mendieta 1676-bergeyck 1687",
     filas="1588 1595 1615 1647 1650-laura 1650-longone 1650-caracena 1652 1675-borja 1676-bergeyck 1677 1685 1687",
-    nomenclator="1525 1524 1551 1555-savoya 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1578-curiel 1578-mendoza 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1588 1595 1595-champagney 1610 1615 1620 1624 1629 1633 1645 1647 1650-laura 1650 1650-caracena 1652 1674 1675-borja 1675-mendieta 1676-monterrey 1676-mendieta 1676-bergeyck 1677 1687 1690 1837-burdeos")
+    nomenclator="1522 1525 1524 1551 1555-savoya 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1578-curiel 1578-mendoza 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1588 1595 1595-champagney 1610 1615 1620 1624 1629 1633 1645 1647 1650-laura 1650 1650-caracena 1652 1674 1675-borja 1675-mendieta 1676-monterrey 1676-mendieta 1676-bergeyck 1677 1687 1690 1837-burdeos")
 
 def tecnicas(texto, L):
     """Pone en la tabla de técnicas los enlaces de USA, por orden de fecha."""
@@ -166,12 +167,12 @@ def tecnicas(texto, L):
     return texto
 
 # Temas: lo que se añade a los de cartas.py, y los nuevos.
-TEMAS = {"Espías y correos secretos": "1555-savoya 1615 1681 1685", "Intrigas en la corte española": "1675-borja 1676-monterrey", "Roma y los papas": "1585-olivares 1585-doria",
-         "La rivalidad con Francia": "1551 1571 1572-doria 1575-idiaquez 1581-sfondrato 1581-doria 1595 1595-champagney 1595-champlitte 1633 1647 1650-longone 1652", "La guerra en los Países Bajos": "1578-curiel 1578-mendoza 1579-mendoza 1595 1674 1675-borja 1675-mendieta 1676-monterrey 1676-mendieta 1676-bergeyck 1677 1685", "Inglaterra vista desde la embajada": "1578-mendoza 1579-mendoza 1587"}
-TEMAS_NUEVOS = [(0, "Carlos V, sus guerras y sus hijos", "Charles V, his wars and his children", "1521 1525 1524 1530 1546 1551"), (5, "Génova, la república amiga", "Genoa, the friendly republic", "1571 1572-doria 1575-idiaquez 1576 1578 1585-doria 1587 1615 1647 1650-laura 1650-caracena"),
+TEMAS = {"Espías y correos secretos": "1555-savoya 1615 1681 1685", "Intrigas en la corte española": "1675-borja 1676-monterrey", "Roma y los papas": "1522 1585-olivares 1585-doria",
+         "La rivalidad con Francia": "1522 1551 1571 1572-doria 1575-idiaquez 1581-sfondrato 1581-doria 1595 1595-champagney 1595-champlitte 1633 1647 1650-longone 1652", "La guerra en los Países Bajos": "1578-curiel 1578-mendoza 1579-mendoza 1595 1674 1675-borja 1675-mendieta 1676-monterrey 1676-mendieta 1676-bergeyck 1677 1685", "Inglaterra vista desde la embajada": "1578-mendoza 1579-mendoza 1587"}
+TEMAS_NUEVOS = [(0, "Carlos V, sus guerras y sus hijos", "Charles V, his wars and his children", "1521 1522 1525 1524 1530 1546 1551"), (5, "Génova, la república amiga", "Genoa, the friendly republic", "1571 1572-doria 1575-idiaquez 1576 1578 1585-doria 1587 1615 1647 1650-laura 1650-caracena"),
                 (6, "El mar, el Turco y Argel", "The sea, the Turk and Algiers", "1585-doria 1588 1647"), (7, "La plata y las deudas", "Silver and debts", "1555-flota 1581-doria 1675-mendieta 1676-mendieta 1681"), (8, "América", "America", "1555-flota 1818 1897")]
 # Páginas consultadas para el contexto: (idioma, título en Wikipedia) o (nombre, dirección).
-FUENTES = {"1521": [("en", "Revolt of the Comuneros"), ("en", "Battle of Villalar")], "1546": [("en", "Schmalkaldic War"), ("en", "Mary of Hungary (governor of the Netherlands)")], "1551": [("en", "Maria of Austria, Holy Roman Empress"), ("en", "Italian War of 1551–1559")],
+FUENTES = {"1522": [("en", "Prospero Colonna"), ("en", "Battle of Bicocca"), ("en", "Pope Adrian VI"), ("Bergenroth, Calendar of State Papers, Spain, II, n.º 512", "https://www.british-history.ac.uk/cal-state-papers/spain/vol2/pp510-519")], "1521": [("en", "Revolt of the Comuneros"), ("en", "Battle of Villalar")], "1546": [("en", "Schmalkaldic War"), ("en", "Mary of Hungary (governor of the Netherlands)")], "1551": [("en", "Maria of Austria, Holy Roman Empress"), ("en", "Italian War of 1551–1559")],
     "1555-savoya": [("en", "Emmanuel Philibert, Duke of Savoy"), ("en", "Ercole II d'Este")], "1555-flota": [("es", "Casa de la Contratación de Indias"), ("en", "Fugger family")], "1571": [("it", "Ludovico Birago"), ("en", "Battle of Lepanto")], "1572-doria": [("en", "Giovanni Andrea Doria")],
     "1575-idiaquez": [("Giovanni Andrea Doria, Treccani", "https://www.treccani.it/enciclopedia/giovanni-andrea-doria_(Dizionario-Biografico)/")],
     "1576": [("en", "Marquisate of Finale"), ("it", "Del Carretto"), ("Alfonso Del Carretto, Treccani", "https://www.treccani.it/enciclopedia/del-carretto-alfonso-marchese-del-finale_(Dizionario-Biografico)/")],

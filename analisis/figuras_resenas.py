@@ -10,12 +10,14 @@ P, TINTA, ROJO = (246, 240, 226), (52, 40, 30), (190, 20, 20)
 D = "/System/Library/Fonts/Supplemental/"
 SIG, VAL = ImageFont.truetype(D + "Times New Roman Italic.ttf", 40), ImageFont.truetype(D + "Georgia Bold.ttf", 24)
 
+VOL = ImageFont.truetype(D + "Times New Roman Italic.ttf", 25)
+
 # nombre de la marca -> cómo se dibuja, por familias: {carácter de la copia: (sitio, dibujo)}
 G1577 = {"_": "raya", "^": "angulo", "'": "agudo", "`": "grave", ":": "dos"}
 CG12 = {"'": "agudo", "^": "angulo", "*": "cruz", ":": "dos", "=": "raya", "!": "cruz", ",": "_coma", ";": "_tilde"}
 SIMB = ImageFont.truetype("/System/Library/Fonts/Apple Symbols.ttf", 46)
 def fuente(t): return SIMB if any(ord(c) > 0x2100 or c == "§" for c in t) else SIG      # los signos de planetas, flechas y cuadrados no están en la letra corriente
-FAM = {"llano": {}, "simbolos": {}, "mendoza": {"=": "raya", "-": "tacha", ",": "_cruz"}, "curiel": {"~": "_onda", "^": "angulo", ",": "_aspa", ".": "punto"}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
+FAM = {"volado": {}, "llano": {}, "simbolos": {}, "mendoza": {"=": "raya", "-": "tacha", ",": "_cruz"}, "curiel": {"~": "_onda", "^": "angulo", ",": "_aspa", ".": "punto"}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
        "1571": {";": "_agudo", "*": "punto", "'": "agudo", "=": "raya"}, "1572": {"*": "punto", ",": "_punto", "'": "agudo", ";": "_agudo", "_": "_raya"},
        "1576": {"~": "breve", "*": "punto"}, "paris": {"'": "agudo", ".": "punto"}, "1577": G1577, "cg12": CG12, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
 
@@ -38,17 +40,23 @@ def marca(g, c, y, m, an):
         for a, b, x, z in R[m]: g.line((c + a, y + b, c + x, y + z), fill=TINTA, width=3)
 
 
+def volado(g, c, y, t):
+    """Una letra grande y, arriba a la derecha, otra pequeña: «f^7»."""
+    a, b = t.split("^"); wa, wb = g.textlength(a, SIG), g.textlength(b, VOL); x = c - (wa + wb) / 2
+    g.text((x, y + 46), a, font=SIG, fill=TINTA, anchor="ls"); g.text((x + wa + 1, y + 26), b, font=VOL, fill=TINTA, anchor="ls")
+
+
 def dibujo(filas, fam, destino):
     M, alto = 45, 132; im = Image.new("RGB", (1400, 26 + alto * len(filas)), P); g = ImageDraw.Draw(im)
     for n, (s, v) in enumerate(filas):
         ps, pv = ([w.split() for w in t.split(" / ")] for t in (s, v)); assert [len(x) for x in ps] == [len(x) for x in pv], (destino, n, ps, pv)
         W = [[(partir(a, fam), b.replace("_", " ")) for a, b in zip(x, y)] for x, y in zip(ps, pv)]
-        an = [[max(g.textlength(a[0], fuente(a[0])), g.textlength(b, VAL), 18) for a, b in w] for w in W]
+        an = [[max(g.textlength(a[0].replace("^", ""), fuente(a[0])), g.textlength(b, VAL), 18) for a, b in w] for w in W]
         hu = sum(len(w) - 1 for w in W) + 2.6 * (len(W) - 1); h = min(26, (1400 - 2 * M - sum(map(sum, an))) / max(hu, 1)); assert h > 4.5, (destino, n, round(h, 1))
         x, y = M, 26 + alto * n
         for w, aw in zip(W, an):
             for ((b, ms), val), a in zip(w, aw):
-                c = x + a / 2; g.text((c, y + 46), b, font=fuente(b), fill=TINTA, anchor="ms")
+                c = x + a / 2; (volado(g, c, y, b) if "^" in b else g.text((c, y + 46), b, font=fuente(b), fill=TINTA, anchor="ms"))
                 for k, m in enumerate(ms): marca(g, c + 12 * (k - (len(ms) - 1) / 2) * (len({z[0] == "_" for z in ms}) == 1), y, m, g.textlength(b, SIG))
                 g.text((c, y + 92), val, font=VAL, fill=ROJO, anchor="ms"); x += a + h
             x += 1.6 * h
@@ -61,6 +69,8 @@ def letras(s, v):
 
 # id: (familia, renglones, ejemplo)
 F = {
+ "1522": ("volado", [("f^7 / h^~ t^o m^o 6 / f^8 L^x d^x / gloria / d^D g^e L^y d^y / s^a", "de / h a ve r / di na ri / per / su ste ne re / lo"), ("ƻ– / m^k o– L^a / i t^~ u / delectatio", "et / te n go / c h e / el_Papa")],
+          ("f^7 / h^~ t^o m^o 6 / f^8 L^x d^x", "de / h a ve r / di na ri")),
  "1521": ("llano", [letras('p+s#Fo" 0Is 7f" "8o#f#F #0"sW"6+DI8 0#s#', "mirante por que estauan apercebidos para"), letras('+s 8I6s" oIss" TI6#oIF', "ir sobre torre lobaton")],
           letras('oIss" TI6#oIF', "torre lobaton")),
  "1546": ("llano", [(".. 8 # ^ 8 |- 8^ .. / o- T' 8 x // .. # ^ / .. 8 / o- : 8, +2 .. o- o- ^", "e n t e n d r e / l a n x i e t e / e n / l a q u e l l e"),

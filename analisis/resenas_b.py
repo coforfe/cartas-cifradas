@@ -115,6 +115,27 @@ N("1595", "carta-fuentes-1595", B + "7724863e-fb85-4429-b04b-6184d1052a87&page=5
   tec=("Syllables in rows of five", "Each number is a syllable, and they go in fives: 80, 81, 82, 83 and 84 are “ta, te, ti, to, tu”. A point after it adds an *n*; a colon, an *r*. The commonest words have a group of letters, in alphabetical order: `vor` “orden” (order), `vur` “otro” (other), `xor` “para” (for), `xur` “para que” (so that)."),
   pie_ej="“Si se fía de Bearne” (if he trusts Béarn): 11 is “be” and, with a hook after it, “bea”; the colon adds the “r”; 63 is “ne”."))
 
+N("1595-champagney", "carta-champagney-1595", B + "61ef99d1-96a4-44ae-a052-c15e59080d10&page=145", ("README.es.md#lectura-de-los-pasajes-en-cifra", "README.md#reading-of-the-cipher-passages"),
+ es=dict(mss="Mss/776, ff. 138r-139r", fecha="1595, Dole", datos="Dole, 29 de septiembre de 1595",
+  frase="aun en la vila de .33. … que puede tener .79. en este", ej="por parte del .0.",
+  pie="Dos trozos de la carta: «y aun en la vila de .33.» y «puede tener .79. en este». Los números esconden nombres que no hemos podido averiguar.",
+  intro="El señor de Champagney, hermano del cardenal Granvela y jefe de finanzas de los Países Bajos, avisa al Condestable de Castilla, que manda el ejército del rey en el Franco Condado. Los nobles del país andan con recelos, se habla demasiado y hay quien hace negocio con el salitre de la pólvora.",
+  contexto="Aquel año Enrique IV había llevado la guerra al Franco Condado, que era del rey de España. El Condestable acudió desde Milán con sus tropas, y entre los nobles del país había celos por ver quién mandaba.",
+  problema="Champagney no quiere que se sepa de quién habla. Pone en signos por parte de quién se prepara algo, de quién se discute la autoridad y quién saca provecho; y a tres nombres les da, además, un número.",
+  nota="**La clave se ha sacado solo de los signos,** sin descifrado de la época ni tabla conocida. Se leen enteras 32 de las 46 palabras en cifra (69,6 %). Las demás tienen un signo tapado por la encuadernación, un signo dudoso o un número en lugar del nombre.",
+  personas=[("Escribe", "**Frédéric Perrenot**@champagney, señor de Champagney."), ("Recibe", "**Juan Fernández de Velasco**@condestable5, condestable de Castilla y gobernador de Milán."), ("Se menciona a", "**El conde de Varax**@varax, en la carta «Varras» (inferido); **el conde de Fuentes**; **el duque de Parma**@farnesio, ya muerto, y el rey, **Felipe II**@felipe2.")],
+  tec=("Varios signos para cada vocal", "Cada signo es una letra. La *e* tiene cuatro: un toro (♉), unos peces (♓), un corazón con cruz y «o+o». Así no se nota que es la letra más usada. Hay también flechas, cuadrados y signos de planetas."),
+  pie_ej="«Por parte del .0.»: ♁ es «p», △ es «o» y § es «r». La «e» de «parte» es «o+o» y la de «del» es ♉: dos signos para la misma letra. El cero entre puntos es un nombre."),
+ en=dict(mss="Mss/776, ff. 138r-139r", fecha="1595, Dole", datos="Dole, 29 September 1595",
+  pie="Two pieces of the letter: “and even in the town of .33.” and “may have .79. in this”. The numbers hide names that we have not been able to find out.",
+  intro="The lord of Champagney, brother of Cardinal Granvelle and chief of finances of the Low Countries, warns the Constable of Castile, who commands the King's army in the Franche-Comté. The nobles of the country are suspicious of each other, people talk too freely, and some are making money out of the saltpetre for gunpowder.",
+  contexto="That year Henry IV had carried the war into the Franche-Comté, which belonged to the King of Spain. The Constable came from Milan with his troops, and the nobles of the country were jealous of each other over who was in command.",
+  problema="Champagney does not want it known whom he is talking about. He puts in signs on whose behalf something is being prepared, whose authority is questioned and who is making a profit; and three names get a number as well.",
+  nota="**The key was recovered from the signs alone,** with no contemporary decipherment and no known table. Of the 46 words in cipher, 32 read whole (69.6%). The others have a sign covered by the binding, a doubtful sign, or a number instead of the name.",
+  personas=[("Writer", "**Frédéric Perrenot**@champagney, lord of Champagney."), ("Recipient", "**Juan Fernández de Velasco**@condestable5, Constable of Castile and governor of Milan."), ("Mentioned", "**The Count of Varax**@varax, in the letter “Varras” (inferred); **the Count of Fuentes**; **the Duke of Parma**@farnesio, already dead, and the King, **Philip II**@felipe2.")],
+  tec=("Several signs for each vowel", "Each sign is one letter. The *e* has four: a bull (♉), a pair of fish (♓), a heart with a cross and “o+o”. That hides the fact that it is the commonest letter. There are also arrows, squares and signs of the planets."),
+  pie_ej="“Por parte del .0.” (on the part of .0.): ♁ is “p”, △ is “o” and § is “r”. The “e” in “parte” is “o+o” and the one in “del” is ♉: two signs for the same letter. The nought between dots is a name."))
+
 N("1633", "carta-turin-1633", "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6174713", ("README.es.md#lo-que-dice", "README.md#what-it-says"),
  es=dict(mss="Archivo General de Simancas, EST,LEG,3591,181,2 y 183", fecha="1633, Turín", datos="Turín, 1633, según el archivo; la hoja no lleva fecha",
   frase="el rey de Francia … con la venida del señor cardenal", ej="la venida",

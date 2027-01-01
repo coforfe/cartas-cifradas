@@ -13,7 +13,9 @@ SIG, VAL = ImageFont.truetype(D + "Times New Roman Italic.ttf", 40), ImageFont.t
 # nombre de la marca -> cómo se dibuja, por familias: {carácter de la copia: (sitio, dibujo)}
 G1577 = {"_": "raya", "^": "angulo", "'": "agudo", "`": "grave", ":": "dos"}
 CG12 = {"'": "agudo", "^": "angulo", "*": "cruz", ":": "dos", "=": "raya", "!": "cruz", ",": "_coma", ";": "_tilde"}
-FAM = {"llano": {}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
+SIMB = ImageFont.truetype("/System/Library/Fonts/Apple Symbols.ttf", 46)
+def fuente(t): return SIMB if any(ord(c) > 0x2100 or c == "§" for c in t) else SIG      # los signos de planetas, flechas y cuadrados no están en la letra corriente
+FAM = {"llano": {}, "simbolos": {}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
        "1571": {";": "_agudo", "*": "punto", "'": "agudo", "=": "raya"}, "1572": {"*": "punto", ",": "_punto", "'": "agudo", ";": "_agudo", "_": "_raya"},
        "1576": {"~": "breve", "*": "punto"}, "paris": {"'": "agudo", ".": "punto"}, "1577": G1577, "cg12": CG12, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
 
@@ -41,12 +43,12 @@ def dibujo(filas, fam, destino):
     for n, (s, v) in enumerate(filas):
         ps, pv = ([w.split() for w in t.split(" / ")] for t in (s, v)); assert [len(x) for x in ps] == [len(x) for x in pv], (destino, n, ps, pv)
         W = [[(partir(a, fam), b.replace("_", " ")) for a, b in zip(x, y)] for x, y in zip(ps, pv)]
-        an = [[max(g.textlength(a[0], SIG), g.textlength(b, VAL), 18) for a, b in w] for w in W]
+        an = [[max(g.textlength(a[0], fuente(a[0])), g.textlength(b, VAL), 18) for a, b in w] for w in W]
         hu = sum(len(w) - 1 for w in W) + 2.6 * (len(W) - 1); h = min(26, (1400 - 2 * M - sum(map(sum, an))) / max(hu, 1)); assert h > 4.5, (destino, n, round(h, 1))
         x, y = M, 26 + alto * n
         for w, aw in zip(W, an):
             for ((b, ms), val), a in zip(w, aw):
-                c = x + a / 2; g.text((c, y + 46), b, font=SIG, fill=TINTA, anchor="ms")
+                c = x + a / 2; g.text((c, y + 46), b, font=fuente(b), fill=TINTA, anchor="ms")
                 for k, m in enumerate(ms): marca(g, c + 12 * (k - (len(ms) - 1) / 2) * (len({z[0] == "_" for z in ms}) == 1), y, m, g.textlength(b, SIG))
                 g.text((c, y + 92), val, font=VAL, fill=ROJO, anchor="ms"); x += a + h
             x += 1.6 * h
@@ -105,6 +107,8 @@ F = {
                    ("θ / 66 / od 43 on", "para / el / so co ro")),
  "1595": ("llano", [("n. 81r / nh / tue 21 / p / pale 21 / 23 / 13: 31 64", "en tre / el / conda do / y / duca do / de / Bor go ña"), ("92 / 91 / 27e / 23 / 11e: 63", "si / se / fia / de / Bear ne")],
                     ("92 / 91 / 27e / 23 / 11e: 63", "si / se / fia / de / Bear ne")),
+ "1595-champagney": ("simbolos", [("♄ / w— → ⊡ / ♓ □ / w ♡ / 4+ ♀ w β / ← ♡+ / .33.", "y / a u n / e n / l a / v i l a / d e / ?"), ("♁ ⊠ o+o ← ♓ / ⇸ ♉ ⊡ ♡+ § / .79. / ♉ ⊡ / ♓ ⇷ ⇸ o+o", "p u e d e / t e n e r / ? / e n / e s t e")],
+                     ("♁ △ § / ♁ v— § ⇸ o+o / ← ♉ w / .0.", "p o r / p a r t e / d e l / ?")),
  "1676-monterrey": ("llano", [("60 / 111 / gur λ 1 133", "la / Francia / princip a l mente"), ("em 61 / bez / z / 90 / 48 30 / man 76", "se le / continua / que / por / do s / razon es")],
                     ("60 / 111 / gur λ 1 133", "la / Francia / princip a l mente")),
  "1676-bergeyck": ("llano", [("6 80 10 95 41 / 96 fi / 72 113 76 n", "i pa s sa de / se is / mi llo ne s"), ("2 n 100 / 35 16 80 ta / 83 11 / 45 17 100", "e s ta / ca m pa ña / po r / fa l ta")], ("2 n 100 / 35 16 80 ta / 83 11 / 45 17 100", "e s ta / ca m pa ña / po r / fa l ta")),

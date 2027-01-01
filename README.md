@@ -1,4 +1,4 @@
-# Letters in cipher, 1521-1841
+# Letters in cipher, 1521-1897
 
 **English** · [Español](README.es.md)
 
@@ -67,6 +67,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1588, Loano | [Take Bugia before Algiers](#carta-1588) | Juan Andrea Doria → Francisco de Idiáquez | A corsair offers to take Bugia; Doria warns that on its own it could not be defended | 34 of 47 words with the Cg.13 table published in Cyphersolver; the other 13, inferred; 24 new code words | [See report](https://github.com/dbourdeau/cyphersolver/issues/5938) |
 | 1595, San Lorenzo | [Mayenne must not trust the man of Béarn](#carta-1595) | Philip II → the Count of Fuentes | The King wants Burgundy neutral and fears that the head of the Catholic League will go over to Henry IV | 165 of 194 words (85.1%), with a key already known and added code words | [See report](https://github.com/dbourdeau/cyphersolver/issues/5975) |
 | 1595, Dole | [Names that are only a number](#carta-1595-champagney) | Frédéric Perrenot de Champagney → the Constable of Castile | Suspicion among the nobles of the Franche-Comté and dirty dealings in saltpetre | 32 of 46 words (69.6%), with the key recovered from the signs alone; three names not found out | [See report](https://github.com/dbourdeau/cyphersolver/issues/5978) |
+| 1595, August, Dole | [The title of king](#carta-1595-champlitte) | The Count of Champlitte and the Parlement of Dole → the Constable of Castile (inferred) | A treaty of neutrality stuck on whether Henry IV is “King of France” | Deciphered at the time; table rebuilt, 31 of some 110 lines copied | [See report](https://github.com/dbourdeau/cyphersolver/issues/6022) |
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Almost all | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other almost in full | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1615, Milan | [For my part there would be no failing](#carta-1615) | The Marquis of la Hinojosa, governor of Milan → Juan Vivas, ambassador in Genoa | An army that is ready and waits for the galleys, and an enemy who pays to read the mail | 526 of 569 words (92.4%), with a key already known and fifteen new values | [See report](https://github.com/dbourdeau/cyphersolver/issues/6015) |
@@ -82,6 +83,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1650-1653 | [Cromwell's republic, week by week](#carta-1650) | Alonso de Cárdenas, ambassador in London → the Duke of the Infantado | Scotland, Portugal, France and the war with Holland, seen from London | Deciphered at the time; two keys reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) |
 | 1650-1651, Milan and Naples | [Not with His Majesty's arm](#carta-1650-caracena) | The Marquis of Caracena, governor of Milan → the Count of Oñate, viceroy of Naples | What to do when Genoa prosecutes Juanetín Doria over a burnt French galley | All; there is a plain copy of the time. The key is that of Cárdenas | [See report](https://github.com/dbourdeau/cyphersolver/issues/5963) |
 | 1652-1653, Madrid | [The minister writes to the viceroy of Sicily](#carta-1652) | Luis Méndez de Haro → the Duke of Infantado | The war with France, in the same key as the letter of 1650 | Almost all; deciphered at the time | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) |
+| 1674, autumn | [The badly chosen siege](#carta-1674) | Someone unnamed → the Duke of Villahermosa (inferred) | The siege of Oudenaarde, and “that gentleman” who is about to fall | 169 of 193 words (87.6%), with a key already known | [See report](https://github.com/dbourdeau/cyphersolver/issues/6030) |
 | 1675-1678, Madrid | [From an uncle to the nephew who governs Flanders](#carta-1675-borja) | Francisco de Borja → the Duke of Villahermosa | Four letters: whom to trust, how to get money in Madrid and who is blamed for the peace | 89 % of the words without gaps; almost all the rest by the sense | [See report](https://github.com/dbourdeau/cyphersolver/issues/5935) |
 | 1675, May and July | [The duke's agent at court](#carta-1675-mendieta) | José de Mendieta → the Duke of Villahermosa | Two letters from Madrid about the money for Flanders | 82 % of the words; key by Andrew Beling | [See report](https://github.com/dbourdeau/cyphersolver/issues/5925) |
 | 1675-1677 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín, Don Pedro de Aragón and the Duke of Segorbe | Who rules at the court of Charles II: Valenzuela or Don Juan José of Austria | Almost all; thirteen letters, in draft | [See entry](https://cyphersolver.com/aragon1676.html) |
@@ -97,6 +99,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 | 1837, Vienna | [The man of the day after](#carta-1837-alcudia) | The Count of la Alcudia, Don Carlos's ambassador in Vienna → Don Carlos's Secretariat of State | Why Metternich will not quite recognise Don Carlos as king | All | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) |
 | 1837, Bordeaux | [The King of Naples's advice](#carta-1837-burdeos) | Someone whose name we do not know → a “Monsieur” who can speak to the Queen Regent, Maria Christina | Ferdinand II advises his sister to come to terms with their uncle and end the war | Almost all | [See report](https://github.com/dbourdeau/cyphersolver/issues/5251) |
 | 1841, Madrid | [It is about to break out](#carta-1841) | “Brook”, one of the Madrid conspirators → the Paris group around Queen Maria Christina (inferred) | The blow against Espartero is delayed because the generals cannot agree on the moment | All | [See report](https://github.com/dbourdeau/cyphersolver/issues/5264) |
+| 1897, Trinidad, Cuba | [They burned cane](#carta-1897) | The commander of Trinidad, Cuba → Colonel Lara | What is going on in a town left almost without soldiers | All 39 words in cipher, with the key drawn from the numbers alone | [See report](https://github.com/dbourdeau/cyphersolver/issues/6019) |
 
 ## Choose by theme
 
@@ -104,12 +107,12 @@ Today's problem is that **the letter has survived and the table has not**, or no
 - **Spies and secret couriers:** [“To leave the friendship” of Granvelle](#carta-1555-savoya) · [Can the spy be trusted?](#carta-1573) · [Carlos Roca, under the king's protection](#carta-1610) · [For my part there would be no failing](#carta-1615) · [The secret post from Constantinople](#carta-1632) · [The customs of Tenerife](#carta-1681) · [Letters are opened here](#carta-1685)
 - **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [From an uncle to the nephew who governs Flanders](#carta-1675-borja) · [Plotting around a fourteen-year-old king](#carta-1675) · [The court in lethargy](#carta-1676-monterrey) · [It is about to break out](#carta-1841)
 - **Rome and the popes:** [Can the spy be trusted?](#carta-1573) · [England, Portugal and the pope's subsidy](#carta-1580) · [The humour of the two brothers](#carta-1585-olivares) · [It would be the ruin of the Republic](#carta-1585-doria) · [Who should be the next pope](#carta-1605) · [The secret post from Constantinople](#carta-1632) · [A French paper for the pope](#carta-1645)
-- **The rivalry with France:** [The Abbot of Nájera, between Pavia and Morone](#carta-1525) · [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [Find “some pretext to break”](#carta-1551) · [French dealings in Savona](#carta-1571) · [Let nobody name the King of Spain](#carta-1572-doria) · [They have taken La Spezia and Portovenere](#carta-1575-idiaquez) · [The French peace that frightened Spain](#carta-1575-paris) · [Paying a Huguenot leader](#carta-1581-sfondrato) · [Twenty thousand ducats a month](#carta-1581-doria) · [Mayenne must not trust the man of Béarn](#carta-1595) · [Names that are only a number](#carta-1595-champagney) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632) · [The King of France means to go to Lyon](#carta-1633) · [Venice calls Genoa “Serenísima”](#carta-1647) · [The siege of Porto Longone](#carta-1650-longone) · [The minister writes to the viceroy of Sicily](#carta-1652) · [A three-digit cipher that cannot yet be read](#carta-1690)
+- **The rivalry with France:** [The Abbot of Nájera, between Pavia and Morone](#carta-1525) · [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [Find “some pretext to break”](#carta-1551) · [French dealings in Savona](#carta-1571) · [Let nobody name the King of Spain](#carta-1572-doria) · [They have taken La Spezia and Portovenere](#carta-1575-idiaquez) · [The French peace that frightened Spain](#carta-1575-paris) · [Paying a Huguenot leader](#carta-1581-sfondrato) · [Twenty thousand ducats a month](#carta-1581-doria) · [Mayenne must not trust the man of Béarn](#carta-1595) · [Names that are only a number](#carta-1595-champagney) · [The title of king](#carta-1595-champlitte) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632) · [The King of France means to go to Lyon](#carta-1633) · [Venice calls Genoa “Serenísima”](#carta-1647) · [The siege of Porto Longone](#carta-1650-longone) · [The minister writes to the viceroy of Sicily](#carta-1652) · [A three-digit cipher that cannot yet be read](#carta-1690)
 - **Genoa, the friendly republic:** [French dealings in Savona](#carta-1571) · [Let nobody name the King of Spain](#carta-1572-doria) · [They have taken La Spezia and Portovenere](#carta-1575-idiaquez) · [Finale does not want its marquis](#carta-1576) · [That the guilty may be punished](#carta-1578) · [It would be the ruin of the Republic](#carta-1585-doria) · [Entertaining us with words](#carta-1587) · [For my part there would be no failing](#carta-1615) · [Venice calls Genoa “Serenísima”](#carta-1647) · [Genoa complains about the form of address](#carta-1650-laura) · [Not with His Majesty's arm](#carta-1650-caracena)
 - **The sea, the Turk and Algiers:** [It would be the ruin of the Republic](#carta-1585-doria) · [Take Bugia before Algiers](#carta-1588) · [Venice calls Genoa “Serenísima”](#carta-1647)
 - **Silver and debts:** [The gold of the Tierra Firme fleet](#carta-1555-flota) · [Twenty thousand ducats a month](#carta-1581-doria) · [The duke's agent at court](#carta-1675-mendieta) · [Five hundred thousand escudos for Flanders](#carta-1676-mendieta) · [The customs of Tenerife](#carta-1681)
-- **America:** [The gold of the Tierra Firme fleet](#carta-1555-flota) · [Taking New Orleans and Louisiana](#carta-1818)
-- **The war in the Low Countries:** [To seize the fortress you know of](#carta-1578-curiel) · [Open your eyes](#carta-1578-mendoza) · [I do not sleep on this matter](#carta-1579-mendoza) · [Not to leave him by day or by night](#carta-1580-farnesio) · [Mayenne must not trust the man of Béarn](#carta-1595) · [The Palatinate as a bargaining chip](#carta-1629) · [From an uncle to the nephew who governs Flanders](#carta-1675-borja) · [The duke's agent at court](#carta-1675-mendieta) · [The court in lethargy](#carta-1676-monterrey) · [Five hundred thousand escudos for Flanders](#carta-1676-mendieta) · [Flanders is being lost](#carta-1676-bergeyck) · [Don Juan José, now in power](#carta-1677) · [Letters are opened here](#carta-1685)
+- **America:** [The gold of the Tierra Firme fleet](#carta-1555-flota) · [Taking New Orleans and Louisiana](#carta-1818) · [They burned cane](#carta-1897)
+- **The war in the Low Countries:** [To seize the fortress you know of](#carta-1578-curiel) · [Open your eyes](#carta-1578-mendoza) · [I do not sleep on this matter](#carta-1579-mendoza) · [Not to leave him by day or by night](#carta-1580-farnesio) · [Mayenne must not trust the man of Béarn](#carta-1595) · [The Palatinate as a bargaining chip](#carta-1629) · [The badly chosen siege](#carta-1674) · [From an uncle to the nephew who governs Flanders](#carta-1675-borja) · [The duke's agent at court](#carta-1675-mendieta) · [The court in lethargy](#carta-1676-monterrey) · [Five hundred thousand escudos for Flanders](#carta-1676-mendieta) · [Flanders is being lost](#carta-1676-bergeyck) · [Don Juan José, now in power](#carta-1677) · [Letters are opened here](#carta-1685)
 - **England seen from the embassy:** [Open your eyes](#carta-1578-mendoza) · [I do not sleep on this matter](#carta-1579-mendoza) · [Entertaining us with words](#carta-1587) · [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [Cromwell's republic, week by week](#carta-1650) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **The First Carlist War:** [The man of the day after](#carta-1837-alcudia) · [The King of Naples's advice](#carta-1837-burdeos)
@@ -122,12 +125,12 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 | Technique | How it works | Example | Letters |
 |:---|:---|:---|:---:|
 | **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1521](#carta-1521) · [1536](#carta-1536) · [1632](#carta-1632) · [1681](#carta-1681) · [1818](#carta-1818) |
-| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1546](#carta-1546) · [London, 1555](#carta-1555-savoya) · [London, 1578](#carta-1578-mendoza) · [London, 1579](#carta-1579-mendoza) · [Dole, 1595](#carta-1595-champagney) · [1605](#carta-1605) · [Milan, 1615](#carta-1615) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [Borja, 1675](#carta-1675-borja) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1685](#carta-1685) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) · [1841](#carta-1841) |
-| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [London, 1555](#carta-1555-savoya) · [Seville, 1555](#carta-1555-flota) · [Idiáquez, 1575](#carta-1575-idiaquez) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1576](#carta-1576) · [Mons, 1580](#carta-1580-farnesio) · [Turin, 1581](#carta-1581-sfondrato) · [Milan, 1615](#carta-1615) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Genoa, 1647](#carta-1647) · [London, 1650](#carta-1650) · [Milan and Naples, 1650](#carta-1650-caracena) · [Aragón, 1675](#carta-1675) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
+| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1546](#carta-1546) · [London, 1555](#carta-1555-savoya) · [London, 1578](#carta-1578-mendoza) · [London, 1579](#carta-1579-mendoza) · [Dole, 1595](#carta-1595-champagney) · [Champlitte, 1595](#carta-1595-champlitte) · [1605](#carta-1605) · [Milan, 1615](#carta-1615) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [Borja, 1675](#carta-1675-borja) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1685](#carta-1685) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) · [1841](#carta-1841) · [1897](#carta-1897) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [London, 1555](#carta-1555-savoya) · [Seville, 1555](#carta-1555-flota) · [Idiáquez, 1575](#carta-1575-idiaquez) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1576](#carta-1576) · [Mons, 1580](#carta-1580-farnesio) · [Turin, 1581](#carta-1581-sfondrato) · [Champlitte, 1595](#carta-1595-champlitte) · [Milan, 1615](#carta-1615) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Genoa, 1647](#carta-1647) · [London, 1650](#carta-1650) · [Milan and Naples, 1650](#carta-1650-caracena) · [Aragón, 1675](#carta-1675) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
 | **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1551](#carta-1551) · [Seville, 1555](#carta-1555-flota) · [1571](#carta-1571) · [Genoa, 1572](#carta-1572-doria) · [Venice, 1572](#carta-1572) · [1573](#carta-1573) · [Idiáquez, 1575](#carta-1575-idiaquez) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1576](#carta-1576) · [1578](#carta-1578) · [Namur, 1578](#carta-1578-curiel) · [Mons, 1580](#carta-1580-farnesio) · [Rome, 1580](#carta-1580) · [Turin, 1581](#carta-1581-sfondrato) · [Doria, 1581](#carta-1581-doria) · [Rome, 1585](#carta-1585-olivares) · [Loano, 1585](#carta-1585-doria) · [1587](#carta-1587) · [San Lorenzo, 1595](#carta-1595) · [Milan, 1615](#carta-1615) |
-| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [Milan, 1615](#carta-1615) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Genoa, 1647](#carta-1647) · [Genoa, 1650](#carta-1650-laura) · [Porto Longone, 1650](#carta-1650-longone) · [London, 1650](#carta-1650) · [Milan and Naples, 1650](#carta-1650-caracena) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Mendieta, 1675](#carta-1675-mendieta) · [Aragón, 1675](#carta-1675) · [Monterrey, 1676](#carta-1676-monterrey) · [Mendieta, 1676](#carta-1676-mendieta) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1687](#carta-1687) |
+| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [Milan, 1615](#carta-1615) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Genoa, 1647](#carta-1647) · [Genoa, 1650](#carta-1650-laura) · [Porto Longone, 1650](#carta-1650-longone) · [London, 1650](#carta-1650) · [Milan and Naples, 1650](#carta-1650-caracena) · [1652](#carta-1652) · [1674](#carta-1674) · [Borja, 1675](#carta-1675-borja) · [Mendieta, 1675](#carta-1675-mendieta) · [Aragón, 1675](#carta-1675) · [Monterrey, 1676](#carta-1676-monterrey) · [Mendieta, 1676](#carta-1676-mendieta) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1687](#carta-1687) |
 | **Rows of five** | Each consonant takes five numbers in a row, one per vowel | 41, 42, 43 → “de”, “di”, “do” | [1588](#carta-1588) · [San Lorenzo, 1595](#carta-1595) · [Milan, 1615](#carta-1615) · [Genoa, 1647](#carta-1647) · [Genoa, 1650](#carta-1650-laura) · [Porto Longone, 1650](#carta-1650-longone) · [Milan and Naples, 1650](#carta-1650-caracena) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1685](#carta-1685) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1551](#carta-1551) · [London, 1555](#carta-1555-savoya) · [Genoa, 1572](#carta-1572-doria) · [Venice, 1572](#carta-1572) · [1573](#carta-1573) · [Idiáquez, 1575](#carta-1575-idiaquez) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1576](#carta-1576) · [1578](#carta-1578) · [Namur, 1578](#carta-1578-curiel) · [London, 1578](#carta-1578-mendoza) · [Mons, 1580](#carta-1580-farnesio) · [Rome, 1580](#carta-1580) · [Turin, 1581](#carta-1581-sfondrato) · [Doria, 1581](#carta-1581-doria) · [Rome, 1585](#carta-1585-olivares) · [Loano, 1585](#carta-1585-doria) · [1587](#carta-1587) · [1588](#carta-1588) · [San Lorenzo, 1595](#carta-1595) · [Dole, 1595](#carta-1595-champagney) · [1610](#carta-1610) · [Milan, 1615](#carta-1615) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Genoa, 1647](#carta-1647) · [Genoa, 1650](#carta-1650-laura) · [London, 1650](#carta-1650) · [Milan and Naples, 1650](#carta-1650-caracena) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Mendieta, 1675](#carta-1675-mendieta) · [Monterrey, 1676](#carta-1676-monterrey) · [Mendieta, 1676](#carta-1676-mendieta) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1551](#carta-1551) · [London, 1555](#carta-1555-savoya) · [Genoa, 1572](#carta-1572-doria) · [Venice, 1572](#carta-1572) · [1573](#carta-1573) · [Idiáquez, 1575](#carta-1575-idiaquez) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1576](#carta-1576) · [1578](#carta-1578) · [Namur, 1578](#carta-1578-curiel) · [London, 1578](#carta-1578-mendoza) · [Mons, 1580](#carta-1580-farnesio) · [Rome, 1580](#carta-1580) · [Turin, 1581](#carta-1581-sfondrato) · [Doria, 1581](#carta-1581-doria) · [Rome, 1585](#carta-1585-olivares) · [Loano, 1585](#carta-1585-doria) · [1587](#carta-1587) · [1588](#carta-1588) · [San Lorenzo, 1595](#carta-1595) · [Dole, 1595](#carta-1595-champagney) · [1610](#carta-1610) · [Milan, 1615](#carta-1615) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Genoa, 1647](#carta-1647) · [Genoa, 1650](#carta-1650-laura) · [London, 1650](#carta-1650) · [Milan and Naples, 1650](#carta-1650-caracena) · [1652](#carta-1652) · [1674](#carta-1674) · [Borja, 1675](#carta-1675-borja) · [Mendieta, 1675](#carta-1675-mendieta) · [Monterrey, 1676](#carta-1676-monterrey) · [Mendieta, 1676](#carta-1676-mendieta) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
 | **Key word (Vigenère)** | The alphabet is shifted at each letter according to a secret word that repeats | key “babilonico”: fsqmdd → “espero” | [Vienna, 1837](#carta-1837-alcudia) |
 | **Numbered sentence** | The letters of a sentence are numbered, and each number stands for the letter in that position | 1, 2, 3 → “las” | [1841](#carta-1841) |
 
@@ -1532,6 +1535,50 @@ The lord of Champagney, brother of Cardinal Granvelle and chief of finances of t
 
 ---
 
+<a id="carta-1595-champlitte"></a>
+
+### 1595, August, Dole · The title of king
+
+**The Count of Champlitte and the Parlement of Dole** → **The Constable of Castile (inferred)**  
+*Dole, 4 August 1595, and another of the same month. In French. Mss/776, ff. 43r-46r.*
+
+Franche-Comté, which belongs to the King of Spain, wants to stay neutral in the war with France. The authorities in Dole are negotiating the treaty, with the Swiss cantons as mediators, and get stuck on one word: whether the paper calls Henry IV “King of France”. They put the question in cipher to the Constable of Castile, who commands the army.
+
+[![Cipher signs and, below in red, the value of each: “roi de France”](docs/img/1595_champlitte.jpg)](https://github.com/coforfe/cartas-champlitte-1595/blob/main/README.md#the-letters)
+
+*The title that held up the treaty: “roy de france, nous avons” (king of France, we have). Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=61ef99d1-96a4-44ae-a052-c15e59080d10&page=52).*
+
+**Why it was written.** In January 1595 Henry IV declared war on Spain, and in the summer his troops entered Franche-Comté. For Spain he was not yet king, only “the prince of Béarn”. The treaty of neutrality was signed on 22 September.
+
+**What was worrying them.** Recognising a king by oversight. The letters recall that the Constable did not want that prince, just because they were dealing with him, to be “styled King of France”. Meanwhile, they say, the troops are laying everything waste.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:King_Henry_IV_of_France.jpg"><img src="docs/img/retratos/1581_doria_enrique_iv.jpg" width="110" alt="Portrait of Henry IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_IV_of_France">Henry IV</a></b><br>“le prince de Bearn”</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>the King</sub></td>
+</tr>
+</table>
+
+- *Writer:* **The Count of Champlitte** and **the Parlement of Dole**.
+- *Recipient:* **[Juan Fernández de Velasco](https://en.wikipedia.org/wiki/Juan_Fern%C3%A1ndez_de_Velasco_y_Tovar,_5th_Duke_of_Fr%C3%ADas)**, Constable of Castile (inferred).
+- *Who it is about:* **[Henry IV](https://en.wikipedia.org/wiki/Henry_IV_of_France)**, “le prince de Bearn”.
+
+**How it was enciphered.** *One sign for two letters.* Some signs stand for two similar letters, and whoever deciphers chooses by the sense. 4 is *n* or *u*; another is *p* or *b*, and another, *f* or *m*. Signs with a dot above stand for nothing.
+
+![Signs and, below in red, the value of each: “roi de France”](docs/img/1595_champlitte_ejemplo.jpg)
+
+*“Roy de france”: here the 4 is the *n*; in other words it is the *u*. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=61ef99d1-96a4-44ae-a052-c15e59080d10&page=52).*
+
+> **The reading is not ours: it dates from 1595.** Both letters have their contemporary decipherment in the same volume. What is new is the table of the cipher. It was drawn from the second letter (428 of 431 letters) and tested on a piece of the first set aside beforehand: 83% of the letters agree. Only some 31 of the 110 lines have been copied.
+
+➜ **[Read the letter](https://github.com/coforfe/cartas-champlitte-1595/blob/main/README.md#the-letters)** · [See the key](https://github.com/coforfe/cartas-champlitte-1595/blob/main/README.md#the-cipher) · [Full study](https://github.com/coforfe/cartas-champlitte-1595/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/6022)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1605"></a>
 
 ### 1605 (?) · Who should be the next pope
@@ -2187,6 +2234,50 @@ Luis de Haro, Philip IV's right-hand man, writes to the viceroy of Sicily. The e
 
 ---
 
+<a id="carta-1674"></a>
+
+### 1674, autumn · The badly chosen siege
+
+**Someone unnamed** → **The Duke of Villahermosa (inferred)**  
+*No place or date; autumn 1674 (inferred). Mss/2409, f. 66r-v.*
+
+A loose sheet, all in cipher, with no date or signature. The writer criticises the siege of Oudenaarde: the town was badly chosen, and with so superior an army one could have aimed higher. Then comes a piece of palace gossip: “that gentleman” will leave very soon, and “the trickery by which he has kept himself” in place is over.
+
+[![Cipher signs and, below in red, the value of each: “de Audenarda, porque en la situación”](docs/img/1674.jpg)](https://github.com/coforfe/carta-audenarda-1674/blob/main/README.md#reading-of-the-cipher)
+
+*Two pieces of the sheet: “de Audenarda, because in the” and “I always believed that with” such superior armies… Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=b24aab54-49de-4e16-b3f0-ee2107c099f9&page=70).*
+
+**Why it was written.** In 1674 Spain, Holland and the Emperor fought together against Louis XIV in the Low Countries. In September the allies laid siege to Oudenaarde, French since 1668, and had to give it up.
+
+**What was worrying them.** Speaking ill of one's own side. The sheet asks the duke, if he does not know this news from elsewhere, to keep it to himself.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Portrait of The Duke of Villahermosa"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa">The Duke of Villahermosa</a></b><br>recipient (inferred)</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
+</tr>
+</table>
+
+- *Writer:* Not known. The cipher is the one used by **the Constable of Castile** and his agent **José de Mendieta**.
+- *Recipient:* **[The Duke of Villahermosa](https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa)** (inferred).
+- *Who it is about:* “That gentleman”: perhaps **[the Count of Monterrey](https://en.wikipedia.org/wiki/Juan_Domingo_de_Zu%C3%B1iga_y_Fonseca)**, who governed Flanders (not checked).
+
+**How it was enciphered.** *Syllables back to front.* Almost all syllables have the vowel first and the consonant changed: *ar* is “la”; *id*, “si”; *am*, “pa”. Numbers stand for letters, syllables or words: 36 is “de”; 105, “plaza”.
+
+![Signs and, below in red, the value of each: “de Audenarda”](docs/img/1674_ejemplo.jpg)
+
+*“De Audenarda”: 36 is “de” both times; 17 is *a*, and 12 is *u*; *al* is read “na”, and 35, “da”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=b24aab54-49de-4e16-b3f0-ee2107c099f9&page=70).*
+
+> **The key is not ours.** It is the Constable of Castile's, rebuilt by Andrew Beling in Cyphersolver. Applied without any change, it reads 169 of the 193 words whole (87.6%). So the sheet also serves to check that key on a text that was not used to obtain it.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-audenarda-1674/blob/main/README.md#reading-of-the-cipher)** · [See the key](https://github.com/coforfe/carta-audenarda-1674/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-audenarda-1674/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/6030)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1675-borja"></a>
 
 ### 1675-1678, Madrid · From an uncle to the nephew who governs Flanders
@@ -2834,13 +2925,53 @@ On the night of 7 October 1841 two generals stormed the Royal Palace in Madrid t
 
 ---
 
+<a id="carta-1897"></a>
+
+### 1897, Trinidad, Cuba · They burned cane
+
+**The commander of Trinidad, Cuba** → **Colonel Lara**  
+*Havana and Trinidad, 3 to 17 January 1897. Archivo Histórico de la Nobleza, TORENO,C.7,D.1 and D.2.*
+
+These are not letters but four military telegrams from the war in Cuba. Havana offers a regiment to Colonel Lara, who is in Trinidad. Lara leaves, and the commander who stays tells him what is going on: cane has been burned at a sugar mill, the guerrillas are coming back with cattle, and he himself is going out on operations and leaving the town to volunteers and a few soldiers.
+
+[![Cipher signs and, below in red, the value of each: “quemaron caña”](docs/img/1897.jpg)](https://github.com/coforfe/telegramas-trinidad-1897/blob/main/README.md#reading)
+
+*Two pieces of the telegrams: “quemaron caña” (they burned cane) and “con ganado recogido” (with cattle gathered). Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036120).*
+
+**Why it was written.** Cuba had been at war for its independence for almost two years. The insurgents burned the cane fields to deprive Spain of the sugar money, and General Weyler commanded the Spanish army.
+
+**What was worrying them.** Burned cane has to be milled at once, or it is lost. The owner of the mill sends an alarmed telegram asking to be allowed to grind, and the commander explains that he does not think the fire was the work of insurgents.
+
+**Who is who**
+
+
+- *Writers:* **General Ahumada**, from Havana, and **Antonio Cano**, military commander of Trinidad.
+- *Recipient:* **Colonel Lara**.
+- *Mentioned:* **Stillman**, the owner of the mill (“Stilman” in the numbers).
+
+**How it was enciphered.** *Two figures, one letter.* Every two figures are a letter, and the commonest letters have up to five numbers. The telegraph asked for groups of four: an empty space is filled with 00. The weak point is what was left in clear: “… coronel …” called for a name of four letters after it, *Lara*.
+
+![Signs and, below in red, the value of each: “si le conviene mando”](docs/img/1897_ejemplo.jpg)
+
+*“Si le conviene mando” (whether the command suits you): *e* is 15, 54 and 33, and *n* is 55, 73 and 81. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036120).*
+
+> **The key is ours, drawn from the numbers alone.** There was no decipherment and no table. All 39 words in cipher read; leaving out those with a number that occurs only once, 23 remain. Another telegram in the same papers, read by `impossiblebearclaw` in Cyphersolver, tells the same story of the burned cane and corrected one letter.
+
+➜ **[Read the letter](https://github.com/coforfe/telegramas-trinidad-1897/blob/main/README.md#reading)** · [See the key](https://github.com/coforfe/telegramas-trinidad-1897/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/telegramas-trinidad-1897/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/6019)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Some letters were in its catalogue, unread or with something pending; others we found by looking in the archives, and pointed out to them. When each one is finished we send the key and the reading there, so that others can check them. On 1 January 2027, thirty-two of the sixty-one already have an entry with their solution. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key; the Fuensalida letters of 1690 belong to an open entry, without a solution; and the one from Mexico of 1818 is listed as deciphered at the time. The rest have been reported and await an answer. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Some letters were in its catalogue, unread or with something pending; others we found by looking in the archives, and pointed out to them. When each one is finished we send the key and the reading there, so that others can check them. On 1 January 2027, thirty-two of the sixty-four already have an entry with their solution. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key; the Fuensalida letters of 1690 belong to an open entry, without a solution; and the one from Mexico of 1818 is listed as deciphered at the time. The rest have been reported and await an answer. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
-**Where they are kept.** Of the sixty-one, thirty-three are in the Biblioteca Nacional de España, the national library, in Madrid. Seventeen belong to the Archivo General de Simancas; six, to the Archivo Histórico de la Nobleza, in Toledo; three, to the Archivo Histórico Nacional, in Madrid; and two, to the Archivo General de Indias, in Seville. Those in the archives can be seen on [PARES](https://pares.cultura.gob.es/). For several of its letters we have sent the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
+**Where they are kept.** Of the sixty-four, thirty-five are in the Biblioteca Nacional de España, the national library, in Madrid. Seventeen belong to the Archivo General de Simancas; seven, to the Archivo Histórico de la Nobleza, in Toledo; three, to the Archivo Histórico Nacional, in Madrid; and two, to the Archivo General de Indias, in Seville. Those in the archives can be seen on [PARES](https://pares.cultura.gob.es/). For several of its letters we have sent the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
+
+**A key waiting for its letter.** In the same library there is a key of about 1531-1534 (RES/17) in which kings and cardinals are birds of falconry: the pope is *girifalte* (gyrfalcon), and the emperor, *neblí* (peregrine). It has been copied almost whole, but we have not yet found any letter written with it: [the key of the birds](https://github.com/coforfe/clave-velasco-1531/blob/main/README.md).
 
 **None of this would have been possible without digitisation.** The library offers these manuscripts in the [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), in good resolution, free of charge and under an open licence, and the state archives do the same on PARES. Thanks to that, anyone can enlarge a sign from 1530 at home, check whether the reading is right and correct it. It is quiet and very valuable work, and it deserves recognition: every volume digitised opens the door to letters that nobody had been able to read for centuries.
 
@@ -2881,6 +3012,7 @@ What each letter says comes from its own study. The context is our summary, from
 - **1588, Loano:** [Capture of Béjaïa (1555)](https://en.wikipedia.org/wiki/Capture_of_B%C3%A9ja%C3%AFa_%281555%29)
 - **1595, San Lorenzo:** [Franco-Spanish War (1595–1598)](https://en.wikipedia.org/wiki/Franco-Spanish_War_%281595%E2%80%931598%29) · [Besançon, traité de neutralité, 22-9-1595](https://memoirevive.besancon.fr/ark:/48565/m1pw596k7vsb)
 - **1595, Dole:** [Frédéric Perrenot de Granvelle](https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Perrenot_de_Granvelle) · [Philibert de Rye (comte)](https://fr.wikipedia.org/wiki/Philibert_de_Rye_%28comte%29) · [Franco-Spanish War (1595–1598)](https://en.wikipedia.org/wiki/Franco-Spanish_War_%281595%E2%80%931598%29)
+- **1595, August, Dole:** [Franco-Spanish War (1595–1598)](https://en.wikipedia.org/wiki/Franco-Spanish_War_%281595%E2%80%931598%29) · [Besançon, traité de neutralité, 22-9-1595](https://memoirevive.besancon.fr/ark:/48565/m1pw596k7vsb)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
 - **1610:** [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) · [Pedro Henriquez de Acevedo, Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes) · [Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)
 - **1615, Milan:** [War of the Montferrat Succession](https://en.wikipedia.org/wiki/War_of_the_Montferrat_Succession) · [Juan de Mendoza y Velasco](https://es.wikipedia.org/wiki/Juan_de_Mendoza_y_Velasco)
@@ -2894,6 +3026,7 @@ What each letter says comes from its own study. The context is our summary, from
 - **1650, Porto Longone:** [John Joseph of Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)
 - **1650-1653:** [Commonwealth of England](https://en.wikipedia.org/wiki/Commonwealth_of_England) · [Alonso de Cárdenas (ambassador)](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador)) · [Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham) · [Battle of Dunbar (1650)](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)) · [First Anglo-Dutch War](https://en.wikipedia.org/wiki/First_Anglo-Dutch_War)
 - **1652-1653, Madrid:** [Luis Méndez de Haro](https://en.wikipedia.org/wiki/Luis_M%C3%A9ndez_de_Haro)
+- **1674, autumn:** [Franco-Dutch War](https://en.wikipedia.org/wiki/Franco-Dutch_War)
 - **1675-1678, Madrid:** [Treaties of Nijmegen](https://en.wikipedia.org/wiki/Treaties_of_Nijmegen) · [Juan Domingo de Haro](https://es.wikipedia.org/wiki/Juan_Domingo_de_Haro)
 - **1675, May and July:** [Franco-Dutch War](https://en.wikipedia.org/wiki/Franco-Dutch_War)
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
@@ -2908,6 +3041,7 @@ What each letter says comes from its own study. The context is our summary, from
 - **1818, Mexico City:** [Champ d'Asile](https://en.wikipedia.org/wiki/Champ_d%27Asile) · [Juan Ruiz de Apodaca, 1st Count of Venadito](https://en.wikipedia.org/wiki/Juan_Ruiz_de_Apodaca,_1st_Count_of_Venadito)
 - **1837:** [First Carlist War](https://en.wikipedia.org/wiki/First_Carlist_War) · [Expedición Real](https://es.wikipedia.org/wiki/Expedici%C3%B3n_Real) · [J. R. Urquijo Goitia, Spagna contemporanea, 1993, n.º 3](https://spagnacontemporanea.it/index.php/spacon/article/download/859/796/1658)
 - **1841:** [Pronunciamiento de 1841](https://es.wikipedia.org/wiki/Pronunciamiento_de_1841_en_Espa%C3%B1a) · [F. Mikelarena, Historia Contemporánea, n.º 38](https://ojs.ehu.eus/index.php/HC/article/download/2740/2328/8936)
+- **1897, Trinidad, Cuba:** [Cuban War of Independence](https://en.wikipedia.org/wiki/Cuban_War_of_Independence) · [Valeriano Weyler](https://en.wikipedia.org/wiki/Valeriano_Weyler)
 
 <details><summary><b>Portraits: artists, dates and licences</b></summary>
 

@@ -107,6 +107,8 @@ F = {
  "1652": ("llano", [("ot 29 / 190 29 / 34 22 17 34 16 8 ep 19 / 4 / sa ap 25 / ot 29", "lo s / enemigo s / v o l v i e se n / a / pa sa r / lo s"), ("ob 19 xe 29 / 63 19 / 12 25 4 19 / za xi 62 sa 62 zo", "mo n te s / co n / g r a n / an ti ci pa ci on")],
           ("ob 19 xe 29 / 63 19 / 12 25 4 19 / za xi 62 sa 62 zo", "mo n te s / co n / g r a n / an ti ci pa ci on")),
  "1675-borja": ("llano", [("45 17 100 / 41 / 71 42 3 10", "fa l ta / de / me di o s"), ("83 11 / 41 10 81 11 42 37 14 n / 6 / 70 65", "po r / de s pe r di ci o s / i / ma la")], ("83 11 / 41 10 81 11 42 37 14 n", "po r / de s pe r di ci o s")),
+ "1595-champlitte": ("simbolos", [("/// ч ϖ / ε н / θ /// ‡ 4 δ ∕ / 4 ч 4 б / 7 ★ ч 4 б", "r o y / d e / f r a n c e / n o u s / a v o n s")], ("/// ч ϖ / ε н / θ /// ‡ 4 δ ∕", "r o y / d e / f r a n c e")),
+ "1674": ("llano", [("36 / 17 12 36 al 9 35 / uy f / eb / ar", "de / a u de na r da / por que / en / la"), ("id eb 7 en / 19 en 57 / f / 43 5", "si en p re / c re hi / que / co n")], ("36 / 17 12 36 al 9 35", "de / a u de na r da")),
  "1675-mendieta": ("llano", [("ir ip eb 78 / 36 / or y / 60 / ip 3 / θ / 66 / 7 in 5 42 em", "li mi en to / de / lo s / 60 / mi l / para / el / p ri n ci pe"), ("36 / 6 an 5 46", "de / o ra n ge")], ("θ / 66 / 7 in 5 42 em / 36 / 6 an 5 46", "para / el / p ri n ci pe / de / o ra n ge")),
  "1676-mendieta": ("llano", [("ar / om 40 / et eb 42 p / 36 / f / 55 5 / id 38 / θ / 66 / od 43 on", "la / po ca / es en ci a / de / que / ha n / si do / para / el / so co ro"), ("36 / l od y / gin or y", "de / e so s / estad o s")][:1],
                    ("θ / 66 / od 43 on", "para / el / so co ro")),
@@ -123,6 +125,7 @@ F = {
           ("7 18 76 131 52 / 81 42 115 / 455 / 81 37 / 18 41 77", "qua r te le s / de s ta / parte / de l / r h in")),
  "1681": ("llano", [letras("lusomuno qasar xsulo", "gironimo peres trigo"), letras("ar fualo xsogoqa am nefsuf", "es diego trolope en madrid")], letras("fualo xsogoqa", "diego trolope")),
  "1685": ("1685", [("J t / 15 / o^ a 25 22= f / 11. / 15 m / o z 24= 35 30- f^", "e n / la / i g le si a / de / la s / u r su li na s"), ("y^ m 30= 10= / 24- q / a- t m^ 25- 13.", "e s ta va / mu y / e n g re y_do")][:1], ("J t / 15 / o^ a 25 22= f", "e n / la / i g le si a")),
+ "1897": ("llano", [("25 38 33 62 19 44 42 55 / 13 75 96 19", "q u e m a r o n / c a ñ a"), ("13 42 21 / 10 31 55 53 40 12 / 32 15 70 57 36 41 68 87", "c o n / g a n a d o / r e c o g i d o")], ("17 41 / 47 15 / 70 12 55 23 11 54 73 33 / 37 31 81 68 12", "s i / l e / c o n v i e n e / m a n d o")),
  "1818": ("llano", [("805 1235 20 1236 100 92 1238 114 / 25 1239 1236 87 1238 114 / 25 1236", "h a c e r n o s / d u e ñ o s / d e"), ("92 1239 1236 77 1235 / 1238 100 305 1236 1235 92 114", "n u e v a / o r l e a n s")], ("92 1239 1236 77 1235 / 1238 100 305 1236 1235 92 114", "n u e v a / o r l e a n s")),
 }
 if __name__ == "__main__":

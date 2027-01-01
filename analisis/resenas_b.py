@@ -283,6 +283,27 @@ N("1676-mendieta", "carta-mendieta-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a
   tec=("The Constable's cipher", "It is the one of the letters of 1675: pairs of letters read backwards, letters exchanged and numbers. Some names and offices have a number of their own, such as 120, “V. E.”, or 89, “hazienda” (treasury)."),
   pie_ej="“Para el socoro” (for the relief): “od” reads “so”, and “on”, “ro”. An *r* is missing, and it is missing in the cipher too."))
 
+N("1676-monterrey", "cartas-monterrey-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a894&page=153", ("README.es.md#la-lectura-de-salamanca", "README.md#the-reading-of-the-salamanca-letter"),
+ es=dict(mss="Mss/2413, ff. 147r-v y 252r-v", fecha="1676, abril y noviembre", datos="Salamanca y Loeches, 6 de abril y 18 de noviembre de 1676",
+  frase="que hace la Francia principalmente", ej="la Francia principalmente",
+  pie="Dos trozos de las cartas: quién prepara la guerra, «la Francia principalmente», y el abandono que «se le continúa, que por dos razones» es el mayor.",
+  intro="El conde de Monterrey mandó en Flandes hasta 1675. Ahora vive apartado, primero en Salamanca y luego en Loeches, y escribe a quien ocupa su puesto. Le dice lo que piensa de Madrid: la corte está «en letargo» y todo anda «confuso y desordenado».",
+  contexto="Francia llevaba años ganando plazas en los Países Bajos españoles, y las potencias iban a reunirse para tratar la paz. Villahermosa se quejaba de que Madrid no le mandaba ni dinero ni poderes.",
+  problema="La prisa de los franceses por enviar negociadores. Monterrey no se fía: pueden ganar más si sigue la guerra, y el enviado español, mientras, «camina a pie de plomo». Teme que los aliados acaben culpando a España.",
+  nota="**La clave es de Cyphersolver,** de la carpeta de las cartas de 1675 (Daniel Bourdeau, Andrew Beling y Brice Dudout), y se ha aplicado sin tocarla. Las dos cartas tienen su traducción de la época. Sirvieron de prueba: la clave acierta el 84 % y el 86 % de las letras; cambiada al azar, no pasa del 35 %.",
+  personas=[("Escribe", "**El conde de Monterrey**, antes gobernador de los Países Bajos."), ("Recibe", "**El duque de Villahermosa**@villahermosa, que le sucedió.")],
+  tec=("Sílabas cambiadas y lista de palabras", "Unas sílabas escritas valen por otras: «sa» es «ma», «te» es «en». Los números valen sílabas, como 60, «la», o palabras enteras, como 111, «Francia». Un signo repite el grupo anterior."),
+  pie_ej="«La Francia principalmente»: 111 es «Francia»; «gur», «princip», y 133, «mente»."),
+ en=dict(mss="Mss/2413, ff. 147r-v and 252r-v", fecha="1676, April and November", datos="Salamanca and Loeches, 6 April and 18 November 1676",
+  pie="Two pieces of the letters: who is preparing for war, “France above all”, and the neglect that “still goes on, which for two reasons” is the greatest.",
+  intro="The Count of Monterrey governed Flanders until 1675. Now he lives in retirement, first in Salamanca and then in Loeches, and writes to the man who holds his post. He tells him what he thinks of Madrid: the court is “in lethargy” and everything is “confused and disordered”.",
+  contexto="For years France had been taking towns in the Spanish Netherlands, and the powers were about to meet to discuss peace. Villahermosa complained that Madrid sent him neither money nor authority.",
+  problema="The haste of the French to send negotiators. Monterrey does not trust it: they can gain more if the war goes on, while the Spanish envoy “moves with leaden feet”. He fears that the allies will end up blaming Spain.",
+  nota="**The key is Cyphersolver's,** from the folder of the letters of 1675 (Daniel Bourdeau, Andrew Beling and Brice Dudout), and it was applied untouched. Both letters have their translation of the time. They served as a test: the key gets 84% and 86% of the letters right; shuffled at random, it never goes above 35%.",
+  personas=[("Writer", "**The Count of Monterrey**, formerly governor of the Spanish Netherlands."), ("Recipient", "**The Duke of Villahermosa**@villahermosa, his successor.")],
+  tec=("Changed syllables and a list of words", "Some written syllables stand for others: “sa” is “ma”, “te” is “en”. The numbers stand for syllables, such as 60, “la”, or for whole words, such as 111, “Francia”. One sign repeats the group before it."),
+  pie_ej="“La Francia principalmente” (France above all): 111 is “Francia”; “gur”, “princip”, and 133, “mente”."))
+
 N("1676-bergeyck", "carta-bergeyck-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a894&page=94", ("README.es.md#lectura", "README.md#reading"), ancla=False,
  es=dict(mss="Mss/2413, ff. 91r-96v", fecha="1676, Madrid", datos="Madrid, 1676",
   frase="i passa de seis millones … esta campaña por falta", ej="esta campaña por falta",

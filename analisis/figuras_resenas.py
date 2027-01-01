@@ -103,6 +103,8 @@ F = {
  "1675-mendieta": ("llano", [("ir ip eb 78 / 36 / or y / 60 / ip 3 / θ / 66 / 7 in 5 42 em", "li mi en to / de / lo s / 60 / mi l / para / el / p ri n ci pe"), ("36 / 6 an 5 46", "de / o ra n ge")], ("θ / 66 / 7 in 5 42 em / 36 / 6 an 5 46", "para / el / p ri n ci pe / de / o ra n ge")),
  "1676-mendieta": ("llano", [("ar / om 40 / et eb 42 p / 36 / f / 55 5 / id 38 / θ / 66 / od 43 on", "la / po ca / es en ci a / de / que / ha n / si do / para / el / so co ro"), ("36 / l od y / gin or y", "de / e so s / estad o s")][:1],
                    ("θ / 66 / od 43 on", "para / el / so co ro")),
+ "1676-monterrey": ("llano", [("60 / 111 / gur λ 1 133", "la / Francia / princip a l mente"), ("em 61 / bez / z / 90 / 48 30 / man 76", "se le / continua / que / por / do s / razon es")],
+                    ("60 / 111 / gur λ 1 133", "la / Francia / princip a l mente")),
  "1676-bergeyck": ("llano", [("6 80 10 95 41 / 96 fi / 72 113 76 n", "i pa s sa de / se is / mi llo ne s"), ("2 n 100 / 35 16 80 ta / 83 11 / 45 17 100", "e s ta / ca m pa ña / po r / fa l ta")], ("2 n 100 / 35 16 80 ta / 83 11 / 45 17 100", "e s ta / ca m pa ña / po r / fa l ta")),
  "1677": ("llano", [("153 96 160 / 68 121 33 / 7 18 76 131 52 / 81 42 115 / 455 / 81 37 / 18 41 77", "lo re na / to me n / qua r te le s / de s ta / parte / de l / r h in"), ("314 / 100 161 142 136 42 / 73 18 / 140 / 74 10 160", "general / ca pe li er s / po r / la / bu e na")],
           ("7 18 76 131 52 / 81 42 115 / 455 / 81 37 / 18 41 77", "qua r te le s / de s ta / parte / de l / r h in")),

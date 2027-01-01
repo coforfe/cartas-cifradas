@@ -10,7 +10,7 @@ Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 Suggested credit:
 
-> Carlos Ortega, *Letters in cipher, 1523-1841*, CC BY 4.0.
+> Carlos Ortega, *Letters in cipher, 1521-1841*, CC BY 4.0.
 
 ## Third-party material
 

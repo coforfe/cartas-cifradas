@@ -147,6 +147,8 @@ En plena guerra de las Comunidades, un agente del duque de Arcos le cuenta desde
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Adrian_VI_(after_Jan_van_Scorel).jpg"><img src="docs/img/retratos/1521_adriano_vi.jpg" width="110" alt="Retrato de Adriano VI"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Adriano_VI">Adriano VI</a></b><br>el cardenal, gobernador (inferido)</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Letre-Retrato_de_Fadrique_Enr%C3%ADquez_de_Velasco.jpg"><img src="docs/img/retratos/1521_fadrique_enriquez.jpg" width="110" alt="Retrato de Fadrique Enríquez"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fadrique_Enr%C3%ADquez_de_Velasco">Fadrique Enríquez</a></b><br>el almirante, gobernador (inferido)</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>rey, ausente de España</sub></td>
 </tr>
 </table>
@@ -372,8 +374,10 @@ Alguien del séquito de Carlos V escribe en francés a la hermana del emperador,
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Viglius_van_Aytta.JPG"><img src="docs/img/retratos/1546_viglius.jpg" width="110" alt="Retrato de Viglius"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Viglius_van_Aytta">Viglius</a></b><br>quizá, quien escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Maria,_K%C3%B6nigin_von_Ungarn_(1505-1558).jpg"><img src="docs/img/retratos/1546_maria_de_hungria.jpg" width="110" alt="Retrato de María de Hungría"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Mar%C3%ADa_de_Hungr%C3%ADa_%281505-1558%29">María de Hungría</a></b><br>recibe</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>el Emperador, su hermano</sub></td>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Retrato de Nicolás Perrenot de Granvela"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Nicol%C3%A1s_Perrenot_de_Granvela">Nicolás Perrenot de Granvela</a></b><br>a quien esperaban</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Retrato de Nicolás de Granvela"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Nicol%C3%A1s_Perrenot_de_Granvela">Nicolás de Granvela</a></b><br>a quien esperaban</sub></td>
 </tr>
 </table>
 
@@ -416,7 +420,11 @@ Carlos V manda a Andrea Doria a recoger a sus hijos en Barcelona. Las galeras de
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>da la orden</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Andrea_Doria.jpg"><img src="docs/img/retratos/1551_andrea_doria.jpg" width="110" alt="Retrato de Andrea Doria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Andrea_Doria">Andrea Doria</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Graf_Ferrante_I_Gonzaga.png"><img src="docs/img/retratos/1551_ferrante_gonzaga.jpg" width="110" alt="Retrato de Ferrante Gonzaga"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Ferrante_I_Gonzaga">Ferrante Gonzaga</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Maria_of_Spain_1557.jpg"><img src="docs/img/retratos/1551_maria_de_austria.jpg" width="110" alt="Retrato de María de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Mar%C3%ADa_de_Austria_y_Portugal">María de Austria</a></b><br>a quien hay que recoger</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Nicolas_Neufch%C3%A2tel_002.jpg"><img src="docs/img/retratos/1551_maximiliano_ii.jpg" width="110" alt="Retrato de Maximiliano II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Maximiliano_II_de_Habsburgo">Maximiliano II</a></b><br>a quien hay que recoger</sub></td>
 </tr>
 </table>
 
@@ -457,6 +465,12 @@ El embajador del duque de Ferrara en Londres escribe a Granvela, obispo de Arras
 
 **Quién es quién**
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Bemberg_fondation_Toulouse_-_Portrait_of_Antoine_Perrenot_de_Granvelle_-_Frans_Floris_inv.1019.jpg"><img src="docs/img/retratos/1555_savoya_antonio_de_granvela.jpg" width="110" alt="Retrato de Antonio de Granvela"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Antonio_Perrenot_de_Granvela">Antonio de Granvela</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Emmanuel_Philibert_pantoja_(detail).jpg"><img src="docs/img/retratos/1555_savoya_manuel_filiberto.jpg" width="110" alt="Retrato de Manuel Filiberto"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Manuel_Filiberto_de_Saboya">Manuel Filiberto</a></b><br>duque de Saboya</sub></td>
+</tr>
+</table>
 
 - *Escribe:* **Antonio Maria di Savoia**, embajador de Ferrara.
 - *Recibe:* **[Antonio Perrenot de Granvela](https://es.wikipedia.org/wiki/Antonio_Perrenot_de_Granvela)**, obispo de Arras.
@@ -497,7 +511,7 @@ Empieza a llegar a España la flota del oro y la plata de Panamá y Perú, y es 
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe las cartas (inferido)</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe (inferido)</sub></td>
 </tr>
 </table>
 
@@ -540,7 +554,9 @@ Cuatro meses antes de Lepanto, el secretario de la embajada española en Génova
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Portrait_de_Charles_IX_-_Fran%C3%A7ois_Clouet_-_Inv.1012.jpg"><img src="docs/img/retratos/1571_carlos_ix.jpg" width="110" alt="Retrato de Carlos IX"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_IX_de_Francia">Carlos IX</a></b><br>rey de Francia</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_Cosimo_I_de%27_Medici_in_armour_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1571_cosme_i_de_medici.jpg" width="110" alt="Retrato de Cosme I de Médici"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Cosme_I_de_M%C3%A9dici">Cosme I de Médici</a></b><br>duque de Florencia</sub></td>
 </tr>
 </table>
 
@@ -583,7 +599,8 @@ Tres meses después de Lepanto, el almirante Juan Andrea Doria cuenta a Felipe I
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Retrato de Juan Andrea Doria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe</sub></td>
 </tr>
 </table>
 
@@ -805,7 +822,8 @@ El embajador en Génova avisa a Felipe II de lo que pasa en Finale, un marquesad
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Joseph_Heintz_d._%C3%84._002.jpg"><img src="docs/img/retratos/1576_rodolfo_ii.jpg" width="110" alt="Retrato de Rodolfo II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Rodolfo_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico">Rodolfo II</a></b><br>el Emperador</sub></td>
 </tr>
 </table>
 
@@ -848,8 +866,9 @@ Felipe II contesta a Juan Andrea Doria. Ya sabe que Génova tiene un nuevo dux y
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>escribe la carta</sub></td>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>«mi hermano», a quien va el dinero</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Retrato de Juan Andrea Doria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>«mi hermano» (inferido)</sub></td>
 </tr>
 </table>
 
@@ -980,6 +999,8 @@ El enviado de Felipe II en Turín cuenta al gobernador de Milán una charla con 
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_(1562-1630).jpg"><img src="docs/img/retratos/1605_carlos_manuel_i.jpg" width="110" alt="Retrato de Carlos Manuel I"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_Manuel_I_de_Saboya">Carlos Manuel I</a></b><br>duque de Saboya, que propone el pago</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_de_Bonne_de_Lesdigui%C3%A8res_-_1597.jpg"><img src="docs/img/retratos/1581_sfondrato_lesdiguieres.jpg" width="110" alt="Retrato de Lesdiguières"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fran%C3%A7ois_de_Bonne">Lesdiguières</a></b><br>a quien pagarían</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Mayenne-charles.jpg"><img src="docs/img/retratos/1581_sfondrato_mayenne.jpg" width="110" alt="Retrato de El duque de Mayenne"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles,_Duke_of_Mayenne">El duque de Mayenne</a></b><br>«Umena»</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg"><img src="docs/img/retratos/1575_paris_duque_de_alencon.jpg" width="110" alt="Retrato de El duque de Alençon"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_Anjou">El duque de Alençon</a></b><br>«Lansón»</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>a quien se manda la copia</sub></td>
 </tr>
@@ -1024,8 +1045,14 @@ Un francés se presenta a Juan Andrea Doria con una oferta: si el rey católico 
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Retrato de Enrique III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_III_de_Francia">Enrique III</a></b><br>el rey de Francia contra quien se ofrecen</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Retrato de Juan Andrea Doria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:King_Henry_IV_of_France.jpg"><img src="docs/img/retratos/1581_doria_enrique_iv.jpg" width="110" alt="Retrato de Enrique IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_IV_de_Francia">Enrique IV</a></b><br>en la carta, «el príncipe de Navarra»</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Henridelatour.jpg"><img src="docs/img/retratos/1581_doria_turena.jpg" width="110" alt="Retrato de El vizconde de Turena"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_de_la_Tour_d%27Auvergne">El vizconde de Turena</a></b><br>preso</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:La-Noue.jpg"><img src="docs/img/retratos/1581_doria_la_noue.jpg" width="110" alt="Retrato de François de La Noue"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_la_Noue">François de La Noue</a></b><br>preso</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Retrato de Enrique III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_III_de_Francia">Enrique III</a></b><br>el rey de Francia</sub></td>
 </tr>
 </table>
 
@@ -1069,7 +1096,8 @@ El embajador en Roma, recién elegido el papa Sixto V, escribe dos cartas en cif
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>el rey a quien sirve Olivares</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Enrique_de_Guzm%C3%A1n.jpg"><img src="docs/img/retratos/1585_olivares_conde_de_olivares.jpg" width="110" alt="Retrato de El conde de Olivares"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_de_Guzm%C3%A1n">El conde de Olivares</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>el rey a quien sirve</sub></td>
 </tr>
 </table>
 
@@ -1112,7 +1140,10 @@ Juan Andrea Doria, general de la mar, escribe a Felipe II desde su casa de Loano
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Retrato de Juan Andrea Doria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Enrique_de_Guzm%C3%A1n.jpg"><img src="docs/img/retratos/1585_olivares_conde_de_olivares.jpg" width="110" alt="Retrato de El conde de Olivares"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_de_Guzm%C3%A1n">El conde de Olivares</a></b><br>embajador en Roma</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Pedro_T%C3%A9llez_Gir%C3%B3n.jpg"><img src="docs/img/retratos/1585_doria_primer_duque_de_osuna.jpg" width="110" alt="Retrato de El primer duque de Osuna"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_T%C3%A9llez-Gir%C3%B3n_y_de_la_Cueva">El primer duque de Osuna</a></b><br>virrey de Nápoles</sub></td>
 </tr>
 </table>
 
@@ -1155,7 +1186,9 @@ Un año antes de la Armada, el embajador en Génova manda a Felipe II las notici
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:ThomasBromley.jpg"><img src="docs/img/retratos/1587_bromley.jpg" width="110" alt="Retrato de Thomas Bromley"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Thomas_Bromley">Thomas Bromley</a></b><br>el canciller que acababa de morir</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jean_Louis_de_Nogaret_de_La_Valette.jpg"><img src="docs/img/retratos/1587_epernon.jpg" width="110" alt="Retrato de El duque de Épernon"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Jean_Louis_de_Nogaret_de_La_Valette">El duque de Épernon</a></b><br>gobernador de Provenza</sub></td>
 </tr>
 </table>
 
@@ -1198,6 +1231,7 @@ Un corsario, Julio de Juan, se ofrece a tomar Bugía, en la costa de Argelia. La
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Retrato de Juan Andrea Doria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>escribe</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>el rey que tendría que decidir</sub></td>
 </tr>
 </table>
@@ -1515,6 +1549,9 @@ Un trozo de una carta llegada de Turín, ocho renglones en cifra, guardado entre
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_de_Melo,_Comte_de_Assumar.jpg"><img src="docs/img/retratos/1633_francisco_de_melo.jpg" width="110" alt="Retrato de Francisco de Melo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_Melo">Francisco de Melo</a></b><br>guardaba el papel</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:LouisXIII.jpg"><img src="docs/img/retratos/1632_luis_xiii.jpg" width="110" alt="Retrato de Luis XIII"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Luis_XIII_de_Francia">Luis XIII</a></b><br>el rey de Francia</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:French_School_-_Christine_of_France,_Duchess_of_Savoy.jpg"><img src="docs/img/retratos/1633_cristina_de_francia.jpg" width="110" alt="Retrato de Cristina de Francia"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Cristina_de_Francia">Cristina de Francia</a></b><br>«Madama» (inferido)</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>el rey cuya clave se usa</sub></td>
 </tr>
 </table>
@@ -1599,7 +1636,7 @@ Don Juan José de Austria, hijo de Felipe IV, acaba de desembarcar en la isla de
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>escribe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>escribe</sub></td>
 </tr>
 </table>
 
@@ -1682,7 +1719,8 @@ Luis de Haro, el hombre de confianza de Felipe IV, escribe al virrey de Sicilia.
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>el rey, en cuyo nombre escribe Haro</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_01_541_2.jpg"><img src="docs/img/retratos/1652_luis_de_haro.jpg" width="110" alt="Retrato de Luis de Haro"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Luis_de_Haro_y_Guzm%C3%A1n">Luis de Haro</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>el rey</sub></td>
 </tr>
 </table>
 
@@ -1725,8 +1763,9 @@ Cuatro cartas largas de un tío a su sobrino, que gobierna los Países Bajos esp
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Retrato de El duque de Villahermosa"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja">El duque de Villahermosa</a></b><br>recibe</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>enviado a Mesina, según la primera carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>«el señor don Juan»</sub></td>
 </tr>
 </table>
 
@@ -1769,6 +1808,7 @@ El agente del duque de Villahermosa en Madrid le cuenta cómo va el dinero. En m
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Retrato de El duque de Villahermosa"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja">El duque de Villahermosa</a></b><br>recibe</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
 </tr>
 </table>
@@ -1865,6 +1905,7 @@ Un año después, el mismo agente escribe al mismo duque. Los sesenta mil escudo
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Retrato de El duque de Villahermosa"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja">El duque de Villahermosa</a></b><br>recibe</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg"><img src="docs/img/retratos/1687_pedro_ronquillo.jpg" width="110" alt="Retrato de Pedro Ronquillo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o">Pedro Ronquillo</a></b><br>nombrado en la carta</sub></td>
 </tr>
@@ -1909,7 +1950,8 @@ Un enviado de Bruselas pide ayuda al rey, en un papel escrito todo en números. 
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>recibe la petición</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Retrato de El duque de Villahermosa"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja">El duque de Villahermosa</a></b><br>el gobernador de Flandes</sub></td>
 </tr>
 </table>
 
@@ -1952,7 +1994,9 @@ Don Juan José de Austria, que lleva unos meses gobernando por Carlos II, escrib
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>escribe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Retrato de El duque de Villahermosa"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja">El duque de Villahermosa</a></b><br>recibe (inferido)</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Benjamin_von_Block_001.jpg"><img src="docs/img/retratos/1677_leopoldo_i.jpg" width="110" alt="Retrato de Leopoldo I"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Leopoldo_I_del_Sacro_Imperio_Romano_Germ%C3%A1nico">Leopoldo I</a></b><br>el Emperador</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
 </tr>
 </table>
@@ -2034,6 +2078,8 @@ Un español en Bruselas manda noticias a un gran señor. Casi todo va en claro; 
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Romeyn_de_hooghe-duque_de_b%C3%A9jar.jpg"><img src="docs/img/retratos/1685_bejar.jpg" width="110" alt="Retrato de El duque de Béjar"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Manuel_L%C3%B3pez_de_Z%C3%BA%C3%B1iga_y_Sarmiento_de_Silva">El duque de Béjar</a></b><br>quizá, quien recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_Antonio_de_Agurto,_Marqu%C3%A9s_de_Gasta%C3%B1aga.jpg"><img src="docs/img/retratos/1685_agurto.jpg" width="110" alt="Retrato de Francisco Antonio de Agurto"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_Antonio_de_Agurto">Francisco Antonio de Agurto</a></b><br>el gobernador</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
 </tr>
 </table>
@@ -2160,6 +2206,12 @@ El virrey de Nueva España avisa a Madrid de los planes de los generales de Napo
 
 **Quién es quién**
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:JuanRuizdeApodaca.jpg"><img src="docs/img/retratos/1818_apodaca.jpg" width="110" alt="Retrato de Juan Ruiz de Apodaca"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Ruiz_de_Apodaca_y_Eliza">Juan Ruiz de Apodaca</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro,_de_%C3%81ngel_Saavedra.jpg"><img src="docs/img/retratos/1818_garcia_de_leon_y_pizarro.jpg" width="110" alt="Retrato de José García de León y Pizarro"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro">José García de León y Pizarro</a></b><br>recibe</sub></td>
+</tr>
+</table>
 
 - *Escribe:* **[Juan Ruiz de Apodaca](https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Ruiz_de_Apodaca_y_Eliza)**, virrey de Nueva España.
 - *Recibe:* **[José García de León y Pizarro](https://es.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro)**, ministro de Estado.
@@ -2416,6 +2468,38 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 - **El duque de Alburquerque:** anónimo, hacia 1653-1660. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg)
 - **Pedro Ronquillo:** grabado de Herman Hendrik de Quiter, 1678-1679. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg)
 - **María de Módena:** taller de Godfrey Kneller, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png)
+- **Adriano VI:** según Jan van Scorel, siglo XVI; Centraal Museum de Utrecht. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Adrian_VI_%28after_Jan_van_Scorel%29.jpg)
+- **Fadrique Enríquez:** litografía de Eusebio Letre, siglo XIX, muy posterior; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Letre-Retrato_de_Fadrique_Enr%C3%ADquez_de_Velasco.jpg)
+- **Viglius:** Frans Pourbus el Viejo, entre 1562 y 1567. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Viglius_van_Aytta.JPG)
+- **María de Hungría:** Hans Krell, 1524; Bayerische Staatsgemäldesammlungen. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maria,_K%C3%B6nigin_von_Ungarn_%281505-1558%29.jpg)
+- **Andrea Doria:** Sebastiano del Piombo, hacia 1526. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andrea_Doria.jpg)
+- **Ferrante Gonzaga:** Fermo Guisoni, siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Graf_Ferrante_I_Gonzaga.png)
+- **María de Austria:** anónimo, después de 1557; Kunsthistorisches Museum de Viena. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maria_of_Spain_1557.jpg)
+- **Maximiliano II:** taller de Nicolas Neufchatel, 1566; Kunsthistorisches Museum de Viena. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nicolas_Neufch%C3%A2tel_002.jpg)
+- **Antonio de Granvela:** Frans Floris, siglo XVI; Fundación Bemberg, Toulouse. Foto de Didier Descouens. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bemberg_fondation_Toulouse_-_Portrait_of_Antoine_Perrenot_de_Granvelle_-_Frans_Floris_inv.1019.jpg)
+- **Manuel Filiberto:** atribuido a Giorgio Soleri, segunda mitad del siglo XVI; El Escorial. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emmanuel_Philibert_pantoja_%28detail%29.jpg)
+- **Carlos IX:** François Clouet, siglo XVI; Fundación Bemberg, Toulouse. Foto de Didier Descouens. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Portrait_de_Charles_IX_-_Fran%C3%A7ois_Clouet_-_Inv.1012.jpg)
+- **Cosme I de Médici:** Bronzino, 1545. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_Cosimo_I_de%27_Medici_in_armour_-_Google_Art_Project.jpg)
+- **Juan Andrea Doria:** Alessandro Vaiani, hacia 1594. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg)
+- **Rodolfo II:** Joseph Heintz el Viejo, 1594. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joseph_Heintz_d._%C3%84._002.jpg)
+- **Lesdiguières:** anónimo, 1597; musée Magnin, Dijon. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_de_Bonne_de_Lesdigui%C3%A8res_-_1597.jpg)
+- **El duque de Mayenne:** según Étienne Dumonstier, hacia 1580. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mayenne-charles.jpg)
+- **Enrique IV:** Frans Pourbus el Joven, antes de 1622. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:King_Henry_IV_of_France.jpg)
+- **El vizconde de Turena:** Merry-Joseph Blondel, 1835, copia de un original del castillo de Beauregard. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henridelatour.jpg)
+- **François de La Noue:** anónimo, siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La-Noue.jpg)
+- **El conde de Olivares:** grabado anónimo del libro de Parrino sobre los virreyes de Nápoles, hacia 1692-1694, un siglo posterior; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Enrique_de_Guzm%C3%A1n.jpg)
+- **El primer duque de Osuna:** grabado anónimo del libro de Parrino sobre los virreyes de Nápoles, hacia 1692-1694, un siglo posterior; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Pedro_T%C3%A9llez_Gir%C3%B3n.jpg)
+- **Thomas Bromley:** grabado anónimo; de su época, según Commons. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ThomasBromley.jpg)
+- **El duque de Épernon:** anónimo, 1593. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_Louis_de_Nogaret_de_La_Valette.jpg)
+- **Francisco de Melo:** grabado anónimo, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_de_Melo,_Comte_de_Assumar.jpg)
+- **Cristina de Francia:** escuela francesa, hacia 1640; Walters Art Museum, Baltimore. El museo la titula como su hermana Enriqueta María; Commons la identifica como Cristina. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:French_School_-_Christine_of_France,_Duchess_of_Savoy.jpg)
+- **Luis de Haro:** Joannes Meyssens, entre 1659 y 1670. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_01_541_2.jpg)
+- **El duque de Villahermosa:** Johann Friedrich Leonart, entre 1675 y 1677; Rijksmuseum. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg)
+- **Leopoldo I:** Benjamin von Block, 1672; Kunsthistorisches Museum de Viena. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Benjamin_von_Block_001.jpg)
+- **El duque de Béjar:** Romeyn de Hooghe, 1682. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Romeyn_de_hooghe-duque_de_b%C3%A9jar.jpg)
+- **Francisco Antonio de Agurto:** Richard Collin, 1687; Biblioteca Digital Hispánica. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_Antonio_de_Agurto,_Marqu%C3%A9s_de_Gasta%C3%B1aga.jpg)
+- **Juan Ruiz de Apodaca:** anónimo, siglo XIX. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JuanRuizdeApodaca.jpg)
+- **José García de León y Pizarro:** Ángel de Saavedra, duque de Rivas, hacia 1813. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro,_de_%C3%81ngel_Saavedra.jpg)
 
 Quien no tiene retrato aquí es porque no lo hemos encontrado con origen claro o porque su foto tiene derechos reclamados.
 

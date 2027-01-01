@@ -4,15 +4,15 @@ Los hechos salen del README de cada repositorio; lo añadido lleva su fuente en 
 R = []
 
 
-def N(id, repo, url, lect, es, en, retratos=(), ancla=True):
-    R.append(dict(id=id, repo=repo, url=url, lect=lect, es=es, en=en, retratos=list(retratos), ancla=ancla))
+def N(id, repo, url, lect, es, en, ancla=True):
+    R.append(dict(id=id, repo=repo, url=url, lect=lect, es=es, en=en, ancla=ancla))
 
 
 P = "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/"
 B = "https://bnedigital.bne.es/bd/es/viewer?id="
 QD, WS = "README.es.md#qué-dice-en-español-y-en-inglés", "README.md#what-it-says-in-spanish-and-english"
 
-N("1521", "carta-munoz-cordoba-1521", P + "5608534", ("LECTURA.es.md", "LECTURA.md"), ancla=False, retratos=[("Carlos V", "Carlos V", "rey, ausente de España", "Charles V", "King, away from Spain")],
+N("1521", "carta-munoz-cordoba-1521", P + "5608534", ("LECTURA.es.md", "LECTURA.md"), ancla=False,
  es=dict(mss="Archivo Histórico de la Nobleza, OSUNA,C.1635, D.131, D.133 y D.164", fecha="1521, Tordesillas", datos="Tordesillas, abril de 1521",
   frase="almirante por que estauan apercebidos para ir sobre torre lobaton", ej="torre lobaton",
   pie="Lo que un carretero contó en secreto a los porteros: que dejasen entrar al cardenal y al almirante, «por que estauan apercebidos para ir sobre torre lobaton».",
@@ -36,7 +36,6 @@ N("1521", "carta-munoz-cordoba-1521", P + "5608534", ("LECTURA.es.md", "LECTURA.
   pie_ej="“Torre lobaton”. Each sign is shown with the character we use for it in our copy, which recalls its shape: # is two crossed strokes."))
 
 N("1546", "carta-hungria-1546", B + "c421e085-d0ee-4a83-ab62-96106037c8d3&page=4", ("README.es.md#lectura", "README.md#reading"), ancla=False,
- retratos=[("Carlos V", "Carlos V", "el Emperador, su hermano", "Charles V", "the Emperor, her brother"), ("Granvela", "Nicolás Perrenot de Granvela", "a quien esperaban", "Nicolas Perrenot de Granvelle", "whom they were waiting for")],
  es=dict(mss="MSS/7909/178", fecha="1546, Nördlingen", datos="Nördlingen, 30 de octubre de 1546",
   frase="entendre l'anxieté en laquelle les bons serviteurs souvent", ej="l'anxieté",
   pie="El segundo pasaje en cifra: la reina podrá «entendre l'anxieté en laquelle les bons serviteurs souvent icy se retreuvent», la ansiedad en que se encuentran aquí a menudo los buenos servidores.",
@@ -57,7 +56,7 @@ N("1546", "carta-hungria-1546", B + "c421e085-d0ee-4a83-ab62-96106037c8d3&page=4
   tec=("One letter per sign, with spares", "Each sign is a French letter, and the commonest have two: *e* can be two dots or an angle. That is enough to keep a simple count from giving away the most frequent letter at once. 21 words out of 23 are certain."),
   pie_ej="“L'anxieté”, anxiety. The *e* is written in two ways, and the *t* always in the same one."))
 
-N("1551", "carta-carlosv-doria-1551", P + "3572428", ("README.es.md#qué-dice", "README.md#what-it-says"), retratos=[("Carlos V", "Carlos V", "da la orden", "Charles V", "gives the order")],
+N("1551", "carta-carlosv-doria-1551", P + "3572428", ("README.es.md#qué-dice", "README.md#what-it-says"),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1381,180", fecha="1551, Augsburgo", datos="Augsburgo, 5 de septiembre de 1551",
   frase="algun achaque para ronper con ellas sin que paresca", ej="algun achaque para ronper",
   pie="La orden del emperador si topa con las galeras de Francia: buscar «algun achaque para ronper con ellas, sin que paresca» que iba a eso.",
@@ -100,7 +99,6 @@ N("1555-savoya", "carta-savoia-1555", B + "314d610a-37b4-4537-b7a3-0aa2254cefb2&
   pie_ej="“L'amititia”, friendship. The *t* is the same sign both times; the last one, with a curve above, is a null."))
 
 N("1555-flota", "cartas-tierra-firme-1555", "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401", ("lectura_tierra_firme.md", "lectura_tierra_firme.en.md"),
- retratos=[("Carlos V", "Carlos V", "recibe las cartas (inferido)", "Charles V", "recipient (inferred)")],
  es=dict(mss="Archivo General de Indias, INDIFERENTE,737,N.171", fecha="1555, Sevilla", datos="Sevilla y Valladolid, enero a marzo de 1555",
   frase="venian en la nao capitana que dio al traves entre tarifa y begel", ej="la nao capitana",
   pie="El dinero que «venian en la nao capitana que dio al traves entre tarifa y begel».",
@@ -121,7 +119,7 @@ N("1555-flota", "cartas-tierra-firme-1555", "https://pares.cultura.gob.es/ParesB
   tec=("A dot above or below for the vowel", "Each sign is a letter or two consonants together, such as *tr* or *fr*. A dot above adds *a*; below, *e*. Two dots above cancel the sign: that was the trick that made the key look wrong."),
   pie_ej="“La nao capitana” (the flagship): the dot above adds the *a* in “la”, “na”, “ca” and “ta”."))
 
-N("1571", "carta-oviedo-1571", P + "3552745", ("lectura_carta_1571_oviedo.md", "lectura_carta_1571_oviedo.en.md"), retratos=[("Felipe II", "Felipe II", "recibe la carta", "Philip II", "recipient")],
+N("1571", "carta-oviedo-1571", P + "3552745", ("lectura_carta_1571_oviedo.md", "lectura_carta_1571_oviedo.en.md"),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1401,225", fecha="1571, Génova", datos="Génova, 2 de junio de 1571",
   frase="hale ha avisado que entre el [rey de Francia] y el [duque de Florencia] ay tratos secretos", ej="ay tratos secretos",
   pie="El aviso de un genovés recién venido de Francia: que entre el rey de Francia y el duque de Florencia «ay tratos secretos».",
@@ -142,7 +140,7 @@ N("1571", "carta-oviedo-1571", P + "3552745", ("lectura_carta_1571_oviedo.md", "
   tec=("Numbers in alphabetical order, with a mark for the vowel", "The numbers are the consonants in order: 8 *l*, 10 *n*, 13 *r*, 14 *s*. A small mark gives the vowel. The order was spotted through 12, which carries only two marks: that is what *q* does, since in Spanish it only occurs in “que” and “qui”."),
   pie_ej="“Ay tratos secretos” (there are secret dealings). 14 without a mark is *s*; with a stroke below, “se”."))
 
-N("1572-doria", "carta-doria-1572", P + "4638894", ("lectura_carta_1572_doria.md", "lectura_carta_1572_doria.en.md"), retratos=[("Felipe II", "Felipe II", "recibe la carta", "Philip II", "recipient")],
+N("1572-doria", "carta-doria-1572", P + "4638894", ("lectura_carta_1572_doria.md", "lectura_carta_1572_doria.en.md"),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1402,259", fecha="1572, Génova", datos="Génova, 3 de enero de 1572",
   frase="y tratandolo con mucho recato", ej="mucho recato",
   pie="«Y tratandolo con mucho recato»: así quiere Doria que se lleve el asunto.",
@@ -163,7 +161,7 @@ N("1572-doria", "carta-doria-1572", P + "4638894", ("lectura_carta_1572_doria.md
   tec=("Clear words and cipher in the same sentence", "The numbers run in alphabetical order, 5 *b*, 6 *c*, 7 *d*, and the mark gives the vowel. Whole words have high numbers, also in order: from 39, “embaxador” (ambassador), to 87, “Vuestra Majestad”. Doria leaves clear words among the cipher, and that was the way in: they gave the subject. One sign, the “N”, deletes the one before it."),
   pie_ej="“Mucho recato” (great caution): 16 with a dot above is “re”; 6 with a dot below, “ca”."))
 
-N("1576", "carta-mendoza-1576", P + "3580524", (QD, WS), retratos=[("Felipe II", "Felipe II", "recibe la carta", "Philip II", "recipient")],
+N("1576", "carta-mendoza-1576", P + "3580524", (QD, WS),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1408,159", fecha="1576, Génova", datos="Génova, 30 de diciembre de 1576",
   frase="haran qualquier resolucion por librarse del", ej="por librarse del",
   pie="Lo que harían los vecinos de Finale antes de volver con su marqués: «haran qualquier resolucion por librarse del».",
@@ -184,7 +182,7 @@ N("1576", "carta-mendoza-1576", P + "3580524", (QD, WS), retratos=[("Felipe II",
   tec=("Consonant plus mark", "Each sign is a consonant, and the mark attached to it gives the vowel. Without a mark it is the bare letter. A tilde above inserts an *r*: it turns “ba” into “bra”. A slanting stroke cancels the sign. A few words, such as “servicio”, have a sign of their own."),
   pie_ej="“Por librarse del” (to be rid of him): the sign with the tilde above is “bra”."))
 
-N("1578", "carta-doria-1578", P + "3583832", (QD, "README.md#what-it-says-in-spanish-and-in-english"), retratos=[("Felipe II", "Felipe II", "escribe la carta", "Philip II", "writer"), ("Don Juan de Austria", "Don Juan de Austria", "«mi hermano», a quien va el dinero", "Don John of Austria", "“my brother”, who gets the money")],
+N("1578", "carta-doria-1578", P + "3583832", (QD, "README.md#what-it-says-in-spanish-and-in-english"),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1411,238", fecha="1578, enero", datos="12 de enero de 1578",
   frase="para que sean castigados los culpados … convinieren con los dessa republica", ej="castigados los culpados",
   pie="«Para que sean castigados los culpados», y los oficios que «convinieren con los dessa republica».",
@@ -205,7 +203,7 @@ N("1578", "carta-doria-1578", P + "3583832", (QD, "README.md#what-it-says-in-spa
   tec=("Three-piece syllables", "The number gives the consonant; the mark after it, the vowel; and the stroke above, the consonant that closes the syllable. So 6 with *o* is “do”, and with a line above, “dos”. Some words have a name of their own in the table: `Zom` is “para” and `Zum`, “para que”."),
   pie_ej="“Castigados los culpados” (the guilty punished): the line above adds an *s*, and the slanted stroke, an *l*."))
 
-N("1581-sfondrato", "carta-sfondrato-1581", P + "3550891", ("lectura_cartas_1581.md", "lectura_cartas_1581.en.md"), retratos=[("Carlos Manuel I", "Carlos Manuel I", "duque de Saboya, que propone el pago", "Charles Emmanuel I", "Duke of Savoy, who proposes the payment"), ("Duque de Alençon", "El duque de Alençon", "«Lansón»", "The Duke of Alençon", "“Lansón”"), ("Felipe II", "Felipe II", "a quien se manda la copia", "Philip II", "who is sent the copy")],
+N("1581-sfondrato", "carta-sfondrato-1581", P + "3550891", ("lectura_cartas_1581.md", "lectura_cartas_1581.en.md"),
  es=dict(mutua=True, mss="Archivo General de Simancas, EST,LEG,1414,101", fecha="1581, Turín y Milán", datos="Turín, 14 de agosto de 1581, y la respuesta de Milán",
   frase="60 mil escudos tendria viva la guerra en Francia", ej="viva la guerra en Francia",
   pie="La propuesta: por «60 mil escudos tendria viva la geurra en Francia» diez meses. «Geurra» está así en la cifra.",
@@ -226,7 +224,7 @@ N("1581-sfondrato", "carta-sfondrato-1581", P + "3550891", ("lectura_cartas_1581
   tec=("Three-piece syllables and words in alphabetical order", "It is built like the letter of 1578: number, vowel after it and closing consonant above. The code words run in alphabetical order, which helps to choose when two would fit the sense. A small “2” above cancels the sign."),
   pie_ej="“Viva la guerra en Francia” (the war alive in France): the two dots above 22 double the *r*, and `pel` is “Francia”."))
 
-N("1581-doria", "carta-doria-1581", P + "3644398", (QD, "README.md#what-it-says-in-english-and-spanish"), retratos=[("Felipe II", "Felipe II", "recibe la carta", "Philip II", "recipient"), ("Enrique III", "Enrique III", "el rey de Francia contra quien se ofrecen", "Henry III", "the King of France they offer to fight")],
+N("1581-doria", "carta-doria-1581", P + "3644398", (QD, "README.md#what-it-says-in-english-and-spanish"),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1415,75-77", fecha="1581, octubre", datos="6 de octubre de 1581",
   frase="pagar 20 mil ducados al mes y de 4 en 4 meses … moverian guerra al rey de Francia", ej="pagar 20 mil ducados al mes",
   pie="El precio y el servicio: «pagar 20 mil ducados al mes, y de 4 en 4 meses», y «mouerian guerra al rey de Francia».",

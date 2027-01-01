@@ -31,6 +31,76 @@ BIO = dict(
     lorena=e("Carlos V de Lorena", "Charles V, Duke of Lorraine"), nietosilva=e("Félix Nieto de Silva"), agurto=e("Francisco Antonio de Agurto", "Francisco Antonio de Agurto, 1st Marquess of Gastañaga"), marialuisa=e("María Luisa de Orleans", "Marie Louise d'Orléans"),
     bejar=e("Manuel López de Zúñiga y Sarmiento de Silva"), apodaca=e("Juan José Ruiz de Apodaca y Eliza", "Juan Ruiz de Apodaca, 1st Count of Venadito"), pizarro=e("José García de León y Pizarro", "José García de León y Pizarro"), lallemand=e(en="François Antoine Lallemand"))
 
+# Retratos nuevos (descargados el 1-1-2027 con permiso): clave de registro.json -> (biografía, nombre en inglés, autor y fecha es, autor y fecha en).
+KHM = ("Kunsthistorisches Museum de Viena", "Kunsthistorisches Museum, Vienna")
+PARRINO = ("grabado anónimo del libro de Parrino sobre los virreyes de Nápoles, hacia 1692-1694, un siglo posterior; Biblioteca Nacional de España", "anonymous print from Parrino's book on the viceroys of Naples, about 1692-1694, a century later; Biblioteca Nacional de España")
+NUEVOS = {
+    "Adriano VI": ("adriano6", "Adrian VI", "según Jan van Scorel, siglo XVI; Centraal Museum de Utrecht", "after Jan van Scorel, 16th century; Centraal Museum, Utrecht"),
+    "Fadrique Enríquez": ("almirante", "Fadrique Enríquez", "litografía de Eusebio Letre, siglo XIX, muy posterior; Biblioteca Nacional de España", "lithograph by Eusebio Letre, 19th century, much later; Biblioteca Nacional de España"),
+    "María de Hungría": ("mariahungria", "Mary of Hungary", "Hans Krell, 1524; Bayerische Staatsgemäldesammlungen", "Hans Krell, 1524; Bayerische Staatsgemäldesammlungen"),
+    "Viglius": ("viglius", "Viglius", "Frans Pourbus el Viejo, entre 1562 y 1567", "Frans Pourbus the Elder, between 1562 and 1567"),
+    "Andrea Doria": ("andreadoria", "Andrea Doria", "Sebastiano del Piombo, hacia 1526", "Sebastiano del Piombo, about 1526"),
+    "Ferrante Gonzaga": ("gonzaga", "Ferrante Gonzaga", "Fermo Guisoni, siglo XVI", "Fermo Guisoni, 16th century"),
+    "María de Austria": ("mariaaustria", "Maria of Austria", f"anónimo, después de 1557; {KHM[0]}", f"anonymous, after 1557; {KHM[1]}"),
+    "Maximiliano II": ("maximiliano2", "Maximilian II", f"taller de Nicolas Neufchatel, 1566; {KHM[0]}", f"workshop of Nicolas Neufchatel, 1566; {KHM[1]}"),
+    "Antonio de Granvela": ("granvela2", "Antoine de Granvelle", "Frans Floris, siglo XVI; Fundación Bemberg, Toulouse. Foto de Didier Descouens", "Frans Floris, 16th century; Fondation Bemberg, Toulouse. Photo by Didier Descouens"),
+    "Manuel Filiberto": ("filiberto", "Emmanuel Philibert", "atribuido a Giorgio Soleri, segunda mitad del siglo XVI; El Escorial", "attributed to Giorgio Soleri, second half of the 16th century; El Escorial"),
+    "Carlos IX": ("carlos9", "Charles IX", "François Clouet, siglo XVI; Fundación Bemberg, Toulouse. Foto de Didier Descouens", "François Clouet, 16th century; Fondation Bemberg, Toulouse. Photo by Didier Descouens"),
+    "Cosme I de Médici": ("cosme1", "Cosimo I de' Medici", "Bronzino, 1545", "Bronzino, 1545"),
+    "Juan Andrea Doria": ("jadoria", "Juan Andrea Doria", "Alessandro Vaiani, hacia 1594", "Alessandro Vaiani, about 1594"),
+    "Rodolfo II": ("rodolfo2", "Rudolf II", "Joseph Heintz el Viejo, 1594", "Joseph Heintz the Elder, 1594"),
+    "Lesdiguières": ("lesdiguieres", "Lesdiguières", "anónimo, 1597; musée Magnin, Dijon", "anonymous, 1597; Musée Magnin, Dijon"),
+    "Mayenne": ("mayenne", "Mayenne", "según Étienne Dumonstier, hacia 1580", "after Étienne Dumonstier, about 1580"),
+    "Enrique IV": ("enrique4", "Henry IV", "Frans Pourbus el Joven, antes de 1622", "Frans Pourbus the Younger, before 1622"),
+    "Turena": ("turena", "Turenne", "Merry-Joseph Blondel, 1835, copia de un original del castillo de Beauregard", "Merry-Joseph Blondel, 1835, copy of an original in the Château de Beauregard"),
+    "La Noue": ("lanoue", "La Noue", "anónimo, siglo XVI", "anonymous, 16th century"),
+    "Conde de Olivares": ("olivares2", "Count of Olivares", *PARRINO), "Primer duque de Osuna": ("osuna1", "First Duke of Osuna", *PARRINO),
+    "Bromley": ("bromley", "Bromley", "grabado anónimo; de su época, según Commons", "anonymous print; from his time, according to Commons"),
+    "Épernon": ("epernon", "Épernon", "anónimo, 1593", "anonymous, 1593"),
+    "Cristina de Francia": ("cristina", "Christine of France", "escuela francesa, hacia 1640; Walters Art Museum, Baltimore. El museo la titula como su hermana Enriqueta María; Commons la identifica como Cristina", "French school, about 1640; Walters Art Museum, Baltimore. The museum titles it as her sister Henrietta Maria; Commons identifies her as Christine"),
+    "Francisco de Melo": ("melo", "Francisco de Melo", "grabado anónimo, siglo XVII", "anonymous print, 17th century"),
+    "Luis de Haro": ("haro", "Luis de Haro", "Joannes Meyssens, entre 1659 y 1670", "Joannes Meyssens, between 1659 and 1670"),
+    "Villahermosa": ("villahermosa", "Villahermosa", "Johann Friedrich Leonart, entre 1675 y 1677; Rijksmuseum", "Johann Friedrich Leonart, between 1675 and 1677; Rijksmuseum"),
+    "Leopoldo I": ("leopoldo1", "Leopold I", f"Benjamin von Block, 1672; {KHM[0]}", f"Benjamin von Block, 1672; {KHM[1]}"),
+    "Agurto": ("agurto", "Agurto", "Richard Collin, 1687; Biblioteca Digital Hispánica", "Richard Collin, 1687; Biblioteca Digital Hispánica"),
+    "Béjar": ("bejar", "Duke of Béjar", "Romeyn de Hooghe, 1682", "Romeyn de Hooghe, 1682"),
+    "Apodaca": ("apodaca", "Apodaca", "anónimo, siglo XIX", "anonymous, 19th century"),
+    "García de León y Pizarro": ("pizarro", "García de León y Pizarro", "Ángel de Saavedra, duque de Rivas, hacia 1813", "Ángel de Saavedra, Duke of Rivas, about 1813")}
+ROTULO = {"Mayenne": "El duque de Mayenne", "Turena": "El vizconde de Turena", "Villahermosa": "El duque de Villahermosa", "Conde de Olivares": "El conde de Olivares", "Primer duque de Osuna": "El primer duque de Osuna", "Béjar": "El duque de Béjar", "Épernon": "El duque de Épernon",
+    "Apodaca": "Juan Ruiz de Apodaca", "García de León y Pizarro": "José García de León y Pizarro", "Bromley": "Thomas Bromley", "La Noue": "François de La Noue", "Agurto": "Francisco Antonio de Agurto", "Juan José de Austria": "Don Juan José de Austria", "Duque de Alençon": "El duque de Alençon", "Granvela": "Nicolás de Granvela"}
+ROTULO_EN = {"Mayenne": "The Duke of Mayenne", "Turena": "The Viscount of Turenne", "Villahermosa": "The Duke of Villahermosa", "Conde de Olivares": "The Count of Olivares", "Primer duque de Osuna": "The first Duke of Osuna", "Béjar": "The Duke of Béjar", "Épernon": "The Duke of Épernon",
+    "Apodaca": "Juan Ruiz de Apodaca", "García de León y Pizarro": "José García de León y Pizarro", "Bromley": "Thomas Bromley", "La Noue": "François de La Noue", "Agurto": "Francisco Antonio de Agurto", "Juan José de Austria": "Don Juan José de Austria", "Duque de Alençon": "The Duke of Alençon", "Granvela": "Nicolas de Granvelle",
+    "Carlos V": "Charles V", "Felipe II": "Philip II", "Felipe IV": "Philip IV", "Carlos II": "Charles II", "Enrique III": "Henry III", "Carlos Manuel I": "Charles Emmanuel I", "Don Juan de Austria": "Don John of Austria", "Luis XIII": "Louis XIII"}
+ESC, REC, ELREY = ("escribe", "writer"), ("recibe", "recipient"), ("el rey", "the King")
+# Retratos de cada carta, en orden: quien escribe, quien recibe y los nombrados.
+CARAS = {
+    "1521": [("Adriano VI", "el cardenal, gobernador (inferido)", "the cardinal, governor (inferred)"), ("Fadrique Enríquez", "el almirante, gobernador (inferido)", "the admiral, governor (inferred)"), ("Carlos V", "rey, ausente de España", "King, away from Spain")],
+    "1546": [("Viglius", "quizá, quien escribe", "perhaps the writer"), ("María de Hungría", *REC), ("Carlos V", "el Emperador, su hermano", "the Emperor, her brother"), ("Granvela", "a quien esperaban", "whom they were waiting for")],
+    "1551": [("Carlos V", *ESC), ("Andrea Doria", *REC), ("Ferrante Gonzaga", *REC), ("María de Austria", "a quien hay que recoger", "to be fetched"), ("Maximiliano II", "a quien hay que recoger", "to be fetched")],
+    "1555-savoya": [("Antonio de Granvela", *REC), ("Manuel Filiberto", "duque de Saboya", "Duke of Savoy")],
+    "1555-flota": [("Carlos V", "recibe (inferido)", "recipient (inferred)")],
+    "1571": [("Felipe II", *REC), ("Carlos IX", "rey de Francia", "King of France"), ("Cosme I de Médici", "duque de Florencia", "Duke of Florence")],
+    "1572-doria": [("Juan Andrea Doria", *ESC), ("Felipe II", *REC)],
+    "1576": [("Felipe II", *REC), ("Rodolfo II", "el Emperador", "the Emperor")],
+    "1578": [("Felipe II", *ESC), ("Juan Andrea Doria", *REC), ("Don Juan de Austria", "«mi hermano» (inferido)", "“my brother” (inferred)")],
+    "1581-sfondrato": [("Carlos Manuel I", "duque de Saboya, que propone el pago", "Duke of Savoy, who proposes the payment"), ("Lesdiguières", "a quien pagarían", "the man to be paid"), ("Mayenne", "«Umena»", "“Umena”"), ("Duque de Alençon", "«Lansón»", "“Lansón”"), ("Felipe II", "a quien se manda la copia", "who is sent the copy")],
+    "1581-doria": [("Juan Andrea Doria", *ESC), ("Felipe II", *REC), ("Enrique IV", "en la carta, «el príncipe de Navarra»", "in the letter, “the prince of Navarre”"), ("Turena", "preso", "prisoner"), ("La Noue", "preso", "prisoner"), ("Enrique III", "el rey de Francia", "the King of France")],
+    "1585-olivares": [("Conde de Olivares", *ESC), ("Felipe II", "el rey a quien sirve", "the king he serves")],
+    "1585-doria": [("Juan Andrea Doria", *ESC), ("Felipe II", *REC), ("Conde de Olivares", "embajador en Roma", "ambassador in Rome"), ("Primer duque de Osuna", "virrey de Nápoles", "viceroy of Naples")],
+    "1587": [("Felipe II", *REC), ("Bromley", "el canciller que acababa de morir", "the chancellor who had just died"), ("Épernon", "gobernador de Provenza", "governor of Provence")],
+    "1588": [("Juan Andrea Doria", *ESC), ("Felipe II", "el rey que tendría que decidir", "the king who would have to decide")],
+    "1633": [("Francisco de Melo", "guardaba el papel", "kept the paper"), ("Luis XIII", "el rey de Francia", "the King of France"), ("Cristina de Francia", "«Madama» (inferido)", "“Madama” (inferred)"), ("Felipe IV", "el rey cuya clave se usa", "the King whose key is used")],
+    "1650-longone": [("Juan José de Austria", *ESC)],
+    "1652": [("Luis de Haro", *ESC), ("Felipe IV", *ELREY)],
+    "1675-borja": [("Villahermosa", *REC), ("Carlos II", *ELREY), ("Juan José de Austria", "«el señor don Juan»", "“el señor don Juan”")],
+    "1675-mendieta": [("Villahermosa", *REC), ("Carlos II", *ELREY)],
+    "1676-mendieta": [("Villahermosa", *REC), ("Carlos II", *ELREY), ("Pedro Ronquillo", "nombrado en la carta", "named in the letter")],
+    "1676-bergeyck": [("Carlos II", *REC), ("Villahermosa", "el gobernador de Flandes", "the governor of Flanders")],
+    "1677": [("Juan José de Austria", *ESC), ("Villahermosa", "recibe (inferido)", "recipient (inferred)"), ("Leopoldo I", "el Emperador", "the Emperor"), ("Carlos II", *ELREY)],
+    "1681": [],
+    "1685": [("Béjar", "quizá, quien recibe", "perhaps the recipient"), ("Agurto", "el gobernador", "the governor"), ("Carlos II", *ELREY)],
+    "1818": [("Apodaca", *ESC), ("García de León y Pizarro", *REC)]}
+
 CY = "https://github.com/dbourdeau/cyphersolver/"
 # Cartas que ya tienen carpeta con su solución en Cyphersolver (comprobado el 1-1-2027).
 FICHA = {"1521": "munozcordoba1521", "1546": "hungary1546", "1555-savoya": "savoia1555", "1555-flota": "sosa1554/letters2-5", "1571": "oviedo1571", "1572-doria": "doria1572", "1581-sfondrato": "genova1580/idiaquez1577/sfondrato1581", "1585-doria": "sfondrati1583/doria1585",
@@ -104,6 +174,8 @@ def montar(m, q, g, b):
     nuevas = cargar("resenas_a").R + cargar("resenas_b").R
     assert set(filas) == {c["repo"] for c in nuevas}
     b.BIO.update({k: v for k, v in BIO.items() if k not in b.BIO})
+    b.RETRATOS.update({p: x[0] for p, x in NUEVOS.items()}); g.CREDITOS.update({p: x[2:] for p, x in NUEVOS.items()})
+    assert set(CARAS) == {c["id"] for c in nuevas}
     for c in nuevas:
         i, f = c["id"], filas[c["repo"]]; base = i.replace("-", "_")
         r = dict(id=i, repo=c["repo"], lectura=None, img=base + ".jpg", mss=c["es"]["mss"], mss_en=c["en"]["mss"], foto={L: texto_foto(c, L) for L in ("es", "en")}, dibujo=True)
@@ -122,7 +194,7 @@ def montar(m, q, g, b):
             r[L] = d
         assert bios["es"] == bios["en"], (i, bios)
         assert all(k is None or k in b.BIO for k in bios["es"]), (i, bios["es"])
-        m.CARTAS.append(r); b.CARTAS[i] = bios["es"]; g.RETRATOS[i] = c["retratos"]
+        m.CARTAS.append(r); b.CARTAS[i] = bios["es"]; g.RETRATOS[i] = [(p, ROTULO.get(p, p), pe, ROTULO_EN.get(p) or (NUEVOS[p][1] if p in NUEVOS else p), pi) for p, pe, pi in CARAS[i]]
         t = dict(ficha=f"{CY}tree/main/targets/{FICHA[i]}" if i in FICHA else f"{CY}issues/{f[2][0]}", aviso=list(f[2]))
         if i not in FICHA: t["ver"] = dict(es="Ver aviso", en="See report")
         for L in ("es", "en"):

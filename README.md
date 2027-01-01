@@ -147,6 +147,8 @@ In the middle of the revolt of the Comunidades, an agent of the Duke of Arcos te
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Adrian_VI_(after_Jan_van_Scorel).jpg"><img src="docs/img/retratos/1521_adriano_vi.jpg" width="110" alt="Portrait of Adrian VI"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Pope_Adrian_VI">Adrian VI</a></b><br>the cardinal, governor (inferred)</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Letre-Retrato_de_Fadrique_Enr%C3%ADquez_de_Velasco.jpg"><img src="docs/img/retratos/1521_fadrique_enriquez.jpg" width="110" alt="Portrait of Fadrique Enríquez"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fadrique_Enr%C3%ADquez_de_Velasco">Fadrique Enríquez</a></b><br>the admiral, governor (inferred)</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>King, away from Spain</sub></td>
 </tr>
 </table>
@@ -372,8 +374,10 @@ Someone in Charles V's retinue writes in French to the Emperor's sister, who gov
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Viglius_van_Aytta.JPG"><img src="docs/img/retratos/1546_viglius.jpg" width="110" alt="Portrait of Viglius"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Viglius">Viglius</a></b><br>perhaps the writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Maria,_K%C3%B6nigin_von_Ungarn_(1505-1558).jpg"><img src="docs/img/retratos/1546_maria_de_hungria.jpg" width="110" alt="Portrait of Mary of Hungary"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Mary_of_Hungary_%28governor_of_the_Netherlands%29">Mary of Hungary</a></b><br>recipient</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>the Emperor, her brother</sub></td>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Portrait of Nicolas Perrenot de Granvelle"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Nicolas_Perrenot_de_Granvelle">Nicolas Perrenot de Granvelle</a></b><br>whom they were waiting for</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Portrait of Nicolas de Granvelle"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Nicolas_Perrenot_de_Granvelle">Nicolas de Granvelle</a></b><br>whom they were waiting for</sub></td>
 </tr>
 </table>
 
@@ -416,7 +420,11 @@ Charles V sends Andrea Doria to fetch his children from Barcelona. The galleys o
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>gives the order</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Andrea_Doria.jpg"><img src="docs/img/retratos/1551_andrea_doria.jpg" width="110" alt="Portrait of Andrea Doria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Andrea_Doria">Andrea Doria</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Graf_Ferrante_I_Gonzaga.png"><img src="docs/img/retratos/1551_ferrante_gonzaga.jpg" width="110" alt="Portrait of Ferrante Gonzaga"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferrante_Gonzaga">Ferrante Gonzaga</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Maria_of_Spain_1557.jpg"><img src="docs/img/retratos/1551_maria_de_austria.jpg" width="110" alt="Portrait of Maria of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Maria_of_Austria,_Holy_Roman_Empress">Maria of Austria</a></b><br>to be fetched</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Nicolas_Neufch%C3%A2tel_002.jpg"><img src="docs/img/retratos/1551_maximiliano_ii.jpg" width="110" alt="Portrait of Maximilian II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Maximilian_II,_Holy_Roman_Emperor">Maximilian II</a></b><br>to be fetched</sub></td>
 </tr>
 </table>
 
@@ -457,6 +465,12 @@ The Duke of Ferrara's ambassador in London writes to Granvelle, Bishop of Arras 
 
 **Who is who**
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Bemberg_fondation_Toulouse_-_Portrait_of_Antoine_Perrenot_de_Granvelle_-_Frans_Floris_inv.1019.jpg"><img src="docs/img/retratos/1555_savoya_antonio_de_granvela.jpg" width="110" alt="Portrait of Antoine de Granvelle"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Antoine_Perrenot_de_Granvelle">Antoine de Granvelle</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Emmanuel_Philibert_pantoja_(detail).jpg"><img src="docs/img/retratos/1555_savoya_manuel_filiberto.jpg" width="110" alt="Portrait of Emmanuel Philibert"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Emmanuel_Philibert,_Duke_of_Savoy">Emmanuel Philibert</a></b><br>Duke of Savoy</sub></td>
+</tr>
+</table>
 
 - *Writer:* **Antonio Maria di Savoia**, ambassador of Ferrara.
 - *Recipient:* **[Antoine Perrenot de Granvelle](https://en.wikipedia.org/wiki/Antoine_Perrenot_de_Granvelle)**, Bishop of Arras.
@@ -541,6 +555,8 @@ Four months before Lepanto, the secretary of the Spanish embassy in Genoa warns 
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Portrait_de_Charles_IX_-_Fran%C3%A7ois_Clouet_-_Inv.1012.jpg"><img src="docs/img/retratos/1571_carlos_ix.jpg" width="110" alt="Portrait of Charles IX"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_IX_of_France">Charles IX</a></b><br>King of France</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_Cosimo_I_de%27_Medici_in_armour_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1571_cosme_i_de_medici.jpg" width="110" alt="Portrait of Cosimo I de' Medici"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Cosimo_I_de%27_Medici">Cosimo I de' Medici</a></b><br>Duke of Florence</sub></td>
 </tr>
 </table>
 
@@ -583,6 +599,7 @@ Three months after Lepanto, Admiral Juan Andrea Doria tells Philip II that a rel
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Portrait of Juan Andrea Doria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>writer</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
 </tr>
 </table>
@@ -806,6 +823,7 @@ The ambassador in Genoa tells Philip II what is happening in Finale, a small mar
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Joseph_Heintz_d._%C3%84._002.jpg"><img src="docs/img/retratos/1576_rodolfo_ii.jpg" width="110" alt="Portrait of Rudolf II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Rudolf_II,_Holy_Roman_Emperor">Rudolf II</a></b><br>the Emperor</sub></td>
 </tr>
 </table>
 
@@ -849,7 +867,8 @@ Philip II replies to Juan Andrea Doria. He already knows that Genoa has a new Do
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>writer</sub></td>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>“my brother”, who gets the money</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Portrait of Juan Andrea Doria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>“my brother” (inferred)</sub></td>
 </tr>
 </table>
 
@@ -980,6 +999,8 @@ Philip II's envoy in Turin tells the governor of Milan about a talk with the Duk
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_(1562-1630).jpg"><img src="docs/img/retratos/1605_carlos_manuel_i.jpg" width="110" alt="Portrait of Charles Emmanuel I"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_Emmanuel_I">Charles Emmanuel I</a></b><br>Duke of Savoy, who proposes the payment</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_de_Bonne_de_Lesdigui%C3%A8res_-_1597.jpg"><img src="docs/img/retratos/1581_sfondrato_lesdiguieres.jpg" width="110" alt="Portrait of Lesdiguières"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Bonne,_Duke_of_Lesdigui%C3%A8res">Lesdiguières</a></b><br>the man to be paid</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Mayenne-charles.jpg"><img src="docs/img/retratos/1581_sfondrato_mayenne.jpg" width="110" alt="Portrait of The Duke of Mayenne"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles,_Duke_of_Mayenne">The Duke of Mayenne</a></b><br>“Umena”</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg"><img src="docs/img/retratos/1575_paris_duque_de_alencon.jpg" width="110" alt="Portrait of The Duke of Alençon"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou">The Duke of Alençon</a></b><br>“Lansón”</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>who is sent the copy</sub></td>
 </tr>
@@ -1024,8 +1045,14 @@ A Frenchman comes to Juan Andrea Doria with an offer: if the Catholic King pays 
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Portrait of Juan Andrea Doria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>writer</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Portrait of Henry III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_III_of_France">Henry III</a></b><br>the King of France they offer to fight</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:King_Henry_IV_of_France.jpg"><img src="docs/img/retratos/1581_doria_enrique_iv.jpg" width="110" alt="Portrait of Henry IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_IV_of_France">Henry IV</a></b><br>in the letter, “the prince of Navarre”</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Henridelatour.jpg"><img src="docs/img/retratos/1581_doria_turena.jpg" width="110" alt="Portrait of The Viscount of Turenne"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henri_de_La_Tour_d%27Auvergne,_Duke_of_Bouillon">The Viscount of Turenne</a></b><br>prisoner</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:La-Noue.jpg"><img src="docs/img/retratos/1581_doria_la_noue.jpg" width="110" alt="Portrait of François de La Noue"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_la_Noue">François de La Noue</a></b><br>prisoner</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Portrait of Henry III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_III_of_France">Henry III</a></b><br>the King of France</sub></td>
 </tr>
 </table>
 
@@ -1069,7 +1096,8 @@ The ambassador in Rome, with Pope Sixtus V just elected, writes two letters in c
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>the king Olivares serves</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Enrique_de_Guzm%C3%A1n.jpg"><img src="docs/img/retratos/1585_olivares_conde_de_olivares.jpg" width="110" alt="Portrait of The Count of Olivares"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Enrique_de_Guzm%C3%A1n,_2nd_Count_of_Olivares">The Count of Olivares</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>the king he serves</sub></td>
 </tr>
 </table>
 
@@ -1112,7 +1140,10 @@ Juan Andrea Doria, general of the sea, writes to Philip II from his house in Loa
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Portrait of Juan Andrea Doria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>writer</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Enrique_de_Guzm%C3%A1n.jpg"><img src="docs/img/retratos/1585_olivares_conde_de_olivares.jpg" width="110" alt="Portrait of The Count of Olivares"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Enrique_de_Guzm%C3%A1n,_2nd_Count_of_Olivares">The Count of Olivares</a></b><br>ambassador in Rome</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Pedro_T%C3%A9llez_Gir%C3%B3n.jpg"><img src="docs/img/retratos/1585_doria_primer_duque_de_osuna.jpg" width="110" alt="Portrait of The first Duke of Osuna"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Pedro_T%C3%A9llez-Gir%C3%B3n_y_de_la_Cueva,_1st_Duke_of_Osuna">The first Duke of Osuna</a></b><br>viceroy of Naples</sub></td>
 </tr>
 </table>
 
@@ -1156,6 +1187,8 @@ A year before the Armada, the ambassador in Genoa sends Philip II the news comin
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:ThomasBromley.jpg"><img src="docs/img/retratos/1587_bromley.jpg" width="110" alt="Portrait of Thomas Bromley"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Thomas_Bromley">Thomas Bromley</a></b><br>the chancellor who had just died</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jean_Louis_de_Nogaret_de_La_Valette.jpg"><img src="docs/img/retratos/1587_epernon.jpg" width="110" alt="Portrait of The Duke of Épernon"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Jean_Louis_de_Nogaret_de_La_Valette">The Duke of Épernon</a></b><br>governor of Provence</sub></td>
 </tr>
 </table>
 
@@ -1198,6 +1231,7 @@ A corsair, Julio de Juan, offers to take Bugia, on the coast of Algeria. The cou
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg"><img src="docs/img/retratos/1572_doria_juan_andrea_doria.jpg" width="110" alt="Portrait of Juan Andrea Doria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria">Juan Andrea Doria</a></b><br>writer</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>the king who would have to decide</sub></td>
 </tr>
 </table>
@@ -1515,6 +1549,9 @@ A piece of a letter that came from Turin, eight lines in cipher, kept among the 
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_de_Melo,_Comte_de_Assumar.jpg"><img src="docs/img/retratos/1633_francisco_de_melo.jpg" width="110" alt="Portrait of Francisco de Melo"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francisco_de_Melo">Francisco de Melo</a></b><br>kept the paper</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:LouisXIII.jpg"><img src="docs/img/retratos/1632_luis_xiii.jpg" width="110" alt="Portrait of Louis XIII"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Louis_XIII">Louis XIII</a></b><br>the King of France</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:French_School_-_Christine_of_France,_Duchess_of_Savoy.jpg"><img src="docs/img/retratos/1633_cristina_de_francia.jpg" width="110" alt="Portrait of Christine of France"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Christine_of_France">Christine of France</a></b><br>“Madama” (inferred)</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>the King whose key is used</sub></td>
 </tr>
 </table>
@@ -1682,7 +1719,8 @@ Luis de Haro, Philip IV's right-hand man, writes to the viceroy of Sicily. The e
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>the King, in whose name Haro writes</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_01_541_2.jpg"><img src="docs/img/retratos/1652_luis_de_haro.jpg" width="110" alt="Portrait of Luis de Haro"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Luis_M%C3%A9ndez_de_Haro">Luis de Haro</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>the King</sub></td>
 </tr>
 </table>
 
@@ -1725,8 +1763,9 @@ Four long letters from an uncle to his nephew, who governs the Spanish Netherlan
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Portrait of The Duke of Villahermosa"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa">The Duke of Villahermosa</a></b><br>recipient</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Portrait of Don Juan José de Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_Joseph_of_Austria">Don Juan José de Austria</a></b><br>sent to Messina, according to the first letter</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Portrait of Don Juan José de Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_Joseph_of_Austria">Don Juan José de Austria</a></b><br>“el señor don Juan”</sub></td>
 </tr>
 </table>
 
@@ -1769,6 +1808,7 @@ The Duke of Villahermosa's agent in Madrid tells him how the money is going. In 
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Portrait of The Duke of Villahermosa"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa">The Duke of Villahermosa</a></b><br>recipient</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
 </tr>
 </table>
@@ -1865,6 +1905,7 @@ A year later, the same agent writes to the same Duke. The sixty thousand escudos
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Portrait of The Duke of Villahermosa"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa">The Duke of Villahermosa</a></b><br>recipient</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg"><img src="docs/img/retratos/1687_pedro_ronquillo.jpg" width="110" alt="Portrait of Pedro Ronquillo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o">Pedro Ronquillo</a></b><br>named in the letter</sub></td>
 </tr>
@@ -1909,7 +1950,8 @@ An envoy from Brussels asks the King for help, in a paper written entirely in nu
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>receives the plea</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Portrait of The Duke of Villahermosa"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa">The Duke of Villahermosa</a></b><br>the governor of Flanders</sub></td>
 </tr>
 </table>
 
@@ -1953,6 +1995,8 @@ Don Juan José de Austria, who has been governing for Charles II for some months
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Portrait of Don Juan José de Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_Joseph_of_Austria">Don Juan José de Austria</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg"><img src="docs/img/retratos/1675_borja_villahermosa.jpg" width="110" alt="Portrait of The Duke of Villahermosa"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa">The Duke of Villahermosa</a></b><br>recipient (inferred)</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Benjamin_von_Block_001.jpg"><img src="docs/img/retratos/1677_leopoldo_i.jpg" width="110" alt="Portrait of Leopold I"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Leopold_I,_Holy_Roman_Emperor">Leopold I</a></b><br>the Emperor</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
 </tr>
 </table>
@@ -2034,6 +2078,8 @@ A Spaniard in Brussels sends news to a great lord. Almost all of it is in clear;
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Romeyn_de_hooghe-duque_de_b%C3%A9jar.jpg"><img src="docs/img/retratos/1685_bejar.jpg" width="110" alt="Portrait of The Duke of Béjar"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Manuel_L%C3%B3pez_de_Z%C3%BA%C3%B1iga_y_Sarmiento_de_Silva">The Duke of Béjar</a></b><br>perhaps the recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_Antonio_de_Agurto,_Marqu%C3%A9s_de_Gasta%C3%B1aga.jpg"><img src="docs/img/retratos/1685_agurto.jpg" width="110" alt="Portrait of Francisco Antonio de Agurto"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francisco_Antonio_de_Agurto,_1st_Marquess_of_Gasta%C3%B1aga">Francisco Antonio de Agurto</a></b><br>the governor</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
 </tr>
 </table>
@@ -2160,6 +2206,12 @@ The viceroy of New Spain warns Madrid about the plans of Napoleon's generals who
 
 **Who is who**
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:JuanRuizdeApodaca.jpg"><img src="docs/img/retratos/1818_apodaca.jpg" width="110" alt="Portrait of Juan Ruiz de Apodaca"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Juan_Ruiz_de_Apodaca,_1st_Count_of_Venadito">Juan Ruiz de Apodaca</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro,_de_%C3%81ngel_Saavedra.jpg"><img src="docs/img/retratos/1818_garcia_de_leon_y_pizarro.jpg" width="110" alt="Portrait of José García de León y Pizarro"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro">José García de León y Pizarro</a></b><br>recipient</sub></td>
+</tr>
+</table>
 
 - *Writer:* **[Juan Ruiz de Apodaca](https://en.wikipedia.org/wiki/Juan_Ruiz_de_Apodaca,_1st_Count_of_Venadito)**, viceroy of New Spain.
 - *Recipient:* **[José García de León y Pizarro](https://en.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro)**, minister of State.
@@ -2416,6 +2468,38 @@ The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cro
 - **The Duke of Alburquerque:** anonymous, about 1653-1660. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg)
 - **Pedro Ronquillo:** print by Herman Hendrik de Quiter, 1678-1679. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg)
 - **Mary of Modena:** studio of Godfrey Kneller, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Studio_of_Kneller_-_Mary_of_Modena.png)
+- **Adrian VI:** after Jan van Scorel, 16th century; Centraal Museum, Utrecht. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Adrian_VI_%28after_Jan_van_Scorel%29.jpg)
+- **Fadrique Enríquez:** lithograph by Eusebio Letre, 19th century, much later; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Letre-Retrato_de_Fadrique_Enr%C3%ADquez_de_Velasco.jpg)
+- **Viglius:** Frans Pourbus the Elder, between 1562 and 1567. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Viglius_van_Aytta.JPG)
+- **Mary of Hungary:** Hans Krell, 1524; Bayerische Staatsgemäldesammlungen. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maria,_K%C3%B6nigin_von_Ungarn_%281505-1558%29.jpg)
+- **Andrea Doria:** Sebastiano del Piombo, about 1526. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andrea_Doria.jpg)
+- **Ferrante Gonzaga:** Fermo Guisoni, 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Graf_Ferrante_I_Gonzaga.png)
+- **Maria of Austria:** anonymous, after 1557; Kunsthistorisches Museum, Vienna. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maria_of_Spain_1557.jpg)
+- **Maximilian II:** workshop of Nicolas Neufchatel, 1566; Kunsthistorisches Museum, Vienna. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nicolas_Neufch%C3%A2tel_002.jpg)
+- **Antoine de Granvelle:** Frans Floris, 16th century; Fondation Bemberg, Toulouse. Photo by Didier Descouens. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bemberg_fondation_Toulouse_-_Portrait_of_Antoine_Perrenot_de_Granvelle_-_Frans_Floris_inv.1019.jpg)
+- **Emmanuel Philibert:** attributed to Giorgio Soleri, second half of the 16th century; El Escorial. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emmanuel_Philibert_pantoja_%28detail%29.jpg)
+- **Charles IX:** François Clouet, 16th century; Fondation Bemberg, Toulouse. Photo by Didier Descouens. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Portrait_de_Charles_IX_-_Fran%C3%A7ois_Clouet_-_Inv.1012.jpg)
+- **Cosimo I de' Medici:** Bronzino, 1545. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_Cosimo_I_de%27_Medici_in_armour_-_Google_Art_Project.jpg)
+- **Juan Andrea Doria:** Alessandro Vaiani, about 1594. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giovanniandrea_doria.jpg)
+- **Rudolf II:** Joseph Heintz the Elder, 1594. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joseph_Heintz_d._%C3%84._002.jpg)
+- **Lesdiguières:** anonymous, 1597; Musée Magnin, Dijon. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_de_Bonne_de_Lesdigui%C3%A8res_-_1597.jpg)
+- **The Duke of Mayenne:** after Étienne Dumonstier, about 1580. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mayenne-charles.jpg)
+- **Henry IV:** Frans Pourbus the Younger, before 1622. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:King_Henry_IV_of_France.jpg)
+- **The Viscount of Turenne:** Merry-Joseph Blondel, 1835, copy of an original in the Château de Beauregard. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henridelatour.jpg)
+- **François de La Noue:** anonymous, 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La-Noue.jpg)
+- **The Count of Olivares:** anonymous print from Parrino's book on the viceroys of Naples, about 1692-1694, a century later; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Enrique_de_Guzm%C3%A1n.jpg)
+- **The first Duke of Osuna:** anonymous print from Parrino's book on the viceroys of Naples, about 1692-1694, a century later; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Pedro_T%C3%A9llez_Gir%C3%B3n.jpg)
+- **Thomas Bromley:** anonymous print; from his time, according to Commons. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ThomasBromley.jpg)
+- **The Duke of Épernon:** anonymous, 1593. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_Louis_de_Nogaret_de_La_Valette.jpg)
+- **Francisco de Melo:** anonymous print, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_de_Melo,_Comte_de_Assumar.jpg)
+- **Christine of France:** French school, about 1640; Walters Art Museum, Baltimore. The museum titles it as her sister Henrietta Maria; Commons identifies her as Christine. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:French_School_-_Christine_of_France,_Duchess_of_Savoy.jpg)
+- **Luis de Haro:** Joannes Meyssens, between 1659 and 1670. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_01_541_2.jpg)
+- **The Duke of Villahermosa:** Johann Friedrich Leonart, between 1675 and 1677; Rijksmuseum. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jf-leonart-carlos_de_gurrea.jpg)
+- **Leopold I:** Benjamin von Block, 1672; Kunsthistorisches Museum, Vienna. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Benjamin_von_Block_001.jpg)
+- **The Duke of Béjar:** Romeyn de Hooghe, 1682. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Romeyn_de_hooghe-duque_de_b%C3%A9jar.jpg)
+- **Francisco Antonio de Agurto:** Richard Collin, 1687; Biblioteca Digital Hispánica. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_Antonio_de_Agurto,_Marqu%C3%A9s_de_Gasta%C3%B1aga.jpg)
+- **Juan Ruiz de Apodaca:** anonymous, 19th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JuanRuizdeApodaca.jpg)
+- **José García de León y Pizarro:** Ángel de Saavedra, Duke of Rivas, about 1813. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro,_de_%C3%81ngel_Saavedra.jpg)
 
 People without a portrait here are those for whom we have not found one with a clear origin, or whose photograph is under a rights claim.
 

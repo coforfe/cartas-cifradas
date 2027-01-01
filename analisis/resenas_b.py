@@ -2,17 +2,15 @@
 R = []
 
 
-def N(id, repo, url, lect, es, en, retratos=(), ancla=True):
-    R.append(dict(id=id, repo=repo, url=url, lect=lect, es=es, en=en, retratos=list(retratos), ancla=ancla))
+def N(id, repo, url, lect, es, en, ancla=True):
+    R.append(dict(id=id, repo=repo, url=url, lect=lect, es=es, en=en, ancla=ancla))
 
 
 P = "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/"
 B = "https://bnedigital.bne.es/bd/es/viewer?id="
 QD, WS = "README.es.md#qué-dice-en-español-y-en-inglés", "README.md#what-it-says-in-english-and-spanish"
-F2 = ("Felipe II", "Felipe II", "recibe la carta", "Philip II", "recipient")
-C2 = ("Carlos II", "Carlos II", "el rey", "Charles II", "the King")
 
-N("1585-olivares", "carta-olivares-1585", "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3582744", ("resultados/lectura_v2.md",) * 2, ancla=False, retratos=[("Felipe II", "Felipe II", "el rey a quien sirve Olivares", "Philip II", "the king Olivares serves")],
+N("1585-olivares", "carta-olivares-1585", "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3582744", ("resultados/lectura_v2.md",) * 2, ancla=False,
  es=dict(mss="Archivo General de Simancas, EST,LEG,1418,81 y 82", fecha="1585, Roma", datos="Roma, 10 y 17 de mayo de 1585",
   frase="en templar el humor de ambos hermanos", ej="ambos hermanos",
   pie="El trabajo que cuesta «templar el humor de ambos hermanos».",
@@ -33,7 +31,7 @@ N("1585-olivares", "carta-olivares-1585", "https://pares.cultura.gob.es/ParesBus
   tec=("Number, vowel and ending", "The number gives the consonant; the mark on the right, the vowel; and another above or below closes the syllable. So 1 is *b*; with a dot, “bo”; with an angle above, “bos”. A single letter stands for the previous one in the alphabet: *e* is *d*. Common words have a group of letters of their own."),
   pie_ej="“Ambos hermanos” (both brothers): the stroke below 8 adds the *m*; the angle above, the *s*."))
 
-N("1585-doria", "carta-doria-1585", P + "3582510", ("lectura_doria_1585.md", "lectura_doria_1585.en.md"), retratos=[F2],
+N("1585-doria", "carta-doria-1585", P + "3582510", ("lectura_doria_1585.md", "lectura_doria_1585.en.md"),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1418,77", fecha="1585, Loano", datos="Loano, 21 de diciembre de 1585",
   frase="seria la perdicion de la República", ej="perdicion de la República",
   pie="Lo que pasaría si el Papa mandara un prelado a Génova: «seria la perdicion de la República». Debajo: «demas que no conuiene al servicio de V. Majestad».",
@@ -54,7 +52,7 @@ N("1585-doria", "carta-doria-1585", P + "3582510", ("lectura_doria_1585.md", "le
   tec=("Marked syllables and an ordered list of words", "A syllable is written with a number, a mark for the vowel and another for the ending. The code words run in alphabetical order, and that allowed a neat test: it was predicted before reading the pages set aside, and it held in 94 % of the pairs."),
   pie_ej="“Perdicion de la República” (the ruin of the Republic): `Vel` stands for the whole word."))
 
-N("1587", "carta-mendoza-1587", P + "3665845", (QD, WS), retratos=[F2],
+N("1587", "carta-mendoza-1587", P + "3665845", (QD, WS),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1419,5 y 7", fecha="1587, Génova", datos="Génova, 21 de junio de 1587",
   frase="para yrnos entreteniendo con palabras … ta tener a puncto su gente y armada", ej="con palabras",
   pie="Por qué negocia la reina de Inglaterra: «para yrnos entreteniendo con palabras hasta tener a puncto su gente y armada».",
@@ -75,7 +73,7 @@ N("1587", "carta-mendoza-1587", P + "3665845", (QD, WS), retratos=[F2],
   tec=("Number, vowel and ending, with words of their own", "It is the cipher of the letters of 1585: 10 with a stroke is “la”; with *e*, “le”; with a cross, “li”; with a dot, “lo”. A second mark adds the closing consonant. Common words, such as “para” (to) or “gente” (people), have a group of letters."),
   pie_ej="“Con palabras” (with words): 9 with a dot and a stroke above is “con”; 24 with an angle, “bras”."))
 
-N("1588", "carta-doria-1588", P + "3554365", (QD, WS), retratos=[("Felipe II", "Felipe II", "el rey que tendría que decidir", "Philip II", "the king who would have to decide")],
+N("1588", "carta-doria-1588", P + "3554365", (QD, WS),
  es=dict(mss="Archivo General de Simancas, EST,LEG,1420,213", fecha="1588, Loano", datos="Loano, 31 de diciembre de 1588",
   frase="en tomar a bugia lo tengu por muy … no se podria defender", ej="no se podria defender",
   pie="Doria sobre Bugía: «en tomar a bugia lo tengu por muy» necesario, pero sola «no se podria defender».",
@@ -96,7 +94,7 @@ N("1588", "carta-doria-1588", P + "3554365", (QD, WS), retratos=[("Felipe II", "
   tec=("Syllables in rows of five", "Each number is a syllable, and they go in fives: 10, 11, 12, 13 and 14 are “ta, te, ti, to, tu”. A mark adds a consonant. The commonest words have a group of letters, such as `quen`, “muy” (very)."),
   pie_ej="“No se podria defender” (it could not be defended): 39 is “de”, and with a mark after it, “der”."))
 
-N("1633", "carta-turin-1633", "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6174713", ("README.es.md#lo-que-dice", "README.md#what-it-says"), retratos=[("Felipe IV", "Felipe IV", "el rey cuya clave se usa", "Philip IV", "the King whose key is used")],
+N("1633", "carta-turin-1633", "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6174713", ("README.es.md#lo-que-dice", "README.md#what-it-says"),
  es=dict(mss="Archivo General de Simancas, EST,LEG,3591,181,2 y 183", fecha="1633, Turín", datos="Turín, 1633, según el archivo; la hoja no lleva fecha",
   frase="el rey de Francia … con la venida del señor cardenal", ej="la venida",
   pie="Quién hace temblar a los aliados de Francia: con «la venida del señor Cardenal», aflojan.",
@@ -118,7 +116,6 @@ N("1633", "carta-turin-1633", "https://pares.cultura.gob.es/ParesBusquedas20/cat
   pie_ej="“La venida” (the coming): “pan” reads “la”; “sel”, “be”; and “id”, “ni”."))
 
 N("1650-longone", "carta-juan-jose-austria-1650", B + "df2dc64c-53ea-4709-9d32-b21bcf776ea8&page=17", ("README.es.md#lectura-de-la-parte-cifrada", "README.md#reading-of-the-cipher"), ancla=False,
- retratos=[("Juan José de Austria", "Don Juan José de Austria", "escribe la carta", "Don Juan José de Austria", "writer")],
  es=dict(mss="MSS/20212/37, carta 7", mss_en="MSS/20212/37, letter 7", fecha="1650, Porto Longone", datos="Porto Longone, 27 de mayo de 1650",
   frase="a la poca infanteria que trae la armada de su guarnicion no se a tocado", ej="de su guarnicion",
   pie="Lo que no convenía que se supiera: «a la poca infanteria que trae la armada de su guarnicion no se a tocado».",
@@ -139,7 +136,7 @@ N("1650-longone", "carta-juan-jose-austria-1650", B + "df2dc64c-53ea-4709-9d32-b
   tec=("Syllables in disguise and rows of five", "Syllables are written, but with another consonant: “sa” is “pa”, “xo” is “to”. If the vowel comes first it is read backwards: “at” is “la”, “er” is “de”. The numbers go in fives: 90 to 94 are “ra, re, ri, ro, ru”."),
   pie_ej="“De su guarnicion” (as its garrison): “er” reads “de”, and “up”, “su”."))
 
-N("1652", "cartas-haro-1652", P + "3939370", ("README.es.md#lectura", "README.md#reading"), ancla=False, retratos=[("Felipe IV", "Felipe IV", "el rey, en cuyo nombre escribe Haro", "Philip IV", "the King, in whose name Haro writes")],
+N("1652", "cartas-haro-1652", P + "3939370", ("README.es.md#lectura", "README.md#reading"), ancla=False,
  es=dict(mss="Archivo Histórico de la Nobleza, OSUNA,CT.17,D.1(1-36)", fecha="1652-1653, Madrid", datos="Madrid, 1652 y 1653; la principal, del 12 de diciembre de 1653",
   frase="los enemigos volviesen a pasar los montes con gran anticipacion", ej="montes con gran anticipacion",
   pie="Lo que temía Madrid: que «los enemigos volviesen a pasar los montes con gran anticipacion» a la primavera.",
@@ -160,7 +157,7 @@ N("1652", "cartas-haro-1652", P + "3939370", ("README.es.md#lectura", "README.md
   tec=("Syllables in disguise, rows of five and words", "It is the cipher of the Porto Longone letter. Three-figure numbers are words, ordered by their first letter: from “armada”, 122, to “quanto”, 285. The three originals use different signs for the same word, and that gives the value of several without needing the decipherment."),
   pie_ej="“Montes con gran anticipacion” (mountains, well ahead): “sa” stands for “pa”, and “xi”, for “ti”."))
 
-N("1675-borja", "cartas-borja-1675", B + "bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=308", ("README.es.md#lectura", "README.md#reading"), ancla=False, retratos=[C2, ("Juan José de Austria", "Don Juan José de Austria", "enviado a Mesina, según la primera carta", "Don Juan José de Austria", "sent to Messina, according to the first letter")],
+N("1675-borja", "cartas-borja-1675", B + "bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=308", ("README.es.md#lectura", "README.md#reading"), ancla=False,
  es=dict(mss="Mss/2414, Mss/2410 y Mss/2413", fecha="1675-1678, Madrid", datos="Madrid, febrero, julio y agosto de 1675 y junio de 1678",
   frase="falta de medios … por desperdicios i mala", ej="por desperdicios",
   pie="Por qué se pierden, según Borja: no por «falta de medios», sino «por desperdicios i mala» aplicación de ellos.",
@@ -181,7 +178,7 @@ N("1675-borja", "cartas-borja-1675", B + "bfbd5a5a-eabd-48d4-8a19-702b9371b46c&p
   tec=("Rows of five, letters with spares and syllables in disguise", "Each consonant takes five numbers in a row, with *a, e, i, o, u*: 41 is “de”, 42 “di”. Low numbers are single letters, and from 115 up they are words. There are also deceptive syllables: “da” reads “va”; “ta”, “ña”."),
   pie_ej="“Por desperdicios” (through waste): the *s* in the middle is a 10 and the one at the end, an *n*. They are the same letter with two signs."))
 
-N("1675-mendieta", "cartas-mendieta-1675", B + "2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=270", ("README.es.md#lectura-de-la-cifra", "README.md#english-translation"), ancla=False, retratos=[C2],
+N("1675-mendieta", "cartas-mendieta-1675", B + "2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=270", ("README.es.md#lectura-de-la-cifra", "README.md#english-translation"), ancla=False,
  es=dict(mss="Mss/2414, ff. 267-269 y 273-276", mss_en="Mss/2414, ff. 267-269 and 273-276", fecha="1675, mayo y julio", datos="Madrid, 8 de mayo y 4 de julio de 1675",
   frase="limiento de los 60 mil para el principe de orange", ej="para el principe de orange",
   pie="Las cuentas de la guerra: «[cump]limiento de los 60 mil para el principe de orange».",
@@ -202,7 +199,7 @@ N("1675-mendieta", "cartas-mendieta-1675", B + "2b5b7bdd-08b6-420d-b885-c8aef731
   tec=("Pairs of letters backwards, numbers and words", "A pair of letters gives the syllable backwards and with another consonant: “ar” is “la”, “em” is “pe”. Some single letters have another value, such as *y*, which is *s*. Numbers can be letters, syllables or words: 36 is “de”; 78, “to”."),
   pie_ej="“Para el principe de orange” (for the Prince of Orange): the sign like a theta is the word “para”."))
 
-N("1676-mendieta", "carta-mendieta-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a894&page=145", ("README.es.md#lectura-de-la-cifra", "README.md#english-translation"), ancla=False, retratos=[C2, ("Pedro Ronquillo", "Pedro Ronquillo", "nombrado en la carta", "Pedro Ronquillo", "named in the letter")],
+N("1676-mendieta", "carta-mendieta-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a894&page=145", ("README.es.md#lectura-de-la-cifra", "README.md#english-translation"), ancla=False,
  es=dict(mss="Mss/2413, ff. 139r-141r", fecha="1676, abril", datos="Madrid, 15 de abril de 1676",
   frase="la poca esencia de que han sido para el socoro", ej="para el socoro",
   pie="De qué sirvió el dinero anunciado: «la poca esencia de que han sido para el socoro» de Flandes.",
@@ -223,7 +220,7 @@ N("1676-mendieta", "carta-mendieta-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a
   tec=("The Constable's cipher", "It is the one of the letters of 1675: pairs of letters read backwards, letters exchanged and numbers. Some names and offices have a number of their own, such as 120, “V. E.”, or 89, “hazienda” (treasury)."),
   pie_ej="“Para el socoro” (for the relief): “od” reads “so”, and “on”, “ro”. An *r* is missing, and it is missing in the cipher too."))
 
-N("1676-bergeyck", "carta-bergeyck-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a894&page=94", ("README.es.md#lectura", "README.md#reading"), ancla=False, retratos=[("Carlos II", "Carlos II", "recibe la petición", "Charles II", "receives the plea")],
+N("1676-bergeyck", "carta-bergeyck-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a894&page=94", ("README.es.md#lectura", "README.md#reading"), ancla=False,
  es=dict(mss="Mss/2413, ff. 91r-96v", fecha="1676, Madrid", datos="Madrid, 1676",
   frase="i passa de seis millones … esta campaña por falta", ej="esta campaña por falta",
   pie="Dos trozos de la petición: lo que cobran los franceses «passa de seis millones», y los malos sucesos de «esta campaña por falta» de ejército.",
@@ -244,7 +241,7 @@ N("1676-bergeyck", "carta-bergeyck-1676", B + "8031b9ef-a852-409e-a9be-e8a85a62a
   tec=("Rows of five and syllables in disguise", "Each consonant has five numbers in a row, one per vowel; the low ones are single letters, and the commonest have two or three. The written syllables deceive: “ta” reads “ña” and “fi”, “is”."),
   pie_ej="“Esta campaña por falta” (this campaign for lack): “ña” is written “ta”, and the real “ta” is 100."))
 
-N("1677", "carta-juan-jose-austria-1677", B + "b3e43518-b2b7-46ed-8731-eb9fb1fcf117&page=78", ("README.es.md#lectura-de-la-cifra", "README.md#reading-of-the-cipher"), ancla=False, retratos=[("Juan José de Austria", "Don Juan José de Austria", "escribe la carta", "Don Juan José de Austria", "writer"), C2],
+N("1677", "carta-juan-jose-austria-1677", B + "b3e43518-b2b7-46ed-8731-eb9fb1fcf117&page=78", ("README.es.md#lectura-de-la-cifra", "README.md#reading-of-the-cipher"), ancla=False,
  es=dict(mss="Mss/2415, ff. 73r-74v", fecha="1677, El Escorial", datos="San Lorenzo de El Escorial, 23 de octubre de 1677",
   frase="lorena tomen quarteles desta parte del rhin … general capeliers por la buena", ej="quarteles desta parte del rhin",
   pie="Dónde pasarán el invierno las tropas: que las de «lorena tomen quarteles desta parte del rhin».",
@@ -286,7 +283,7 @@ N("1681", "carta-trolope-1681", B + "8b0f5fc5-5240-4104-8392-76cf341135c4", ("LE
   tec=("Each letter is exchanged for its partner", "*a* for *e*, *b* for *c*, *d* for *f*, and the other way round. Words are kept apart and even the numbers are exchanged: day “18” is the 27th. It is a merchant's cipher, easy to use without the table at hand, and easy to read too."),
   pie_ej="“Diego trolope” is written “fualo xsogoqa”: *o* is the only letter that does not change in this name."))
 
-N("1685", "cartas-pena-zuniga-1685", P + "3920970", ("lectura_pena_1685.md", "lectura_pena_1685.en.md"), retratos=[C2],
+N("1685", "cartas-pena-zuniga-1685", P + "3920970", ("lectura_pena_1685.md", "lectura_pena_1685.en.md"),
  es=dict(mss="Archivo Histórico de la Nobleza, OSUNA,CT.80, D.10, D.11 y D.12", fecha="1685, Bruselas", datos="Bruselas, agosto y septiembre de 1685",
   frase="en la iglesia de las ursulinas", ej="en la iglesia",
   pie="Dónde citó el gobernador a la señora Piña: «en la iglesia de las ursulinas».",

@@ -4,7 +4,7 @@ Copyright (c) 2026 Carlos Ortega
 
 Everything in this repository that is not code is licensed under the
 **Creative Commons Attribution 4.0 International licence (CC BY 4.0)**: `README.md`, `README.es.md`, the texts in
-`analisis/cartas.py` and the figures in `docs/img/`, except for the photographs they are based on (see below).
+`analisis/cartas.py`, `analisis/resenas*.py` and the figures in `docs/img/`, except for the photographs they are based on (see below).
 
 Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 
@@ -27,6 +27,8 @@ Suggested credit:
   They are not covered by the CC BY 4.0 licence above.
 - **The entries of 1580 (Farnese), 1837 and 1841.** `docs/img/1580_farnesio*.jpg`, `docs/img/1837_*.jpg` and `docs/img/1841_*.jpg` are our own drawings, made from the signs we copied; no photograph of the Archivo General
   de Simancas (EST,LEG,1416,225) or the Archivo Histórico Nacional is reproduced. They are covered by the licence above.
+- **The 26 entries added on 1 January 2027.** The drawings made by `analisis/figuras_resenas.py` (1521, 1546, 1551, 1555, 1571, `1572_doria`, 1576, 1578, 1581, 1585, 1587, 1588, 1633, `1650_longone`, 1652,
+  `1675_borja`, `1675_mendieta`, 1676, 1677, 1681, 1685 and 1818) are also our own, made from the signs we copied; no photograph is reproduced. They are covered by the licence above.
 - **Portraits.** The files in `docs/img/retratos/` come from Wikimedia Commons, cropped and reduced, and are not covered by the
   licence above. Each one keeps its own licence, given in the portrait credits of the README files. Most are in the public domain; those marked
   CC BY-SA 4.0 stay under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), crop included.

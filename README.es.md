@@ -8,13 +8,13 @@
 
 Un rescate real, un papel que había que quemar, un espía del que nadie se fía, un papa que agoniza. Reyes, embajadores y cardenales escribían en cifra lo que nadie más debía leer, y muchas de esas cartas siguen en los archivos sin que se sepa qué dicen.
 
-Aquí están reunidas las que ya hemos leído, y una que todavía no se deja leer, por orden histórico. De veinticuatro se cuenta aquí **por qué se escribió**, **qué preocupaba en la Corte**, **quién es quién** y **con qué técnica se ocultó**, con un enlace a la lectura completa. Las demás van en [Más cartas leídas](#más-cartas-leídas).
+Aquí están reunidas las que ya hemos leído, y una que todavía no se deja leer, por orden histórico. De cada una se cuenta **por qué se escribió**, **qué preocupaba en la Corte**, **quién es quién** y **con qué técnica se ocultó**, con un enlace a la lectura completa.
 
 **Página hermana:** [Anuncios en clave en la prensa española antes de la Guerra Civil](https://github.com/coforfe/anuncios-en-clave/blob/main/README.es.md), mensajes disfrazados que se publicaban en los periódicos, a la vista de todos.
 
-**Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Más cartas](#más-cartas-leídas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)
+**Ir a:** [Qué es una carta en cifra](#qué-es-una-carta-en-cifra) · [Cómo se vuelve a leer](#cómo-se-vuelve-a-leer) · [Todas las cartas](#todas-las-cartas) · [Elegir por tema](#elegir-por-tema) · [Las técnicas](#las-técnicas-de-un-vistazo) · [Una a una](#una-a-una) · [Cyphersolver y la Biblioteca Nacional](#de-dónde-vienen-y-adónde-van)
 
-> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España, salvo las de Cárdenas, Briceño y Fuensalida, que guarda el Archivo Histórico de la Nobleza; la de Farnesio, que está en el Archivo General de Simancas, y las de 1837 y 1841, en el Archivo Histórico Nacional. Las de «Más cartas leídas» vienen de varios archivos: la página de cada una dice cuál.
+> **Qué fiabilidad tienen.** Las claves se han reconstruido y se han comprobado en texto apartado de antemano. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. Los originales están en la Biblioteca Nacional de España y en cuatro archivos estatales: Simancas, el de Indias, el Histórico de la Nobleza y el Histórico Nacional. Cada apartado dice dónde está su carta.
 
 ## Qué es una carta en cifra
 
@@ -28,7 +28,7 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 1. **Mirar.** Se amplían las fotos y se copian los signos uno a uno, distinguiendo rayas, puntos y colas. Es lo más lento, y un signo mal copiado estropea la palabra.
 2. **Contar.** En castellano la *e* y la *a* salen mucho más que las demás letras. Si cada letra tiene un solo signo, las cuentas la delatan. Por eso los secretarios daban varios signos a las letras más usadas o cifraban sílabas enteras.
-3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Doce de las dieciocho claves que hemos sacado nosotros (la de Nájera, solo en parte) salieron de cartas así; cinco ya estaban publicadas sin que lo supiéramos: la de Roma de 1580, que es la cifra Cp.30, por J. P. Devos; la de 1610, por Alberto Garvía García; la de 1620, por José Luis Rodríguez Gómez, y la de 1624 y la primera tabla de 1650, por Brice Dudout, en Cyphersolver. Otras tres son de colaboradores de Cyphersolver: las de 1524 y 1629 y la de Alcudia, de 1837. La de Farnesio, de 1580, es la misma que la de Roma de ese año. La de 1841 estaba en el mismo expediente que las cartas.
+3. **Buscar un apoyo.** Una palabra que se repite, el orden de la tabla o, con suerte, otra carta con la misma clave que lleve la solución de la época. Muchas claves han salido así, y unas pocas, solo de contar los signos. **No todas son nuestras.** Algunas ya estaban publicadas sin que lo supiéramos, o las habían sacado antes otras personas: J. P. Devos (Roma y Mons, 1580), Alberto Garvía García (1610), José Luis Rodríguez Gómez (1620), George Lasry y Carlos Köpte (1551), y los colaboradores de Cyphersolver Brice Dudout (1578, 1581, 1624 y la primera tabla de 1650), tttzqw (1585 y 1587), WAINUT (la flota de 1555), Craig Vander Galien (1633), Andrew Beling (las dos de Mendieta) y fauxnatty (1677). También son de allí las de 1524, 1588 y 1629 y la de Alcudia, de 1837. La de 1841 estaba en el mismo expediente que las cartas, y la de 1818 la dejó escrita alguien en la propia carta. Cada apartado lo dice.
 4. **Proponer una tabla y ponerla a prueba.** Se aparta un trozo sin mirarlo, se cierra la clave con el resto y se ve si también da castellano en lo apartado. Que unas sílabas suenen bien no basta: por azar aparecen palabras en cualquier sitio.
 5. **Contar qué dice y qué no se sabe.** Lo dudoso se marca, y lo que no se lee se deja sin leer.
 
@@ -36,70 +36,70 @@ El problema de hoy es que **la carta se ha conservado y la tabla no**, o nadie s
 
 | Fecha | Carta | De quién a quién | Asunto | Qué se lee | Solución en Cyphersolver |
 |:---:|:---|:---|:---|:---:|:---:|
+| 1521, Tordesillas | [La guerra de las Comunidades, desde Tordesillas](#carta-1521) | Pedro Muñoz de Córdoba → el duque de Arcos | Ocho días antes de Villalar, los gobernadores del reino no se ponen de acuerdo | Entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/munozcordoba1521) |
 | 1523-1526 | [El abad de Nájera, entre Pavía y Morone](#carta-1525) | Fernando Marín, abad de Nájera, comisario del ejército imperial → Carlos V | Desde el ejército de Lombardía: Pavía, la paga de las tropas y la conjura de Morone | Casi todas, descifradas en la época; clave reconstruida | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525) |
 | 1524 | [Venecia, aliada a regañadientes](#carta-1524) | Alonso Sánchez, embajador en Venecia → Carlos V | Pedir a Venecia dinero y gente para defender Italia de Francia | Una entera; de la otra, un tercio | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524) |
 | 1530 | [Dos príncipes a cambio de un tesoro](#carta-1530) | Carlos V → el condestable de Castilla | Cómo cambiar a los hijos del rey de Francia por su rescate | Casi entera | [Ver ficha](https://cyphersolver.com/carlosv1530.html) |
 | 1536 | [El papel que había que quemar](#carta-1536) | El conde de Nieva → el condestable de Castilla (probable) | Un soborno de cien mil ducados y una guerra que empieza | Entera | [Ver ficha](https://cyphersolver.com/nieva1536.html) |
+| 1546, Nördlingen | [Los correos que el Emperador hacía esperar](#carta-1546) | Alguien del séquito de Carlos V → María de Hungría | La guerra de Sajonia, en francés, con dos pasajes en cifra | Los dos pasajes; glosados en la época | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/hungary1546) |
+| 1551, Augsburgo | [Buscar «algún achaque para romper»](#carta-1551) | Carlos V → Andrea Doria, Ferrante Gonzaga y el embajador Figueroa | Quinientos arcabuceros en secreto, y un pretexto contra las galeras de Francia | Entera; releída solo con la cifra. La descifraron antes George Lasry y Carlos Köpte, en 2023 | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5941) |
+| 1555, Londres | [«Dejar la amistad» de Granvelle](#carta-1555-savoya) | Antonio Maria di Savoia, en Londres → Antoine Perrenot de Granvelle | Quieren apartar al duque de Saboya de Granvelle | Entera; descifrada en la época | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/savoia1555) |
+| 1555, Sevilla | [El oro de la flota de Tierra Firme](#carta-1555-flota) | Los oficiales de la Casa de la Contratación de Sevilla → el rey | El desastre de la flota de Farfán: qué se salvó y cuánto traían los pasajeros | Enteras, con unas veinte palabras dudosas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sosa1554/letters2-5) |
+| 1571, Génova | [Tratos de Francia en Savona](#carta-1571) | Miguel de Oviedo, secretario de la embajada en Génova → Felipe II | Cuatro meses antes de Lepanto, sospechas de acuerdos secretos entre Francia y Florencia | Entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/oviedo1571) |
+| 1572, Génova | [Que nadie nombre al rey de España](#carta-1572-doria) | Juan Andrea Doria → Felipe II | Cómo echar de Génova a un enviado de Francia sin que se note quién lo pide | Entera, salvo un nombre | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/doria1572) |
 | 1572 | [Venecia desconfía de don Juan](#carta-1572) | Diego Guzmán de Silva, embajador en Venecia → don Juan de Austria | Los aliados sospechan que don Juan no quiere seguir la guerra | Casi entera | [Ver ficha](https://cyphersolver.com/solve/11982.html) |
 | 1573 | [¿Es de fiar el espía?](#carta-1573) | Juan de Zúñiga, embajador en Roma → don Juan de Austria | Informe sobre un caballero de Malta que promete demasiado | Entera | [Ver ficha](https://cyphersolver.com/zuniga1573.html) |
 | 1575, octubre | [La paz de los franceses que asustaba a España](#carta-1575-paris) | Diego de Zúñiga, embajador en Francia → don Juan de Austria | Catalina de Médicis negocia con su hijo rebelde | Casi entera | [Ver ficha](https://cyphersolver.com/zuniga1575.html) |
 | 1575, octubre | [Sacar al cardenal de Génova](#carta-1575-genova) | El duque de Gandía → don Juan de Austria | Mediar en una ciudad partida en dos bandos | Casi entera | [Ver ficha](https://cyphersolver.com/gandia1575.html) |
+| 1576, Génova | [Finale no quiere a su marqués](#carta-1576) | Pedro de Mendoza, embajador en Génova → Felipe II | Los vecinos harán cualquier cosa por librarse de su marqués, y el rey quiere el lugar | Entera; clave sacada solo de la cifra y luego reconocida como la de Gandía de 1575 | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5951) |
+| 1578, enero | [Que sean castigados los culpados](#carta-1578) | Felipe II → Juan Andrea Doria | Un dux nuevo, una conjuración en Génova y dinero para don Juan de Austria | Entera; clave de Brice Dudout | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5930) |
 | 1580, Mons | [Que no lo dejen de día ni de noche](#carta-1580-farnesio) | Alejandro Farnesio, príncipe de Parma → Felipe II | Un noble del bando del Rey va a entregar Armentières al duque de Alençon | Casi entera; clave ya publicada | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5445) |
 | 1580, Roma | [Inglaterra, Portugal y el subsidio del papa](#carta-1580) | El marqués de Alcañices, en Roma → Felipe II | Qué se trata con Gregorio XIII: el legado, las jurisdicciones y una empresa contra Inglaterra | Descifrada en la época; clave ya publicada | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) |
+| 1581, Turín y Milán | [Pagar a un jefe hugonote](#carta-1581-sfondrato) | El barón Sfondrato ↔ Sancho de Padilla, gobernador de Milán | 60 000 escudos a Lesdiguières para que siga la guerra en Francia | Enteras; clave de Brice Dudout, con palabras añadidas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580/idiaquez1577/sfondrato1581) |
+| 1581, octubre | [Veinte mil ducados al mes](#carta-1581-doria) | Juan Andrea Doria → Felipe II | Los hugonotes ofrecen hacer la guerra al rey de Francia a cambio de dinero | Entera; comprobada con el descifrado de la época, 96 % de palabras iguales; clave de Brice Dudout, con tres palabras añadidas | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5936) |
+| 1585, Roma | [El humor de los dos hermanos](#carta-1585-olivares) | El conde de Olivares, embajador en Roma → Juan de Idiáquez y un príncipe, seguramente el gran duque de Toscana | Explicaciones delicadas tras el cónclave que eligió a Sixto V | El 83 % de las palabras, seguras; clave de tttzqw y Brice Dudout | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5948) |
+| 1585, Loano | [Sería la perdición de la República](#carta-1585-doria) | Juan Andrea Doria → Felipe II | El Papa quiere mandar un prelado a Génova, y el Turco arma una flota | Entera, salvo una palabra; clave de tttzqw, con palabras añadidas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sfondrati1583/doria1585) |
+| 1587, Génova | [Entreteniendo con palabras](#carta-1587) | Pedro de Mendoza, embajador en Génova → Felipe II | Noticias de Londres un año antes de la Armada: la reina negocia la paz solo para ganar tiempo | Entera, en sus dos ejemplares, 96-97 % de palabras seguras; clave de tttzqw, con palabras añadidas | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5944) |
+| 1588, Loano | [Tomar Bugía antes que Argel](#carta-1588) | Juan Andrea Doria → Francisco de Idiáquez | Un corsario se ofrece a tomar Bugía; Doria avisa de que sola no se podría defender | 34 de 47 palabras con la tabla Cg.13 publicada en Cyphersolver; las otras 13, inferidas; 24 palabras en clave nuevas | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5938) |
 | 1605 (?) | [Quién debía ser el próximo papa](#carta-1605) | El duque de Saboya → Felipe III | El papa agoniza y se buscan candidatos | Casi entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, bajo la protección del rey](#carta-1610) | Felipe III → Carlos Roca | El rey promete protección a Carlos Roca y lo manda al gobernador de Milán | Una entera; la otra, casi entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) | El marqués de Bedmar, Ambrosio Spínola y otros, desde Bruselas → el conde de Gondomar, embajador en Londres | Bruselas cuenta a Londres qué pasa con el ejército que va al Palatinado | Glosadas en la época; cuatro cartas más, leídas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) |
 | 1624 | [Un embajador en una corte enemiga](#carta-1624) | Carlos Coloma, embajador en Londres → el conde-duque de Olivares | Inglaterra rompe con España, y el embajador aconseja atacar primero | Casi entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [El Palatinado como moneda de cambio](#carta-1629) | Felipe IV → el marqués de Aytona, embajador en Flandes | Gracias al Emperador por su ayuda, y qué sacar del Palatinado | Una entera; de la otra, dos tercios | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [El correo secreto de Constantinopla](#carta-1632) | El conde de Siruela → el cardenal Gaspar de Borja, embajador en Roma | Un francés monta una red de correos y España quiere interceptarla | Entera | [Ver ficha](https://cyphersolver.com/siruela1632.html) |
+| 1633, Turín | [El rey de Francia piensa ir a Lyon](#carta-1633) | Autor desconocido, desde Turín → la embajada de España en Génova (por el archivo) | Ruido francés para sostener a los aliados de Italia | 31 de 59 palabras con la clave de Craig Vander Galien; las demás, con la copia de la época | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5956) |
 | 1645 | [Un papel francés para el papa](#carta-1645) | Felipe IV → Antonio Briceño Ronquillo, en Roma | Cómo hacer ver a Inocencio X que Francia no quiere la paz | Descifrada en la época; clave reconstruida | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) |
+| 1650, Porto Longone | [El sitio de Porto Longone](#carta-1650-longone) | Don Juan José de Austria → destinatario desconocido | Faltan infantería, marineros y dinero al empezar el sitio | Entera; descifrada en la época | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) |
 | 1650-1653 | [La república de Cromwell, semana a semana](#carta-1650) | Alonso de Cárdenas, embajador en Londres → el duque del Infantado | Escocia, Portugal, Francia y la guerra con Holanda, vistos desde Londres | Descifradas en la época; dos claves reconstruidas | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) |
+| 1652-1653, Madrid | [El ministro escribe al virrey de Sicilia](#carta-1652) | Luis Méndez de Haro → el duque del Infantado | La guerra con Francia, con la misma clave que la carta de 1650 | Casi todo; descifradas en la época | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) |
+| 1675-1678, Madrid | [Del tío al sobrino que gobierna Flandes](#carta-1675-borja) | Francisco de Borja → el duque de Villahermosa | Cuatro cartas: de quién fiarse, cómo sacar dinero en Madrid y a quién culpan de la paz | El 89 % de las palabras, sin huecos; casi todo lo demás, por el sentido | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5935) |
+| 1675, mayo y julio | [El agente del duque en la corte](#carta-1675-mendieta) | José de Mendieta → el duque de Villahermosa | Dos cartas desde Madrid sobre el dinero para Flandes | El 82 % de las palabras; clave de Andrew Beling | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5925) |
 | 1675-1677 | [Conspirar en torno a un rey de catorce años](#carta-1675) | El cardenal Pascual de Aragón ↔ el conde de Medellín, D. Pedro de Aragón y el duque de Segorbe | Quién manda en la corte de Carlos II: Valenzuela o don Juan José de Austria | Casi todo; trece cartas, en borrador | [Ver ficha](https://cyphersolver.com/aragon1676.html) |
+| 1676, abril | [Quinientos mil escudos para Flandes](#carta-1676-mendieta) | José de Mendieta → el duque de Villahermosa | Un prestamista ofrece dinero si antes le pagan lo que le deben | 353 de 423 palabras (83,5 %); clave de Andrew Beling | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5939) |
+| 1676, Madrid | [Flandes se pierde](#carta-1676-bergeyck) | El barón de Bergeyck → Carlos II | Una petición de ayuda al rey, toda en cifra | Casi entera | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5897) |
+| 1677, El Escorial | [Don Juan José, ya en el poder](#carta-1677) | Don Juan José de Austria → el duque de Villahermosa | Los cuarteles de invierno en Flandes y el dinero para las tropas del Emperador | El 93 % de las palabras; clave de fauxnatty, ampliada | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5923) |
+| 1680-1681, La Laguna | [Las aduanas de Tenerife](#carta-1681) | Un mercader extranjero llamado Trolope, en La Laguna → su agente en Madrid | Cómo ganarse al capitán general y colocar a un recaudador amigo | Entera | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/trolope1680) |
+| 1685, Bruselas | [Se abren aquí las cartas](#carta-1685) | Antonio de la Peña y Zúñiga, en Bruselas → el duque de Béjar (según el archivo) | Tres cartas de quien sospecha que le abren el correo | Enteras, menos dos signos | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/pena1685) |
 | 1687 | [La rebelión que se veía venir](#carta-1687) | Pedro Ronquillo, embajador en Londres → el conde de Oropesa | Un aviso, un año antes de la caída de Jacobo II | Casi entera | [Ver ficha](https://cyphersolver.com/ronquillo1687.html) |
 | 1690 | [Una cifra de tres números que aún no se lee](#carta-1690) | Carlos II → el conde de Fuensalida, gobernador de Milán | La guerra en el Piamonte: las tropas imperiales, el duque de Saboya y el pan de munición | Sin leer: la tabla no pasa la prueba | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) |
+| 1818, México | [Tomar Nueva Orleans y la Luisiana](#carta-1818) | Juan Ruiz de Apodaca, virrey de Nueva España → el ministro de Estado | Qué hacer con los generales de Napoleón refugiados en Estados Unidos | Entera; descifrada en la época | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5663) |
 | 1837, Viena | [El hombre del día después](#carta-1837-alcudia) | El conde de la Alcudia, embajador de don Carlos en Viena → la Secretaría de Estado de don Carlos | Por qué Metternich no acaba de reconocer a don Carlos como rey | Enteras | [Ver ficha](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) |
 | 1837, Burdeos | [El consejo del rey de Nápoles](#carta-1837-burdeos) | Alguien cuyo nombre no sabemos → un «Monsieur» que puede hablar con la reina gobernadora, María Cristina | Fernando II aconseja a su hermana pactar con el tío de ambos y acabar la guerra | Casi entera | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5251) |
 | 1841, Madrid | [Va a romperse](#carta-1841) | «Brook», uno de los conjurados de Madrid → el grupo de París que rodeaba a la reina María Cristina (inferido) | El golpe contra Espartero se retrasa porque los generales no se ponen de acuerdo en el momento | Enteras | [Ver aviso](https://github.com/dbourdeau/cyphersolver/issues/5264) |
 
-## Más cartas leídas
-
-Estas son más recientes en la serie y todavía no tienen su apartado en [Una a una](#una-a-una). La página de cada una trae la lectura, la clave y las pruebas.
-
-| Fecha | Carta | De quién a quién | Asunto | Qué se lee | Cyphersolver |
-|:---:|:---|:---|:---|:---:|:---:|
-| 1521 | [La guerra de las Comunidades, desde Tordesillas](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/README.es.md) | Pedro Muñoz de Córdoba → el duque de Arcos | Ocho días antes de Villalar, los gobernadores del reino no se ponen de acuerdo | Entera | [aviso 5737](https://github.com/dbourdeau/cyphersolver/issues/5737) |
-| 1546 | [Los correos que el Emperador hacía esperar](https://github.com/coforfe/carta-hungria-1546/blob/main/README.es.md) | Alguien del séquito de Carlos V → María de Hungría | La guerra de Sajonia, en francés, con dos pasajes en cifra | Los dos pasajes; glosados en la época | [aviso 5640](https://github.com/dbourdeau/cyphersolver/issues/5640) |
-| 1551 | [Buscar «algún achaque para romper»](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.es.md) | Carlos V → Andrea Doria, Ferrante Gonzaga y el embajador Figueroa | Quinientos arcabuceros en secreto, y un pretexto contra las galeras de Francia | Entera; releída solo con la cifra. La descifraron antes George Lasry y Carlos Köpte, en 2023 | [aviso 5941](https://github.com/dbourdeau/cyphersolver/issues/5941) |
-| 1555 | [«Dejar la amistad» de Granvelle](https://github.com/coforfe/carta-savoia-1555/blob/main/README.es.md) | Antonio Maria di Savoia, en Londres → Antoine Perrenot de Granvelle | Quieren apartar al duque de Saboya de Granvelle | Entera; descifrada en la época | [aviso 5639](https://github.com/dbourdeau/cyphersolver/issues/5639) |
-| 1555 | [El oro de la flota de Tierra Firme](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/README.es.md) | Los oficiales de la Casa de la Contratación de Sevilla → el rey | El desastre de la flota de Farfán: qué se salvó y cuánto traían los pasajeros | Enteras, con unas veinte palabras dudosas | [aviso 5486](https://github.com/dbourdeau/cyphersolver/issues/5486) |
-| 1571 | [Tratos de Francia en Savona](https://github.com/coforfe/carta-oviedo-1571/blob/main/README.es.md) | Miguel de Oviedo, secretario de la embajada en Génova → Felipe II | Cuatro meses antes de Lepanto, sospechas de acuerdos secretos entre Francia y Florencia | Entera | [aviso 5468](https://github.com/dbourdeau/cyphersolver/issues/5468) |
-| 1572 | [Que nadie nombre al rey de España](https://github.com/coforfe/carta-doria-1572/blob/main/README.es.md) | Juan Andrea Doria → Felipe II | Cómo echar de Génova a un enviado de Francia sin que se note quién lo pide | Entera, salvo un nombre | [aviso 5458](https://github.com/dbourdeau/cyphersolver/issues/5458) |
-| 1576 | [Finale no quiere a su marqués](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.es.md) | Pedro de Mendoza, embajador en Génova → Felipe II | Los vecinos harán cualquier cosa por librarse de su marqués, y el rey quiere el lugar | Entera; clave sacada solo de la cifra y luego reconocida como la de Gandía de 1575 | [aviso 5951](https://github.com/dbourdeau/cyphersolver/issues/5951) |
-| 1578 | [Que sean castigados los culpados](https://github.com/coforfe/carta-doria-1578/blob/main/README.es.md) | Felipe II → Juan Andrea Doria | Un dux nuevo, una conjuración en Génova y dinero para don Juan de Austria | Entera; clave de Brice Dudout | [aviso 5930](https://github.com/dbourdeau/cyphersolver/issues/5930) |
-| 1581 | [Pagar a un jefe hugonote](https://github.com/coforfe/carta-sfondrato-1581/blob/main/README.es.md) | El barón Sfondrato ↔ Sancho de Padilla, gobernador de Milán | 60 000 escudos a Lesdiguières para que siga la guerra en Francia | Enteras; clave de Brice Dudout, con palabras añadidas | [aviso 5492](https://github.com/dbourdeau/cyphersolver/issues/5492) |
-| 1581 | [Veinte mil ducados al mes](https://github.com/coforfe/carta-doria-1581/blob/main/README.es.md) | Juan Andrea Doria → Felipe II | Los hugonotes ofrecen hacer la guerra al rey de Francia a cambio de dinero | Entera; comprobada con el descifrado de la época, 96 % de palabras iguales; clave de Brice Dudout, con tres palabras añadidas | [aviso 5936](https://github.com/dbourdeau/cyphersolver/issues/5936) |
-| 1585 | [Sería la perdición de la República](https://github.com/coforfe/carta-doria-1585/blob/main/README.es.md) | Juan Andrea Doria → Felipe II | El Papa quiere mandar un prelado a Génova, y el Turco arma una flota | Entera, salvo una palabra; clave de tttzqw, con palabras añadidas | [aviso 5498](https://github.com/dbourdeau/cyphersolver/issues/5498) |
-| 1587 | [Entreteniendo con palabras](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.es.md) | Pedro de Mendoza, embajador en Génova → Felipe II | Noticias de Londres un año antes de la Armada: la reina negocia la paz solo para ganar tiempo | Entera, en sus dos ejemplares, 96-97 % de palabras seguras; clave de tttzqw, con palabras añadidas | [aviso 5944](https://github.com/dbourdeau/cyphersolver/issues/5944) |
-| 1588 | [Tomar Bugía antes que Argel](https://github.com/coforfe/carta-doria-1588/blob/main/README.es.md) | Juan Andrea Doria → Francisco de Idiáquez | Un corsario se ofrece a tomar Bugía; Doria avisa de que sola no se podría defender | 34 de 47 palabras con la tabla Cg.13 publicada en Cyphersolver; las otras 13, inferidas; 24 palabras en clave nuevas | [aviso 5938](https://github.com/dbourdeau/cyphersolver/issues/5938) |
-| 1650 | [El sitio de Porto Longone](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.es.md) | Don Juan José de Austria → destinatario desconocido | Faltan infantería, marineros y dinero al empezar el sitio | Entera; descifrada en la época | [aviso 5629](https://github.com/dbourdeau/cyphersolver/issues/5629) |
-| 1652-1653 | [El ministro escribe al virrey de Sicilia](https://github.com/coforfe/cartas-haro-1652/blob/main/README.es.md) | Luis Méndez de Haro → el duque del Infantado | La guerra con Francia, con la misma clave que la carta de 1650 | Casi todo; descifradas en la época | [aviso 5654](https://github.com/dbourdeau/cyphersolver/issues/5654) |
-| 1675-1678 | [Del tío al sobrino que gobierna Flandes](https://github.com/coforfe/cartas-borja-1675/blob/main/README.es.md) | Francisco de Borja → el duque de Villahermosa | Cuatro cartas: de quién fiarse, cómo sacar dinero en Madrid y a quién culpan de la paz | El 89 % de las palabras, sin huecos; casi todo lo demás, por el sentido | [aviso 5935](https://github.com/dbourdeau/cyphersolver/issues/5935) · [5929](https://github.com/dbourdeau/cyphersolver/issues/5929) · [5926](https://github.com/dbourdeau/cyphersolver/issues/5926) · [5924](https://github.com/dbourdeau/cyphersolver/issues/5924) |
-| 1675 | [El agente del duque en la corte](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.es.md) | José de Mendieta → el duque de Villahermosa | Dos cartas desde Madrid sobre el dinero para Flandes | El 82 % de las palabras; clave de Andrew Beling | [aviso 5925](https://github.com/dbourdeau/cyphersolver/issues/5925) |
-| 1676 | [Quinientos mil escudos para Flandes](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.es.md) | José de Mendieta → el duque de Villahermosa | Un prestamista ofrece dinero si antes le pagan lo que le deben | 353 de 423 palabras (83,5 %); clave de Andrew Beling | [aviso 5939](https://github.com/dbourdeau/cyphersolver/issues/5939) |
-| 1676 | [Flandes se pierde](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.es.md) | El barón de Bergeyck → Carlos II | Una petición de ayuda al rey, toda en cifra | Casi entera | [aviso 5897](https://github.com/dbourdeau/cyphersolver/issues/5897) |
-| 1677 | [Don Juan José, ya en el poder](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.es.md) | Don Juan José de Austria → el duque de Villahermosa | Los cuarteles de invierno en Flandes y el dinero para las tropas del Emperador | El 93 % de las palabras; clave de fauxnatty, ampliada | [aviso 5923](https://github.com/dbourdeau/cyphersolver/issues/5923) |
-| 1680-1681 | [Las aduanas de Tenerife](https://github.com/coforfe/carta-trolope-1681/blob/main/README.es.md) | Un mercader extranjero llamado Trolope, en La Laguna → su agente en Madrid | Cómo ganarse al capitán general y colocar a un recaudador amigo | Entera | [aviso 5673](https://github.com/dbourdeau/cyphersolver/issues/5673) |
-| 1685 | [Se abren aquí las cartas](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/README.es.md) | Antonio de la Peña y Zúñiga, en Bruselas → el duque de Béjar (según el archivo) | Tres cartas de quien sospecha que le abren el correo | Enteras, menos dos signos | [aviso 5515](https://github.com/dbourdeau/cyphersolver/issues/5515) |
-| 1818 | [Tomar Nueva Orleans y la Luisiana](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.es.md) | Juan Ruiz de Apodaca, virrey de Nueva España → el ministro de Estado | Qué hacer con los generales de Napoleón refugiados en Estados Unidos | Entera; descifrada en la época | [aviso 5663](https://github.com/dbourdeau/cyphersolver/issues/5663) |
-
 ## Elegir por tema
 
-- **Espías y correos secretos:** [¿Es de fiar el espía?](#carta-1573) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El correo secreto de Constantinopla](#carta-1632)
-- **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Conspirar en torno a un rey de catorce años](#carta-1675) · [Va a romperse](#carta-1841)
-- **Roma y los papas:** [Inglaterra, Portugal y el subsidio del papa](#carta-1580) · [Quién debía ser el próximo papa](#carta-1605) · [¿Es de fiar el espía?](#carta-1573) · [El correo secreto de Constantinopla](#carta-1632) · [Un papel francés para el papa](#carta-1645)
-- **La rivalidad con Francia:** [El abad de Nájera, entre Pavía y Morone](#carta-1525) · [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632) · [Una cifra de tres números que aún no se lee](#carta-1690)
-- **La guerra en los Países Bajos:** [Que no lo dejen de día ni de noche](#carta-1580-farnesio) · [El Palatinado como moneda de cambio](#carta-1629)
-- **Inglaterra vista desde la embajada:** [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La república de Cromwell, semana a semana](#carta-1650) · [La rebelión que se veía venir](#carta-1687)
+- **Carlos V, sus guerras y sus hijos:** [La guerra de las Comunidades, desde Tordesillas](#carta-1521) · [El abad de Nájera, entre Pavía y Morone](#carta-1525) · [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [Los correos que el Emperador hacía esperar](#carta-1546) · [Buscar «algún achaque para romper»](#carta-1551)
+- **Espías y correos secretos:** [«Dejar la amistad» de Granvelle](#carta-1555-savoya) · [¿Es de fiar el espía?](#carta-1573) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El correo secreto de Constantinopla](#carta-1632) · [Las aduanas de Tenerife](#carta-1681) · [Se abren aquí las cartas](#carta-1685)
+- **Intrigas en la corte española:** [El papel que había que quemar](#carta-1536) · [Del tío al sobrino que gobierna Flandes](#carta-1675-borja) · [Conspirar en torno a un rey de catorce años](#carta-1675) · [Va a romperse](#carta-1841)
+- **Roma y los papas:** [¿Es de fiar el espía?](#carta-1573) · [Inglaterra, Portugal y el subsidio del papa](#carta-1580) · [El humor de los dos hermanos](#carta-1585-olivares) · [Sería la perdición de la República](#carta-1585-doria) · [Quién debía ser el próximo papa](#carta-1605) · [El correo secreto de Constantinopla](#carta-1632) · [Un papel francés para el papa](#carta-1645)
+- **La rivalidad con Francia:** [El abad de Nájera, entre Pavía y Morone](#carta-1525) · [Venecia, aliada a regañadientes](#carta-1524) · [Dos príncipes a cambio de un tesoro](#carta-1530) · [El papel que había que quemar](#carta-1536) · [Buscar «algún achaque para romper»](#carta-1551) · [Tratos de Francia en Savona](#carta-1571) · [Que nadie nombre al rey de España](#carta-1572-doria) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Pagar a un jefe hugonote](#carta-1581-sfondrato) · [Veinte mil ducados al mes](#carta-1581-doria) · [Carlos Roca, bajo la protección del rey](#carta-1610) · [El Palatinado como moneda de cambio](#carta-1629) · [El correo secreto de Constantinopla](#carta-1632) · [El rey de Francia piensa ir a Lyon](#carta-1633) · [El sitio de Porto Longone](#carta-1650-longone) · [El ministro escribe al virrey de Sicilia](#carta-1652) · [Una cifra de tres números que aún no se lee](#carta-1690)
+- **Génova, la república amiga:** [Tratos de Francia en Savona](#carta-1571) · [Que nadie nombre al rey de España](#carta-1572-doria) · [Finale no quiere a su marqués](#carta-1576) · [Que sean castigados los culpados](#carta-1578) · [Sería la perdición de la República](#carta-1585-doria) · [Entreteniendo con palabras](#carta-1587)
+- **El mar, el Turco y Argel:** [Sería la perdición de la República](#carta-1585-doria) · [Tomar Bugía antes que Argel](#carta-1588)
+- **La plata y las deudas:** [El oro de la flota de Tierra Firme](#carta-1555-flota) · [Veinte mil ducados al mes](#carta-1581-doria) · [El agente del duque en la corte](#carta-1675-mendieta) · [Quinientos mil escudos para Flandes](#carta-1676-mendieta) · [Las aduanas de Tenerife](#carta-1681)
+- **América:** [El oro de la flota de Tierra Firme](#carta-1555-flota) · [Tomar Nueva Orleans y la Luisiana](#carta-1818)
+- **La guerra en los Países Bajos:** [Que no lo dejen de día ni de noche](#carta-1580-farnesio) · [El Palatinado como moneda de cambio](#carta-1629) · [Del tío al sobrino que gobierna Flandes](#carta-1675-borja) · [El agente del duque en la corte](#carta-1675-mendieta) · [Quinientos mil escudos para Flandes](#carta-1676-mendieta) · [Flandes se pierde](#carta-1676-bergeyck) · [Don Juan José, ya en el poder](#carta-1677) · [Se abren aquí las cartas](#carta-1685)
+- **Inglaterra vista desde la embajada:** [Entreteniendo con palabras](#carta-1587) · [El ejército de Spínola y el yerno del rey de Inglaterra](#carta-1620) · [Un embajador en una corte enemiga](#carta-1624) · [La república de Cromwell, semana a semana](#carta-1650) · [La rebelión que se veía venir](#carta-1687)
 - **Las cartas a don Juan de Austria, tras Lepanto:** [Venecia desconfía de don Juan](#carta-1572) · [¿Es de fiar el espía?](#carta-1573) · [La paz de los franceses que asustaba a España](#carta-1575-paris) · [Sacar al cardenal de Génova](#carta-1575-genova)
 - **La primera guerra carlista:** [El hombre del día después](#carta-1837-alcudia) · [El consejo del rey de Nápoles](#carta-1837-burdeos)
 - **Para empezar: la más corta y completa:** [El papel que había que quemar](#carta-1536)
@@ -110,20 +110,65 @@ De la más sencilla a la más trabajada. Casi todas las cartas mezclan varias, y
 
 | Técnica | En qué consiste | Ejemplo | Cartas |
 |:---|:---|:---|:---:|
-| **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
-| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) · [1841](#carta-1841) |
-| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [Mons, 1580](#carta-1580-farnesio) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
-| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [Mons, 1580](#carta-1580-farnesio) · [Roma, 1580](#carta-1580) |
-| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [Mons, 1580](#carta-1580-farnesio) · [Roma, 1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
+| **Sustitución simple** | Cada letra tiene un signo, siempre el mismo | «duda» → r2rq | [1521](#carta-1521) · [1536](#carta-1536) · [1632](#carta-1632) · [1681](#carta-1681) · [1818](#carta-1818) |
+| **Homófonos** | Las letras más usadas tienen varios signos, para que contar no las delate | la *e* de 1605: un 5, un 4 o un triángulo | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1546](#carta-1546) · [Londres, 1555](#carta-1555-savoya) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [Borja, 1675](#carta-1675-borja) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1685](#carta-1685) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) · [1841](#carta-1841) |
+| **Nulos** | Signos que no valen nada, puestos para despistar | en París, los que llevan dos puntos encima | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [Londres, 1555](#carta-1555-savoya) · [Sevilla, 1555](#carta-1555-flota) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1576](#carta-1576) · [Mons, 1580](#carta-1580-farnesio) · [Turín, 1581](#carta-1581-sfondrato) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Londres, 1650](#carta-1650) · [Aragón, 1675](#carta-1675) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
+| **Sílabas con marca** | El signo da la consonante, y una cruz, un punto o una cola, la vocal | 21 con cruz → «te»; con cola larga → «ta» | [1551](#carta-1551) · [Sevilla, 1555](#carta-1555-flota) · [1571](#carta-1571) · [Génova, 1572](#carta-1572-doria) · [Venecia, 1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1576](#carta-1576) · [1578](#carta-1578) · [Mons, 1580](#carta-1580-farnesio) · [Roma, 1580](#carta-1580) · [Turín, 1581](#carta-1581-sfondrato) · [Doria, 1581](#carta-1581-doria) · [Roma, 1585](#carta-1585-olivares) · [Loano, 1585](#carta-1585-doria) · [1587](#carta-1587) |
+| **Sílabas cambiadas** | Se escribe una sílaba y se lee otra con la misma vocal | san, sen, sin → «la», «le», «li» | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Porto Longone, 1650](#carta-1650-longone) · [Londres, 1650](#carta-1650) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Mendieta, 1675](#carta-1675-mendieta) · [Aragón, 1675](#carta-1675) · [Mendieta, 1676](#carta-1676-mendieta) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1687](#carta-1687) |
+| **Filas de cinco** | Cada consonante ocupa cinco números seguidos, uno por vocal | 41, 42, 43 → «de», «di», «do» | [1588](#carta-1588) · [Porto Longone, 1650](#carta-1650-longone) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1685](#carta-1685) · [1687](#carta-1687) |
+| **Nomenclátor** | Una lista de palabras, títulos y lugares con número o signo propio | 122 → «Francia» | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1551](#carta-1551) · [Londres, 1555](#carta-1555-savoya) · [Génova, 1572](#carta-1572-doria) · [Venecia, 1572](#carta-1572) · [1573](#carta-1573) · [París, 1575](#carta-1575-paris) · [Génova, 1575](#carta-1575-genova) · [1576](#carta-1576) · [1578](#carta-1578) · [Mons, 1580](#carta-1580-farnesio) · [Roma, 1580](#carta-1580) · [Turín, 1581](#carta-1581-sfondrato) · [Doria, 1581](#carta-1581-doria) · [Roma, 1585](#carta-1585-olivares) · [Loano, 1585](#carta-1585-doria) · [1587](#carta-1587) · [1588](#carta-1588) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Londres, 1650](#carta-1650) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Mendieta, 1675](#carta-1675-mendieta) · [Mendieta, 1676](#carta-1676-mendieta) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1687](#carta-1687) · [1690](#carta-1690) · [Burdeos, 1837](#carta-1837-burdeos) |
 | **Palabra clave (Vigenère)** | El abecedario se corre en cada letra según una palabra secreta que se repite | clave «babilonico»: fsqmdd → «espero» | [Viena, 1837](#carta-1837-alcudia) |
 | **Frase numerada** | Se numeran las letras de una frase, y cada número vale la letra de ese puesto | 1, 2, 3 → «las» | [1841](#carta-1841) |
 
-La técnica no mejora sin más con los años: la cifra de 1632 es casi tan sencilla como la de 1536, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
+La técnica no mejora sin más con los años: la cifra de 1818 es tan sencilla como la de 1521, y la de 1573 es mucho más elaborada que ambas. Dependía de quién escribía y de qué tabla tenía a mano.
 
 ## Una a una
 
 *En «Quién es quién», cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<a id="carta-1521"></a>
+
+### 1521, Tordesillas · La guerra de las Comunidades, desde Tordesillas
+
+**Pedro Muñoz de Córdoba** → **El duque de Arcos**  
+*Tordesillas, abril de 1521. Archivo Histórico de la Nobleza, OSUNA,C.1635, D.131, D.133 y D.164.*
+
+En plena guerra de las Comunidades, un agente del duque de Arcos le cuenta desde Tordesillas lo que se oye en el bando del rey. Los gobernadores no se ponen de acuerdo, nadie sabe si el condestable viene y un carretero dice en secreto que ya están listos para ir sobre Torrelobatón.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «almirante por que estauan apercebidos para ir sobre torre lobaton»](docs/img/1521.jpg)](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/LECTURA.es.md)
+
+*Lo que un carretero contó en secreto a los porteros: que dejasen entrar al cardenal y al almirante, «por que estauan apercebidos para ir sobre torre lobaton». Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/5608534).*
+
+**Por qué se escribió.** Varias ciudades de Castilla se habían levantado contra el gobierno de Carlos V, que estaba fuera de España. En su nombre gobernaban tres personas: un cardenal, un almirante y un condestable. El duque quería noticias de primera mano.
+
+**Qué preocupaba.** Las disputas entre los que mandaban: «las diferencias destos señores son muchas», y por ellas se vuelve a su casa un tal don Manrique. Ocho días después, el 23 de abril, el ejército del rey ganó en Villalar.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>rey, ausente de España</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Pedro Muñoz de Córdoba**, agente del duque.
+- *Recibe:* **[Rodrigo Ponce de León](https://es.wikipedia.org/wiki/Rodrigo_Ponce_de_Le%C3%B3n_%28m._1530%29)**, duque de Arcos.
+- *Los tres gobernadores:* **[Adriano de Utrecht](https://es.wikipedia.org/wiki/Adriano_VI)**, el cardenal, futuro papa; **[Fadrique Enríquez](https://es.wikipedia.org/wiki/Fadrique_Enr%C3%ADquez_de_Velasco)**, el almirante, e **[Íñigo de Velasco](https://es.wikipedia.org/wiki/%C3%8D%C3%B1igo_Fern%C3%A1ndez_de_Velasco_y_Mendoza)**, el condestable. La carta solo da los cargos; los nombres son inferidos.
+- *El rey ausente:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**.
+
+**Cómo se cifró.** *Cada letra, un signo.* No hay signos nulos ni palabras en clave, y la ñ se escribe como n. Es lo más sencillo de toda la serie, pero sin la glosa habría costado: muchos signos se parecen y solo cambian en el número de rayas que cruzan el palo. Una raya es la *i*; dos, la *a*; tres, la *c*. La tabla se guardó antes de mirar las dos últimas páginas y allí también dio castellano.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «torre lobaton»](docs/img/1521_ejemplo.jpg)
+
+*«Torre lobaton». Cada signo va con el carácter con que lo nombramos en la copia, que recuerda su forma: # son dos palos cruzados. Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/5608534).*
+
+> **La fecha no cuadra del todo.** La carta está datada el nueve de abril, pero dice dos veces que es día quince. La clave salió de un renglón que el propio destinatario glosó, hallado antes por Brice Dudout, que leyó parte de las cartas.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/LECTURA.es.md)** · [Ver la clave](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/munozcordoba1521) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5737)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
 
 <a id="carta-1525"></a>
 
@@ -301,6 +346,260 @@ Una sola hoja con rumores peligrosos de la corte. Quien la escribe pide que la q
 *«Mucha duda se pone en que iremos…». En rojo, la letra que vale cada signo. Foto: Biblioteca Nacional de España, Mss/1757, CC BY 4.0; recortada y con los valores añadidos.*
 
 ➜ **[Leer la carta](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.md)** · [Ver la clave](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-nieva-1536/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/nieva1536.html) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4272)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1546"></a>
+
+### 1546, Nördlingen · Los correos que el Emperador hacía esperar
+
+**Alguien del séquito de Carlos V** → **María de Hungría**  
+*Nördlingen, 30 de octubre de 1546. MSS/7909/178.*
+
+Alguien del séquito de Carlos V escribe en francés a la hermana del emperador, que gobierna los Países Bajos. Casi todo va en claro. En cifra pone solo dos cosas: por qué el emperador hace esperar a los correos y cuánto sufren con eso los que le sirven.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «entendre l'anxieté en laquelle les bons serviteurs souvent»](docs/img/1546.jpg)](https://github.com/coforfe/carta-hungria-1546/blob/main/README.es.md#lectura)
+
+*El segundo pasaje en cifra: la reina podrá «entendre l'anxieté en laquelle les bons serviteurs souvent icy se retreuvent», la ansiedad en que se encuentran aquí a menudo los buenos servidores. Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=c421e085-d0ee-4a83-ab62-96106037c8d3&page=4).*
+
+**Por qué se escribió.** Carlos V estaba en campaña contra los príncipes protestantes de la liga de Esmalcalda, con Sajonia y Hesse al frente. En Bruselas, su hermana María esperaba noticias que no llegaban, y quien escribe se disculpa.
+
+**Qué preocupaba.** Que se supiera que el emperador retenía los correos «para no hacerlos partir sin alguna noticia favorable». Es una crítica al soberano, y por eso va en cifra.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>el Emperador, su hermano</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Retrato de Nicolás Perrenot de Granvela"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Nicol%C3%A1s_Perrenot_de_Granvela">Nicolás Perrenot de Granvela</a></b><br>a quien esperaban</sub></td>
+</tr>
+</table>
+
+- *Escribe:* No lo sabemos. Podría ser **[Viglius van Zwichem](https://es.wikipedia.org/wiki/Viglius_van_Aytta)**, que siguió esa campaña (sin comprobar).
+- *Recibe:* **[María de Hungría](https://es.wikipedia.org/wiki/Mar%C3%ADa_de_Hungr%C3%ADa_%281505-1558%29)**, reina viuda y gobernadora de los Países Bajos.
+- *Se menciona a:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)** y **[Granvela](https://es.wikipedia.org/wiki/Nicol%C3%A1s_Perrenot_de_Granvela)**, seguramente el padre, Nicolás (inferido).
+
+**Cómo se cifró.** *Una letra por signo, con repuestos.* Cada signo es una letra francesa, y las más usadas tienen dos: la *e* puede ser dos puntos o un ángulo. Con eso basta para que contar signos no delate enseguida a la letra más corriente. Son 21 palabras seguras de 23.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «l'anxieté»](docs/img/1546_ejemplo.jpg)
+
+*«L'anxieté», la ansiedad. La *e* sale de dos maneras, y la *t* es siempre la misma. Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=c421e085-d0ee-4a83-ab62-96106037c8d3&page=4).*
+
+> **Un secretario anotó al margen lo que dice la cifra, pero no es lo mismo palabra por palabra.** La clave se sacó con el primer pasaje y se probó en el segundo. «Icy» es una conjetura.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-hungria-1546/blob/main/README.es.md#lectura)** · [Ver la clave](https://github.com/coforfe/carta-hungria-1546/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-hungria-1546/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/hungary1546) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5640)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1551"></a>
+
+### 1551, Augsburgo · Buscar «algún achaque para romper»
+
+**Carlos V** → **Andrea Doria, Ferrante Gonzaga y el embajador Figueroa**  
+*Augsburgo, 5 de septiembre de 1551. Archivo General de Simancas, EST,LEG,1381,180.*
+
+Carlos V manda a Andrea Doria a recoger a sus hijos en Barcelona. Las galeras de Francia esperan cerca de las islas Medas. Doria llevará en secreto hasta quinientos arcabuceros y, si se las encuentra, tendrá que buscar un pretexto para atacar sin que parezca que iba a eso.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «algun achaque para ronper con ellas sin que paresca»](docs/img/1551.jpg)](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.es.md#qué-dice)
+
+*La orden del emperador si topa con las galeras de Francia: buscar «algun achaque para ronper con ellas, sin que paresca» que iba a eso. Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3572428).*
+
+**Por qué se escribió.** María de Austria, hija del emperador, había gobernado España y salía para Italia con su marido Maximiliano, los dos reyes de Bohemia. Con Francia había paz, pero ya se hablaba de guerra: así lo avisaba ese mismo día el embajador en Génova.
+
+**Qué preocupaba.** Que los herederos cayeran en manos francesas, y que el emperador quedara como el que rompía la paz. De ahí el secreto de los arcabuceros y el «achaque».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>da la orden</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**.
+- *Reciben:* **[Andrea Doria](https://es.wikipedia.org/wiki/Andrea_Doria)**; **[Ferrante Gonzaga](https://es.wikipedia.org/wiki/Ferrante_I_Gonzaga)** («el señor Ferrando»), gobernador de Milán, y **Gómez Suárez de Figueroa**, embajador en Génova.
+- *A quienes hay que recoger:* **[María de Austria](https://es.wikipedia.org/wiki/Mar%C3%ADa_de_Austria_y_Portugal)** y **[Maximiliano](https://es.wikipedia.org/wiki/Maximiliano_II_de_Habsburgo)**, reyes de Bohemia.
+
+**Cómo se cifró.** *El signo es la consonante y el punto, la vocal.* Un punto encima añade una *a*; debajo, una *e*; a la derecha, una *i*. Sin punto, el signo vale la letra sola. Cinco signos cambian de valor según lleven vocal o no. Unas pocas palabras tienen signo propio, como «para».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «algun achaque para ronper»](docs/img/1551_ejemplo.jpg)
+
+*«Algun achaque para ronper»: en «ha» el punto va encima; en «que» y «pe», debajo. «Para» es una palabra entera. Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3572428).*
+
+> **No somos los primeros en leerla.** La descifraron George Lasry y Carlos Köpte en 2023. Aquí se volvió a leer solo con la cifra, antes de saberlo. El año lo propone el archivo.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.es.md#qué-dice)** · [Ver la clave](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5941)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1555-savoya"></a>
+
+### 1555, Londres · «Dejar la amistad» de Granvelle
+
+**Antonio Maria di Savoia, en Londres** → **Antoine Perrenot de Granvelle**  
+*Londres, 11 de enero de 1555. MSS/20214/58.*
+
+El embajador del duque de Ferrara en Londres escribe a Granvela, obispo de Arras y ministro de Carlos V. En cifra le avisa de que un señor que se marcha ese mismo día ha hecho lo posible para que el duque de Saboya rompa con él.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «ha lasare l'amititia … a me hieri sera»](docs/img/1555_savoya.jpg)](https://github.com/coforfe/carta-savoia-1555/blob/main/README.es.md#lectura)
+
+*«Ha lasare l'amititia», que deje la amistad; y «a me hieri sera», a mí ayer por la noche. Las rayas rojas son signos que no valen nada. Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=314d610a-37b4-4537-b7a3-0aa2254cefb2&page=2).*
+
+**Por qué se escribió.** Manuel Filiberto de Saboya había perdido casi todas sus tierras, ocupadas por Francia, y servía a Carlos V. Tenerlo de amigo o de enemigo importaba mucho a Granvela. En la parte en claro, el duque dice en público que quien quiera ser amigo suyo lo será también del obispo.
+
+**Qué preocupaba.** Quién hablaba mal de Granvela y a quién. El embajador solo se lo cuenta a él, y promete preguntar qué respondió el duque.
+
+**Quién es quién**
+
+
+- *Escribe:* **Antonio Maria di Savoia**, embajador de Ferrara.
+- *Recibe:* **[Antonio Perrenot de Granvela](https://es.wikipedia.org/wiki/Antonio_Perrenot_de_Granvela)**, obispo de Arras.
+- *Se menciona a:* **[Manuel Filiberto](https://es.wikipedia.org/wiki/Manuel_Filiberto_de_Saboya)**, duque de Saboya, y **«monsr di Hisse»**, que no sabemos quién es.
+
+**Cómo se cifró.** *Letras con repuesto, nombres en clave y signos vacíos.* La *a* y la *e* tienen dos signos. Algunos nombres van con un número partido, como 2/4, «duque de Saboya». Y los signos con un arquito encima no valen nada: hay doce en seis renglones.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «l'amititia»](docs/img/1555_savoya_ejemplo.jpg)
+
+*«L'amititia», la amistad. La *t* es el mismo signo las dos veces; el último, con un arquito, es nulo. Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=314d610a-37b4-4537-b7a3-0aa2254cefb2&page=2).*
+
+> **La palabra que cambia todo.** Hasta ahora se había leído «la militia», la milicia. La cifra dice, letra a letra, «l'amititia», la amistad. La clave sale de poner la cifra al lado del descifrado que un secretario escribió encima.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-savoia-1555/blob/main/README.es.md#lectura)** · [Ver la clave](https://github.com/coforfe/carta-savoia-1555/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-savoia-1555/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/savoia1555) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5639)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1555-flota"></a>
+
+### 1555, Sevilla · El oro de la flota de Tierra Firme
+
+**Los oficiales de la Casa de la Contratación de Sevilla** → **El rey**  
+*Sevilla y Valladolid, enero a marzo de 1555. Archivo General de Indias, INDIFERENTE,737,N.171.*
+
+Empieza a llegar a España la flota del oro y la plata de Panamá y Perú, y es un desastre: dos naos perdidas en alta mar, otra encallada con más de ciento cincuenta ahogados, tres sin noticias y cinco en Portugal. Cuatro cartas en cifra cuentan al rey qué se ha salvado, en qué se va a gastar y cuánto traían los pasajeros.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «venian en la nao capitana que dio al traves entre tarifa y begel»](docs/img/1555_flota.jpg)](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/lectura_tierra_firme.md)
+
+*El dinero que «venian en la nao capitana que dio al traves entre tarifa y begel». Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401).*
+
+**Por qué se escribió.** El rey debía mucho a los banqueros alemanes y flamencos y les pagaba con esa plata. La de esta flota ya estaba gastada antes de llegar: 100.000 ducados eran para los Fúcares y 400.000 para los Schetz.
+
+**Qué preocupaba.** De 325.000 pesos del rey, solo 150.000 estaban a salvo. Y otra cosa delicada: la Corona retenía el oro de los particulares. Los que habían llegado a Portugal se enteraron y se quedaron allí.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe las cartas (inferido)</sub></td>
+</tr>
+</table>
+
+- *Escriben:* Los oficiales de la Casa de la Contratación de Sevilla y, desde Valladolid, **[Juan Vázquez de Molina](https://es.wikipedia.org/wiki/Juan_V%C3%A1zquez_de_Molina)**, secretario del rey.
+- *Recibe:* «V. M.», creemos que **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**, que estaba en Bruselas (inferido).
+- *Se menciona a:* **Cosme Rodríguez Farfán**, capitán de la flota; **Francisco Tello**, tesorero de la Casa, y los **[Fúcares](https://es.wikipedia.org/wiki/Familia_F%C3%BAcar)**, banqueros de Augsburgo.
+
+**Cómo se cifró.** *Un punto encima o debajo para la vocal.* Cada signo es una letra o dos consonantes seguidas, como *tr* o *fr*. Un punto encima añade *a*; debajo, *e*. Dos puntos encima anulan el signo: ese era el truco que hacía parecer equivocada la clave.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «la nao capitana»](docs/img/1555_flota_ejemplo.jpg)
+
+*«La nao capitana»: el punto de encima añade la *a* en «la», «na», «ca» y «ta». Dibujo nuestro, no una foto: cada signo va con el carácter que le damos en la copia, que recuerda su forma. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401).*
+
+> **La clave no es nuestra.** La sacó WAINUT de otra carta del mismo expediente, pero en estas no funcionaba. Faltaba ver que un signo con dos puntos encima no vale nada. Una carta se comprobó con su borrador en claro. Quedan unas veinte palabras dudosas.
+
+➜ **[Leer la carta](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/lectura_tierra_firme.md)** · [Ver la clave](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sosa1554/letters2-5) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5486)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1571"></a>
+
+### 1571, Génova · Tratos de Francia en Savona
+
+**Miguel de Oviedo, secretario de la embajada en Génova** → **Felipe II**  
+*Génova, 2 de junio de 1571. Archivo General de Simancas, EST,LEG,1401,225.*
+
+Cuatro meses antes de Lepanto, el secretario de la embajada española en Génova avisa a Felipe II de dos cosas: gente al servicio de Francia anda en tratos en Savona, y un genovés habla de acuerdos secretos entre el rey de Francia y el duque de Florencia.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «hale ha avisado que entre el [rey de Francia] y el [duque de Florencia] ay tratos secretos»](docs/img/1571.jpg)](https://github.com/coforfe/carta-oviedo-1571/blob/main/lectura_carta_1571_oviedo.md)
+
+*El aviso de un genovés recién venido de Francia: que entre el rey de Francia y el duque de Florencia «ay tratos secretos». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552745).*
+
+**Por qué se escribió.** Génova era una república aliada de España, y por su costa pasaban las tropas y el dinero hacia Milán. El embajador estaba enfermo y el secretario llevaba los asuntos.
+
+**Qué preocupaba.** Un movimiento francés en Savona, y de quién fiarse: el informador es «hombre de ruynes intenciones», y Oviedo aconseja cautela. También la propia cifra estaba bajo sospecha: una semana después, el embajador en Francia pidió darla «por condenada perpetuamente».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Miguel de Oviedo**, secretario de la embajada en Génova.
+- *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
+- *Se menciona a:* **[Ludovico Birago](https://it.wikipedia.org/wiki/Ludovico_Birago)** (en italiano), gobernador de Saluzzo por Francia; **[Carlos IX](https://es.wikipedia.org/wiki/Carlos_IX_de_Francia)**, rey de Francia; **[Cosme I de Médici](https://es.wikipedia.org/wiki/Cosme_I_de_M%C3%A9dici)**, duque de Florencia, y **«el Gregueto»**, el hermano del informador.
+
+**Cómo se cifró.** *Números en orden alfabético, con una marca para la vocal.* Los números son las consonantes en orden: 8 *l*, 10 *n*, 13 *r*, 14 *s*. Una marca pequeña da la vocal. El orden se descubrió por el 12, que solo lleva dos marcas: es lo que hace la *q*, que en castellano solo va en «que» y «qui».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «ay tratos secretos»](docs/img/1571_ejemplo.jpg)
+
+*«Ay tratos secretos». El 14 sin marca es *s*; con un rasgo debajo, «se». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552745).*
+
+> **La clave salió solo de contar los signos.** Después apareció el descifrado de la época de otra carta de Oviedo con la misma cifra, y la confirmó. Creemos que es la cifra general de Felipe II (inferido).
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-oviedo-1571/blob/main/lectura_carta_1571_oviedo.md)** · [Ver la clave](https://github.com/coforfe/carta-oviedo-1571/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-oviedo-1571/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/oviedo1571) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5468)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1572-doria"></a>
+
+### 1572, Génova · Que nadie nombre al rey de España
+
+**Juan Andrea Doria** → **Felipe II**  
+*Génova, 3 de enero de 1572. Archivo General de Simancas, EST,LEG,1402,259.*
+
+Tres meses después de Lepanto, el almirante Juan Andrea Doria cuenta a Felipe II que un pariente suyo, Julio Centurión, ha llegado a Génova de parte de Francia. Doria y el embajador español trabajan para que la República lo eche, pero sin que nadie nombre al rey de España.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «y tratandolo con mucho recato»](docs/img/1572_doria.jpg)](https://github.com/coforfe/carta-doria-1572/blob/main/lectura_carta_1572_doria.md)
+
+*«Y tratandolo con mucho recato»: así quiere Doria que se lleve el asunto. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4638894).*
+
+**Por qué se escribió.** Génova era independiente y aliada de España; el propio Doria servía al rey con sus galeras. Centurión traía además un ofrecimiento para él, y Doria se lo contó al rey: «de franceses se puede fiar poco o nada».
+
+**Qué preocupaba.** Que Centurión siguiera hablando con unos y con otros en la ciudad. Y que, si se notaba la mano de España, Francia pudiera quejarse. Por eso Doria actúa como un «ciudadano» más. En agosto, según la ficha de otra carta, Centurión había sido expulsado.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Juan Andrea Doria](https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria)**, almirante genovés al servicio de Felipe II.
+- *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
+- *Se menciona a:* **Sancho de Padilla**, embajador de España en Génova, y **Julio Centurión**, primo hermano de la madre de Doria.
+
+**Cómo se cifró.** *Palabras en claro y en cifra, en la misma frase.* Los números van en orden alfabético, 5 *b*, 6 *c*, 7 *d*, y la marca da la vocal. Las palabras enteras tienen números altos, también por orden: de 39, «embaxador», a 87, «Vuestra Majestad». Doria deja palabras en claro entre la cifra, y por ahí se entró: daban el tema. Un signo, la «N», borra el que tiene delante.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «mucho recato»](docs/img/1572_doria_ejemplo.jpg)
+
+*«Mucho recato»: 16 con un punto encima es «re»; 6 con un punto debajo, «ca». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4638894).*
+
+> **Se leyó sin descifrado, y luego apareció uno que lo confirma:** otra carta de Doria, de diciembre de 1571, con la misma cifra y el texto escrito encima. Queda sin nombre seguro el 75; creemos que es el rey de Francia.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-doria-1572/blob/main/lectura_carta_1572_doria.md)** · [Ver la clave](https://github.com/coforfe/carta-doria-1572/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-doria-1572/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/doria1572) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5458)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -485,6 +784,93 @@ Los enviados de Felipe II han salido por fin de Génova y se han llevado al lega
 
 ---
 
+<a id="carta-1576"></a>
+
+### 1576, Génova · Finale no quiere a su marqués
+
+**Pedro de Mendoza, embajador en Génova** → **Felipe II**  
+*Génova, 30 de diciembre de 1576. Archivo General de Simancas, EST,LEG,1408,159.*
+
+El embajador en Génova avisa a Felipe II de lo que pasa en Finale, un marquesado pequeño de la costa. Los vecinos sospechan que se lo van a devolver a su marqués y no lo quieren. Hay quien los anima a ponerse bajo el amparo del rey de España.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «haran qualquier resolucion por librarse del»](docs/img/1576.jpg)](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)
+
+*Lo que harían los vecinos de Finale antes de volver con su marqués: «haran qualquier resolucion por librarse del». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3580524).*
+
+**Por qué se escribió.** Finale era un feudo del Imperio entre Génova y Milán. Los vecinos se habían rebelado, el gobernador español de Milán lo ocupó en 1571 y desde 1573 lo llevaban comisarios del emperador. Para España era una salida al mar.
+
+**Qué preocupaba.** Que otro se metiera en Finale. Mendoza ya ha escrito al embajador en la corte del emperador para que no lo entreguen sin avisar al rey. España acabó comprando el marquesado en 1598.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Pedro de Mendoza**, embajador en Génova.
+- *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
+- *Se menciona a:* El marqués de Finale, **[Alfonso II del Carretto](https://www.treccani.it/enciclopedia/del-carretto-alfonso-marchese-del-finale_%28Dizionario-Biografico%29/)** (en italiano); el regente **[Danese Filiodone](https://dbe.rah.es/biografias/29280/daniel-filidon)**, que manda la noticia; el **marqués de Almazán**, embajador en la corte imperial, y el emperador, entonces **[Rodolfo II](https://es.wikipedia.org/wiki/Rodolfo_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**.
+
+**Cómo se cifró.** *Consonante más marca.* Cada signo es una consonante, y la marca que lleva pegada dice la vocal. Sin marca vale la letra sola. Una tilde encima mete una *r*: de «ba» hace «bra». Una raya inclinada anula el signo. Unas pocas palabras, como «servicio», tienen signo propio.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «por librarse del»](docs/img/1576_ejemplo.jpg)
+
+*«Por librarse del»: el signo con la tilde encima es «bra». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3580524).*
+
+> **La clave se sacó solo de la cifra, y luego vimos que ya la teníamos:** es la de la carta del duque de Gandía de 1575. Una palabra, «emperador», está deducida por el sentido y por el orden de la tabla.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5951)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1578"></a>
+
+### 1578, enero · Que sean castigados los culpados
+
+**Felipe II** → **Juan Andrea Doria**  
+*12 de enero de 1578. Archivo General de Simancas, EST,LEG,1411,238.*
+
+Felipe II contesta a Juan Andrea Doria. Ya sabe que Génova tiene un nuevo dux y le ha dado la enhorabuena. Quiere que se castigue a los de la conjuración y que no haya en la ciudad embajadores de otros príncipes. Al final habla de galeras y de dinero para su hermano.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «para que sean castigados los culpados … convinieren con los dessa republica»](docs/img/1578.jpg)](https://github.com/coforfe/carta-doria-1578/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)
+
+*«Para que sean castigados los culpados», y los oficios que «convinieren con los dessa republica». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583832).*
+
+**Por qué se escribió.** Génova acababa de pasar por una guerra entre nobles viejos y nuevos, y en diciembre de 1576 se descubrió la conjura de Bartolomeo Coronata. Una sentencia dejó a los presos en libertad vigilada. Creemos que el rey se refiere a esta (inferido).
+
+**Qué preocupaba.** La «quietud» de una república de la que dependían sus galeras y su dinero. También un incidente en Portoferraio, en la isla de Elba, entre la infantería española y la gente del lugar; no hemos encontrado qué pasó.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>escribe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>«mi hermano», a quien va el dinero</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
+- *Recibe:* **[Juan Andrea Doria](https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria)**, que le alquilaba sus galeras.
+- *Se menciona a:* **[Don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**, «mi hermano» (inferido), y **Andrea Lercaro**, que informó de lo de Portoferraio.
+
+**Cómo se cifró.** *Sílabas de tres piezas.* El número da la consonante; la marca de detrás, la vocal, y el rasgo de encima, la consonante que cierra la sílaba. Así, 6 con *o* es «do», y con una raya encima, «dos». Algunas palabras tienen nombre propio en la tabla: `Zom` es «para» y `Zum`, «para que».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «castigados los culpados»](docs/img/1578_ejemplo.jpg)
+
+*«Castigados los culpados»: la raya de encima añade una *s*, y el rasgo inclinado, una *l*. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583832).*
+
+> **La clave es de Brice Dudout,** que la sacó de cartas de 1577 con su descifrado de la época. El catálogo la llama minuta, pero está firmada «Yo el Rey» y dice «Duplicada».
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-doria-1578/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/carta-doria-1578/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-doria-1578/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5930)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
 <a id="carta-1580-farnesio"></a>
 
 ### 1580, Mons · Que no lo dejen de día ni de noche
@@ -567,6 +953,268 @@ Felipe II acaba de hacerse con Portugal. Desde Roma, su enviado le cuenta lo que
 *Segundo renglón de la cifra: «tratamiento del legado, sino toda satisfación». En rojo, lo que da la clave. El 76 con cruz es la palabra entera «satisfación». Foto: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; recortada y con los valores añadidos.*
 
 ➜ **[Leer la carta](https://github.com/coforfe/carta-roma-1580/blob/main/lectura_carta_1580.md)** · [Ver la clave](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-roma-1580/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Solución en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4779)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1581-sfondrato"></a>
+
+### 1581, Turín y Milán · Pagar a un jefe hugonote
+
+**El barón Sfondrato** ↔ **Sancho de Padilla, gobernador de Milán**  
+*Turín, 14 de agosto de 1581, y la respuesta de Milán. Archivo General de Simancas, EST,LEG,1414,101.*
+
+El enviado de Felipe II en Turín cuenta al gobernador de Milán una charla con el duque de Saboya: pagar sesenta mil escudos a Lesdiguières, un jefe protestante, para que los franceses sigan ocupados en su casa y no entren en Italia. El gobernador contesta con mucha cautela y lo manda todo al rey.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «60 mil escudos tendria viva la guerra en Francia»](docs/img/1581_sfondrato.jpg)](https://github.com/coforfe/carta-sfondrato-1581/blob/main/lectura_cartas_1581.md)
+
+*La propuesta: por «60 mil escudos tendria viva la geurra en Francia» diez meses. «Geurra» está así en la cifra. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891).*
+
+**Por qué se escribió.** Francia salía de otra guerra de religión. El duque de Mayenne tenía tropas en el Delfinado, junto a Saboya, y en Turín y Milán temían que cruzaran los Alpes cuando acabaran allí.
+
+**Qué preocupaba.** Un rey católico pagando a un protestante. Sfondrato avisa de que lo propone por «la honra de Dios, aunque tuviese alguna apariencia del contrario». El gobernador sospecha que el negocio le conviene sobre todo al duque.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_(1562-1630).jpg"><img src="docs/img/retratos/1605_carlos_manuel_i.jpg" width="110" alt="Retrato de Carlos Manuel I"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_Manuel_I_de_Saboya">Carlos Manuel I</a></b><br>duque de Saboya, que propone el pago</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg"><img src="docs/img/retratos/1575_paris_duque_de_alencon.jpg" width="110" alt="Retrato de El duque de Alençon"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_Anjou">El duque de Alençon</a></b><br>«Lansón»</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>a quien se manda la copia</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **El barón Sfondrato**, enviado de Felipe II en Turín.
+- *Contesta:* **Sancho de Guevara y Padilla**, gobernador de Milán.
+- *Se menciona a:* **[Carlos Manuel I](https://es.wikipedia.org/wiki/Carlos_Manuel_I_de_Saboya)**, duque de Saboya; **[Lesdiguières](https://es.wikipedia.org/wiki/Fran%C3%A7ois_de_Bonne)**, «la Degiera»; el **[duque de Mayenne](https://en.wikipedia.org/wiki/Charles,_Duke_of_Mayenne)** (en inglés), «Umena», y el **[duque de Alençon](https://es.wikipedia.org/wiki/Francisco_de_Anjou)**, «Lansón».
+
+**Cómo se cifró.** *Sílabas de tres piezas y palabras en orden alfabético.* Es la misma construcción que la carta de 1578: número, vocal detrás y consonante final encima. Las palabras en clave van por orden alfabético, y eso ayuda a elegir cuando dos caben por el sentido. Un «2» pequeño encima anula el signo.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «viva la guerra en Francia»](docs/img/1581_sfondrato_ejemplo.jpg)
+
+*«Viva la guerra en Francia»: los dos puntos encima del 22 doblan la *r*, y `pel` es «Francia». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891).*
+
+> **La tabla es de Brice Dudout,** la de la embajada de Génova de 1577. Aquí se le añaden palabras y una regla: las que tienen signo propio van en orden alfabético. No sabemos qué contestó Felipe II.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-sfondrato-1581/blob/main/lectura_cartas_1581.md)** · [Ver la clave](https://github.com/coforfe/carta-sfondrato-1581/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-sfondrato-1581/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580/idiaquez1577/sfondrato1581) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5492)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1581-doria"></a>
+
+### 1581, octubre · Veinte mil ducados al mes
+
+**Juan Andrea Doria** → **Felipe II**  
+*6 de octubre de 1581. Archivo General de Simancas, EST,LEG,1415,75-77.*
+
+Un francés se presenta a Juan Andrea Doria con una oferta: si el rey católico paga veinte mil ducados al mes durante tres años, los jefes protestantes se levantarán contra el rey de Francia en todo el reino. Uno de ellos es el futuro Enrique IV.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «pagar 20 mil ducados al mes y de 4 en 4 meses … moverian guerra al rey de Francia»](docs/img/1581_doria.jpg)](https://github.com/coforfe/carta-doria-1581/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)
+
+*El precio y el servicio: «pagar 20 mil ducados al mes, y de 4 en 4 meses», y «mouerian guerra al rey de Francia». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644398).*
+
+**Por qué se escribió.** Entre Francia y España había paz, pero el hermano del rey de Francia peleaba en Flandes contra Felipe II. Dos meses antes, el enviado en Turín ya había propuesto pagar a otro jefe protestante. Los franceses pedían además que se soltara a dos presos, Turena y La Noue.
+
+**Qué preocupaba.** Si era una trampa, y cuánto comprometía al rey. Doria dice que no cree que quiera meterse en eso, pero no cierra la puerta: les da una cifra para escribirse y aconseja no dar dinero «a hombres tales» antes de ver obras.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Retrato de Enrique III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_III_de_Francia">Enrique III</a></b><br>el rey de Francia contra quien se ofrecen</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Juan Andrea Doria](https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria)**.
+- *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
+- *Los que se ofrecen:* El príncipe de Navarra, futuro **[Enrique IV](https://es.wikipedia.org/wiki/Enrique_IV_de_Francia)**, y el **[príncipe de Condé](https://es.wikipedia.org/wiki/Enrique_I_de_Borb%C3%B3n-Cond%C3%A9)**.
+- *Los presos:* El vizconde de **[Turena](https://es.wikipedia.org/wiki/Enrique_de_la_Tour_d%27Auvergne)** y **[François de La Noue](https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_la_Noue)** (en inglés), «el de la Nua» (identificación nuestra).
+
+**Cómo se cifró.** *Sílabas de tres piezas, letras sueltas y palabras.* La misma tabla de 1577 que usan las cartas de 1578 y de Sfondrato. El número da la consonante; la marca, la vocal, y el rasgo de encima, el final. Palabras como «guerra», `til`, o «Francia», `pel`, tienen signo propio. Las cantidades se dejan en cifras corrientes.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «pagar 20 mil ducados al mes»](docs/img/1581_doria_ejemplo.jpg)
+
+*«Pagar 20 mil ducados al mes»: el 20 primero es la sílaba «pa»; el segundo, el número veinte. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644398).*
+
+> **La clave es de Brice Dudout;** aquí se le añaden tres palabras. Se leyó el duplicado en cifra y después se comparó con la copia descifrada de la época: coincide el 96 % de las palabras. No hemos buscado la respuesta del rey.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-doria-1581/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/carta-doria-1581/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-doria-1581/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5936)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1585-olivares"></a>
+
+### 1585, Roma · El humor de los dos hermanos
+
+**El conde de Olivares, embajador en Roma** → **Juan de Idiáquez y un príncipe, seguramente el gran duque de Toscana**  
+*Roma, 10 y 17 de mayo de 1585. Archivo General de Simancas, EST,LEG,1418,81 y 82.*
+
+El embajador en Roma, recién elegido el papa Sixto V, escribe dos cartas en cifra. Una da explicaciones a un príncipe: por qué no se contó con «el Cardenal» para juntar los votos. En la otra se queja a Madrid de lo que cuesta tratar a los dos hermanos, y de que del que está en Roma no se puede fiar.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «en templar el humor de ambos hermanos»](docs/img/1585_olivares.jpg)](https://github.com/coforfe/carta-olivares-1585/blob/main/resultados/lectura_v2.md)
+
+*El trabajo que cuesta «templar el humor de ambos hermanos». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3582744).*
+
+**Por qué se escribió.** Gregorio XIII había muerto en abril de 1585, y en el cónclave mandaba uno de los dos bandos el cardenal Fernando de Médici. Su hermano Francisco era el gran duque de Toscana, y los dos se llevaban mal. Que las cartas hablen de ellos es inferido: solo dicen «el gran Duque» y «el Cardenal».
+
+**Qué preocupaba.** No ofender al gran duque. Olivares le dice de parte del rey que no fue por falta de confianza, sino por la rivalidad del cardenal con otros, que habría hecho desconfiar a algunos.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>el rey a quien sirve Olivares</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Enrique de Guzmán](https://es.wikipedia.org/wiki/Enrique_de_Guzm%C3%A1n)**, conde de Olivares, embajador en Roma.
+- *Reciben:* **[Juan de Idiáquez](https://es.wikipedia.org/wiki/Juan_de_Idi%C3%A1quez_y_Olaz%C3%A1bal)**, secretario de Felipe II, y «Vuestra Serenidad», con mucha probabilidad **[Francisco I de Médici](https://es.wikipedia.org/wiki/Francisco_I_de_M%C3%A9dici)**, gran duque de Toscana.
+- *Se menciona a:* «El Cardenal», **[Fernando de Médici](https://es.wikipedia.org/wiki/Fernando_I_de_M%C3%A9dici)** (inferido), y el papa nuevo, **[Sixto V](https://es.wikipedia.org/wiki/Sixto_V)**.
+
+**Cómo se cifró.** *Número, vocal y remate.* El número da la consonante; la marca de la derecha, la vocal, y otra encima o debajo cierra la sílaba. Así, 1 es *b*; con un punto, «bo»; con un ángulo encima, «bos». Una letra suelta vale la anterior del abecedario: *e* es *d*. Las palabras corrientes tienen un grupo de letras propio.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «ambos hermanos»](docs/img/1585_olivares_ejemplo.jpg)
+
+*«Ambos hermanos»: el rasgo de debajo del 8 añade la *m*; el ángulo de encima, la *s*. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3582744).*
+
+> **La clave no es nuestra:** es la cifra general de 1582, reconstruida por tttzqw y completada por Brice Dudout. El 83 % de las palabras son seguras; el resto lleva alguna letra dudosa o suplida.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-olivares-1585/blob/main/resultados/lectura_v2.md)** · [Ver la clave](https://github.com/coforfe/carta-olivares-1585/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-olivares-1585/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5948)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1585-doria"></a>
+
+### 1585, Loano · Sería la perdición de la República
+
+**Juan Andrea Doria** → **Felipe II**  
+*Loano, 21 de diciembre de 1585. Archivo General de Simancas, EST,LEG,1418,77.*
+
+Juan Andrea Doria, general de la mar, escribe a Felipe II desde su casa de Loano, cerca de Génova. El Papa quiere mandar un prelado a Génova con la excusa de la Inquisición, y Doria promete estorbarlo. Además se confirma que el Turco prepara una gran armada, y la del rey no está para combatir.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «seria la perdicion de la República»](docs/img/1585_doria.jpg)](https://github.com/coforfe/carta-doria-1585/blob/main/lectura_doria_1585.md)
+
+*Lo que pasaría si el Papa mandara un prelado a Génova: «seria la perdicion de la República». Debajo: «demas que no conuiene al servicio de V. Majestad». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3582510).*
+
+**Por qué se escribió.** El aviso del prelado venía del conde de Olivares, embajador en Roma, que se olía un nuncio. Doria no quería en Génova, aliada de España, a un enviado del Papa con poder propio.
+
+**Qué preocupaba.** Dos cosas: «sería la perdición de la República», y no había dinero ni para la galera Real. Doria pide poder usar las galeazas de Nápoles, pero no sabe qué hará el virrey «sin orden precisa». La armada turca no llegó a salir.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Juan Andrea Doria](https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria)**, capitán general de la mar.
+- *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**, «en manos de don Juan de Idiáquez».
+- *Se menciona a:* El conde de Olivares, **[Enrique de Guzmán](https://es.wikipedia.org/wiki/Enrique_de_Guzm%C3%A1n)**; **Pedro de Mendoza**, embajador en Génova; **[Sixto V](https://es.wikipedia.org/wiki/Sixto_V)**, y el virrey de Nápoles, el **[primer duque de Osuna](https://es.wikipedia.org/wiki/Pedro_T%C3%A9llez-Gir%C3%B3n_y_de_la_Cueva)**.
+
+**Cómo se cifró.** *Sílabas con marca y una lista de palabras en orden.* La sílaba se escribe con un número, una marca para la vocal y otra para el final. Las palabras en clave van en orden alfabético, y eso permitió una prueba bonita: se predijo antes de leer las páginas apartadas, y se cumplió en el 94 % de las parejas.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «perdicion de la República»](docs/img/1585_doria_ejemplo.jpg)
+
+*«Perdicion de la República»: `Vel` vale la palabra entera. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3582510).*
+
+> **La clave no es nuestra:** es la misma cifra general de 1582 que la carta de Olivares, por tttzqw y Brice Dudout. Aquí se le añaden palabras, comprobadas por el orden alfabético. Una sigue sin leerse.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-doria-1585/blob/main/lectura_doria_1585.md)** · [Ver la clave](https://github.com/coforfe/carta-doria-1585/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-doria-1585/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sfondrati1583/doria1585) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5498)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1587"></a>
+
+### 1587, Génova · Entreteniendo con palabras
+
+**Pedro de Mendoza, embajador en Génova** → **Felipe II**  
+*Génova, 21 de junio de 1587. Archivo General de Simancas, EST,LEG,1419,5 y 7.*
+
+Un año antes de la Armada, el embajador en Génova manda a Felipe II las noticias que llegan de Londres. Inglaterra busca una liga con Francia y los príncipes alemanes, falta trigo y la reina ha subido los impuestos. Y habla de paz, dicen, solo para ganar tiempo.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «para yrnos entreteniendo con palabras … ta tener a puncto su gente y armada»](docs/img/1587.jpg)](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)
+
+*Por qué negocia la reina de Inglaterra: «para yrnos entreteniendo con palabras hasta tener a puncto su gente y armada». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3665845).*
+
+**Por qué se escribió.** María Estuardo había sido ejecutada en febrero. Un comerciante, Andrea de Loo, llevaba recados de paz entre Isabel I y el duque de Parma, que gobernaba los Países Bajos en nombre de Felipe II.
+
+**Qué preocupaba.** Si la paz iba en serio. Estas noticias dicen que no; un historiador del siglo XIX, Motley, defendió que la reina negociaba de buena fe. El embajador avisa también de una conjura en Aviñón, y de los nuevos senadores de Génova opina que «mejor paño había».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Pedro de Mendoza**, embajador en Génova.
+- *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
+- *Se menciona a:* **[Isabel I](https://es.wikipedia.org/wiki/Isabel_I_de_Inglaterra)**; el duque de Parma, **[Alejandro Farnesio](https://es.wikipedia.org/wiki/Alejandro_Farnesio)**; el intermediario **Andrea de Loo**; el canciller **[Thomas Bromley](https://en.wikipedia.org/wiki/Thomas_Bromley)** (en inglés), que acababa de morir, y el **[duque de Épernon](https://es.wikipedia.org/wiki/Jean_Louis_de_Nogaret_de_La_Valette)**, gobernador de Provenza.
+
+**Cómo se cifró.** *Número, vocal y remate, con palabras propias.* Es la cifra de las cartas de 1585: 10 con una raya es «la»; con *e*, «le»; con una cruz, «li»; con un punto, «lo». Una segunda marca añade la consonante final. Las palabras corrientes, como «para» o «gente», tienen un grupo de letras.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «con palabras»](docs/img/1587_ejemplo.jpg)
+
+*«Con palabras»: el 9 con un punto y un rasgo encima es «con»; el 24 con un ángulo, «bras». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3665845).*
+
+> **La clave es la cifra general de 1582,** de tttzqw, con palabras añadidas. Se han leído los dos ejemplares que se mandaron, y las palabras seguras son el 96 y el 97 %.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5944)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1588"></a>
+
+### 1588, Loano · Tomar Bugía antes que Argel
+
+**Juan Andrea Doria** → **Francisco de Idiáquez**  
+*Loano, 31 de diciembre de 1588. Archivo General de Simancas, EST,LEG,1420,213.*
+
+Un corsario, Julio de Juan, se ofrece a tomar Bugía, en la costa de Argelia. La corte pregunta a Juan Andrea Doria, que contesta en seis renglones: solo vale la pena si el rey piensa ir después a por Argel. Si no, la armada turca la recuperaría.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «en tomar a bugia lo tengu por muy … no se podria defender»](docs/img/1588.jpg)](https://github.com/coforfe/carta-doria-1588/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)
+
+*Doria sobre Bugía: «en tomar a bugia lo tengu por muy» necesario, pero sola «no se podria defender». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3554365).*
+
+**Por qué se escribió.** Bugía, hoy Bejaïa, había sido plaza española desde 1510 hasta que Argel la tomó en 1555. La armada enviada contra Inglaterra acababa de volver deshecha.
+
+**Qué preocupaba.** No gastar hombres en una plaza que no se podría mantener. No sabemos si se pensaba de verdad en Argel ni si hubo respuesta.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>el rey que tendría que decidir</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Juan Andrea Doria](https://es.wikipedia.org/wiki/Giovanni_Andrea_Doria)**.
+- *Recibe:* **Francisco de Idiáquez**, secretario de Italia en el Consejo de Estado.
+- *El que se ofrece:* **Julio de Juan**, corsario. No sabemos más de él.
+
+**Cómo se cifró.** *Sílabas en filas de cinco.* Cada número es una sílaba, y van de cinco en cinco: 10, 11, 12, 13 y 14 son «ta, te, ti, to, tu». Una marca añade una consonante. Las palabras más usadas tienen un grupo de letras, como `quen`, «muy».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «no se podria defender»](docs/img/1588_ejemplo.jpg)
+
+*«No se podria defender»: 39 es «de», y con una marca detrás, «der». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3554365).*
+
+> **Con la tabla ya publicada se leen 34 de las 47 palabras;** las otras 13 se deducen del sentido y de una regla: las palabras en clave van en orden alfabético. Los descifrados de la época de otras cartas han dado además 24 palabras nuevas.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-doria-1588/blob/main/README.es.md#qué-dice-en-español-y-en-inglés)** · [Ver la clave](https://github.com/coforfe/carta-doria-1588/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/carta-doria-1588/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5938)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -846,6 +1494,49 @@ Un francés recién llegado de Constantinopla organiza en Ancona barcas y correo
 
 ---
 
+<a id="carta-1633"></a>
+
+### 1633, Turín · El rey de Francia piensa ir a Lyon
+
+**Autor desconocido, desde Turín** → **La embajada de España en Génova (por el archivo)**  
+*Turín, 1633, según el archivo; la hoja no lleva fecha. Archivo General de Simancas, EST,LEG,3591,181,2 y 183.*
+
+Un trozo de una carta llegada de Turín, ocho renglones en cifra, guardado entre los papeles del embajador de España en Génova. Cuenta que el rey de Francia ha escrito a «Madama» que piensa ir pronto a Lyon, y que los franceses lo pregonan aunque no sea seguro.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «el rey de Francia … con la venida del señor cardenal»](docs/img/1633.jpg)](https://github.com/coforfe/carta-turin-1633/blob/main/README.es.md#lo-que-dice)
+
+*Quién hace temblar a los aliados de Francia: con «la venida del señor Cardenal», aflojan. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6174713).*
+
+**Por qué se escribió.** En 1633 cruzaba Italia, camino de Flandes, el Cardenal-Infante don Fernando, hermano de Felipe IV, con tropas españolas. En Turín gobernaban los duques de Saboya, y la duquesa era hermana de Luis XIII de Francia.
+
+**Qué preocupaba.** De qué lado iba a quedar Italia. Si el rey de Francia se acercaba a Lyon, a un paso de los Alpes, sus aliados italianos se mantendrían firmes. Sin él, y con el cardenal en camino, flaqueaban.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>el rey cuya clave se usa</sub></td>
+</tr>
+</table>
+
+- *Escribe:* No lo sabemos. Solo queda este capítulo.
+- *Estaba entre los papeles de:* **[Francisco de Melo](https://es.wikipedia.org/wiki/Francisco_de_Melo)**, embajador en Génova.
+- *Se menciona a:* **[Luis XIII](https://es.wikipedia.org/wiki/Luis_XIII_de_Francia)**, rey de Francia; **[Madama](https://es.wikipedia.org/wiki/Cristina_de_Francia)**, creemos que Cristina de Francia, duquesa de Saboya (inferido), y el señor Cardenal, **[el Cardenal-Infante Fernando](https://es.wikipedia.org/wiki/Fernando_de_Austria_%28cardenal-infante%29)**.
+
+**Cómo se cifró.** *Sílabas cambiadas que conservan la vocal.* Cada sílaba se escribe con un grupo de dos o tres letras, y la vocal no cambia: «pan, pen, pin, pon» son «la, le, li, lo»; «xar, xer, xir, xor», «ta, te, ti, to». Algunas letras sueltas tienen un signo, y los nombres, un número: 113 es «rey de Francia».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «la venida»](docs/img/1633_ejemplo.jpg)
+
+*«La venida»: «pan» se lee «la»; «sel», «be», e «id», «ni». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6174713).*
+
+> **La clave es de Craig Vander Galien,** que la sacó de las cartas de Felipe IV al marqués de Santa Cruz, de 1634. Aquí se usa sin cambios, y eso muestra que ya servía en 1633, si la fecha del archivo es buena. Con la clave sola salen seguras 31 de las 59 palabras; las demás las da la copia en claro de la época.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-turin-1633/blob/main/README.es.md#lo-que-dice)** · [Ver la clave](https://github.com/coforfe/carta-turin-1633/blob/main/README.es.md#la-clave-y-cómo-se-aplicó) · [Estudio completo](https://github.com/coforfe/carta-turin-1633/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5956)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
 <a id="carta-1645"></a>
 
 ### 1645 · Un papel francés para el papa
@@ -887,6 +1578,48 @@ Felipe IV tiene en las manos un papel de un ministro francés capturado en Fland
 
 ---
 
+<a id="carta-1650-longone"></a>
+
+### 1650, Porto Longone · El sitio de Porto Longone
+
+**Don Juan José de Austria** → **Destinatario desconocido**  
+*Porto Longone, 27 de mayo de 1650. MSS/20212/37, carta 7.*
+
+Don Juan José de Austria, hijo de Felipe IV, acaba de desembarcar en la isla de Elba y empieza el sitio de Porto Longone. En claro cuenta que todo va bien. En cifra, lo que falta: infantería, marineros, dinero y pertrechos.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «a la poca infanteria que trae la armada de su guarnicion no se a tocado»](docs/img/1650_longone.jpg)](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.es.md#lectura-de-la-parte-cifrada)
+
+*Lo que no convenía que se supiera: «a la poca infanteria que trae la armada de su guarnicion no se a tocado». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=df2dc64c-53ea-4709-9d32-b21bcf776ea8&page=17).*
+
+**Por qué se escribió.** Francia había tomado Porto Longone y Piombino, en la costa de Toscana, en 1646. Recuperarlas era el encargo más urgente de don Juan, virrey de Sicilia. Sitiaba las dos plazas a la vez.
+
+**Qué preocupaba.** Que se supiera lo floja que iba la armada. Esperaba a la infantería de Milán y a las tropas ocupadas en Piombino, y pedía reclutas «con vivas instancias».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>escribe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Don Juan José de Austria](https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria)**.
+- *Recibe:* «V. E.». No sabemos quién era; la carta le llegó el 26 de junio.
+
+**Cómo se cifró.** *Sílabas disfrazadas y filas de cinco.* Se escriben sílabas, pero con otra consonante: «sa» es «pa», «xo» es «to». Si la vocal va delante, se lee al revés: «at» es «la», «er» es «de». Los números van de cinco en cinco: 90 a 94 son «ra, re, ri, ro, ru».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «de su guarnicion»](docs/img/1650_longone_ejemplo.jpg)
+
+*«De su guarnicion»: «er» se lee «de», y «up», «su». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=df2dc64c-53ea-4709-9d32-b21bcf776ea8&page=17).*
+
+> **Un secretario escribió en 1650 el descifrado encima de los renglones.** La clave se sacó de una página y se probó en la otra. De paso se vio que el secretario se equivocó en alguna palabra: puso «forma» donde la cifra dice «defensa».
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.es.md#lectura-de-la-parte-cifrada)** · [Ver la clave](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5629)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
 <a id="carta-1650"></a>
 
 ### 1650-1653 · La república de Cromwell, semana a semana
@@ -923,6 +1656,136 @@ El embajador de Felipe IV se ha quedado en la Inglaterra sin rey. Cada semana cu
 *Carta del 11 de noviembre de 1650, con la segunda tabla: «es que el Rey no ha salido de Escocia, según los…». En rojo, lo que da la clave, signo a signo. Foto: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; recortada y con los valores añadidos.*
 
 ➜ **[Leer las cartas](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.md)** · [Ver la clave](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Solución en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4794)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1652"></a>
+
+### 1652-1653, Madrid · El ministro escribe al virrey de Sicilia
+
+**Luis Méndez de Haro** → **El duque del Infantado**  
+*Madrid, 1652 y 1653; la principal, del 12 de diciembre de 1653. Archivo Histórico de la Nobleza, OSUNA,CT.17,D.1(1-36).*
+
+Luis de Haro, el hombre de confianza de Felipe IV, escribe al virrey de Sicilia. Los enemigos se acuartelan en el Rosellón y todo indica que volverán a cruzar los Pirineos para invadir Cataluña. Pide que las galeras de Sicilia estén allí a finales de marzo, y todo el grano que se pueda.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «los enemigos volviesen a pasar los montes con gran anticipacion»](docs/img/1652.jpg)](https://github.com/coforfe/cartas-haro-1652/blob/main/README.es.md#lectura)
+
+*Lo que temía Madrid: que «los enemigos volviesen a pasar los montes con gran anticipacion» a la primavera. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939370).*
+
+**Por qué se escribió.** España y Francia seguían en guerra, y Cataluña era el frente. Haro había sucedido a su tío, el conde-duque de Olivares, al lado del rey. Las galeras y el trigo de Sicilia eran parte de la defensa.
+
+**Qué preocupaba.** Llegar tarde. El rey repite una orden que ya había mandado el mes anterior y pide «un extraordinario esfuerzo». La carta se envió en tres originales, cifrados cada uno a su manera, por si alguno se perdía.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>el rey, en cuyo nombre escribe Haro</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Luis Méndez de Haro](https://es.wikipedia.org/wiki/Luis_de_Haro_y_Guzm%C3%A1n)**, ministro principal de Felipe IV.
+- *Recibe:* **[El duque del Infantado](https://es.wikipedia.org/wiki/Rodrigo_D%C3%ADaz_de_Vivar_Sandoval_Hurtado_de_Mendoza)**, virrey de Sicilia.
+- *El rey:* **[Felipe IV](https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a)**.
+
+**Cómo se cifró.** *Sílabas disfrazadas, filas de cinco y palabras.* Es la cifra de la carta de Porto Longone. Los números de tres cifras son palabras, por orden de su primera letra: de «armada», 122, a «quanto», 285. Los tres originales usan signos distintos para una misma palabra, y eso da el valor de varios sin necesidad del descifrado.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «montes con gran anticipacion»](docs/img/1652_ejemplo.jpg)
+
+*«Montes con gran anticipacion»: «sa» vale «pa», y «xi», «ti». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939370).*
+
+> **Es la misma clave que la carta de 1650 de don Juan José de Austria,** y se aplicó sin tocarla. Después apareció el descifrado de la época, suelto en el mismo expediente, y coincide. Queda un signo sin leer.
+
+➜ **[Leer la carta](https://github.com/coforfe/cartas-haro-1652/blob/main/README.es.md#lectura)** · [Ver la clave](https://github.com/coforfe/cartas-haro-1652/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/cartas-haro-1652/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5654)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1675-borja"></a>
+
+### 1675-1678, Madrid · Del tío al sobrino que gobierna Flandes
+
+**Francisco de Borja** → **El duque de Villahermosa**  
+*Madrid, febrero, julio y agosto de 1675 y junio de 1678. Mss/2414, Mss/2410 y Mss/2413.*
+
+Cuatro cartas largas de un tío a su sobrino, que gobierna los Países Bajos españoles, casi todas en números. Francisco de Borja le cuenta sin rodeos cómo se ven las cosas en Madrid: de quién fiarse, a quién hay que ir a ver para que mande dinero y a quién le van a echar la culpa de la paz.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «falta de medios … por desperdicios i mala»](docs/img/1675_borja.jpg)](https://github.com/coforfe/cartas-borja-1675/blob/main/README.es.md#lectura)
+
+*Por qué se pierden, según Borja: no por «falta de medios», sino «por desperdicios i mala» aplicación de ellos. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=308).*
+
+**Por qué se escribió.** España estaba en guerra con Francia al lado de Holanda y del Emperador. Mesina, en Sicilia, se había sublevado, y los franceses atacaban también Flandes y Cataluña. El duque de Villahermosa acababa de tomar el mando en Bruselas, y su antecesor no terminaba de irse: «mucho se le pegan las sabanas de esse govierno».
+
+**Qué preocupaba.** Que no había dinero, y que los aliados solo querían «chuparnos la poca sangre que nos queda». Borja lo dice claro: «no nos perdemos por falta de medios, sino por desperdicios». En 1678 se va a firmar en Nimega una paz que todos quieren «i ninguno apropiarsela».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>enviado a Mesina, según la primera carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Francisco de Borja**.
+- *Recibe:* **[El duque de Villahermosa](https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja)**, su sobrino.
+- *Se menciona a:* **[El conde de Monterrey](https://es.wikipedia.org/wiki/Juan_Domingo_de_Haro)**, el gobernador saliente; **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a)**; y **[don Juan José de Austria](https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria)**, «el señor don Juan».
+
+**Cómo se cifró.** *Filas de cinco, letras con repuesto y sílabas disfrazadas.* Cada consonante ocupa cinco números seguidos, con *a, e, i, o, u*: 41 es «de», 42 «di». Los números bajos son letras sueltas, y a partir del 115 son palabras. Hay además sílabas que engañan: «da» se lee «va»; «ta», «ña».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «por desperdicios»](docs/img/1675_borja_ejemplo.jpg)
+
+*«Por desperdicios»: la *s* del medio es un 10 y la del final, una *n*. Son la misma letra con dos signos. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=308).*
+
+> **Se lee con la misma clave que el papel del barón de Bergeyck,** de 1676. El 89 % de las palabras no tiene huecos. Casi todo lo demás son finales de renglón que tapa la encuadernación, suplidos por el sentido.
+
+➜ **[Leer la carta](https://github.com/coforfe/cartas-borja-1675/blob/main/README.es.md#lectura)** · [Ver la clave](https://github.com/coforfe/cartas-borja-1675/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/cartas-borja-1675/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5935) · [Aviso enviado (2)](https://github.com/dbourdeau/cyphersolver/issues/5929) · [Aviso enviado (3)](https://github.com/dbourdeau/cyphersolver/issues/5926) · [Aviso enviado (4)](https://github.com/dbourdeau/cyphersolver/issues/5924)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1675-mendieta"></a>
+
+### 1675, mayo y julio · El agente del duque en la corte
+
+**José de Mendieta** → **El duque de Villahermosa**  
+*Madrid, 8 de mayo y 4 de julio de 1675. Mss/2414, ff. 267-269 y 273-276.*
+
+El agente del duque de Villahermosa en Madrid le cuenta cómo va el dinero. En mayo, qué letras de cambio se han mandado a los aliados. En julio, que algunas han salido inciertas, y que hay que pagar a la vez a Flandes, a Cataluña, a Mesina, a la casa del rey y a los que defienden Orán.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «limiento de los 60 mil para el principe de orange»](docs/img/1675_mendieta.jpg)](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.es.md#lectura-de-la-cifra)
+
+*Las cuentas de la guerra: «[cump]limiento de los 60 mil para el principe de orange». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=270).*
+
+**Por qué se escribió.** España pagaba a sus aliados en la guerra contra Luis XIV: sesenta mil escudos para el príncipe de Orange, ochenta y cinco mil para Dinamarca, cincuenta mil para los holandeses. El dinero no viajaba en metálico, sino en letras que un banquero tenía que aceptar.
+
+**Qué preocupaba.** Que las letras no se cobraran. Mendieta va del presidente de Hacienda al Consejo de Estado, y en todas partes oye que no hay. Francisco de Borja cuenta los mismos días desde su lado.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **José de Mendieta**, «agente de V.E.» en la corte.
+- *Recibe:* **[El duque de Villahermosa](https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja)**, gobernador de los Países Bajos españoles.
+- *Se menciona a:* El príncipe de Orange, **[Guillermo III](https://es.wikipedia.org/wiki/Guillermo_III_de_Inglaterra)**, y **Pedro Coloma**, secretario del Consejo de Estado.
+
+**Cómo se cifró.** *Pares de letras al revés, números y palabras.* Un par de letras da la sílaba al revés y con otra consonante: «ar» es «la», «em» es «pe». Hay letras sueltas con otro valor, como la *y*, que es *s*. Los números pueden ser letras, sílabas o palabras: 36 es «de»; 78, «to».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «para el principe de orange»](docs/img/1675_mendieta_ejemplo.jpg)
+
+*«Para el principe de orange»: el signo parecido a una theta es la palabra «para». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=270).*
+
+> **La clave es de Andrew Beling,** que la sacó de las cartas del condestable de Castilla al mismo duque. Se ha aplicado sin cambiar nada: se lee el 82 % de las palabras, y lo demás se deja en blanco.
+
+➜ **[Leer la carta](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.es.md#lectura-de-la-cifra)** · [Ver la clave](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5925)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -976,6 +1839,218 @@ Después, **trece cartas a las que no hemos encontrado copia en claro**: once de
 > **Trabajo anterior.** Brice Dudout publicó antes una clave parcial de esta cifra. El propio tomo guarda copias en claro, hechas en la época, de los papeles cruzados con Medellín. De las trece cartas sin copia, una (f. 660r) ya la había leído casi entera Cyphersolver, con nuestra clave; de las otras doce no hemos encontrado ninguna lectura anterior.
 
 ➜ **[Leer la carta](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.md)** · **[Las trece cartas sin copia](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_trece_cartas_1675_1677.md)** · [Ver la clave](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.es.md) · [Solución en Cyphersolver](https://cyphersolver.com/aragon1676.html) · [Aviso enviado (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Aviso enviado (2)](https://github.com/dbourdeau/cyphersolver/issues/4392) · [Aviso enviado (3)](https://github.com/dbourdeau/cyphersolver/issues/5195) · [Aviso enviado (4)](https://github.com/dbourdeau/cyphersolver/issues/5412)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1676-mendieta"></a>
+
+### 1676, abril · Quinientos mil escudos para Flandes
+
+**José de Mendieta** → **El duque de Villahermosa**  
+*Madrid, 15 de abril de 1676. Mss/2413, ff. 139r-141r.*
+
+Un año después, el mismo agente escribe al mismo duque. Los sesenta mil escudos anunciados han servido de poco, y no habrá remedio hasta que lleguen los galeones. Mientras tanto, una casa de banqueros ofrece medio millón si antes le pagan lo que le deben.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «la poca esencia de que han sido para el socoro»](docs/img/1676_mendieta.jpg)](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.es.md#lectura-de-la-cifra)
+
+*De qué sirvió el dinero anunciado: «la poca esencia de que han sido para el socoro» de Flandes. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=145).*
+
+**Por qué se escribió.** La Corona vivía de adelantos: los hombres de negocios ponían el dinero y se cobraban con la plata de Indias. La casa de Cortizos pedía 150.000 escudos de un préstamo anterior y ofrecía a cambio un contrato de 500.000 «u 600».
+
+**Qué preocupaba.** Los plazos. El ministro ha aceptado, y Mendieta intentará que se pague en seis veces, para que el duque tenga algo en la mano en marzo y abril, al empezar la campaña.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg"><img src="docs/img/retratos/1687_pedro_ronquillo.jpg" width="110" alt="Retrato de Pedro Ronquillo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o">Pedro Ronquillo</a></b><br>nombrado en la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **José de Mendieta**.
+- *Recibe:* **[El duque de Villahermosa](https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja)**.
+- *Se menciona a:* **[Pedro Ronquillo](https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o)**, el mismo que en 1687 escribe desde Londres; **[Manuel de Lira](https://dbe.rah.es/biografias/14867/manuel-francisco-de-lira-castillo)**, y **Gregorio Altamirano**, que viene de parte de los Cortizos.
+
+**Cómo se cifró.** *La cifra del condestable.* Es la misma de las cartas de 1675: pares de letras que se leen al revés, letras cambiadas y números. Algunos nombres y cargos tienen número propio, como 120, «V. E.», o 89, «hazienda».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «para el socoro»](docs/img/1676_mendieta_ejemplo.jpg)
+
+*«Para el socoro»: «od» se lee «so», y «on», «ro». Falta una *r*, que tampoco está en la cifra. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=145).*
+
+> **La clave es la de Andrew Beling,** la misma que en las cartas de 1675, y se ha aplicado sin tocarla. Se leen 353 de las 423 palabras en cifra.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.es.md#lectura-de-la-cifra)** · [Ver la clave](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5939)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1676-bergeyck"></a>
+
+### 1676, Madrid · Flandes se pierde
+
+**El barón de Bergeyck** → **Carlos II**  
+*Madrid, 1676. Mss/2413, ff. 91r-96v.*
+
+Un enviado de Bruselas pide ayuda al rey, en un papel escrito todo en números. Flandes se pierde: los franceses han tomado dos plazas en tres semanas, cobran más de seis millones al año y pueden dejar aisladas Gante y Bruselas.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «i passa de seis millones … esta campaña por falta»](docs/img/1676_bergeyck.jpg)](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.es.md#lectura)
+
+*Dos trozos de la petición: lo que cobran los franceses «passa de seis millones», y los malos sucesos de «esta campaña por falta» de ejército. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=94).*
+
+**Por qué se escribió.** Los Países Bajos españoles llevaban años siendo el campo de batalla de Europa. El papel dice que mantuvieron a cuatro ejércitos a la vez, y que familias enteras se habían pasado a tierras de Francia y de Holanda.
+
+**Qué preocupaba.** Que no quedaba con qué defenderse. Pide dinero, tropas y que se convenza a Inglaterra de entrar en la guerra. Cuenta además que las letras que mandaba Madrid no se cobraban, o acababan en manos de los aliados.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>recibe la petición</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Jan Baptist van Brouchoven](https://es.wikipedia.org/wiki/Jan_Baptist_van_Brouchoven)**, barón de Bergeyck. El papel dice solo «varon de Verghic»; que sea él es inferido.
+- *Recibe:* **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a)**.
+- *En nombre de:* «El Duque, governador de Flandes»: **[el duque de Villahermosa](https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja)**.
+
+**Cómo se cifró.** *Filas de cinco y sílabas disfrazadas.* Cada consonante tiene cinco números seguidos, uno por vocal; los bajos son letras sueltas, y las más usadas tienen dos o tres. Las sílabas escritas engañan: «ta» se lee «ña» y «fi», «is».
+
+![Signos y, debajo en rojo, lo que vale cada uno: «esta campaña por falta»](docs/img/1676_bergeyck_ejemplo.jpg)
+
+*«Esta campaña por falta»: la «ña» se escribe «ta», y la «ta» de verdad es un 100. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=94).*
+
+> **Se leyó solo con la cifra, sin descifrado.** Después vimos que era la de Francisco de Borja, y que Andrew Beling había publicado antes 81 de sus valores: coinciden 79. Faltan un centenar de finales de renglón que tapa la encuadernación.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.es.md#lectura)** · [Ver la clave](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5897)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1677"></a>
+
+### 1677, El Escorial · Don Juan José, ya en el poder
+
+**Don Juan José de Austria** → **El duque de Villahermosa**  
+*San Lorenzo de El Escorial, 23 de octubre de 1677. Mss/2415, ff. 73r-74v.*
+
+Don Juan José de Austria, que lleva unos meses gobernando por Carlos II, escribe al gobernador de Flandes. Trata de su licencia, de quién mandará la caballería y de dónde pasarán el invierno las tropas del Emperador y del duque de Lorena, y con qué dinero.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «lorena tomen quarteles desta parte del rhin … general capeliers por la buena»](docs/img/1677.jpg)](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.es.md#lectura-de-la-cifra)
+
+*Dónde pasarán el invierno las tropas: que las de «lorena tomen quarteles desta parte del rhin». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=b3e43518-b2b7-46ed-8731-eb9fb1fcf117&page=78).*
+
+**Por qué se escribió.** Seguía la guerra contra Francia. El Emperador y el duque de Lorena eran aliados, pero sus soldados había que alojarlos y pagarlos. Don Juan promete cien mil reales de a ocho.
+
+**Qué preocupaba.** Que los aliados se marcharan al otro lado del Rin y dejaran Flandes sola. También quién seguía en su puesto: el gobernador había pedido permiso para irse, y el rey no acababa de decidir.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Don Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Don Juan José de Austria</a></b><br>escribe la carta</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Don Juan José de Austria](https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria)**.
+- *Recibe:* «V. E.», seguramente **[el duque de Villahermosa](https://es.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea_y_de_Borja)** (inferido).
+- *Se menciona a:* **[El príncipe de Vaudemont](https://es.wikipedia.org/wiki/Carlos_Enrique_de_Lorena)**, nuevo general de la caballería; el Emperador, **[Leopoldo I](https://es.wikipedia.org/wiki/Leopoldo_I_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**; **[el duque de Lorena](https://es.wikipedia.org/wiki/Carlos_V_de_Lorena)**, y el comisario general **Capeliers**.
+
+**Cómo se cifró.** *La última cifra da la vocal.* Del 60 al 175 van las sílabas, y la cifra final dice la vocal: 0 y 5 es *a*; 1 y 6, *e*; 2 y 7, *i*; 3 y 8, *o*; 4 y 9, *u*. Del 10 al 59 hay letras sueltas, con varios números para cada una, y desde el 176, palabras en orden alfabético.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «quarteles desta parte del rhin»](docs/img/1677_ejemplo.jpg)
+
+*«Quarteles desta parte del rhin»: 131 acaba en 1 y es «le»; 81, «de»; 455 es la palabra «parte». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=b3e43518-b2b7-46ed-8731-eb9fb1fcf117&page=78).*
+
+> **La clave es de fauxnatty,** que la sacó de otros despachos de 1678. Aquí se le añaden 54 valores. Se lee el 93 % de las palabras; lo demás son huecos o palabras con una letra suplida.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.es.md#lectura-de-la-cifra)** · [Ver la clave](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5923)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1681"></a>
+
+### 1680-1681, La Laguna · Las aduanas de Tenerife
+
+**Un mercader extranjero llamado Trolope, en La Laguna** → **Su agente en Madrid**  
+*La Laguna de Tenerife, 27 de diciembre de 1680 y 9 de enero de 1681. MSS/20210/46.*
+
+Un mercader extranjero de Tenerife, antiguo arrendador de las aduanas reales, cuenta a su agente en Madrid cómo se ha ganado al nuevo capitán general. Ha conseguido que embarguen las aduanas a su rival y que el cabildo elija a un recaudador amigo, tras un empate a catorce votos.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «gironimo peres trigo es diego trolope en madrid»](docs/img/1681.jpg)](https://github.com/coforfe/carta-trolope-1681/blob/main/LECTURA.es.md)
+
+*El secreto de la carta: que el agente haga cuenta de que él, don Gerónimo Pérez Trigo, «es diego trolope en madrid». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=8b0f5fc5-5240-4104-8392-76cf341135c4).*
+
+**Por qué se escribió.** Las rentas reales de Canarias se arrendaban a particulares, que adelantaban el dinero y luego cobraban. Quien mandaba en los puertos controlaba el negocio. El capitán general, don Félix Nieto de Silva, acababa de llegar.
+
+**Qué preocupaba.** Dos cosas que no podían leerse: que al general habría que «darle guantes», una gratificación, y que el agente debía engañar a los propios socios sobre un dinero retenido.
+
+**Quién es quién**
+
+
+- *Escribe:* **Diego Trolope**, mercader en La Laguna.
+- *Recibe:* **Gerónimo Pérez Trigo**, su agente en Madrid.
+- *Se menciona a:* **[Félix Nieto de Silva](https://es.wikipedia.org/wiki/F%C3%A9lix_Nieto_de_Silva)**, capitán general de Canarias, y **Bernardo de la Torre**, el administrador rival, que «ha quedado bobo».
+
+**Cómo se cifró.** *Cada letra se cambia por su pareja.* La *a* por la *e*, la *b* por la *c*, la *d* por la *f*, y al revés. Las palabras van separadas y hasta los números se cambian: el día «18» es el 27. Es una cifra de comerciante, fácil de usar sin tener la tabla delante, y también fácil de leer.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «diego trolope»](docs/img/1681_ejemplo.jpg)
+
+*«Diego trolope» se escribe «fualo xsogoqa»: la *o* es la única que no cambia en este nombre. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en la Biblioteca Nacional: [abrir](https://bnedigital.bne.es/bd/es/viewer?id=8b0f5fc5-5240-4104-8392-76cf341135c4).*
+
+> **Aquí la cifra corrige al archivo.** La biblioteca lo llama «Diego Crolope», por la firma. Él mismo escribe su nombre en cifra, y allí es Trolope. Se leyó entera sin ninguna ayuda.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-trolope-1681/blob/main/LECTURA.es.md)** · [Ver la clave](https://github.com/coforfe/carta-trolope-1681/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-trolope-1681/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/trolope1680) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5673)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1685"></a>
+
+### 1685, Bruselas · Se abren aquí las cartas
+
+**Antonio de la Peña y Zúñiga, en Bruselas** → **El duque de Béjar (según el archivo)**  
+*Bruselas, agosto y septiembre de 1685. Archivo Histórico de la Nobleza, OSUNA,CT.80, D.10, D.11 y D.12.*
+
+Un español en Bruselas manda noticias a un gran señor. Casi todo va en claro; pasa a la cifra cuando habla de personas. El nuevo gobernador quiere quedarse en el puesto y corteja a una señora a la que ha puesto coche con su librea. Y la reina escribe a Bruselas para defender a su nodriza.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «en la iglesia de las ursulinas»](docs/img/1685.jpg)](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/lectura_pena_1685.md)
+
+*Dónde citó el gobernador a la señora Piña: «en la iglesia de las ursulinas». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970).*
+
+**Por qué se escribió.** El gobernador de los Países Bajos españoles había muerto en junio, y Francisco Antonio de Agurto ocupaba su lugar de forma interina. En Madrid, la nodriza francesa de la reina María Luisa, la Cantina, acababa de ser procesada, atormentada y desterrada.
+
+**Qué preocupaba.** Que le leyeran el correo. Lo dice él mismo: «tengo algún indicio de que se abren aquí las cartas». Y lo que contaba no era para menos: quién protegía al gobernador en Madrid y qué pensaba la reina.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Antonio de la Peña y Zúñiga**.
+- *Recibe:* Un «Excelentísimo Señor», quizá **[el duque de Béjar](https://es.wikipedia.org/wiki/Manuel_L%C3%B3pez_de_Z%C3%BA%C3%B1iga_y_Sarmiento_de_Silva)**.
+- *En cifra:* **[El señor Agurto](https://es.wikipedia.org/wiki/Francisco_Antonio_de_Agurto)**, gobernador; **[la Reina](https://es.wikipedia.org/wiki/Mar%C3%ADa_Luisa_de_Orleans)**, María Luisa de Orleans; **la Cantina**, su nodriza; **[Lira](https://dbe.rah.es/biografias/14867/manuel-francisco-de-lira-castillo)**, secretario del Despacho, y **la Piña**, que no sabemos quién es.
+
+**Cómo se cifró.** *Números en filas de cinco y dos abecedarios.* Los números son sílabas de cinco en cinco, y una raya o un punto cambian la consonante: 3 es «ci»; tachado, «hi»; con raya encima, «pi». Las letras sueltas tienen dos signos cada una, y una letra tachada vale otra.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «en la iglesia»](docs/img/1685_ejemplo.jpg)
+
+*«En la iglesia»: 15 es «la»; 25, «le», y 22 con una raya encima, «si». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970).*
+
+> **La clave se sacó solo de la cifra,** y se probó en un pasaje apartado. Se leen 854 de 856 signos. No sabemos seguro a quién van las cartas: el archivo propone al duque de Béjar.
+
+➜ **[Leer la carta](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/lectura_pena_1685.md)** · [Ver la clave](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/README.es.md) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/pena1685) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/5515)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -1061,6 +2136,44 @@ En plena guerra contra Francia, Carlos II da órdenes reservadas a su gobernador
 > **Un resultado negativo.** Es la única carta de la serie que no se lee. Hay dos con su traducción de la época, pero la tabla que sale de una no lee la otra: entre las dos usan 277 números distintos y solo 55 salen en ambas. Publicamos las copias y las traducciones para quien quiera seguir.
 
 ➜ **[Qué se sabe](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.es.md#lo-que-sabemos)** · [Ver la clave](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.es.md#la-clave-y-el-sistema-de-cifrado) · [Estudio completo](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.es.md#cambios-recientes-y-conclusiones) · [Ficha en Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) · [Aviso enviado](https://github.com/dbourdeau/cyphersolver/issues/4743#issuecomment-8167421134)
+
+[↑ Todas las cartas](#todas-las-cartas)
+
+---
+
+<a id="carta-1818"></a>
+
+### 1818, México · Tomar Nueva Orleans y la Luisiana
+
+**Juan Ruiz de Apodaca, virrey de Nueva España** → **El ministro de Estado**  
+*México, 30 de abril de 1818. Archivo General de Indias, ESTADO,32,N.10.*
+
+El virrey de Nueva España avisa a Madrid de los planes de los generales de Napoleón refugiados en Estados Unidos. Dice en claro que tiene un remedio, pero no cuál. El remedio va en cifra: hacerse dueños de Nueva Orleans y de toda la Luisiana, por tratado o por las armas.
+
+[![Signos de la cifra y, debajo en rojo, lo que vale cada uno: «hacernos dueños de nueva orleans»](docs/img/1818.jpg)](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.es.md#lectura)
+
+*El remedio que propone el virrey: «hacernos dueños de nueva orleans». Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/64073).*
+
+**Por qué se escribió.** Tras la caída de Napoleón, varios de sus oficiales se fueron a América, y en enero de 1818 un grupo mandado por el general Lallemand fundó una colonia en Texas, tierra que España tenía por suya. México llevaba años en guerra por su independencia.
+
+**Qué preocupaba.** Nueva Orleans era, dice el virrey, «el abrigadero de los corsarios y piratas» y el lugar de donde salían las expediciones. Pero Luisiana era de Estados Unidos desde 1803: proponer quedársela por la fuerza no se podía escribir en claro.
+
+**Quién es quién**
+
+
+- *Escribe:* **[Juan Ruiz de Apodaca](https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Ruiz_de_Apodaca_y_Eliza)**, virrey de Nueva España.
+- *Recibe:* **[José García de León y Pizarro](https://es.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro)**, ministro de Estado.
+- *De quién habla:* De los militares franceses emigrados. La carta no da nombres en la parte en cifra; el jefe de la colonia de Texas era **[Charles Lallemand](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Antoine_Lallemand)** (en inglés).
+
+**Cómo se cifró.** *Un número por letra, y nada más.* A tres siglos de la primera carta de la serie, el sistema es casi el mismo: cada letra, un número fijo. Las vocales van casi seguidas: 1235 *a*, 1236 *e*, 1238 *o*, 1239 *u*. Con 130 números y solo 20 distintos, se habría podido leer sin ayuda.
+
+![Signos y, debajo en rojo, lo que vale cada uno: «nueva orleans»](docs/img/1818_ejemplo.jpg)
+
+*«Nueva orleans»: 92 es la *n* las dos veces, y 1236, la *e*. Dibujo nuestro con los signos copiados, de formas esquemáticas; no es una foto. El original se ve en PARES: [abrir](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/64073).*
+
+> **Ni la clave ni el descifrado son nuestros.** Alguien escribió en su día cada letra encima de su número, y Roberto Narváez señaló en 2022 que la hoja usa el sistema de 1817. Aquí se copia, se comprueba y se publica entera.
+
+➜ **[Leer la carta](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.es.md#lectura)** · [Ver la clave](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.es.md#la-clave) · [Estudio completo](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.es.md) · [Aviso enviado a Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5663)
 
 [↑ Todas las cartas](#todas-las-cartas)
 
@@ -1183,13 +2296,13 @@ La noche del 7 de octubre de 1841 dos generales asaltaron el Palacio Real de Mad
 
 ## De dónde vienen y adónde van
 
-**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Catorce de las veinticuatro cartas de la sección «Una a una» estaban en su catálogo, sin leer o con algo pendiente; la de 1675 es de un tomo que Brice Dudout ya había leído en parte, y las de Venecia de 1524, las de Milán de 1610, las de Gondomar de 1620, la de Roma de 1580, la de Briceño de 1645, las de Cárdenas de 1650, la de Burdeos de 1837 y las de Madrid de 1841 se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. Diecisiete tienen ya ficha con su solución, con la de [Roma de 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), las de [Cárdenas de 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y las de [Venecia de 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), las de [Milán de 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), las de [Aytona de 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) y las de [Gondomar de 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), añadidas el 27 y el 28 de diciembre de 2026. También tienen ficha la de [Briceño de 1645](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) y las del [abad de Nájera](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525), esta del 29 de diciembre; Cyphersolver tiene además en su catálogo [otras cartas del abad](https://cyphersolver.com/solve/2876.html), que guarda la Real Academia de la Historia. Las de Fuensalida de 1690 forman parte de una ficha abierta, sin solución: les enviamos las dos traducciones que encontramos y el resultado negativo. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave. Las del conde de la [Alcudia, de 1837](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837), tenían allí la clave y parte del texto; hemos enviado las hojas que faltaban. La de Burdeos, del mismo año, las de Madrid de 1841 y la de Farnesio de 1580 están avisadas y esperan respuesta. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
+**Cyphersolver, donde se plantean los problemas.** [Cyphersolver](https://cyphersolver.com/) es un proyecto abierto que reúne cifras históricas de muchos archivos: unas ya leídas y miles aún pendientes, cada una con su ficha. Lo lleva Daniel Bourdeau, con Brice Dudout, George Lasry y otros colaboradores, y cualquiera puede proponer una solución o completar una lectura a medias. Unas cartas estaban en su catálogo, sin leer o con algo pendiente; otras las encontramos mirando en los archivos, y se las señalamos nosotros. Al terminar cada una mandamos allí la clave y la lectura, para que otros puedan revisarlas. El 1 de enero de 2027, treinta y una de las cincuenta tienen ya ficha con su solución. La de Venecia de 1572 está recogida en la ficha de la de [Roma de 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), que usa la misma clave; las de Fuensalida de 1690 forman parte de una ficha abierta, sin solución, y la de México de 1818 consta como descifrada en su época. Las demás están avisadas y esperan respuesta. Todas tienen su enlace en la [tabla de cartas](#todas-las-cartas) y al pie de cada una.
 
 Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da entera y sin dudas. Por eso allí la mayoría consta como «leída en parte», aunque aquí digamos que se lee entera o casi entera. Repiten el paso de la clave al texto; los signos y la lectura siguen pendientes de que los revise una persona.
 
-**La Biblioteca Nacional de España, que guarda las cartas.** De las veinticuatro de «Una a una», casi todas están en su colección de manuscritos. Las de Cárdenas, Briceño y Fuensalida las guarda el Archivo Histórico de la Nobleza, en Toledo; la de Farnesio, el Archivo General de Simancas, y las de 1837 y 1841, el Archivo Histórico Nacional, en Madrid; todas esas se ven en [PARES](https://pares.cultura.gob.es/). Cuando queda leída una de las suyas, enviamos una nota a la Biblioteca con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
+**Dónde se guardan.** De las cincuenta, veintiséis están en la Biblioteca Nacional de España, en Madrid. Trece son del Archivo General de Simancas; seis, del Archivo Histórico de la Nobleza, en Toledo; tres, del Archivo Histórico Nacional, en Madrid, y dos, del Archivo General de Indias, en Sevilla. Las de los archivos se ven en [PARES](https://pares.cultura.gob.es/). De varias de las suyas hemos enviado una nota a la Biblioteca, con la signatura, los folios, la clave y la lectura, por si le sirve para la ficha del manuscrito y para quien venga después a consultarlo.
 
-**Nada de esto habría sido posible sin la digitalización.** La Biblioteca Nacional ofrece estos manuscritos en la [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), en buena resolución, gratis y con licencia abierta. Gracias a eso, cualquiera puede ampliar desde su casa un signo de 1530, comprobar si la lectura es correcta y corregirla. Es un trabajo discreto y muy valioso, y merece reconocimiento: cada tomo digitalizado abre la puerta a leer cartas que nadie había podido leer en siglos.
+**Nada de esto habría sido posible sin la digitalización.** La Biblioteca Nacional ofrece estos manuscritos en la [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), en buena resolución, gratis y con licencia abierta, y los archivos estatales hacen lo mismo en PARES. Gracias a eso, cualquiera puede ampliar desde su casa un signo de 1530, comprobar si la lectura es correcta y corregirla. Es un trabajo discreto y muy valioso, y merece reconocimiento: cada tomo digitalizado abre la puerta a leer cartas que nadie había podido leer en siglos.
 
 **¿Ves un error, o sabes algo más de una carta?** Se agradece mucho. Se puede abrir un aviso (*issue*) en la página de la carta.
 
@@ -1197,27 +2310,53 @@ Su cuenta es más estricta que la nuestra: solo vale la palabra que la clave da 
 
 Lo que dice cada carta sale de su propio estudio. El contexto es un resumen nuestro, con datos generales de la época y estas páginas de apoyo. Lo inferido va señalado.
 
+- **1521, Tordesillas:** [Revolt of the Comuneros](https://en.wikipedia.org/wiki/Revolt_of_the_Comuneros) · [Battle of Villalar](https://en.wikipedia.org/wiki/Battle_of_Villalar)
 - **1523-1526:** [Battle of Pavia](https://en.wikipedia.org/wiki/Battle_of_Pavia) · [Girolamo Morone](https://it.wikipedia.org/wiki/Girolamo_Morone) · [O. Kolosova, tesis, 2017](http://hdl.handle.net/10550/66216)
 - **1524:** [Italian War of 1521-1526](https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526) · [Charles III, Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)
 - **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1536:** [Italian War of 1536-1538](https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538) · [Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)
+- **1546, Nördlingen:** [Schmalkaldic War](https://en.wikipedia.org/wiki/Schmalkaldic_War) · [Mary of Hungary (governor of the Netherlands)](https://en.wikipedia.org/wiki/Mary_of_Hungary_%28governor_of_the_Netherlands%29)
+- **1551, Augsburgo:** [Maria of Austria, Holy Roman Empress](https://en.wikipedia.org/wiki/Maria_of_Austria,_Holy_Roman_Empress) · [Italian War of 1551–1559](https://en.wikipedia.org/wiki/Italian_War_of_1551%E2%80%931559)
+- **1555, Londres:** [Emmanuel Philibert, Duke of Savoy](https://en.wikipedia.org/wiki/Emmanuel_Philibert,_Duke_of_Savoy) · [Ercole II d'Este](https://en.wikipedia.org/wiki/Ercole_II_d%27Este)
+- **1555, Sevilla:** [Casa de la Contratación de Indias](https://es.wikipedia.org/wiki/Casa_de_la_Contrataci%C3%B3n_de_Indias) · [Fugger family](https://en.wikipedia.org/wiki/Fugger_family)
+- **1571, Génova:** [Ludovico Birago](https://it.wikipedia.org/wiki/Ludovico_Birago) · [Battle of Lepanto](https://en.wikipedia.org/wiki/Battle_of_Lepanto)
+- **1572, Génova:** [Giovanni Andrea Doria](https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria)
 - **1572:** [Siege of Navarino (1572)](https://en.wikipedia.org/wiki/Siege_of_Navarino_(1572)) · [Innocenzo IX, DBI](https://www.treccani.it/enciclopedia/papa-innocenzo-ix_(Dizionario-Biografico)/)
 - **1573:** [Holy League (1571)](https://en.wikipedia.org/wiki/Holy_League_(1571)) · [G. De Caro, «Barelli, Giovanni», DBI](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/)
 - **1575, París:** [Fifth War of Religion](https://www.historyofwar.org/articles/wars_fifth_war_religion.html) · [Truce of Champigny](https://www.historyofwar.org/articles/truce_champigny.html)
 - **1575, Génova:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)
+- **1576, Génova:** [Marquisate of Finale](https://en.wikipedia.org/wiki/Marquisate_of_Finale) · [Del Carretto](https://it.wikipedia.org/wiki/Del_Carretto) · [Alfonso Del Carretto, Treccani](https://www.treccani.it/enciclopedia/del-carretto-alfonso-marchese-del-finale_%28Dizionario-Biografico%29/)
+- **1578, enero:** [Bartolomeo Coronata, Treccani](https://www.treccani.it/enciclopedia/bartolomeo-coronata_%28Dizionario-Biografico%29/) · [Giovanni Battista Gentile Pignolo](https://en.wikipedia.org/wiki/Giovanni_Battista_Gentile_Pignolo)
 - **1580, Mons:** [Kervyn de Lettenhove, Les Huguenots et les Gueux, VI, 1885](https://archive.org/details/leshuguenotsetle06kerv) · [Malcontents (Low Countries)](https://en.wikipedia.org/wiki/Malcontents_(Low_Countries)) · [Alexander Farnese, Duke of Parma](https://en.wikipedia.org/wiki/Alexander_Farnese,_Duke_of_Parma)
 - **1580, Roma:** [Pope Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII) · [Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni) · [War of the Portuguese Succession](https://en.wikipedia.org/wiki/War_of_the_Portuguese_Succession)
+- **1581, Turín y Milán:** [François de Bonne, Duke of Lesdiguières](https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Bonne,_Duke_of_Lesdigui%C3%A8res) · [Charles, Duke of Mayenne](https://en.wikipedia.org/wiki/Charles,_Duke_of_Mayenne)
+- **1581, octubre:** [Henri de La Tour d'Auvergne, Duke of Bouillon](https://en.wikipedia.org/wiki/Henri_de_La_Tour_d%27Auvergne,_Duke_of_Bouillon) · [Ingelmunster](https://en.wikipedia.org/wiki/Ingelmunster)
+- **1585, Roma:** [1585 conclave](https://en.wikipedia.org/wiki/1585_conclave) · [Ferdinando I de' Medici](https://en.wikipedia.org/wiki/Ferdinando_I_de%27_Medici)
+- **1585, Loano:** [Pope Sixtus V](https://en.wikipedia.org/wiki/Pope_Sixtus_V) · [Cipriano Pallavicino](https://it.wikipedia.org/wiki/Cipriano_Pallavicino)
+- **1587, Génova:** [Thomas Bromley](https://en.wikipedia.org/wiki/Thomas_Bromley) · [Spanish Armada](https://en.wikipedia.org/wiki/Spanish_Armada)
+- **1588, Loano:** [Capture of Béjaïa (1555)](https://en.wikipedia.org/wiki/Capture_of_B%C3%A9ja%C3%AFa_%281555%29)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
 - **1610:** [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) · [Pedro Henriquez de Acevedo, Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes) · [Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)
 - **1620:** [Frederick V of the Palatinate](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate) · [Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola) · [Diego Sarmiento de Acuña, 1st Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
 - **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)
+- **1633, Turín:** [Cardinal-Infante Ferdinand of Austria](https://en.wikipedia.org/wiki/Cardinal-Infante_Ferdinand_of_Austria) · [Christine of France](https://en.wikipedia.org/wiki/Christine_of_France)
 - **1645:** [Pope Innocent X](https://en.wikipedia.org/wiki/Pope_Innocent_X) · [Peace of Westphalia](https://en.wikipedia.org/wiki/Peace_of_Westphalia) · [Franco-Spanish War (1635-1659)](https://en.wikipedia.org/wiki/Franco-Spanish_War_(1635%E2%80%931659))
+- **1650, Porto Longone:** [John Joseph of Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)
 - **1650-1653:** [Commonwealth of England](https://en.wikipedia.org/wiki/Commonwealth_of_England) · [Alonso de Cárdenas (ambassador)](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador)) · [Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham) · [Battle of Dunbar (1650)](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)) · [First Anglo-Dutch War](https://en.wikipedia.org/wiki/First_Anglo-Dutch_War)
+- **1652-1653, Madrid:** [Luis Méndez de Haro](https://en.wikipedia.org/wiki/Luis_M%C3%A9ndez_de_Haro)
+- **1675-1678, Madrid:** [Treaties of Nijmegen](https://en.wikipedia.org/wiki/Treaties_of_Nijmegen) · [Juan Domingo de Haro](https://es.wikipedia.org/wiki/Juan_Domingo_de_Haro)
+- **1675, mayo y julio:** [Franco-Dutch War](https://en.wikipedia.org/wiki/Franco-Dutch_War)
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
+- **1676, abril:** [Franco-Dutch War](https://en.wikipedia.org/wiki/Franco-Dutch_War)
+- **1676, Madrid:** [Jan Baptist van Brouchoven](https://nl.wikipedia.org/wiki/Jan_Baptist_van_Brouchoven)
+- **1677, El Escorial:** [Charles Henri, Prince of Commercy](https://en.wikipedia.org/wiki/Charles_Henri,_Prince_of_Commercy) · [Charles V of Lorraine](https://en.wikipedia.org/wiki/Charles_V_of_Lorraine)
+- **1680-1681, La Laguna:** [Félix Nieto de Silva](https://es.wikipedia.org/wiki/F%C3%A9lix_Nieto_de_Silva)
+- **1685, Bruselas:** [Francisco Antonio de Agurto, Historia Hispánica](https://historia-hispanica.rah.es/biografias/1494-francisco-antonio-agurto-y-salcedo) · [Ottone Enrico del Caretto, Marquis of Savona](https://en.wikipedia.org/wiki/Ottone_Enrico_del_Caretto,_Marquis_of_Savona)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 - **1690:** [Nine Years' War](https://en.wikipedia.org/wiki/Nine_Years%27_War) · [Battle of Staffarda](https://en.wikipedia.org/wiki/Battle_of_Staffarda) · [Victor Amadeus II](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)
+- **1818, México:** [Champ d'Asile](https://en.wikipedia.org/wiki/Champ_d%27Asile) · [Juan Ruiz de Apodaca, 1st Count of Venadito](https://en.wikipedia.org/wiki/Juan_Ruiz_de_Apodaca,_1st_Count_of_Venadito)
 - **1837:** [First Carlist War](https://en.wikipedia.org/wiki/First_Carlist_War) · [Expedición Real](https://es.wikipedia.org/wiki/Expedici%C3%B3n_Real) · [J. R. Urquijo Goitia, Spagna contemporanea, 1993, n.º 3](https://spagnacontemporanea.it/index.php/spacon/article/download/859/796/1658)
 - **1841:** [Pronunciamiento de 1841](https://es.wikipedia.org/wiki/Pronunciamiento_de_1841_en_Espa%C3%B1a) · [F. Mikelarena, Historia Contemporánea, n.º 38](https://ojs.ehu.eus/index.php/HC/article/download/2740/2328/8936)
 
@@ -1284,7 +2423,7 @@ Quien no tiene retrato aquí es porque no lo hemos encontrado con origen claro o
 
 ## Créditos y licencia
 
-- **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; las cartas de Cárdenas, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); la de Briceño, OSUNA,CT.7,D.17(1-3), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); las de Fuensalida, FRIAS,C.61,D.137-162, en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); todas de libre reproducción citando la fuente. De la de Farnesio, del Archivo General de Simancas, y de las de 1837 y 1841, del Archivo Histórico Nacional, no se reproduce ninguna foto: sus figuras son dibujos nuestros.
+- **Los manuscritos y sus fotos:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; las cartas de Cárdenas, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); la de Briceño, OSUNA,CT.7,D.17(1-3), en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); las de Fuensalida, FRIAS,C.61,D.137-162, en [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); todas de libre reproducción citando la fuente. De las demás no se reproduce ninguna foto: sus figuras son dibujos nuestros, y debajo se dice.
 - **Los retratos:** Wikimedia Commons, cada uno con la licencia que se indica arriba.
 - **Los textos y las demás figuras de esta página:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). El código, [MIT](LICENSE).
-- Esta página se genera con `python3 -I analisis/generar.py .` a partir de [`analisis/cartas.py`](analisis/cartas.py). Se añadirán cartas a medida que se lean.
+- Esta página se genera con `python3 -I analisis/generar.py .` a partir de [`analisis/cartas.py`](analisis/cartas.py) y [`analisis/resenas.py`](analisis/resenas.py). Se añadirán cartas a medida que se lean.

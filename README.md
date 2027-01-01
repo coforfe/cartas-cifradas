@@ -8,13 +8,13 @@
 
 A royal ransom, a paper that should have been burned, a spy nobody trusts, a dying pope. Kings, ambassadors and cardinals wrote in cipher what nobody else was meant to read, and many of those letters are still in the archives without anyone knowing what they say.
 
-This page gathers the ones we have read so far, and one that still cannot be read, in historical order. For twenty-four of them this page tells **why it was written**, **what was worrying the Court**, **who is who** and **which technique was used to hide it**, with a link to the full reading. The rest are in [More letters read](#more-letters-read).
+This page gathers the ones we have read so far, and one that still cannot be read, in historical order. For each one this page tells **why it was written**, **what was worrying the Court**, **who is who** and **which technique was used to hide it**, with a link to the full reading.
 
 **Sister page:** [Notices in cipher in the Spanish press before the Civil War](https://github.com/coforfe/anuncios-en-clave/blob/main/README.md), disguised messages that were published in the newspapers, in plain sight.
 
-**Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [More letters](#more-letters-read) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)
+**Go to:** [What a letter in cipher is](#what-a-letter-in-cipher-is) · [How it is read again](#how-it-is-read-again) · [All the letters](#all-the-letters) · [Choose by theme](#choose-by-theme) · [The techniques](#the-techniques-at-a-glance) · [One by one](#one-by-one) · [Cyphersolver and the national library](#where-they-come-from-and-where-they-go)
 
-> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain, except the Cárdenas, Briceño and Fuensalida letters, which are kept by the Archivo Histórico de la Nobleza; Farnese's, which is in the Archivo General de Simancas; and those of 1837 and 1841, in the Archivo Histórico Nacional. Those in “More letters read” come from several archives: each letter's page says which.
+> **How reliable they are.** The keys have been reconstructed and tested on text set aside beforehand. The readings are by a Claude model and **have yet to be reviewed by an expert**. The originals are in the Biblioteca Nacional de España, the national library of Spain, and in four state archives: Simancas, the Archivo de Indias, the Archivo Histórico de la Nobleza and the Archivo Histórico Nacional. Each entry says where its letter is.
 
 ## What a letter in cipher is
 
@@ -28,7 +28,7 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 1. **Look.** The photographs are enlarged and the signs copied one by one, telling strokes, dots and tails apart. It is the slowest part, and one badly copied sign spoils the word.
 2. **Count.** In Spanish, *e* and *a* turn up far more often than the other letters. If each letter has a single sign, the counts give it away. That is why secretaries gave several signs to the commonest letters, or enciphered whole syllables.
-3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Twelve of the eighteen keys we worked out ourselves (that of Nájera only in part) came from letters like that; five had already been published without our knowing: that of Rome, 1580, which is cipher Cp.30, by J. P. Devos; that of 1610, by Alberto Garvía García; that of 1620, by José Luis Rodríguez Gómez; and that of 1624 and the first table of 1650, by Brice Dudout, on Cyphersolver. Three more are the work of Cyphersolver contributors: those of 1524 and 1629, and Alcudia's, of 1837. Farnese's, of 1580, is the same as that of Rome of that year. That of 1841 was in the same file as the letters.
+3. **Find a foothold.** A word that keeps coming back, the order of the table or, with luck, another letter in the same key that carries the solution of the time. Many keys came out that way, and a few, only from counting the signs. **Not all of them are ours.** Some had already been published without our knowing, or had been worked out earlier by others: J. P. Devos (Rome and Mons, 1580), Alberto Garvía García (1610), José Luis Rodríguez Gómez (1620), George Lasry and Carlos Köpte (1551), and the Cyphersolver contributors Brice Dudout (1578, 1581, 1624 and the first table of 1650), tttzqw (1585 and 1587), WAINUT (the fleet of 1555), Craig Vander Galien (1633), Andrew Beling (the two by Mendieta) and fauxnatty (1677). Those of 1524, 1588 and 1629 and Alcudia's, of 1837, also come from there. That of 1841 was in the same file as the letters, and that of 1818 was written by someone on the letter itself. Each entry says so.
 4. **Propose a table and put it to the test.** A stretch is set aside unseen, the key is settled with the rest, and then we see whether it also gives Spanish in the part set aside. It is not enough that some syllables sound right: words turn up anywhere by chance.
 5. **Say what it says and what is not known.** Doubtful readings are marked, and what cannot be read is left unread.
 
@@ -36,70 +36,70 @@ Today's problem is that **the letter has survived and the table has not**, or no
 
 | Date | Letter | From and to | Subject | How much can be read | Solution on Cyphersolver |
 |:---:|:---|:---|:---|:---:|:---:|
+| 1521, Tordesillas | [The revolt of the Comunidades, from Tordesillas](#carta-1521) | Pedro Muñoz de Córdoba → the Duke of Arcos | Eight days before Villalar, the governors of the realm cannot agree | All | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/munozcordoba1521) |
 | 1523-1526 | [The Abbot of Nájera, between Pavia and Morone](#carta-1525) | Fernando Marín, Abbot of Nájera, commissioner of the imperial army → Charles V | From the army in Lombardy: Pavia, the troops' pay and Morone's plot | Almost all deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525) |
 | 1524 | [Venice, a reluctant ally](#carta-1524) | Alonso Sánchez, ambassador in Venice → Charles V | Asking Venice for money and men to defend Italy against France | All of one; a third of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524) |
 | 1530 | [Two princes in exchange for a treasure](#carta-1530) | Charles V → the Constable of Castile | How to exchange the King of France's sons for their ransom | Almost all | [See entry](https://cyphersolver.com/carlosv1530.html) |
 | 1536 | [The paper that should have been burned](#carta-1536) | The Count of Nieva → the Constable of Castile (probable) | A bribe of a hundred thousand ducats and the start of a war | All | [See entry](https://cyphersolver.com/nieva1536.html) |
+| 1546, Nördlingen | [The couriers the Emperor kept waiting](#carta-1546) | Someone in Charles V's retinue → Mary of Hungary | The war in Saxony, in French, with two passages in cipher | Both passages; glossed at the time | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/hungary1546) |
+| 1551, Augsburg | [Find “some pretext to break”](#carta-1551) | Charles V → Andrea Doria, Ferrante Gonzaga and ambassador Figueroa | Five hundred arquebusiers in secret, and a pretext against the galleys of France | All; re-read from the cipher alone. First broken by George Lasry and Carlos Köpte in 2023 | [See report](https://github.com/dbourdeau/cyphersolver/issues/5941) |
+| 1555, London | [“To leave the friendship” of Granvelle](#carta-1555-savoya) | Antonio Maria di Savoia, in London → Antoine Perrenot de Granvelle | An attempt to draw the Duke of Savoy away from Granvelle | All; deciphered at the time | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/savoia1555) |
+| 1555, Seville | [The gold of the Tierra Firme fleet](#carta-1555-flota) | The officials of the Casa de la Contratación in Seville → the King | The disaster of Farfán's fleet: what was saved and how much the passengers carried | All, with about twenty doubtful words | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sosa1554/letters2-5) |
+| 1571, Genoa | [French dealings in Savona](#carta-1571) | Miguel de Oviedo, secretary of the embassy in Genoa → Philip II | Four months before Lepanto, suspicions of secret agreements between France and Florence | All | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/oviedo1571) |
+| 1572, Genoa | [Let nobody name the King of Spain](#carta-1572-doria) | Juan Andrea Doria → Philip II | How to get a French envoy out of Genoa without showing who is asking | All but one name | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/doria1572) |
 | 1572 | [Venice distrusts Don John](#carta-1572) | Diego Guzmán de Silva, ambassador in Venice → Don John of Austria | The allies suspect that Don John does not want to go on with the war | Almost all | [See entry](https://cyphersolver.com/solve/11982.html) |
 | 1573 | [Can the spy be trusted?](#carta-1573) | Juan de Zúñiga, ambassador in Rome → Don John of Austria | A report on a knight of Malta who promises too much | All | [See entry](https://cyphersolver.com/zuniga1573.html) |
 | 1575, October | [The French peace that frightened Spain](#carta-1575-paris) | Diego de Zúñiga, ambassador in France → Don John of Austria | Catherine de' Medici negotiates with her rebel son | Almost all | [See entry](https://cyphersolver.com/zuniga1575.html) |
 | 1575, October | [Getting the cardinal out of Genoa](#carta-1575-genova) | The Duke of Gandía → Don John of Austria | Mediating in a city split into two factions | Almost all | [See entry](https://cyphersolver.com/gandia1575.html) |
+| 1576, Genoa | [Finale does not want its marquis](#carta-1576) | Pedro de Mendoza, ambassador in Genoa → Philip II | The people will do anything to be rid of their marquis, and the King wants the place | All; key worked out from the cipher alone, then recognised as that of the 1575 Gandía letter | [See report](https://github.com/dbourdeau/cyphersolver/issues/5951) |
+| 1578, January | [That the guilty may be punished](#carta-1578) | Philip II → Juan Andrea Doria | A new Doge, a conspiracy in Genoa and money for Don John of Austria | All; key by Brice Dudout | [See report](https://github.com/dbourdeau/cyphersolver/issues/5930) |
 | 1580, Mons | [Not to leave him by day or by night](#carta-1580-farnesio) | Alexander Farnese, Prince of Parma → Philip II | A noble on the King's side is about to hand Armentières over to the Duke of Alençon | Almost all; key already published | [See report](https://github.com/dbourdeau/cyphersolver/issues/5445) |
 | 1580, Rome | [England, Portugal and the pope's subsidy](#carta-1580) | The Marquis of Alcañices, in Rome → Philip II | Dealings with Gregory XIII: the legate, the jurisdictions and an enterprise against England | Deciphered at the time; key already published | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) |
+| 1581, Turin and Milan | [Paying a Huguenot leader](#carta-1581-sfondrato) | Baron Sfondrato ↔ Sancho de Padilla, governor of Milan | 60,000 escudos to Lesdiguières to keep the war going in France | All; key by Brice Dudout, with words added | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580/idiaquez1577/sfondrato1581) |
+| 1581, October | [Twenty thousand ducats a month](#carta-1581-doria) | Juan Andrea Doria → Philip II | The Huguenots offer to make war on the King of France in exchange for money | All; checked against the decipherment of the time, 96 % of words equal; key by Brice Dudout, with three words added | [See report](https://github.com/dbourdeau/cyphersolver/issues/5936) |
+| 1585, Rome | [The humour of the two brothers](#carta-1585-olivares) | The Count of Olivares, ambassador in Rome → Juan de Idiáquez and a prince, probably the Grand Duke of Tuscany | Delicate explanations after the conclave that elected Sixtus V | 83 % of the words, safe; key by tttzqw and Brice Dudout | [See report](https://github.com/dbourdeau/cyphersolver/issues/5948) |
+| 1585, Loano | [It would be the ruin of the Republic](#carta-1585-doria) | Juan Andrea Doria → Philip II | The Pope wants to send a prelate to Genoa, and the Turk is arming a fleet | All but one word; key by tttzqw, with words added | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sfondrati1583/doria1585) |
+| 1587, Genoa | [Entertaining us with words](#carta-1587) | Pedro de Mendoza, ambassador in Genoa → Philip II | News from London a year before the Armada: the queen talks peace only to gain time | All, in its two exemplars, 96-97 % of words safe; key by tttzqw, with words added | [See report](https://github.com/dbourdeau/cyphersolver/issues/5944) |
+| 1588, Loano | [Take Bugia before Algiers](#carta-1588) | Juan Andrea Doria → Francisco de Idiáquez | A corsair offers to take Bugia; Doria warns that on its own it could not be defended | 34 of 47 words with the Cg.13 table published in Cyphersolver; the other 13, inferred; 24 new code words | [See report](https://github.com/dbourdeau/cyphersolver/issues/5938) |
 | 1605 (?) | [Who should be the next pope](#carta-1605) | The Duke of Savoy → Philip III | The pope is dying and candidates are being sought | Almost all | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/saboya1607) |
 | 1610 | [Carlos Roca, under the king's protection](#carta-1610) | Philip III → Carlos Roca | The king promises Carlos Roca protection and sends him to the governor of Milan | All of one; the other almost in full | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610) |
 | 1620 | [Spínola's army and the King of England's son-in-law](#carta-1620) | The Marquis of Bedmar, Ambrogio Spínola and others, from Brussels → the Count of Gondomar, ambassador in London | Brussels tells London what is happening with the army bound for the Palatinate | Glossed at the time; four more letters read | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620) |
 | 1624 | [An ambassador at a hostile court](#carta-1624) | Carlos Coloma, ambassador in London → the Count-Duke of Olivares | England breaks with Spain, and the ambassador advises attacking first | Almost all of it | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/coloma1624) |
 | 1629 | [The Palatinate as a bargaining chip](#carta-1629) | Philip IV → the Marquis of Aytona, ambassador in Flanders | Thanks to the Emperor for his help, and what to get for the Palatinate | All of one; two thirds of the other | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) |
 | 1632 | [The secret post from Constantinople](#carta-1632) | The Count of Siruela → Cardinal Gaspar de Borja, ambassador in Rome | A Frenchman sets up a courier network and Spain wants to intercept it | All | [See entry](https://cyphersolver.com/siruela1632.html) |
+| 1633, Turin | [The King of France means to go to Lyon](#carta-1633) | Unknown writer, from Turin → the Spanish embassy in Genoa (from the archive) | French noise to hold on to the allies in Italy | 31 of 59 words with Craig Vander Galien's key; the rest from the copy made at the time | [See report](https://github.com/dbourdeau/cyphersolver/issues/5956) |
 | 1645 | [A French paper for the pope](#carta-1645) | Philip IV → Antonio Briceño Ronquillo, in Rome | How to show Innocent X that France does not want peace | Deciphered at the time; key reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) |
+| 1650, Porto Longone | [The siege of Porto Longone](#carta-1650-longone) | Don Juan José de Austria → unknown recipient | Infantry, sailors and money are lacking as the siege begins | All; deciphered at the time | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) |
 | 1650-1653 | [Cromwell's republic, week by week](#carta-1650) | Alonso de Cárdenas, ambassador in London → the Duke of the Infantado | Scotland, Portugal, France and the war with Holland, seen from London | Deciphered at the time; two keys reconstructed | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) |
+| 1652-1653, Madrid | [The minister writes to the viceroy of Sicily](#carta-1652) | Luis Méndez de Haro → the Duke of Infantado | The war with France, in the same key as the letter of 1650 | Almost all; deciphered at the time | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) |
+| 1675-1678, Madrid | [From an uncle to the nephew who governs Flanders](#carta-1675-borja) | Francisco de Borja → the Duke of Villahermosa | Four letters: whom to trust, how to get money in Madrid and who is blamed for the peace | 89 % of the words without gaps; almost all the rest by the sense | [See report](https://github.com/dbourdeau/cyphersolver/issues/5935) |
+| 1675, May and July | [The duke's agent at court](#carta-1675-mendieta) | José de Mendieta → the Duke of Villahermosa | Two letters from Madrid about the money for Flanders | 82 % of the words; key by Andrew Beling | [See report](https://github.com/dbourdeau/cyphersolver/issues/5925) |
 | 1675-1677 | [Plotting around a fourteen-year-old king](#carta-1675) | Cardinal Pascual de Aragón ↔ the Count of Medellín, Don Pedro de Aragón and the Duke of Segorbe | Who rules at the court of Charles II: Valenzuela or Don Juan José of Austria | Almost all; thirteen letters, in draft | [See entry](https://cyphersolver.com/aragon1676.html) |
+| 1676, April | [Five hundred thousand escudos for Flanders](#carta-1676-mendieta) | José de Mendieta → the Duke of Villahermosa | A lender offers money if he is first paid what he is owed | 353 of 423 words (83.5%); key by Andrew Beling | [See report](https://github.com/dbourdeau/cyphersolver/issues/5939) |
+| 1676, Madrid | [Flanders is being lost](#carta-1676-bergeyck) | The baron of Bergeyck → Charles II | A plea for help to the King, all in cipher | Almost all | [See report](https://github.com/dbourdeau/cyphersolver/issues/5897) |
+| 1677, El Escorial | [Don Juan José, now in power](#carta-1677) | Don Juan José de Austria → the Duke of Villahermosa | Winter quarters in Flanders and the money for the Emperor's troops | 93 % of the words; key by fauxnatty, extended | [See report](https://github.com/dbourdeau/cyphersolver/issues/5923) |
+| 1680-1681, La Laguna | [The customs of Tenerife](#carta-1681) | A foreign merchant named Trolope, in La Laguna → his agent in Madrid | How to win over the captain general and place a friendly collector | All | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/trolope1680) |
+| 1685, Brussels | [Letters are opened here](#carta-1685) | Antonio de la Peña y Zúñiga, in Brussels → the Duke of Béjar (according to the archive) | Three letters from a man who suspects that his mail is opened | All but two signs | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/pena1685) |
 | 1687 | [The rebellion he saw coming](#carta-1687) | Pedro Ronquillo, ambassador in London → the Count of Oropesa | A warning, one year before the fall of James II | Almost all | [See entry](https://cyphersolver.com/ronquillo1687.html) |
 | 1690 | [A three-digit cipher that cannot yet be read](#carta-1690) | Charles II → the Count of Fuensalida, Governor of Milan | The war in Piedmont: the imperial troops, the Duke of Savoy and the soldiers' bread | Unread: the table fails the test | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) |
+| 1818, Mexico City | [Taking New Orleans and Louisiana](#carta-1818) | Juan Ruiz de Apodaca, viceroy of New Spain → the minister of State | What to do about Napoleon's generals who had taken refuge in the United States | All; deciphered at the time | [See report](https://github.com/dbourdeau/cyphersolver/issues/5663) |
 | 1837, Vienna | [The man of the day after](#carta-1837-alcudia) | The Count of la Alcudia, Don Carlos's ambassador in Vienna → Don Carlos's Secretariat of State | Why Metternich will not quite recognise Don Carlos as king | All | [See entry](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) |
 | 1837, Bordeaux | [The King of Naples's advice](#carta-1837-burdeos) | Someone whose name we do not know → a “Monsieur” who can speak to the Queen Regent, Maria Christina | Ferdinand II advises his sister to come to terms with their uncle and end the war | Almost all | [See report](https://github.com/dbourdeau/cyphersolver/issues/5251) |
 | 1841, Madrid | [It is about to break out](#carta-1841) | “Brook”, one of the Madrid conspirators → the Paris group around Queen Maria Christina (inferred) | The blow against Espartero is delayed because the generals cannot agree on the moment | All | [See report](https://github.com/dbourdeau/cyphersolver/issues/5264) |
 
-## More letters read
-
-These joined the series more recently and do not yet have a section of their own in [One by one](#one-by-one). Each letter's page gives the reading, the key and the tests.
-
-| Date | Letter | From and to | Subject | How much can be read | Cyphersolver |
-|:---:|:---|:---|:---|:---:|:---:|
-| 1521 | [The revolt of the Comunidades, from Tordesillas](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/README.md) | Pedro Muñoz de Córdoba → the Duke of Arcos | Eight days before Villalar, the governors of the realm cannot agree | All | [report 5737](https://github.com/dbourdeau/cyphersolver/issues/5737) |
-| 1546 | [The couriers the Emperor kept waiting](https://github.com/coforfe/carta-hungria-1546/blob/main/README.md) | Someone in Charles V's retinue → Mary of Hungary | The war in Saxony, in French, with two passages in cipher | Both passages; glossed at the time | [report 5640](https://github.com/dbourdeau/cyphersolver/issues/5640) |
-| 1551 | [Find “some pretext to break”](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.md) | Charles V → Andrea Doria, Ferrante Gonzaga and ambassador Figueroa | Five hundred arquebusiers in secret, and a pretext against the galleys of France | All; re-read from the cipher alone. First broken by George Lasry and Carlos Köpte in 2023 | [report 5941](https://github.com/dbourdeau/cyphersolver/issues/5941) |
-| 1555 | [“To leave the friendship” of Granvelle](https://github.com/coforfe/carta-savoia-1555/blob/main/README.md) | Antonio Maria di Savoia, in London → Antoine Perrenot de Granvelle | An attempt to draw the Duke of Savoy away from Granvelle | All; deciphered at the time | [report 5639](https://github.com/dbourdeau/cyphersolver/issues/5639) |
-| 1555 | [The gold of the Tierra Firme fleet](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/README.md) | The officials of the Casa de la Contratación in Seville → the King | The disaster of Farfán's fleet: what was saved and how much the passengers carried | All, with about twenty doubtful words | [report 5486](https://github.com/dbourdeau/cyphersolver/issues/5486) |
-| 1571 | [French dealings in Savona](https://github.com/coforfe/carta-oviedo-1571/blob/main/README.md) | Miguel de Oviedo, secretary of the embassy in Genoa → Philip II | Four months before Lepanto, suspicions of secret agreements between France and Florence | All | [report 5468](https://github.com/dbourdeau/cyphersolver/issues/5468) |
-| 1572 | [Let nobody name the King of Spain](https://github.com/coforfe/carta-doria-1572/blob/main/README.md) | Juan Andrea Doria → Philip II | How to get a French envoy out of Genoa without showing who is asking | All but one name | [report 5458](https://github.com/dbourdeau/cyphersolver/issues/5458) |
-| 1576 | [Finale does not want its marquis](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.md) | Pedro de Mendoza, ambassador in Genoa → Philip II | The people will do anything to be rid of their marquis, and the King wants the place | All; key worked out from the cipher alone, then recognised as that of the 1575 Gandía letter | [report 5951](https://github.com/dbourdeau/cyphersolver/issues/5951) |
-| 1578 | [That the guilty may be punished](https://github.com/coforfe/carta-doria-1578/blob/main/README.md) | Philip II → Juan Andrea Doria | A new Doge, a conspiracy in Genoa and money for Don John of Austria | All; key by Brice Dudout | [report 5930](https://github.com/dbourdeau/cyphersolver/issues/5930) |
-| 1581 | [Paying a Huguenot leader](https://github.com/coforfe/carta-sfondrato-1581/blob/main/README.md) | Baron Sfondrato ↔ Sancho de Padilla, governor of Milan | 60,000 escudos to Lesdiguières to keep the war going in France | All; key by Brice Dudout, with words added | [report 5492](https://github.com/dbourdeau/cyphersolver/issues/5492) |
-| 1581 | [Twenty thousand ducats a month](https://github.com/coforfe/carta-doria-1581/blob/main/README.md) | Juan Andrea Doria → Philip II | The Huguenots offer to make war on the King of France in exchange for money | All; checked against the decipherment of the time, 96 % of words equal; key by Brice Dudout, with three words added | [report 5936](https://github.com/dbourdeau/cyphersolver/issues/5936) |
-| 1585 | [It would be the ruin of the Republic](https://github.com/coforfe/carta-doria-1585/blob/main/README.md) | Juan Andrea Doria → Philip II | The Pope wants to send a prelate to Genoa, and the Turk is arming a fleet | All but one word; key by tttzqw, with words added | [report 5498](https://github.com/dbourdeau/cyphersolver/issues/5498) |
-| 1587 | [Entertaining us with words](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.md) | Pedro de Mendoza, ambassador in Genoa → Philip II | News from London a year before the Armada: the queen talks peace only to gain time | All, in its two exemplars, 96-97 % of words safe; key by tttzqw, with words added | [report 5944](https://github.com/dbourdeau/cyphersolver/issues/5944) |
-| 1588 | [Take Bugia before Algiers](https://github.com/coforfe/carta-doria-1588/blob/main/README.md) | Juan Andrea Doria → Francisco de Idiáquez | A corsair offers to take Bugia; Doria warns that on its own it could not be defended | 34 of 47 words with the Cg.13 table published in Cyphersolver; the other 13, inferred; 24 new code words | [report 5938](https://github.com/dbourdeau/cyphersolver/issues/5938) |
-| 1650 | [The siege of Porto Longone](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.md) | Don Juan José de Austria → unknown recipient | Infantry, sailors and money are lacking as the siege begins | All; deciphered at the time | [report 5629](https://github.com/dbourdeau/cyphersolver/issues/5629) |
-| 1652-1653 | [The minister writes to the viceroy of Sicily](https://github.com/coforfe/cartas-haro-1652/blob/main/README.md) | Luis Méndez de Haro → the Duke of Infantado | The war with France, in the same key as the letter of 1650 | Almost all; deciphered at the time | [report 5654](https://github.com/dbourdeau/cyphersolver/issues/5654) |
-| 1675-1678 | [From an uncle to the nephew who governs Flanders](https://github.com/coforfe/cartas-borja-1675/blob/main/README.md) | Francisco de Borja → the Duke of Villahermosa | Four letters: whom to trust, how to get money in Madrid and who is blamed for the peace | 89 % of the words without gaps; almost all the rest by the sense | [report 5935](https://github.com/dbourdeau/cyphersolver/issues/5935) · [5929](https://github.com/dbourdeau/cyphersolver/issues/5929) · [5926](https://github.com/dbourdeau/cyphersolver/issues/5926) · [5924](https://github.com/dbourdeau/cyphersolver/issues/5924) |
-| 1675 | [The duke's agent at court](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.md) | José de Mendieta → the Duke of Villahermosa | Two letters from Madrid about the money for Flanders | 82 % of the words; key by Andrew Beling | [report 5925](https://github.com/dbourdeau/cyphersolver/issues/5925) |
-| 1676 | [Five hundred thousand escudos for Flanders](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.md) | José de Mendieta → the Duke of Villahermosa | A lender offers money if he is first paid what he is owed | 353 of 423 words (83.5%); key by Andrew Beling | [report 5939](https://github.com/dbourdeau/cyphersolver/issues/5939) |
-| 1676 | [Flanders is being lost](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.md) | The baron of Bergeyck → Charles II | A plea for help to the King, all in cipher | Almost all | [report 5897](https://github.com/dbourdeau/cyphersolver/issues/5897) |
-| 1677 | [Don Juan José, now in power](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.md) | Don Juan José de Austria → the Duke of Villahermosa | Winter quarters in Flanders and the money for the Emperor's troops | 93 % of the words; key by fauxnatty, extended | [report 5923](https://github.com/dbourdeau/cyphersolver/issues/5923) |
-| 1680-1681 | [The customs of Tenerife](https://github.com/coforfe/carta-trolope-1681/blob/main/README.md) | A foreign merchant named Trolope, in La Laguna → his agent in Madrid | How to win over the captain general and place a friendly collector | All | [report 5673](https://github.com/dbourdeau/cyphersolver/issues/5673) |
-| 1685 | [Letters are opened here](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/README.md) | Antonio de la Peña y Zúñiga, in Brussels → the Duke of Béjar (according to the archive) | Three letters from a man who suspects that his mail is opened | All but two signs | [report 5515](https://github.com/dbourdeau/cyphersolver/issues/5515) |
-| 1818 | [Taking New Orleans and Louisiana](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.md) | Juan Ruiz de Apodaca, viceroy of New Spain → the minister of State | What to do about Napoleon's generals who had taken refuge in the United States | All; deciphered at the time | [report 5663](https://github.com/dbourdeau/cyphersolver/issues/5663) |
-
 ## Choose by theme
 
-- **Spies and secret couriers:** [Can the spy be trusted?](#carta-1573) · [Carlos Roca, under the king's protection](#carta-1610) · [The secret post from Constantinople](#carta-1632)
-- **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [Plotting around a fourteen-year-old king](#carta-1675) · [It is about to break out](#carta-1841)
-- **Rome and the popes:** [England, Portugal and the pope's subsidy](#carta-1580) · [Who should be the next pope](#carta-1605) · [Can the spy be trusted?](#carta-1573) · [The secret post from Constantinople](#carta-1632) · [A French paper for the pope](#carta-1645)
-- **The rivalry with France:** [The Abbot of Nájera, between Pavia and Morone](#carta-1525) · [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [The French peace that frightened Spain](#carta-1575-paris) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632) · [A three-digit cipher that cannot yet be read](#carta-1690)
-- **The war in the Low Countries:** [Not to leave him by day or by night](#carta-1580-farnesio) · [The Palatinate as a bargaining chip](#carta-1629)
-- **England seen from the embassy:** [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [Cromwell's republic, week by week](#carta-1650) · [The rebellion he saw coming](#carta-1687)
+- **Charles V, his wars and his children:** [The revolt of the Comunidades, from Tordesillas](#carta-1521) · [The Abbot of Nájera, between Pavia and Morone](#carta-1525) · [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The couriers the Emperor kept waiting](#carta-1546) · [Find “some pretext to break”](#carta-1551)
+- **Spies and secret couriers:** [“To leave the friendship” of Granvelle](#carta-1555-savoya) · [Can the spy be trusted?](#carta-1573) · [Carlos Roca, under the king's protection](#carta-1610) · [The secret post from Constantinople](#carta-1632) · [The customs of Tenerife](#carta-1681) · [Letters are opened here](#carta-1685)
+- **Intrigue at the Spanish court:** [The paper that should have been burned](#carta-1536) · [From an uncle to the nephew who governs Flanders](#carta-1675-borja) · [Plotting around a fourteen-year-old king](#carta-1675) · [It is about to break out](#carta-1841)
+- **Rome and the popes:** [Can the spy be trusted?](#carta-1573) · [England, Portugal and the pope's subsidy](#carta-1580) · [The humour of the two brothers](#carta-1585-olivares) · [It would be the ruin of the Republic](#carta-1585-doria) · [Who should be the next pope](#carta-1605) · [The secret post from Constantinople](#carta-1632) · [A French paper for the pope](#carta-1645)
+- **The rivalry with France:** [The Abbot of Nájera, between Pavia and Morone](#carta-1525) · [Venice, a reluctant ally](#carta-1524) · [Two princes in exchange for a treasure](#carta-1530) · [The paper that should have been burned](#carta-1536) · [Find “some pretext to break”](#carta-1551) · [French dealings in Savona](#carta-1571) · [Let nobody name the King of Spain](#carta-1572-doria) · [The French peace that frightened Spain](#carta-1575-paris) · [Paying a Huguenot leader](#carta-1581-sfondrato) · [Twenty thousand ducats a month](#carta-1581-doria) · [Carlos Roca, under the king's protection](#carta-1610) · [The Palatinate as a bargaining chip](#carta-1629) · [The secret post from Constantinople](#carta-1632) · [The King of France means to go to Lyon](#carta-1633) · [The siege of Porto Longone](#carta-1650-longone) · [The minister writes to the viceroy of Sicily](#carta-1652) · [A three-digit cipher that cannot yet be read](#carta-1690)
+- **Genoa, the friendly republic:** [French dealings in Savona](#carta-1571) · [Let nobody name the King of Spain](#carta-1572-doria) · [Finale does not want its marquis](#carta-1576) · [That the guilty may be punished](#carta-1578) · [It would be the ruin of the Republic](#carta-1585-doria) · [Entertaining us with words](#carta-1587)
+- **The sea, the Turk and Algiers:** [It would be the ruin of the Republic](#carta-1585-doria) · [Take Bugia before Algiers](#carta-1588)
+- **Silver and debts:** [The gold of the Tierra Firme fleet](#carta-1555-flota) · [Twenty thousand ducats a month](#carta-1581-doria) · [The duke's agent at court](#carta-1675-mendieta) · [Five hundred thousand escudos for Flanders](#carta-1676-mendieta) · [The customs of Tenerife](#carta-1681)
+- **America:** [The gold of the Tierra Firme fleet](#carta-1555-flota) · [Taking New Orleans and Louisiana](#carta-1818)
+- **The war in the Low Countries:** [Not to leave him by day or by night](#carta-1580-farnesio) · [The Palatinate as a bargaining chip](#carta-1629) · [From an uncle to the nephew who governs Flanders](#carta-1675-borja) · [The duke's agent at court](#carta-1675-mendieta) · [Five hundred thousand escudos for Flanders](#carta-1676-mendieta) · [Flanders is being lost](#carta-1676-bergeyck) · [Don Juan José, now in power](#carta-1677) · [Letters are opened here](#carta-1685)
+- **England seen from the embassy:** [Entertaining us with words](#carta-1587) · [Spínola's army and the King of England's son-in-law](#carta-1620) · [An ambassador at a hostile court](#carta-1624) · [Cromwell's republic, week by week](#carta-1650) · [The rebellion he saw coming](#carta-1687)
 - **The letters to Don John of Austria, after Lepanto:** [Venice distrusts Don John](#carta-1572) · [Can the spy be trusted?](#carta-1573) · [The French peace that frightened Spain](#carta-1575-paris) · [Getting the cardinal out of Genoa](#carta-1575-genova)
 - **The First Carlist War:** [The man of the day after](#carta-1837-alcudia) · [The King of Naples's advice](#carta-1837-burdeos)
 - **To begin with: the shortest and most complete:** [The paper that should have been burned](#carta-1536)
@@ -110,20 +110,65 @@ From the simplest to the most elaborate. Almost every letter mixes several, and 
 
 | Technique | How it works | Example | Letters |
 |:---|:---|:---|:---:|
-| **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1536](#carta-1536) · [1632](#carta-1632) |
-| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) · [1841](#carta-1841) |
-| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [Mons, 1580](#carta-1580-farnesio) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
-| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [Mons, 1580](#carta-1580-farnesio) · [Rome, 1580](#carta-1580) |
-| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1675](#carta-1675) · [1687](#carta-1687) |
-| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [Mons, 1580](#carta-1580-farnesio) · [Rome, 1580](#carta-1580) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1645](#carta-1645) · [1650](#carta-1650) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
+| **Simple substitution** | Each letter has one sign, always the same | “duda” → r2rq | [1521](#carta-1521) · [1536](#carta-1536) · [1632](#carta-1632) · [1681](#carta-1681) · [1818](#carta-1818) |
+| **Homophones** | The commonest letters have several signs, so that counting does not give them away | the *e* of 1605: a 5, a 4 or a triangle | [1523-1526](#carta-1525) · [1530](#carta-1530) · [1546](#carta-1546) · [London, 1555](#carta-1555-savoya) · [1605](#carta-1605) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [Borja, 1675](#carta-1675-borja) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1685](#carta-1685) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) · [1841](#carta-1841) |
+| **Nulls** | Signs that mean nothing, put there to mislead | in Paris, those with two dots above | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1530](#carta-1530) · [London, 1555](#carta-1555-savoya) · [Seville, 1555](#carta-1555-flota) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1576](#carta-1576) · [Mons, 1580](#carta-1580-farnesio) · [Turin, 1581](#carta-1581-sfondrato) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [London, 1650](#carta-1650) · [Aragón, 1675](#carta-1675) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
+| **Syllables with a mark** | The sign gives the consonant, and a cross, a dot or a tail gives the vowel | 21 with a cross → “te”; with a long tail → “ta” | [1551](#carta-1551) · [Seville, 1555](#carta-1555-flota) · [1571](#carta-1571) · [Genoa, 1572](#carta-1572-doria) · [Venice, 1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1576](#carta-1576) · [1578](#carta-1578) · [Mons, 1580](#carta-1580-farnesio) · [Rome, 1580](#carta-1580) · [Turin, 1581](#carta-1581-sfondrato) · [Doria, 1581](#carta-1581-doria) · [Rome, 1585](#carta-1585-olivares) · [Loano, 1585](#carta-1585-doria) · [1587](#carta-1587) |
+| **Swapped syllables** | One syllable is written and another with the same vowel is read | san, sen, sin → “la”, “le”, “li” | [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [Porto Longone, 1650](#carta-1650-longone) · [London, 1650](#carta-1650) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Mendieta, 1675](#carta-1675-mendieta) · [Aragón, 1675](#carta-1675) · [Mendieta, 1676](#carta-1676-mendieta) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1687](#carta-1687) |
+| **Rows of five** | Each consonant takes five numbers in a row, one per vowel | 41, 42, 43 → “de”, “di”, “do” | [1588](#carta-1588) · [Porto Longone, 1650](#carta-1650-longone) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1685](#carta-1685) · [1687](#carta-1687) |
+| **Nomenclator** | A list of words, titles and places with a number or sign of their own | 122 → “Francia” | [1523-1526](#carta-1525) · [1524](#carta-1524) · [1551](#carta-1551) · [London, 1555](#carta-1555-savoya) · [Genoa, 1572](#carta-1572-doria) · [Venice, 1572](#carta-1572) · [1573](#carta-1573) · [Paris, 1575](#carta-1575-paris) · [Genoa, 1575](#carta-1575-genova) · [1576](#carta-1576) · [1578](#carta-1578) · [Mons, 1580](#carta-1580-farnesio) · [Rome, 1580](#carta-1580) · [Turin, 1581](#carta-1581-sfondrato) · [Doria, 1581](#carta-1581-doria) · [Rome, 1585](#carta-1585-olivares) · [Loano, 1585](#carta-1585-doria) · [1587](#carta-1587) · [1588](#carta-1588) · [1610](#carta-1610) · [1620](#carta-1620) · [1624](#carta-1624) · [1629](#carta-1629) · [1633](#carta-1633) · [1645](#carta-1645) · [London, 1650](#carta-1650) · [1652](#carta-1652) · [Borja, 1675](#carta-1675-borja) · [Mendieta, 1675](#carta-1675-mendieta) · [Mendieta, 1676](#carta-1676-mendieta) · [Bergeyck, 1676](#carta-1676-bergeyck) · [1677](#carta-1677) · [1687](#carta-1687) · [1690](#carta-1690) · [Bordeaux, 1837](#carta-1837-burdeos) |
 | **Key word (Vigenère)** | The alphabet is shifted at each letter according to a secret word that repeats | key “babilonico”: fsqmdd → “espero” | [Vienna, 1837](#carta-1837-alcudia) |
 | **Numbered sentence** | The letters of a sentence are numbered, and each number stands for the letter in that position | 1, 2, 3 → “las” | [1841](#carta-1841) |
 
-The technique does not simply improve over the years: the cipher of 1632 is almost as simple as that of 1536, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
+The technique does not simply improve over the years: the cipher of 1818 is as simple as that of 1521, and the one of 1573 is far more elaborate than both. It depended on who was writing and which table they had to hand.
 
 ## One by one
 
 *Under “Who is who”, each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<a id="carta-1521"></a>
+
+### 1521, Tordesillas · The revolt of the Comunidades, from Tordesillas
+
+**Pedro Muñoz de Córdoba** → **The Duke of Arcos**  
+*Tordesillas, April 1521. Archivo Histórico de la Nobleza, OSUNA,C.1635, D.131, D.133 and D.164.*
+
+In the middle of the revolt of the Comunidades, an agent of the Duke of Arcos tells him from Tordesillas what is being said on the King's side. The governors cannot agree, nobody knows whether the constable is coming, and a carter says in secret that they are ready to march on Torrelobatón.
+
+[![Cipher signs and, below in red, the value of each: “almirante por que estauan apercebidos para ir sobre torre lobaton”](docs/img/1521.jpg)](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/LECTURA.md)
+
+*What a carter told the gatekeepers in secret: to let in the cardinal and the admiral, “because they were ready to go against Torrelobatón”. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/5608534).*
+
+**Why it was written.** Several cities of Castile had risen against the government of Charles V, who was away from Spain. Three men governed in his name: a cardinal, an admiral and a constable. The Duke wanted first-hand news.
+
+**What was worrying them.** The quarrels among those in command: “the differences between these lords are many”, and because of them a certain don Manrique is going home. Eight days later, on 23 April, the King's army won at Villalar.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>King, away from Spain</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Pedro Muñoz de Córdoba**, the Duke's agent.
+- *Recipient:* **[Rodrigo Ponce de León](https://es.wikipedia.org/wiki/Rodrigo_Ponce_de_Le%C3%B3n_%28m._1530%29)** (in Spanish), Duke of Arcos.
+- *The three governors:* **[Adrian of Utrecht](https://en.wikipedia.org/wiki/Pope_Adrian_VI)**, the cardinal and future pope; **[Fadrique Enríquez](https://en.wikipedia.org/wiki/Fadrique_Enr%C3%ADquez_de_Velasco)**, the admiral; and **[Íñigo de Velasco](https://en.wikipedia.org/wiki/%C3%8D%C3%B1igo_Fern%C3%A1ndez_de_Velasco,_2nd_Duke_of_Fr%C3%ADas)**, the constable. The letter gives only the offices; the names are inferred.
+- *The absent king:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**.
+
+**How it was enciphered.** *One sign for each letter.* There are no nulls and no code words, and ñ is written as n. It is the simplest cipher of the series, but without the gloss it would have been hard: many signs look alike and differ only in the number of strokes across the stem. One stroke is *i*; two, *a*; three, *c*. The table was saved before looking at the last two pages, and there too it gave Spanish.
+
+![Signs and, below in red, the value of each: “torre lobaton”](docs/img/1521_ejemplo.jpg)
+
+*“Torre lobaton”. Each sign is shown with the character we use for it in our copy, which recalls its shape: # is two crossed strokes. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/5608534).*
+
+> **The date does not quite fit.** The letter is dated the ninth of April but says twice that it is the fifteenth. The key came from one line glossed by the recipient himself, found earlier by Brice Dudout, who read part of the letters.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/LECTURA.md)** · [See the key](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-munoz-cordoba-1521/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/munozcordoba1521) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5737)
+
+[↑ All the letters](#all-the-letters)
+
+---
 
 <a id="carta-1525"></a>
 
@@ -301,6 +346,260 @@ A single sheet of dangerous court rumours. The writer asks for it to be burned a
 *“Mucha duda se pone en que iremos…” (There is much doubt that we shall go…). In red, the letter each sign stands for. Photo: Biblioteca Nacional de España, Mss/1757, CC BY 4.0; cropped, with the values added.*
 
 ➜ **[Read the letter](https://github.com/coforfe/carta-nieva-1536/blob/main/lectura_carta_nieva_1536.en.md)** · [See the key](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-nieva-1536/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/nieva1536.html) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4272)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1546"></a>
+
+### 1546, Nördlingen · The couriers the Emperor kept waiting
+
+**Someone in Charles V's retinue** → **Mary of Hungary**  
+*Nördlingen, 30 October 1546. MSS/7909/178.*
+
+Someone in Charles V's retinue writes in French to the Emperor's sister, who governs the Low Countries. Almost all of it is in clear. Only two things are in cipher: why the Emperor keeps the couriers waiting, and how much those who serve him suffer for it.
+
+[![Cipher signs and, below in red, the value of each: “entendre l'anxieté en laquelle les bons serviteurs souvent”](docs/img/1546.jpg)](https://github.com/coforfe/carta-hungria-1546/blob/main/README.md#reading)
+
+*The second passage in cipher: the Queen may well “entendre l'anxieté en laquelle les bons serviteurs souvent icy se retreuvent”, understand the anxiety in which good servants often find themselves here. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=c421e085-d0ee-4a83-ab62-96106037c8d3&page=4).*
+
+**Why it was written.** Charles V was campaigning against the Protestant princes of the Schmalkaldic League, led by Saxony and Hesse. In Brussels his sister Mary was waiting for news that did not come, and the writer makes excuses.
+
+**What was worrying them.** That it might be known that the Emperor held back the couriers “so as not to let them leave without some favourable news”. It is a criticism of the sovereign, and that is why it is in cipher.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>the Emperor, her brother</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Portrait of Nicolas Perrenot de Granvelle"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Nicolas_Perrenot_de_Granvelle">Nicolas Perrenot de Granvelle</a></b><br>whom they were waiting for</sub></td>
+</tr>
+</table>
+
+- *Writer:* We do not know. He could be **[Viglius van Zwichem](https://en.wikipedia.org/wiki/Viglius)**, who followed that campaign (not checked).
+- *Recipient:* **[Mary of Hungary](https://en.wikipedia.org/wiki/Mary_of_Hungary_%28governor_of_the_Netherlands%29)**, dowager queen and governor of the Low Countries.
+- *Mentioned:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)** and **[Granvelle](https://en.wikipedia.org/wiki/Nicolas_Perrenot_de_Granvelle)**, probably the father, Nicolas (inferred).
+
+**How it was enciphered.** *One letter per sign, with spares.* Each sign is a French letter, and the commonest have two: *e* can be two dots or an angle. That is enough to keep a simple count from giving away the most frequent letter at once. 21 words out of 23 are certain.
+
+![Signs and, below in red, the value of each: “l'anxieté”](docs/img/1546_ejemplo.jpg)
+
+*“L'anxieté”, anxiety. The *e* is written in two ways, and the *t* always in the same one. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=c421e085-d0ee-4a83-ab62-96106037c8d3&page=4).*
+
+> **A secretary wrote in the margin what the cipher says, but not word for word.** The key was worked out from the first passage and tested on the second. “Icy” is a guess.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-hungria-1546/blob/main/README.md#reading)** · [See the key](https://github.com/coforfe/carta-hungria-1546/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-hungria-1546/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/hungary1546) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5640)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1551"></a>
+
+### 1551, Augsburg · Find “some pretext to break”
+
+**Charles V** → **Andrea Doria, Ferrante Gonzaga and ambassador Figueroa**  
+*Augsburg, 5 September 1551. Archivo General de Simancas, EST,LEG,1381,180.*
+
+Charles V sends Andrea Doria to fetch his children from Barcelona. The galleys of France are waiting near the Medes islands. Doria will secretly carry up to five hundred arquebusiers and, if he meets them, must find a pretext to attack without it seeming that this was his purpose.
+
+[![Cipher signs and, below in red, the value of each: “algun achaque para ronper con ellas sin que paresca”](docs/img/1551.jpg)](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.md#what-it-says)
+
+*The Emperor's order if he meets the galleys of France: find “some pretext to break with them, without it seeming” that he had gone for that. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3572428).*
+
+**Why it was written.** Maria of Austria, the Emperor's daughter, had been governing Spain and was leaving for Italy with her husband Maximilian, both of them rulers of Bohemia. There was peace with France, but war was already in the air: the ambassador in Genoa said so that very day.
+
+**What was worrying them.** That the heirs might fall into French hands, and that the Emperor might be seen as the one who broke the peace. Hence the secrecy about the arquebusiers and the “pretext”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>gives the order</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**.
+- *Recipients:* **[Andrea Doria](https://en.wikipedia.org/wiki/Andrea_Doria)**; **[Ferrante Gonzaga](https://en.wikipedia.org/wiki/Ferrante_Gonzaga)** (“el señor Ferrando”), governor of Milan; and **Gómez Suárez de Figueroa**, ambassador in Genoa.
+- *Those to be fetched:* **[Maria of Austria](https://en.wikipedia.org/wiki/Maria_of_Austria,_Holy_Roman_Empress)** and **[Maximilian](https://en.wikipedia.org/wiki/Maximilian_II,_Holy_Roman_Emperor)**, rulers of Bohemia.
+
+**How it was enciphered.** *The sign is the consonant and the dot, the vowel.* A dot above adds an *a*; below, an *e*; to the right, an *i*. Without a dot the sign is the bare letter. Five signs change value depending on whether they carry a vowel. A few words have a sign of their own, such as “para”.
+
+![Signs and, below in red, the value of each: “algun achaque para ronper”](docs/img/1551_ejemplo.jpg)
+
+*“Algun achaque para ronper” (some pretext to break): in “ha” the dot is above; in “que” and “pe”, below. “Para” is a whole word. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3572428).*
+
+> **We are not the first to read it.** George Lasry and Carlos Köpte deciphered it in 2023. Here it was read again from the cipher alone, before we knew that. The year is the one proposed by the archive.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.md#what-it-says)** · [See the key](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-carlosv-doria-1551/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5941)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1555-savoya"></a>
+
+### 1555, London · “To leave the friendship” of Granvelle
+
+**Antonio Maria di Savoia, in London** → **Antoine Perrenot de Granvelle**  
+*London, 11 January 1555. MSS/20214/58.*
+
+The Duke of Ferrara's ambassador in London writes to Granvelle, Bishop of Arras and minister of Charles V. In cipher he warns him that a gentleman leaving that very day has done all he could to make the Duke of Savoy break with him.
+
+[![Cipher signs and, below in red, the value of each: “ha lasare l'amititia … a me hieri sera”](docs/img/1555_savoya.jpg)](https://github.com/coforfe/carta-savoia-1555/blob/main/README.md#reading)
+
+*“Ha lasare l'amititia”, to leave the friendship; and “a me hieri sera”, to me last night. The red dashes are signs that stand for nothing. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=314d610a-37b4-4537-b7a3-0aa2254cefb2&page=2).*
+
+**Why it was written.** Emmanuel Philibert of Savoy had lost almost all his lands, occupied by France, and served Charles V. Having him as a friend or an enemy mattered a great deal to Granvelle. In the part in clear, the Duke says in public that whoever wants to be his friend will also be the Bishop's.
+
+**What was worrying them.** Who was speaking ill of Granvelle, and to whom. The ambassador tells only him, and promises to find out what the Duke answered.
+
+**Who is who**
+
+
+- *Writer:* **Antonio Maria di Savoia**, ambassador of Ferrara.
+- *Recipient:* **[Antoine Perrenot de Granvelle](https://en.wikipedia.org/wiki/Antoine_Perrenot_de_Granvelle)**, Bishop of Arras.
+- *Mentioned:* **[Emmanuel Philibert](https://en.wikipedia.org/wiki/Emmanuel_Philibert,_Duke_of_Savoy)**, Duke of Savoy, and **“monsr di Hisse”**, whom we cannot identify.
+
+**How it was enciphered.** *Letters with spares, names in code and empty signs.* *a* and *e* have two signs each. Some names are written as a split number, such as 2/4, “Duke of Savoy”. And signs with a small curve above stand for nothing: there are twelve in six lines.
+
+![Signs and, below in red, the value of each: “l'amititia”](docs/img/1555_savoya_ejemplo.jpg)
+
+*“L'amititia”, friendship. The *t* is the same sign both times; the last one, with a curve above, is a null. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=314d610a-37b4-4537-b7a3-0aa2254cefb2&page=2).*
+
+> **The word that changes everything.** Until now it had been read as “la militia”, the militia. The cipher says, letter by letter, “l'amititia”, the friendship. The key comes from setting the cipher beside the decipherment a secretary wrote above it.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-savoia-1555/blob/main/README.md#reading)** · [See the key](https://github.com/coforfe/carta-savoia-1555/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-savoia-1555/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/savoia1555) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5639)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1555-flota"></a>
+
+### 1555, Seville · The gold of the Tierra Firme fleet
+
+**The officials of the Casa de la Contratación in Seville** → **The King**  
+*Seville and Valladolid, January to March 1555. Archivo General de Indias, INDIFERENTE,737,N.171.*
+
+The fleet carrying the gold and silver of Panama and Peru begins to reach Spain, and it is a disaster: two ships lost on the high seas, another aground with more than a hundred and fifty drowned, three missing and five in Portugal. Four letters in cipher tell the King what has been saved, what it will be spent on and how much the passengers were carrying.
+
+[![Cipher signs and, below in red, the value of each: “venian en la nao capitana que dio al traves entre tarifa y begel”](docs/img/1555_flota.jpg)](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/lectura_tierra_firme.en.md)
+
+*The money that “came in the flagship that ran aground between Tarifa and Vejer”. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401).*
+
+**Why it was written.** The King owed a great deal to German and Flemish bankers and paid them with that silver. This fleet's was already spent before it arrived: 100,000 ducats were for the Fuggers and 400,000 for the Schetz.
+
+**What was worrying them.** Of the King's 325,000 pesos, only 150,000 were safe. And another delicate matter: the Crown was holding back the gold of private people. Those who had landed in Portugal found out and stayed there.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>recipient (inferred)</sub></td>
+</tr>
+</table>
+
+- *Writers:* The officials of the Casa de la Contratación in Seville and, from Valladolid, **[Juan Vázquez de Molina](https://en.wikipedia.org/wiki/Juan_V%C3%A1zquez_de_Molina)**, the King's secretary.
+- *Recipient:* “V. M.”, we think **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**, who was in Brussels (inferred).
+- *Mentioned:* **Cosme Rodríguez Farfán**, captain of the fleet; **Francisco Tello**, treasurer of the Casa; and the **[Fuggers](https://en.wikipedia.org/wiki/Fugger_family)**, bankers of Augsburg.
+
+**How it was enciphered.** *A dot above or below for the vowel.* Each sign is a letter or two consonants together, such as *tr* or *fr*. A dot above adds *a*; below, *e*. Two dots above cancel the sign: that was the trick that made the key look wrong.
+
+![Signs and, below in red, the value of each: “la nao capitana”](docs/img/1555_flota_ejemplo.jpg)
+
+*“La nao capitana” (the flagship): the dot above adds the *a* in “la”, “na”, “ca” and “ta”. Our own drawing, not a photograph: each sign is shown with the character we give it in the copy, which recalls its shape. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401).*
+
+> **The key is not ours.** WAINUT worked it out from another letter in the same file, but it did not work on these. What was missing was to see that a sign with two dots above stands for nothing. One letter was checked against its draft in clear. About twenty words remain doubtful.
+
+➜ **[Read the letter](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/lectura_tierra_firme.en.md)** · [See the key](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-tierra-firme-1555/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sosa1554/letters2-5) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5486)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1571"></a>
+
+### 1571, Genoa · French dealings in Savona
+
+**Miguel de Oviedo, secretary of the embassy in Genoa** → **Philip II**  
+*Genoa, 2 June 1571. Archivo General de Simancas, EST,LEG,1401,225.*
+
+Four months before Lepanto, the secretary of the Spanish embassy in Genoa warns Philip II of two things: people in the service of France are up to something in Savona, and a Genoese speaks of secret agreements between the King of France and the Duke of Florence.
+
+[![Cipher signs and, below in red, the value of each: “hale ha avisado que entre el [rey de Francia] y el [duque de Florencia] ay tratos secretos”](docs/img/1571.jpg)](https://github.com/coforfe/carta-oviedo-1571/blob/main/lectura_carta_1571_oviedo.en.md)
+
+*The warning of a Genoese just back from France: that between the King of France and the Duke of Florence “there are secret dealings”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552745).*
+
+**Why it was written.** Genoa was a republic allied with Spain, and troops and money bound for Milan passed along its coast. The ambassador was ill and the secretary was in charge.
+
+**What was worrying them.** A French move in Savona, and whom to trust: the informer is “a man of base intentions”, and Oviedo advises caution. The cipher itself was under suspicion too: a week later the ambassador in France asked for it to be held “condemned for ever”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Miguel de Oviedo**, secretary of the embassy in Genoa.
+- *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
+- *Mentioned:* **[Ludovico Birago](https://it.wikipedia.org/wiki/Ludovico_Birago)** (in Italian), governor of Saluzzo for France; **[Charles IX](https://en.wikipedia.org/wiki/Charles_IX_of_France)**, King of France; **[Cosimo I de' Medici](https://en.wikipedia.org/wiki/Cosimo_I_de%27_Medici)**, Duke of Florence; and **“el Gregueto”**, the informer's brother.
+
+**How it was enciphered.** *Numbers in alphabetical order, with a mark for the vowel.* The numbers are the consonants in order: 8 *l*, 10 *n*, 13 *r*, 14 *s*. A small mark gives the vowel. The order was spotted through 12, which carries only two marks: that is what *q* does, since in Spanish it only occurs in “que” and “qui”.
+
+![Signs and, below in red, the value of each: “ay tratos secretos”](docs/img/1571_ejemplo.jpg)
+
+*“Ay tratos secretos” (there are secret dealings). 14 without a mark is *s*; with a stroke below, “se”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552745).*
+
+> **The key came only from counting the signs.** Later the decipherment made at the time of another letter by Oviedo in the same cipher turned up, and it confirmed the key. We think it is Philip II's general cipher (inferred).
+
+➜ **[Read the letter](https://github.com/coforfe/carta-oviedo-1571/blob/main/lectura_carta_1571_oviedo.en.md)** · [See the key](https://github.com/coforfe/carta-oviedo-1571/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-oviedo-1571/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/oviedo1571) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5468)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1572-doria"></a>
+
+### 1572, Genoa · Let nobody name the King of Spain
+
+**Juan Andrea Doria** → **Philip II**  
+*Genoa, 3 January 1572. Archivo General de Simancas, EST,LEG,1402,259.*
+
+Three months after Lepanto, Admiral Juan Andrea Doria tells Philip II that a relative of his, Julio Centurión, has come to Genoa on behalf of France. Doria and the Spanish ambassador are working to have the Republic throw him out, but without anyone naming the King of Spain.
+
+[![Cipher signs and, below in red, the value of each: “y tratandolo con mucho recato”](docs/img/1572_doria.jpg)](https://github.com/coforfe/carta-doria-1572/blob/main/lectura_carta_1572_doria.en.md)
+
+*“And dealing with it with great caution”: that is how Doria wants the matter handled. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4638894).*
+
+**Why it was written.** Genoa was independent and allied with Spain; Doria himself served the King with his galleys. Centurión also brought an offer for him, and Doria told the King about it: “the French can be trusted little or not at all”.
+
+**What was worrying them.** That Centurión might go on talking to people in the city. And that, if the hand of Spain showed, France could complain. So Doria acts as just another “citizen”. By August, according to the catalogue entry of another letter, Centurión had been expelled.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Juan Andrea Doria](https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria)**, Genoese admiral in the service of Philip II.
+- *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
+- *Mentioned:* **Sancho de Padilla**, Spanish ambassador in Genoa, and **Julio Centurión**, first cousin of Doria's mother.
+
+**How it was enciphered.** *Clear words and cipher in the same sentence.* The numbers run in alphabetical order, 5 *b*, 6 *c*, 7 *d*, and the mark gives the vowel. Whole words have high numbers, also in order: from 39, “embaxador” (ambassador), to 87, “Vuestra Majestad”. Doria leaves clear words among the cipher, and that was the way in: they gave the subject. One sign, the “N”, deletes the one before it.
+
+![Signs and, below in red, the value of each: “mucho recato”](docs/img/1572_doria_ejemplo.jpg)
+
+*“Mucho recato” (great caution): 16 with a dot above is “re”; 6 with a dot below, “ca”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4638894).*
+
+> **It was read without any decipherment, and then one turned up that confirms it:** another letter by Doria, of December 1571, in the same cipher and with the text written above. Number 75 has no certain name; we think it is the King of France.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-doria-1572/blob/main/lectura_carta_1572_doria.en.md)** · [See the key](https://github.com/coforfe/carta-doria-1572/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-doria-1572/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/doria1572) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5458)
 
 [↑ All the letters](#all-the-letters)
 
@@ -485,6 +784,93 @@ Philip II's envoys have at last left Genoa and brought the pope's legate away wi
 
 ---
 
+<a id="carta-1576"></a>
+
+### 1576, Genoa · Finale does not want its marquis
+
+**Pedro de Mendoza, ambassador in Genoa** → **Philip II**  
+*Genoa, 30 December 1576. Archivo General de Simancas, EST,LEG,1408,159.*
+
+The ambassador in Genoa tells Philip II what is happening in Finale, a small marquisate on the coast. The people suspect that it is going to be handed back to their marquis, and they do not want him. Some are encouraging them to place themselves under the protection of the King of Spain.
+
+[![Cipher signs and, below in red, the value of each: “haran qualquier resolucion por librarse del”](docs/img/1576.jpg)](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.md#what-it-says-in-spanish-and-english)
+
+*What the people of Finale would do rather than go back to their marquis: “they will make any decision to be rid of him”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3580524).*
+
+**Why it was written.** Finale was a fief of the Empire between Genoa and Milan. Its people had rebelled, the Spanish governor of Milan occupied it in 1571, and from 1573 it was run by the Emperor's commissioners. For Spain it was a way to the sea.
+
+**What was worrying them.** That someone else might get into Finale. Mendoza has already written to the ambassador at the Emperor's court so that it is not handed over without telling the King. In the end Spain bought the marquisate in 1598.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Pedro de Mendoza**, ambassador in Genoa.
+- *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
+- *Mentioned:* The Marquis of Finale, **[Alfonso II del Carretto](https://www.treccani.it/enciclopedia/del-carretto-alfonso-marchese-del-finale_%28Dizionario-Biografico%29/)** (in Italian); the regent **[Danese Filiodone](https://dbe.rah.es/biografias/29280/daniel-filidon)** (in Spanish), who sends the news; the **Marquis of Almazán**, ambassador at the imperial court; and the Emperor, then **[Rudolf II](https://en.wikipedia.org/wiki/Rudolf_II,_Holy_Roman_Emperor)**.
+
+**How it was enciphered.** *Consonant plus mark.* Each sign is a consonant, and the mark attached to it gives the vowel. Without a mark it is the bare letter. A tilde above inserts an *r*: it turns “ba” into “bra”. A slanting stroke cancels the sign. A few words, such as “servicio”, have a sign of their own.
+
+![Signs and, below in red, the value of each: “por librarse del”](docs/img/1576_ejemplo.jpg)
+
+*“Por librarse del” (to be rid of him): the sign with the tilde above is “bra”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3580524).*
+
+> **The key was worked out from the cipher alone, and then we saw that we already had it:** it is the one of the Duke of Gandía's letter of 1575. One word, “emperador” (emperor), is deduced from the sense and from the order of the table.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.md#what-it-says-in-spanish-and-english)** · [See the key](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-mendoza-1576/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5951)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1578"></a>
+
+### 1578, January · That the guilty may be punished
+
+**Philip II** → **Juan Andrea Doria**  
+*12 January 1578. Archivo General de Simancas, EST,LEG,1411,238.*
+
+Philip II replies to Juan Andrea Doria. He already knows that Genoa has a new Doge and has sent his congratulations. He wants those of the conspiracy punished and no ambassadors of other princes in the city. At the end he speaks of galleys and of money for his brother.
+
+[![Cipher signs and, below in red, the value of each: “para que sean castigados los culpados … convinieren con los dessa republica”](docs/img/1578.jpg)](https://github.com/coforfe/carta-doria-1578/blob/main/README.md#what-it-says-in-spanish-and-in-english)
+
+*“So that the guilty may be punished”, and the steps that “may be fitting with those of that republic”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583832).*
+
+**Why it was written.** Genoa had just been through a war between old and new nobles, and in December 1576 the conspiracy of Bartolomeo Coronata was discovered. A sentence left the prisoners in supervised freedom. We think the King refers to this one (inferred).
+
+**What was worrying them.** The “quiet” of a republic on which his galleys and his money depended. Also an incident in Portoferraio, on the island of Elba, between the Spanish infantry and the local people; we have not found out what happened.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>“my brother”, who gets the money</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
+- *Recipient:* **[Juan Andrea Doria](https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria)**, who hired out his galleys to him.
+- *Mentioned:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**, “my brother” (inferred), and **Andrea Lercaro**, who reported the Portoferraio affair.
+
+**How it was enciphered.** *Three-piece syllables.* The number gives the consonant; the mark after it, the vowel; and the stroke above, the consonant that closes the syllable. So 6 with *o* is “do”, and with a line above, “dos”. Some words have a name of their own in the table: `Zom` is “para” and `Zum`, “para que”.
+
+![Signs and, below in red, the value of each: “castigados los culpados”](docs/img/1578_ejemplo.jpg)
+
+*“Castigados los culpados” (the guilty punished): the line above adds an *s*, and the slanted stroke, an *l*. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583832).*
+
+> **The key is by Brice Dudout,** who worked it out from letters of 1577 with their decipherment made at the time. The catalogue calls it a draft, but it is signed “Yo el Rey” (I the King) and marked “Duplicada”.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-doria-1578/blob/main/README.md#what-it-says-in-spanish-and-in-english)** · [See the key](https://github.com/coforfe/carta-doria-1578/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-doria-1578/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5930)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1580-farnesio"></a>
 
 ### 1580, Mons · Not to leave him by day or by night
@@ -567,6 +953,268 @@ Philip II has just taken Portugal. From Rome, his envoy tells him what is being 
 *Second line of the cipher: “tratamiento del legado, sino toda satisfación” (the treatment of the legate, but full satisfaction). In red, what the key gives. 76 with a cross is the whole word “satisfación”. Photo: Biblioteca Nacional de España, MSS/18181, CC BY 4.0; cropped, with the values added.*
 
 ➜ **[Read the letter](https://github.com/coforfe/carta-roma-1580/blob/main/lectura_carta_1580.en.md)** · [See the key](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-roma-1580/blob/main/README.md#recent-changes-and-conclusions) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4779)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1581-sfondrato"></a>
+
+### 1581, Turin and Milan · Paying a Huguenot leader
+
+**Baron Sfondrato** ↔ **Sancho de Padilla, governor of Milan**  
+*Turin, 14 August 1581, and the reply from Milan. Archivo General de Simancas, EST,LEG,1414,101.*
+
+Philip II's envoy in Turin tells the governor of Milan about a talk with the Duke of Savoy: paying sixty thousand escudos to Lesdiguières, a Protestant leader, so that the French stay busy at home and do not enter Italy. The governor answers very cautiously and sends everything to the King.
+
+[![Cipher signs and, below in red, the value of each: “60 mil escudos tendria viva la guerra en Francia”](docs/img/1581_sfondrato.jpg)](https://github.com/coforfe/carta-sfondrato-1581/blob/main/lectura_cartas_1581.en.md)
+
+*The proposal: for “60 thousand escudos he would keep the war alive in France” for ten months. “Geurra”, for “guerra”, is what the cipher has. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891).*
+
+**Why it was written.** France was coming out of another war of religion. The Duke of Mayenne had troops in the Dauphiné, next to Savoy, and in Turin and Milan they feared that he would cross the Alps once he had finished there.
+
+**What was worrying them.** A Catholic king paying a Protestant. Sfondrato points out that he proposes it for “the honour of God, even if it had some appearance of the contrary”. The governor suspects that the deal suits the Duke above all.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_(1562-1630).jpg"><img src="docs/img/retratos/1605_carlos_manuel_i.jpg" width="110" alt="Portrait of Charles Emmanuel I"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_Emmanuel_I">Charles Emmanuel I</a></b><br>Duke of Savoy, who proposes the payment</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fd%27Alen%C3%A7on.jpg"><img src="docs/img/retratos/1575_paris_duque_de_alencon.jpg" width="110" alt="Portrait of The Duke of Alençon"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou">The Duke of Alençon</a></b><br>“Lansón”</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>who is sent the copy</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Baron Sfondrato**, Philip II's envoy in Turin.
+- *Replies:* **Sancho de Guevara y Padilla**, governor of Milan.
+- *Mentioned:* **[Charles Emmanuel I](https://en.wikipedia.org/wiki/Charles_Emmanuel_I)**, Duke of Savoy; **[Lesdiguières](https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Bonne,_Duke_of_Lesdigui%C3%A8res)**, “la Degiera”; the **[Duke of Mayenne](https://en.wikipedia.org/wiki/Charles,_Duke_of_Mayenne)**, “Umena”; and the **[Duke of Alençon](https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou)**, “Lansón”.
+
+**How it was enciphered.** *Three-piece syllables and words in alphabetical order.* It is built like the letter of 1578: number, vowel after it and closing consonant above. The code words run in alphabetical order, which helps to choose when two would fit the sense. A small “2” above cancels the sign.
+
+![Signs and, below in red, the value of each: “viva la guerra en Francia”](docs/img/1581_sfondrato_ejemplo.jpg)
+
+*“Viva la guerra en Francia” (the war alive in France): the two dots above 22 double the *r*, and `pel` is “Francia”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891).*
+
+> **The table is by Brice Dudout,** that of the embassy in Genoa of 1577. Here we add words and a rule: those with a sign of their own run in alphabetical order. We do not know what Philip II answered.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-sfondrato-1581/blob/main/lectura_cartas_1581.en.md)** · [See the key](https://github.com/coforfe/carta-sfondrato-1581/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-sfondrato-1581/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580/idiaquez1577/sfondrato1581) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5492)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1581-doria"></a>
+
+### 1581, October · Twenty thousand ducats a month
+
+**Juan Andrea Doria** → **Philip II**  
+*6 October 1581. Archivo General de Simancas, EST,LEG,1415,75-77.*
+
+A Frenchman comes to Juan Andrea Doria with an offer: if the Catholic King pays twenty thousand ducats a month for three years, the Protestant leaders will rise against the King of France throughout the kingdom. One of them is the future Henry IV.
+
+[![Cipher signs and, below in red, the value of each: “pagar 20 mil ducados al mes y de 4 en 4 meses … moverian guerra al rey de Francia”](docs/img/1581_doria.jpg)](https://github.com/coforfe/carta-doria-1581/blob/main/README.md#what-it-says-in-english-and-spanish)
+
+*The price and the service: “to pay 20 thousand ducats a month, every 4 months”, and “they would make war on the King of France”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644398).*
+
+**Why it was written.** France and Spain were at peace, but the King of France's brother was fighting Philip II in Flanders. Two months earlier the envoy in Turin had already proposed paying another Protestant leader. The French also asked for two prisoners to be freed, Turenne and La Noue.
+
+**What was worrying them.** Whether it was a trap, and how far it committed the King. Doria says he does not think the King wants to get involved, but he does not close the door: he gives them a cipher to write with and advises giving no money “to such men” before seeing deeds.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quesnel_Henry_III_of_France_in_Polish_hat.jpg"><img src="docs/img/retratos/1575_paris_enrique_iii.jpg" width="110" alt="Portrait of Henry III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_III_of_France">Henry III</a></b><br>the King of France they offer to fight</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Juan Andrea Doria](https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria)**.
+- *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
+- *Those making the offer:* The Prince of Navarre, the future **[Henry IV](https://en.wikipedia.org/wiki/Henry_IV_of_France)**, and the **[Prince of Condé](https://en.wikipedia.org/wiki/Henri_I,_Prince_of_Cond%C3%A9)**.
+- *The prisoners:* The Viscount of **[Turenne](https://en.wikipedia.org/wiki/Henri_de_La_Tour_d%27Auvergne,_Duke_of_Bouillon)** and **[François de La Noue](https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_la_Noue)**, “el de la Nua” (our identification).
+
+**How it was enciphered.** *Three-piece syllables, single letters and words.* The same table of 1577 used in the letters of 1578 and of Sfondrato. The number gives the consonant; the mark, the vowel; and the stroke above, the ending. Words such as “guerra” (war), `til`, or “Francia”, `pel`, have a sign of their own. Amounts are left in ordinary figures.
+
+![Signs and, below in red, the value of each: “pagar 20 mil ducados al mes”](docs/img/1581_doria_ejemplo.jpg)
+
+*“Pagar 20 mil ducados al mes” (pay 20 thousand ducats a month): the first 20 is the syllable “pa”; the second, the number twenty. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644398).*
+
+> **The key is by Brice Dudout;** here three words are added. We read the duplicate in cipher and then compared it with the copy deciphered at the time: 96 % of the words agree. We have not looked for the King's answer.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-doria-1581/blob/main/README.md#what-it-says-in-english-and-spanish)** · [See the key](https://github.com/coforfe/carta-doria-1581/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-doria-1581/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5936)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1585-olivares"></a>
+
+### 1585, Rome · The humour of the two brothers
+
+**The Count of Olivares, ambassador in Rome** → **Juan de Idiáquez and a prince, probably the Grand Duke of Tuscany**  
+*Rome, 10 and 17 May 1585. Archivo General de Simancas, EST,LEG,1418,81 and 82.*
+
+The ambassador in Rome, with Pope Sixtus V just elected, writes two letters in cipher. One gives explanations to a prince: why “the Cardinal” was not used to gather the votes. In the other he complains to Madrid of how hard it is to deal with the two brothers, and that the one in Rome cannot be trusted.
+
+[![Cipher signs and, below in red, the value of each: “en templar el humor de ambos hermanos”](docs/img/1585_olivares.jpg)](https://github.com/coforfe/carta-olivares-1585/blob/main/resultados/lectura_v2.md)
+
+*How hard it is “to temper the humour of both brothers”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3582744).*
+
+**Why it was written.** Gregory XIII had died in April 1585, and one of the two parties in the conclave was led by Cardinal Ferdinando de' Medici. His brother Francesco was Grand Duke of Tuscany, and the two got on badly. That the letters are about them is inferred: they only say “the Grand Duke” and “the Cardinal”.
+
+**What was worrying them.** Not to offend the Grand Duke. Olivares tells him on the King's behalf that it was not for lack of trust but because of the Cardinal's rivalry with others, which would have made some of them wary.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>the king Olivares serves</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Enrique de Guzmán](https://en.wikipedia.org/wiki/Enrique_de_Guzm%C3%A1n,_2nd_Count_of_Olivares)**, Count of Olivares, ambassador in Rome.
+- *Recipients:* **[Juan de Idiáquez](https://en.wikipedia.org/wiki/Juan_de_Idi%C3%A1quez_y_Olaz%C3%A1bal)**, Philip II's secretary, and “Your Serenity”, very probably **[Francesco I de' Medici](https://en.wikipedia.org/wiki/Francesco_I_de%27_Medici)**, Grand Duke of Tuscany.
+- *Mentioned:* “The Cardinal”, **[Ferdinando de' Medici](https://en.wikipedia.org/wiki/Ferdinando_I_de%27_Medici)** (inferred), and the new pope, **[Sixtus V](https://en.wikipedia.org/wiki/Pope_Sixtus_V)**.
+
+**How it was enciphered.** *Number, vowel and ending.* The number gives the consonant; the mark on the right, the vowel; and another above or below closes the syllable. So 1 is *b*; with a dot, “bo”; with an angle above, “bos”. A single letter stands for the previous one in the alphabet: *e* is *d*. Common words have a group of letters of their own.
+
+![Signs and, below in red, the value of each: “ambos hermanos”](docs/img/1585_olivares_ejemplo.jpg)
+
+*“Ambos hermanos” (both brothers): the stroke below 8 adds the *m*; the angle above, the *s*. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3582744).*
+
+> **The key is not ours:** it is the general cipher of 1582, reconstructed by tttzqw and completed by Brice Dudout. 83 % of the words are safe; the rest have some doubtful or supplied letter.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-olivares-1585/blob/main/resultados/lectura_v2.md)** · [See the key](https://github.com/coforfe/carta-olivares-1585/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-olivares-1585/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5948)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1585-doria"></a>
+
+### 1585, Loano · It would be the ruin of the Republic
+
+**Juan Andrea Doria** → **Philip II**  
+*Loano, 21 December 1585. Archivo General de Simancas, EST,LEG,1418,77.*
+
+Juan Andrea Doria, general of the sea, writes to Philip II from his house in Loano, near Genoa. The Pope wants to send a prelate to Genoa with the Inquisition as an excuse, and Doria promises to prevent it. Besides, it is confirmed that the Turk is preparing a great fleet, and the King's is in no state to fight.
+
+[![Cipher signs and, below in red, the value of each: “seria la perdicion de la República”](docs/img/1585_doria.jpg)](https://github.com/coforfe/carta-doria-1585/blob/main/lectura_doria_1585.en.md)
+
+*What would happen if the Pope sent a prelate to Genoa: “it would be the ruin of the Republic”. Below: “besides not being fitting for Your Majesty's service”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3582510).*
+
+**Why it was written.** The warning about the prelate came from the Count of Olivares, ambassador in Rome, who suspected a nuncio in disguise. Doria did not want in Genoa, an ally of Spain, an envoy of the Pope with powers of his own.
+
+**What was worrying them.** Two things: “it would be the ruin of the Republic”, and there was no money even for the royal galley. Doria asks to be allowed to use the galleasses of Naples, but does not know what the viceroy will do “without a precise order”. The Turkish fleet never sailed.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Juan Andrea Doria](https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria)**, captain general of the sea.
+- *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**, “into the hands of don Juan de Idiáquez”.
+- *Mentioned:* The Count of Olivares, **[Enrique de Guzmán](https://en.wikipedia.org/wiki/Enrique_de_Guzm%C3%A1n,_2nd_Count_of_Olivares)**; **Pedro de Mendoza**, ambassador in Genoa; **[Sixtus V](https://en.wikipedia.org/wiki/Pope_Sixtus_V)**; and the viceroy of Naples, the **[first Duke of Osuna](https://en.wikipedia.org/wiki/Pedro_T%C3%A9llez-Gir%C3%B3n_y_de_la_Cueva,_1st_Duke_of_Osuna)**.
+
+**How it was enciphered.** *Marked syllables and an ordered list of words.* A syllable is written with a number, a mark for the vowel and another for the ending. The code words run in alphabetical order, and that allowed a neat test: it was predicted before reading the pages set aside, and it held in 94 % of the pairs.
+
+![Signs and, below in red, the value of each: “perdicion de la República”](docs/img/1585_doria_ejemplo.jpg)
+
+*“Perdicion de la República” (the ruin of the Republic): `Vel` stands for the whole word. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3582510).*
+
+> **The key is not ours:** it is the same general cipher of 1582 as the Olivares letter, by tttzqw and Brice Dudout. Here words are added, checked through their alphabetical order. One is still unread.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-doria-1585/blob/main/lectura_doria_1585.en.md)** · [See the key](https://github.com/coforfe/carta-doria-1585/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-doria-1585/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sfondrati1583/doria1585) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5498)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1587"></a>
+
+### 1587, Genoa · Entertaining us with words
+
+**Pedro de Mendoza, ambassador in Genoa** → **Philip II**  
+*Genoa, 21 June 1587. Archivo General de Simancas, EST,LEG,1419,5 and 7.*
+
+A year before the Armada, the ambassador in Genoa sends Philip II the news coming from London. England seeks a league with France and the German princes, wheat is short and the Queen has raised taxes. And she talks peace, they say, only to gain time.
+
+[![Cipher signs and, below in red, the value of each: “para yrnos entreteniendo con palabras … ta tener a puncto su gente y armada”](docs/img/1587.jpg)](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.md#what-it-says-in-english-and-spanish)
+
+*Why the Queen of England is negotiating: “to keep us entertained with words until she has her people and fleet ready”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3665845).*
+
+**Why it was written.** Mary Stuart had been executed in February. A merchant, Andrea de Loo, carried messages of peace between Elizabeth I and the Duke of Parma, who governed the Low Countries for Philip II.
+
+**What was worrying them.** Whether the peace was meant seriously. This news says it was not; a nineteenth-century historian, Motley, held that the Queen was negotiating in good faith. The ambassador also warns of a conspiracy in Avignon, and of the new senators of Genoa he says that “there was better cloth”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Pedro de Mendoza**, ambassador in Genoa.
+- *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
+- *Mentioned:* **[Elizabeth I](https://en.wikipedia.org/wiki/Elizabeth_I)**; the Duke of Parma, **[Alexander Farnese](https://en.wikipedia.org/wiki/Alexander_Farnese,_Duke_of_Parma)**; the go-between **Andrea de Loo**; the chancellor **[Thomas Bromley](https://en.wikipedia.org/wiki/Thomas_Bromley)**, who had just died; and the **[Duke of Épernon](https://en.wikipedia.org/wiki/Jean_Louis_de_Nogaret_de_La_Valette)**, governor of Provence.
+
+**How it was enciphered.** *Number, vowel and ending, with words of their own.* It is the cipher of the letters of 1585: 10 with a stroke is “la”; with *e*, “le”; with a cross, “li”; with a dot, “lo”. A second mark adds the closing consonant. Common words, such as “para” (to) or “gente” (people), have a group of letters.
+
+![Signs and, below in red, the value of each: “con palabras”](docs/img/1587_ejemplo.jpg)
+
+*“Con palabras” (with words): 9 with a dot and a stroke above is “con”; 24 with an angle, “bras”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3665845).*
+
+> **The key is the general cipher of 1582,** by tttzqw, with words added. We read both exemplars that were sent, and the safe words are 96 and 97 %.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.md#what-it-says-in-english-and-spanish)** · [See the key](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-mendoza-1587/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5944)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1588"></a>
+
+### 1588, Loano · Take Bugia before Algiers
+
+**Juan Andrea Doria** → **Francisco de Idiáquez**  
+*Loano, 31 December 1588. Archivo General de Simancas, EST,LEG,1420,213.*
+
+A corsair, Julio de Juan, offers to take Bugia, on the coast of Algeria. The court asks Juan Andrea Doria, who answers in six lines: it is only worth it if the King means to go on to Algiers. Otherwise the Turkish fleet would win it back.
+
+[![Cipher signs and, below in red, the value of each: “en tomar a bugia lo tengu por muy … no se podria defender”](docs/img/1588.jpg)](https://github.com/coforfe/carta-doria-1588/blob/main/README.md#what-it-says-in-english-and-spanish)
+
+*Doria on Bugia: taking it “I hold to be very” necessary, but on its own “it could not be defended”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3554365).*
+
+**Why it was written.** Bugia, today Béjaïa, had been a Spanish stronghold from 1510 until Algiers took it in 1555. The fleet sent against England had just come back shattered.
+
+**What was worrying them.** Not to waste men on a place that could not be held. We do not know whether Algiers was really being considered, or whether there was an answer.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>the king who would have to decide</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Juan Andrea Doria](https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria)**.
+- *Recipient:* **Francisco de Idiáquez**, secretary for Italy in the Council of State.
+- *The man who offers:* **Julio de Juan**, a corsair. We know nothing more about him.
+
+**How it was enciphered.** *Syllables in rows of five.* Each number is a syllable, and they go in fives: 10, 11, 12, 13 and 14 are “ta, te, ti, to, tu”. A mark adds a consonant. The commonest words have a group of letters, such as `quen`, “muy” (very).
+
+![Signs and, below in red, the value of each: “no se podria defender”](docs/img/1588_ejemplo.jpg)
+
+*“No se podria defender” (it could not be defended): 39 is “de”, and with a mark after it, “der”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3554365).*
+
+> **With the table already published, 34 of the 47 words can be read;** the other 13 are deduced from the sense and from a rule: the code words run in alphabetical order. The decipherments made at the time of other letters have also given 24 new words.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-doria-1588/blob/main/README.md#what-it-says-in-english-and-spanish)** · [See the key](https://github.com/coforfe/carta-doria-1588/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/carta-doria-1588/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5938)
 
 [↑ All the letters](#all-the-letters)
 
@@ -846,6 +1494,49 @@ A Frenchman just arrived from Constantinople is organising secret boats and cour
 
 ---
 
+<a id="carta-1633"></a>
+
+### 1633, Turin · The King of France means to go to Lyon
+
+**Unknown writer, from Turin** → **The Spanish embassy in Genoa (from the archive)**  
+*Turin, 1633, according to the archive; the sheet bears no date. Archivo General de Simancas, EST,LEG,3591,181,2 and 183.*
+
+A piece of a letter that came from Turin, eight lines in cipher, kept among the papers of the Spanish ambassador in Genoa. It says that the King of France has written to “Madama” that he means to go soon to Lyon, and that the French are proclaiming it even if it is not certain.
+
+[![Cipher signs and, below in red, the value of each: “el rey de Francia … con la venida del señor cardenal”](docs/img/1633.jpg)](https://github.com/coforfe/carta-turin-1633/blob/main/README.md#what-it-says)
+
+*What makes the allies of France waver: with “the coming of the Lord Cardinal” they slacken. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6174713).*
+
+**Why it was written.** In 1633 the Cardinal-Infante Ferdinand, brother of Philip IV, was crossing Italy on his way to Flanders with Spanish troops. Turin was ruled by the Duke and Duchess of Savoy, and the Duchess was a sister of Louis XIII of France.
+
+**What was worrying them.** Which side Italy would take. If the King of France came near Lyon, a step from the Alps, his Italian allies would stand firm. Without him, and with the cardinal on the way, they were wavering.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>the King whose key is used</sub></td>
+</tr>
+</table>
+
+- *Writer:* We do not know. Only this chapter survives.
+- *It was among the papers of:* **[Francisco de Melo](https://en.wikipedia.org/wiki/Francisco_de_Melo)**, ambassador in Genoa.
+- *Mentioned:* **[Louis XIII](https://en.wikipedia.org/wiki/Louis_XIII)**, King of France; **[Madama](https://en.wikipedia.org/wiki/Christine_of_France)**, we think Christine of France, Duchess of Savoy (inferred); and the Lord Cardinal, **[the Cardinal-Infante Ferdinand](https://en.wikipedia.org/wiki/Cardinal-Infante_Ferdinand_of_Austria)**.
+
+**How it was enciphered.** *Swapped syllables that keep the vowel.* Each syllable is written with a group of two or three letters, and the vowel does not change: “pan, pen, pin, pon” are “la, le, li, lo”; “xar, xer, xir, xor”, “ta, te, ti, to”. Some single letters have a sign, and names, a number: 113 is “King of France”.
+
+![Signs and, below in red, the value of each: “la venida”](docs/img/1633_ejemplo.jpg)
+
+*“La venida” (the coming): “pan” reads “la”; “sel”, “be”; and “id”, “ni”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6174713).*
+
+> **The key is by Craig Vander Galien,** who worked it out from Philip IV's letters to the Marquis of Santa Cruz, of 1634. Here it is used unchanged, and that shows that it was already in use in 1633, if the archive's date is right. With the key alone, 31 of the 59 words are safe; the rest are given by the clear copy made at the time.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-turin-1633/blob/main/README.md#what-it-says)** · [See the key](https://github.com/coforfe/carta-turin-1633/blob/main/README.md#the-key-and-how-it-was-applied) · [Full study](https://github.com/coforfe/carta-turin-1633/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5956)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1645"></a>
 
 ### 1645 · A French paper for the pope
@@ -887,6 +1578,48 @@ Philip IV has in his hands a paper from a French minister captured in Flanders. 
 
 ---
 
+<a id="carta-1650-longone"></a>
+
+### 1650, Porto Longone · The siege of Porto Longone
+
+**Don Juan José de Austria** → **Unknown recipient**  
+*Porto Longone, 27 May 1650. MSS/20212/37, letter 7.*
+
+Don Juan José de Austria, son of Philip IV, has just landed on the island of Elba and is beginning the siege of Porto Longone. In clear he says that all is going well. In cipher, what is missing: infantry, sailors, money and supplies.
+
+[![Cipher signs and, below in red, the value of each: “a la poca infanteria que trae la armada de su guarnicion no se a tocado”](docs/img/1650_longone.jpg)](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.md#reading-of-the-cipher)
+
+*What had better not be known: “the few infantry the fleet carries as its garrison have not been touched”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=df2dc64c-53ea-4709-9d32-b21bcf776ea8&page=17).*
+
+**Why it was written.** France had taken Porto Longone and Piombino, on the coast of Tuscany, in 1646. Recovering them was the most urgent task of don Juan, viceroy of Sicily. He was besieging both places at once.
+
+**What was worrying them.** That it might be known how weak the fleet was. He was waiting for the infantry from Milan and for the troops busy at Piombino, and asked for recruits “most earnestly”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Portrait of Don Juan José de Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_Joseph_of_Austria">Don Juan José de Austria</a></b><br>writer</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Don Juan José de Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)**.
+- *Recipient:* “V. E.” (Your Excellency). We do not know who he was; the letter reached him on 26 June.
+
+**How it was enciphered.** *Syllables in disguise and rows of five.* Syllables are written, but with another consonant: “sa” is “pa”, “xo” is “to”. If the vowel comes first it is read backwards: “at” is “la”, “er” is “de”. The numbers go in fives: 90 to 94 are “ra, re, ri, ro, ru”.
+
+![Signs and, below in red, the value of each: “de su guarnicion”](docs/img/1650_longone_ejemplo.jpg)
+
+*“De su guarnicion” (as its garrison): “er” reads “de”, and “up”, “su”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=df2dc64c-53ea-4709-9d32-b21bcf776ea8&page=17).*
+
+> **A secretary wrote the decipherment above the lines in 1650.** The key was worked out from one page and tested on the other. It also showed that the secretary got a word or two wrong: he put “forma” where the cipher says “defensa”.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.md#reading-of-the-cipher)** · [See the key](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-juan-jose-austria-1650/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5629)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
 <a id="carta-1650"></a>
 
 ### 1650-1653 · Cromwell's republic, week by week
@@ -923,6 +1656,136 @@ Philip IV's ambassador has stayed on in an England without a king. Every week he
 *Letter of 11 November 1650, in the second table: “es que el Rey no ha salido de Escocia, según los…” (that the King has not left Scotland, according to the…). In red, what the key gives, sign by sign. Photo: Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; cropped, with the values added.*
 
 ➜ **[Read the letters](https://github.com/coforfe/cartas-cardenas-1650/blob/main/lectura_cartas_cardenas_1650.en.md)** · [See the key](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-cardenas-1650/blob/main/README.md#recent-changes-and-conclusions) · [Solution on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4794)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1652"></a>
+
+### 1652-1653, Madrid · The minister writes to the viceroy of Sicily
+
+**Luis Méndez de Haro** → **The Duke of Infantado**  
+*Madrid, 1652 and 1653; the main one, of 12 December 1653. Archivo Histórico de la Nobleza, OSUNA,CT.17,D.1(1-36).*
+
+Luis de Haro, Philip IV's right-hand man, writes to the viceroy of Sicily. The enemy is taking up quarters in Roussillon, and everything suggests they will cross the Pyrenees again to invade Catalonia. He asks for the galleys of Sicily to be there by the end of March, and for as much grain as possible.
+
+[![Cipher signs and, below in red, the value of each: “los enemigos volviesen a pasar los montes con gran anticipacion”](docs/img/1652.jpg)](https://github.com/coforfe/cartas-haro-1652/blob/main/README.md#reading)
+
+*What Madrid feared: that “the enemies would cross the mountains again well ahead” of spring. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939370).*
+
+**Why it was written.** Spain and France were still at war, and Catalonia was the front. Haro had succeeded his uncle, the Count-Duke of Olivares, at the King's side. The galleys and wheat of Sicily were part of the defence.
+
+**What was worrying them.** Being late. The King repeats an order already sent the month before and asks for “an extraordinary effort”. The letter was sent in three originals, each enciphered in its own way, in case one was lost.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>the King, in whose name Haro writes</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Luis Méndez de Haro](https://en.wikipedia.org/wiki/Luis_M%C3%A9ndez_de_Haro)**, chief minister of Philip IV.
+- *Recipient:* **[The Duke of Infantado](https://en.wikipedia.org/wiki/Rodrigo_D%C3%ADaz_de_Vivar_Mendoza_y_Sandoval,_7th_Duke_of_the_Infantado)**, viceroy of Sicily.
+- *The King:* **[Philip IV](https://en.wikipedia.org/wiki/Philip_IV_of_Spain)**.
+
+**How it was enciphered.** *Syllables in disguise, rows of five and words.* It is the cipher of the Porto Longone letter. Three-figure numbers are words, ordered by their first letter: from “armada”, 122, to “quanto”, 285. The three originals use different signs for the same word, and that gives the value of several without needing the decipherment.
+
+![Signs and, below in red, the value of each: “montes con gran anticipacion”](docs/img/1652_ejemplo.jpg)
+
+*“Montes con gran anticipacion” (mountains, well ahead): “sa” stands for “pa”, and “xi”, for “ti”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939370).*
+
+> **It is the same key as don Juan José de Austria's letter of 1650,** and it was applied untouched. Afterwards the decipherment made at the time turned up, loose in the same file, and it agrees. One sign remains unread.
+
+➜ **[Read the letter](https://github.com/coforfe/cartas-haro-1652/blob/main/README.md#reading)** · [See the key](https://github.com/coforfe/cartas-haro-1652/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/cartas-haro-1652/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/juanjose1650) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5654)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1675-borja"></a>
+
+### 1675-1678, Madrid · From an uncle to the nephew who governs Flanders
+
+**Francisco de Borja** → **The Duke of Villahermosa**  
+*Madrid, February, July and August 1675 and June 1678. Mss/2414, Mss/2410 and Mss/2413.*
+
+Four long letters from an uncle to his nephew, who governs the Spanish Netherlands, almost all in numbers. Francisco de Borja tells him bluntly how things look in Madrid: whom to trust, whom to visit so that money is sent, and who is going to be blamed for the peace.
+
+[![Cipher signs and, below in red, the value of each: “falta de medios … por desperdicios i mala”](docs/img/1675_borja.jpg)](https://github.com/coforfe/cartas-borja-1675/blob/main/README.md#reading)
+
+*Why they are being lost, according to Borja: not for “lack of means”, but “through waste and bad” use of them. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=308).*
+
+**Why it was written.** Spain was at war with France alongside Holland and the Emperor. Messina, in Sicily, had rebelled, and the French were also attacking Flanders and Catalonia. The Duke of Villahermosa had just taken command in Brussels, and his predecessor was slow to leave: “the sheets of that government stick to him”.
+
+**What was worrying them.** That there was no money, and that the allies only wanted “to suck the little blood we have left”. Borja puts it plainly: “we are not being lost for lack of means, but through waste”. In 1678 a peace is about to be signed in Nijmegen that everyone wants “and nobody wants to own”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Portrait of Don Juan José de Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_Joseph_of_Austria">Don Juan José de Austria</a></b><br>sent to Messina, according to the first letter</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Francisco de Borja**.
+- *Recipient:* **[The Duke of Villahermosa](https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa)**, his nephew.
+- *Mentioned:* **[The Count of Monterrey](https://en.wikipedia.org/wiki/Juan_Domingo_de_Zu%C3%B1iga_y_Fonseca)**, the outgoing governor; **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**; and **[don Juan José de Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)**, “el señor don Juan”.
+
+**How it was enciphered.** *Rows of five, letters with spares and syllables in disguise.* Each consonant takes five numbers in a row, with *a, e, i, o, u*: 41 is “de”, 42 “di”. Low numbers are single letters, and from 115 up they are words. There are also deceptive syllables: “da” reads “va”; “ta”, “ña”.
+
+![Signs and, below in red, the value of each: “por desperdicios”](docs/img/1675_borja_ejemplo.jpg)
+
+*“Por desperdicios” (through waste): the *s* in the middle is a 10 and the one at the end, an *n*. They are the same letter with two signs. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=308).*
+
+> **It is read with the same key as the paper of the Baron of Bergeyck,** of 1676. 89 % of the words have no gaps. Almost all the rest are line endings hidden by the binding, supplied from the sense.
+
+➜ **[Read the letter](https://github.com/coforfe/cartas-borja-1675/blob/main/README.md#reading)** · [See the key](https://github.com/coforfe/cartas-borja-1675/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/cartas-borja-1675/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5935) · [Notice sent (2)](https://github.com/dbourdeau/cyphersolver/issues/5929) · [Notice sent (3)](https://github.com/dbourdeau/cyphersolver/issues/5926) · [Notice sent (4)](https://github.com/dbourdeau/cyphersolver/issues/5924)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1675-mendieta"></a>
+
+### 1675, May and July · The duke's agent at court
+
+**José de Mendieta** → **The Duke of Villahermosa**  
+*Madrid, 8 May and 4 July 1675. Mss/2414, ff. 267-269 and 273-276.*
+
+The Duke of Villahermosa's agent in Madrid tells him how the money is going. In May, which bills of exchange have been sent to the allies. In July, that some have turned out uncertain, and that Flanders, Catalonia, Messina, the King's household and the defenders of Oran all have to be paid at once.
+
+[![Cipher signs and, below in red, the value of each: “limiento de los 60 mil para el principe de orange”](docs/img/1675_mendieta.jpg)](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.md#english-translation)
+
+*The accounts of the war: “[settle]ment of the 60 thousand for the Prince of Orange”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=270).*
+
+**Why it was written.** Spain paid its allies in the war against Louis XIV: sixty thousand escudos for the Prince of Orange, eighty-five thousand for Denmark, fifty thousand for the Dutch. The money did not travel in coin but in bills that a banker had to accept.
+
+**What was worrying them.** That the bills might not be paid. Mendieta goes from the president of the Treasury to the Council of State, and everywhere hears that there is none. Francisco de Borja describes the same days from his side.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
+</tr>
+</table>
+
+- *Writer:* **José de Mendieta**, “agent of Your Excellency” at court.
+- *Recipient:* **[The Duke of Villahermosa](https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa)**, governor of the Spanish Netherlands.
+- *Mentioned:* The Prince of Orange, **[William III](https://en.wikipedia.org/wiki/William_III_of_England)**, and **Pedro Coloma**, secretary of the Council of State.
+
+**How it was enciphered.** *Pairs of letters backwards, numbers and words.* A pair of letters gives the syllable backwards and with another consonant: “ar” is “la”, “em” is “pe”. Some single letters have another value, such as *y*, which is *s*. Numbers can be letters, syllables or words: 36 is “de”; 78, “to”.
+
+![Signs and, below in red, the value of each: “para el principe de orange”](docs/img/1675_mendieta_ejemplo.jpg)
+
+*“Para el principe de orange” (for the Prince of Orange): the sign like a theta is the word “para”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=270).*
+
+> **The key is by Andrew Beling,** who worked it out from the letters of the Constable of Castile to the same Duke. It was applied without changing anything: 82 % of the words are read, and the rest is left blank.
+
+➜ **[Read the letter](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.md#english-translation)** · [See the key](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/cartas-mendieta-1675/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5925)
 
 [↑ All the letters](#all-the-letters)
 
@@ -976,6 +1839,218 @@ Then, **thirteen letters for which we have found no copy in clear**: eleven from
 > **Earlier work.** Brice Dudout published a partial key to this cipher before us. The volume itself keeps copies in clear, made at the time, of the papers exchanged with Medellín. Of the thirteen letters with no copy, one (f. 660r) had already been read almost whole by Cyphersolver, with our key; of the other twelve we have found no earlier reading.
 
 ➜ **[Read the letter](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_cartas_aragon_1675.en.md)** · **[The thirteen letters with no copy](https://github.com/coforfe/cartas-aragon-1675/blob/main/lectura_trece_cartas_1675_1677.en.md)** · [See the key](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-aragon-1675/blob/main/README.md) · [Solution on Cyphersolver](https://cyphersolver.com/aragon1676.html) · [Notice sent (1)](https://github.com/dbourdeau/cyphersolver/issues/4270) · [Notice sent (2)](https://github.com/dbourdeau/cyphersolver/issues/4392) · [Notice sent (3)](https://github.com/dbourdeau/cyphersolver/issues/5195) · [Notice sent (4)](https://github.com/dbourdeau/cyphersolver/issues/5412)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1676-mendieta"></a>
+
+### 1676, April · Five hundred thousand escudos for Flanders
+
+**José de Mendieta** → **The Duke of Villahermosa**  
+*Madrid, 15 April 1676. Mss/2413, ff. 139r-141r.*
+
+A year later, the same agent writes to the same Duke. The sixty thousand escudos announced have been of little use, and there will be no remedy until the galleons arrive. Meanwhile a house of bankers offers half a million if it is first paid what it is owed.
+
+[![Cipher signs and, below in red, the value of each: “la poca esencia de que han sido para el socoro”](docs/img/1676_mendieta.jpg)](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.md#english-translation)
+
+*What use the promised money was: “how little they have amounted to for the relief” of Flanders. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=145).*
+
+**Why it was written.** The Crown lived on advances: men of business put up the money and were repaid with the silver of the Indies. The house of Cortizos asked for 150,000 escudos from an earlier loan and offered in exchange a contract for 500,000 “or 600”.
+
+**What was worrying them.** The instalments. The minister has accepted, and Mendieta will try to have it paid in six, so that the Duke has something in hand in March and April, when the campaign begins.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Quiter-pedro_ronquillo.jpg"><img src="docs/img/retratos/1687_pedro_ronquillo.jpg" width="110" alt="Portrait of Pedro Ronquillo"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o">Pedro Ronquillo</a></b><br>named in the letter</sub></td>
+</tr>
+</table>
+
+- *Writer:* **José de Mendieta**.
+- *Recipient:* **[The Duke of Villahermosa](https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa)**.
+- *Mentioned:* **[Pedro Ronquillo](https://es.wikipedia.org/wiki/Pedro_Ronquillo_Brice%C3%B1o)** (in Spanish), the same man who writes from London in 1687; **[Manuel de Lira](https://dbe.rah.es/biografias/14867/manuel-francisco-de-lira-castillo)** (in Spanish); and **Gregorio Altamirano**, who comes on behalf of the Cortizos.
+
+**How it was enciphered.** *The Constable's cipher.* It is the one of the letters of 1675: pairs of letters read backwards, letters exchanged and numbers. Some names and offices have a number of their own, such as 120, “V. E.”, or 89, “hazienda” (treasury).
+
+![Signs and, below in red, the value of each: “para el socoro”](docs/img/1676_mendieta_ejemplo.jpg)
+
+*“Para el socoro” (for the relief): “od” reads “so”, and “on”, “ro”. An *r* is missing, and it is missing in the cipher too. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=145).*
+
+> **The key is Andrew Beling's,** the same as in the letters of 1675, and it was applied untouched. 353 of the 423 words in cipher are read.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.md#english-translation)** · [See the key](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-mendieta-1676/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5939)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1676-bergeyck"></a>
+
+### 1676, Madrid · Flanders is being lost
+
+**The baron of Bergeyck** → **Charles II**  
+*Madrid, 1676. Mss/2413, ff. 91r-96v.*
+
+An envoy from Brussels asks the King for help, in a paper written entirely in numbers. Flanders is being lost: the French have taken two strongholds in three weeks, collect more than six millions a year and may cut off Ghent and Brussels.
+
+[![Cipher signs and, below in red, the value of each: “i passa de seis millones … esta campaña por falta”](docs/img/1676_bergeyck.jpg)](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.md#reading)
+
+*Two pieces of the plea: what the French collect “is more than six millions”, and the bad outcome of “this campaign for lack” of an army. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=94).*
+
+**Why it was written.** The Spanish Netherlands had been the battlefield of Europe for years. The paper says that they had fed four armies at once, and that whole families had moved to the lands of France and Holland.
+
+**What was worrying them.** That there was nothing left to defend them with. He asks for money, troops and for England to be persuaded to enter the war. He adds that the bills sent from Madrid were not paid, or ended up in the allies' hands.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>receives the plea</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Jan Baptist van Brouchoven](https://en.wikipedia.org/wiki/Jean-Baptiste_de_Brouchoven)**, Baron of Bergeyck. The paper only says “varon de Verghic”; that it is he is inferred.
+- *Recipient:* **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**.
+- *On behalf of:* “The Duke, governor of Flanders”: **[the Duke of Villahermosa](https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa)**.
+
+**How it was enciphered.** *Rows of five and syllables in disguise.* Each consonant has five numbers in a row, one per vowel; the low ones are single letters, and the commonest have two or three. The written syllables deceive: “ta” reads “ña” and “fi”, “is”.
+
+![Signs and, below in red, the value of each: “esta campaña por falta”](docs/img/1676_bergeyck_ejemplo.jpg)
+
+*“Esta campaña por falta” (this campaign for lack): “ña” is written “ta”, and the real “ta” is 100. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=8031b9ef-a852-409e-a9be-e8a85a62a894&page=94).*
+
+> **It was read from the cipher alone, with no decipherment.** Later we saw that it was Francisco de Borja's cipher, and that Andrew Beling had already published 81 of its values: 79 agree. About a hundred line endings are missing, hidden by the binding.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.md#reading)** · [See the key](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-bergeyck-1676/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5897)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1677"></a>
+
+### 1677, El Escorial · Don Juan José, now in power
+
+**Don Juan José de Austria** → **The Duke of Villahermosa**  
+*San Lorenzo de El Escorial, 23 October 1677. Mss/2415, ff. 73r-74v.*
+
+Don Juan José de Austria, who has been governing for Charles II for some months, writes to the governor of Flanders. He deals with his leave, with who will command the cavalry and with where the troops of the Emperor and of the Duke of Lorraine will spend the winter, and on what money.
+
+[![Cipher signs and, below in red, the value of each: “lorena tomen quarteles desta parte del rhin … general capeliers por la buena”](docs/img/1677.jpg)](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.md#reading-of-the-cipher)
+
+*Where the troops will spend the winter: that those of “Lorraine take quarters on this side of the Rhine”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=b3e43518-b2b7-46ed-8731-eb9fb1fcf117&page=78).*
+
+**Why it was written.** The war against France went on. The Emperor and the Duke of Lorraine were allies, but their soldiers had to be housed and paid. Don Juan promises a hundred thousand pieces of eight.
+
+**What was worrying them.** That the allies might go off to the other side of the Rhine and leave Flanders alone. Also who stayed in his post: the governor had asked for leave to go, and the King could not make up his mind.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Portrait of Don Juan José de Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_Joseph_of_Austria">Don Juan José de Austria</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Don Juan José de Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)**.
+- *Recipient:* “V. E.”, probably **[the Duke of Villahermosa](https://en.wikipedia.org/wiki/Carlos_de_Arag%C3%B3n_de_Gurrea,_9th_Duke_of_Villahermosa)** (inferred).
+- *Mentioned:* **[The Prince of Vaudémont](https://en.wikipedia.org/wiki/Charles_Henri,_Prince_of_Commercy)**, new general of the cavalry; the Emperor, **[Leopold I](https://en.wikipedia.org/wiki/Leopold_I,_Holy_Roman_Emperor)**; **[the Duke of Lorraine](https://en.wikipedia.org/wiki/Charles_V,_Duke_of_Lorraine)**; and the commissary general **Capeliers**.
+
+**How it was enciphered.** *The last figure gives the vowel.* From 60 to 175 come the syllables, and the final figure tells the vowel: 0 and 5 are *a*; 1 and 6, *e*; 2 and 7, *i*; 3 and 8, *o*; 4 and 9, *u*. From 10 to 59 there are single letters, with several numbers for each, and from 176 on, words in alphabetical order.
+
+![Signs and, below in red, the value of each: “quarteles desta parte del rhin”](docs/img/1677_ejemplo.jpg)
+
+*“Quarteles desta parte del rhin” (quarters on this side of the Rhine): 131 ends in 1 and is “le”; 81, “de”; 455 is the word “parte”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=b3e43518-b2b7-46ed-8731-eb9fb1fcf117&page=78).*
+
+> **The key is by fauxnatty,** who worked it out from other dispatches of 1678. Here 54 values are added. 93 % of the words are read; the rest are gaps or words with a supplied letter.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.md#reading-of-the-cipher)** · [See the key](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-juan-jose-austria-1677/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5923)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1681"></a>
+
+### 1680-1681, La Laguna · The customs of Tenerife
+
+**A foreign merchant named Trolope, in La Laguna** → **His agent in Madrid**  
+*La Laguna, Tenerife, 27 December 1680 and 9 January 1681. MSS/20210/46.*
+
+A foreign merchant in Tenerife, formerly farmer of the royal customs, tells his agent in Madrid how he has won over the new captain general. He has managed to have his rival's customs seized and a friendly collector chosen by the town council, after a tie of fourteen votes each.
+
+[![Cipher signs and, below in red, the value of each: “gironimo peres trigo es diego trolope en madrid”](docs/img/1681.jpg)](https://github.com/coforfe/carta-trolope-1681/blob/main/LECTURA.md)
+
+*The secret of the letter: that the agent should act as if he, don Gerónimo Pérez Trigo, “is Diego Trolope in Madrid”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=8b0f5fc5-5240-4104-8392-76cf341135c4).*
+
+**Why it was written.** The royal revenues of the Canary Islands were farmed out to private men, who advanced the money and then collected it. Whoever ran the ports controlled the business. The captain general, don Félix Nieto de Silva, had just arrived.
+
+**What was worrying them.** Two things that must not be read: that the general would have to be “given gloves”, a gratuity, and that the agent was to mislead his own partners about some money held back.
+
+**Who is who**
+
+
+- *Writer:* **Diego Trolope**, merchant in La Laguna.
+- *Recipient:* **Gerónimo Pérez Trigo**, his agent in Madrid.
+- *Mentioned:* **[Félix Nieto de Silva](https://es.wikipedia.org/wiki/F%C3%A9lix_Nieto_de_Silva)** (in Spanish), captain general of the Canary Islands, and **Bernardo de la Torre**, the rival administrator, who “has been left looking a fool”.
+
+**How it was enciphered.** *Each letter is exchanged for its partner.* *a* for *e*, *b* for *c*, *d* for *f*, and the other way round. Words are kept apart and even the numbers are exchanged: day “18” is the 27th. It is a merchant's cipher, easy to use without the table at hand, and easy to read too.
+
+![Signs and, below in red, the value of each: “diego trolope”](docs/img/1681_ejemplo.jpg)
+
+*“Diego trolope” is written “fualo xsogoqa”: *o* is the only letter that does not change in this name. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen at the Biblioteca Nacional: [open](https://bnedigital.bne.es/bd/es/viewer?id=8b0f5fc5-5240-4104-8392-76cf341135c4).*
+
+> **Here the cipher corrects the archive.** The library calls him “Diego Crolope”, from the signature. He writes his own name in cipher, and there it is Trolope. It was read entirely without any help.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-trolope-1681/blob/main/LECTURA.md)** · [See the key](https://github.com/coforfe/carta-trolope-1681/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-trolope-1681/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/trolope1680) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5673)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1685"></a>
+
+### 1685, Brussels · Letters are opened here
+
+**Antonio de la Peña y Zúñiga, in Brussels** → **The Duke of Béjar (according to the archive)**  
+*Brussels, August and September 1685. Archivo Histórico de la Nobleza, OSUNA,CT.80, D.10, D.11 and D.12.*
+
+A Spaniard in Brussels sends news to a great lord. Almost all of it is in clear; he turns to cipher when he speaks of people. The new governor wants to stay in the post and is courting a lady, to whom he has given a coach with his livery. And the Queen writes to Brussels to defend her nurse.
+
+[![Cipher signs and, below in red, the value of each: “en la iglesia de las ursulinas”](docs/img/1685.jpg)](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/lectura_pena_1685.en.md)
+
+*Where the governor arranged to meet the lady Piña: “in the church of the Ursulines”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970).*
+
+**Why it was written.** The governor of the Spanish Netherlands had died in June, and Francisco Antonio de Agurto held his place for the time being. In Madrid, the French nurse of Queen Marie Louise, la Cantina, had just been tried, tortured and banished.
+
+**What was worrying them.** That his mail might be read. He says so himself: “I have some sign that letters are opened here”. And what he told was worth hiding: who protected the governor in Madrid and what the Queen thought.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the King</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Antonio de la Peña y Zúñiga**.
+- *Recipient:* A “Most Excellent Lord”, perhaps **[the Duke of Béjar](https://es.wikipedia.org/wiki/Manuel_L%C3%B3pez_de_Z%C3%BA%C3%B1iga_y_Sarmiento_de_Silva)** (in Spanish).
+- *In cipher:* **[Señor Agurto](https://en.wikipedia.org/wiki/Francisco_Antonio_de_Agurto,_1st_Marquess_of_Gasta%C3%B1aga)**, the governor; **[the Queen](https://en.wikipedia.org/wiki/Marie_Louise_d%27Orl%C3%A9ans)**, Marie Louise d'Orléans; **la Cantina**, her nurse; **[Lira](https://dbe.rah.es/biografias/14867/manuel-francisco-de-lira-castillo)** (in Spanish), secretary of the Despacho; and **la Piña**, whom we cannot identify.
+
+**How it was enciphered.** *Numbers in rows of five and two alphabets.* The numbers are syllables in fives, and a line or a dot changes the consonant: 3 is “ci”; crossed out, “hi”; with a line above, “pi”. Single letters have two signs each, and a crossed-out letter stands for another.
+
+![Signs and, below in red, the value of each: “en la iglesia”](docs/img/1685_ejemplo.jpg)
+
+*“En la iglesia” (in the church): 15 is “la”; 25, “le”; and 22 with a line above, “si”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970).*
+
+> **The key was worked out from the cipher alone,** and tested on a passage set aside. 854 of 856 signs are read. We are not sure who the letters are for: the archive proposes the Duke of Béjar.
+
+➜ **[Read the letter](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/lectura_pena_1685.en.md)** · [See the key](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-pena-zuniga-1685/blob/main/README.md) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/pena1685) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/5515)
 
 [↑ All the letters](#all-the-letters)
 
@@ -1061,6 +2136,44 @@ In the middle of the war against France, Charles II gives confidential orders to
 > **A negative result.** It is the only letter in the series that cannot be read. Two have their period translation, but the table taken from one does not read the other: between them they use 277 different numbers and only 55 appear in both. We publish the copies and the translations for anyone who wants to go on.
 
 ➜ **[What is known](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.md#what-we-know)** · [See the key](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.md#the-key-and-the-cipher-system) · [Full study](https://github.com/coforfe/cartas-fuensalida-1688/blob/main/README.md#recent-changes-and-conclusions) · [Entry on Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuensalida1688) · [Notice sent](https://github.com/dbourdeau/cyphersolver/issues/4743#issuecomment-8167421134)
+
+[↑ All the letters](#all-the-letters)
+
+---
+
+<a id="carta-1818"></a>
+
+### 1818, Mexico City · Taking New Orleans and Louisiana
+
+**Juan Ruiz de Apodaca, viceroy of New Spain** → **The minister of State**  
+*Mexico City, 30 April 1818. Archivo General de Indias, ESTADO,32,N.10.*
+
+The viceroy of New Spain warns Madrid about the plans of Napoleon's generals who have taken refuge in the United States. In clear he says that he has a remedy, but not which. The remedy is in cipher: to become masters of New Orleans and of all Louisiana, by treaty or by force of arms.
+
+[![Cipher signs and, below in red, the value of each: “hacernos dueños de nueva orleans”](docs/img/1818.jpg)](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.md#reading)
+
+*The remedy the viceroy proposes: “to make ourselves masters of New Orleans”. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/64073).*
+
+**Why it was written.** After Napoleon's fall several of his officers went to America, and in January 1818 a group led by General Lallemand founded a colony in Texas, land that Spain considered its own. Mexico had been at war for its independence for years.
+
+**What was worrying them.** New Orleans was, says the viceroy, “the shelter of corsairs and pirates” and the place the expeditions set out from. But Louisiana had belonged to the United States since 1803: a proposal to take it by force could not be written in clear.
+
+**Who is who**
+
+
+- *Writer:* **[Juan Ruiz de Apodaca](https://en.wikipedia.org/wiki/Juan_Ruiz_de_Apodaca,_1st_Count_of_Venadito)**, viceroy of New Spain.
+- *Recipient:* **[José García de León y Pizarro](https://en.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_de_Le%C3%B3n_y_Pizarro)**, minister of State.
+- *Who it is about:* The French officers in exile. The part in cipher gives no names; the head of the colony in Texas was **[Charles Lallemand](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Antoine_Lallemand)**.
+
+**How it was enciphered.** *One number per letter, and nothing else.* Three centuries after the first letter of the series, the system is almost the same: a fixed number for each letter. The vowels are almost in a row: 1235 *a*, 1236 *e*, 1238 *o*, 1239 *u*. With 130 numbers and only 20 different ones, it could have been read without help.
+
+![Signs and, below in red, the value of each: “nueva orleans”](docs/img/1818_ejemplo.jpg)
+
+*“Nueva orleans”: 92 is the *n* both times, and 1236, the *e*. Our own drawing with the signs copied, in schematic shapes; not a photograph. The original can be seen on PARES: [open](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/64073).*
+
+> **Neither the key nor the decipherment is ours.** Someone at the time wrote each letter above its number, and Roberto Narváez pointed out in 2022 that the sheet uses the system of 1817. Here it is copied, checked and published in full.
+
+➜ **[Read the letter](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.md#reading)** · [See the key](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.md#the-key) · [Full study](https://github.com/coforfe/carta-apodaca-1818/blob/main/README.md) · [Report sent to Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/5663)
 
 [↑ All the letters](#all-the-letters)
 
@@ -1183,13 +2296,13 @@ On the night of 7 October 1841 two generals stormed the Royal Palace in Madrid t
 
 ## Where they come from and where they go
 
-**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Fourteen of the twenty-four letters in “One by one” were in its catalogue, unread or with something pending; the one of 1675 belongs to a volume that Brice Dudout had already read in part, and we pointed out the Venice letters of 1524, the Milan letters of 1610, the Gondomar letters of 1620, the Rome letter of 1580, the Briceño letter of 1645, the Cárdenas letters of 1650, the Bordeaux letter of 1837 and the Madrid letters of 1841 to them. When each one is finished we send the key and the reading there, so that others can check them. Seventeen now have an entry with their solution, with the letter of [Rome, 1580](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580), the letters of [Cárdenas, 1650](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and the letters of [Venice, 1524](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanchez1522/venice1524), [Milan, 1610](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610/roca1610), [Aytona, 1629](https://github.com/dbourdeau/cyphersolver/tree/main/targets/santacruz1630/aytona1629) and [Gondomar, 1620](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), added on 27 and 28 December 2026. The [Briceño letter of 1645](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645) and the [Abbot of Nájera's letters](https://github.com/dbourdeau/cyphersolver/tree/main/targets/najera1525) also have entries, the latter since 29 December; Cyphersolver also lists [other letters by the abbot](https://cyphersolver.com/solve/2876.html), kept by the Real Academia de la Historia. The Fuensalida letters of 1690 belong to an open entry, without a solution: we sent them the two translations we found and the negative result. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key. For the [Alcudia letters of 1837](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcudia1837) it already had the key and part of the text; we have sent the missing leaves. The Bordeaux letter, of the same year, the Madrid letters of 1841 and Farnese's letter of 1580 have been reported and await an answer. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
+**Cyphersolver, where the problems are posed.** [Cyphersolver](https://cyphersolver.com/) is an open project that gathers historical ciphers from many archives: some already read and thousands still pending, each with its own entry. It is run by Daniel Bourdeau, with Brice Dudout, George Lasry and other contributors, and anyone can propose a solution or finish a partial reading. Some letters were in its catalogue, unread or with something pending; others we found by looking in the archives, and pointed out to them. When each one is finished we send the key and the reading there, so that others can check them. On 1 January 2027, thirty-one of the fifty already have an entry with their solution. The one from Venice of 1572 is recorded in the entry for [Rome, 1573](https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1573), which uses the same key; the Fuensalida letters of 1690 belong to an open entry, without a solution; and the one from Mexico of 1818 is listed as deciphered at the time. The rest have been reported and await an answer. All of them have a link in the [table of letters](#all-the-letters) and at the foot of each one.
 
 Their count is stricter than ours: a word only counts if the key gives it whole and without doubt. That is why most of them appear there as “read in part”, even where we say here that all or almost all can be read. They repeat the step from key to text; the signs and the reading still have to be checked by a person.
 
-**The Biblioteca Nacional de España, which keeps the letters.** Of the twenty-four in “One by one”, almost all are in the manuscript collection of the national library of Spain. The Cárdenas, Briceño and Fuensalida letters are kept by the Archivo Histórico de la Nobleza, in Toledo; Farnese's, by the Archivo General de Simancas; and those of 1837 and 1841, by the Archivo Histórico Nacional, in Madrid; all of those can be seen on [PARES](https://pares.cultura.gob.es/). When one of its letters has been read, we send the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
+**Where they are kept.** Of the fifty, twenty-six are in the Biblioteca Nacional de España, the national library, in Madrid. Thirteen belong to the Archivo General de Simancas; six, to the Archivo Histórico de la Nobleza, in Toledo; three, to the Archivo Histórico Nacional, in Madrid; and two, to the Archivo General de Indias, in Seville. Those in the archives can be seen on [PARES](https://pares.cultura.gob.es/). For several of its letters we have sent the library a note with the shelfmark, the folios, the key and the reading, in case it is useful for the manuscript's record and for whoever comes to consult it later.
 
-**None of this would have been possible without digitisation.** The library offers these manuscripts in the [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), in good resolution, free of charge and under an open licence. Thanks to that, anyone can enlarge a sign from 1530 at home, check whether the reading is right and correct it. It is quiet and very valuable work, and it deserves recognition: every volume digitised opens the door to letters that nobody had been able to read for centuries.
+**None of this would have been possible without digitisation.** The library offers these manuscripts in the [Biblioteca Digital Hispánica](https://bnedigital.bne.es/), in good resolution, free of charge and under an open licence, and the state archives do the same on PARES. Thanks to that, anyone can enlarge a sign from 1530 at home, check whether the reading is right and correct it. It is quiet and very valuable work, and it deserves recognition: every volume digitised opens the door to letters that nobody had been able to read for centuries.
 
 **Have you spotted an error, or do you know more about a letter?** We would be very grateful. You can open an issue on the letter's own page.
 
@@ -1197,27 +2310,53 @@ Their count is stricter than ours: a word only counts if the key gives it whole 
 
 What each letter says comes from its own study. The context is our summary, from general knowledge of the period and these supporting pages. What is inferred is marked as such.
 
+- **1521, Tordesillas:** [Revolt of the Comuneros](https://en.wikipedia.org/wiki/Revolt_of_the_Comuneros) · [Battle of Villalar](https://en.wikipedia.org/wiki/Battle_of_Villalar)
 - **1523-1526:** [Battle of Pavia](https://en.wikipedia.org/wiki/Battle_of_Pavia) · [Girolamo Morone](https://it.wikipedia.org/wiki/Girolamo_Morone) · [O. Kolosova, tesis, 2017](http://hdl.handle.net/10550/66216)
 - **1524:** [Italian War of 1521-1526](https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526) · [Charles III, Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)
 - **1530:** [Treaty of Cambrai](https://en.wikipedia.org/wiki/Treaty_of_Cambrai) · [The Ladies' Peace](https://offbeatfrance.substack.com/p/the-ladies-peace-how-a-king-traded)
 - **1536:** [Italian War of 1536-1538](https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538) · [Francesco II Sforza](https://en.wikipedia.org/wiki/Francesco_II_Sforza)
+- **1546, Nördlingen:** [Schmalkaldic War](https://en.wikipedia.org/wiki/Schmalkaldic_War) · [Mary of Hungary (governor of the Netherlands)](https://en.wikipedia.org/wiki/Mary_of_Hungary_%28governor_of_the_Netherlands%29)
+- **1551, Augsburg:** [Maria of Austria, Holy Roman Empress](https://en.wikipedia.org/wiki/Maria_of_Austria,_Holy_Roman_Empress) · [Italian War of 1551–1559](https://en.wikipedia.org/wiki/Italian_War_of_1551%E2%80%931559)
+- **1555, London:** [Emmanuel Philibert, Duke of Savoy](https://en.wikipedia.org/wiki/Emmanuel_Philibert,_Duke_of_Savoy) · [Ercole II d'Este](https://en.wikipedia.org/wiki/Ercole_II_d%27Este)
+- **1555, Seville:** [Casa de la Contratación de Indias](https://es.wikipedia.org/wiki/Casa_de_la_Contrataci%C3%B3n_de_Indias) · [Fugger family](https://en.wikipedia.org/wiki/Fugger_family)
+- **1571, Genoa:** [Ludovico Birago](https://it.wikipedia.org/wiki/Ludovico_Birago) · [Battle of Lepanto](https://en.wikipedia.org/wiki/Battle_of_Lepanto)
+- **1572, Genoa:** [Giovanni Andrea Doria](https://en.wikipedia.org/wiki/Giovanni_Andrea_Doria)
 - **1572:** [Siege of Navarino (1572)](https://en.wikipedia.org/wiki/Siege_of_Navarino_(1572)) · [Innocenzo IX, DBI](https://www.treccani.it/enciclopedia/papa-innocenzo-ix_(Dizionario-Biografico)/)
 - **1573:** [Holy League (1571)](https://en.wikipedia.org/wiki/Holy_League_(1571)) · [G. De Caro, «Barelli, Giovanni», DBI](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/)
 - **1575, Paris:** [Fifth War of Religion](https://www.historyofwar.org/articles/wars_fifth_war_religion.html) · [Truce of Champigny](https://www.historyofwar.org/articles/truce_champigny.html)
 - **1575, Genoa:** [A. Pacini, Hispania 65/219, 2005](https://hispania.revistas.csic.es/index.php/hispania/article/download/153/158/159)
+- **1576, Genoa:** [Marquisate of Finale](https://en.wikipedia.org/wiki/Marquisate_of_Finale) · [Del Carretto](https://it.wikipedia.org/wiki/Del_Carretto) · [Alfonso Del Carretto, Treccani](https://www.treccani.it/enciclopedia/del-carretto-alfonso-marchese-del-finale_%28Dizionario-Biografico%29/)
+- **1578, January:** [Bartolomeo Coronata, Treccani](https://www.treccani.it/enciclopedia/bartolomeo-coronata_%28Dizionario-Biografico%29/) · [Giovanni Battista Gentile Pignolo](https://en.wikipedia.org/wiki/Giovanni_Battista_Gentile_Pignolo)
 - **1580, Mons:** [Kervyn de Lettenhove, Les Huguenots et les Gueux, VI, 1885](https://archive.org/details/leshuguenotsetle06kerv) · [Malcontents (Low Countries)](https://en.wikipedia.org/wiki/Malcontents_(Low_Countries)) · [Alexander Farnese, Duke of Parma](https://en.wikipedia.org/wiki/Alexander_Farnese,_Duke_of_Parma)
 - **1580, Rome:** [Pope Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII) · [Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni) · [War of the Portuguese Succession](https://en.wikipedia.org/wiki/War_of_the_Portuguese_Succession)
+- **1581, Turin and Milan:** [François de Bonne, Duke of Lesdiguières](https://en.wikipedia.org/wiki/Fran%C3%A7ois_de_Bonne,_Duke_of_Lesdigui%C3%A8res) · [Charles, Duke of Mayenne](https://en.wikipedia.org/wiki/Charles,_Duke_of_Mayenne)
+- **1581, October:** [Henri de La Tour d'Auvergne, Duke of Bouillon](https://en.wikipedia.org/wiki/Henri_de_La_Tour_d%27Auvergne,_Duke_of_Bouillon) · [Ingelmunster](https://en.wikipedia.org/wiki/Ingelmunster)
+- **1585, Rome:** [1585 conclave](https://en.wikipedia.org/wiki/1585_conclave) · [Ferdinando I de' Medici](https://en.wikipedia.org/wiki/Ferdinando_I_de%27_Medici)
+- **1585, Loano:** [Pope Sixtus V](https://en.wikipedia.org/wiki/Pope_Sixtus_V) · [Cipriano Pallavicino](https://it.wikipedia.org/wiki/Cipriano_Pallavicino)
+- **1587, Genoa:** [Thomas Bromley](https://en.wikipedia.org/wiki/Thomas_Bromley) · [Spanish Armada](https://en.wikipedia.org/wiki/Spanish_Armada)
+- **1588, Loano:** [Capture of Béjaïa (1555)](https://en.wikipedia.org/wiki/Capture_of_B%C3%A9ja%C3%AFa_%281555%29)
 - **1605:** [J. P. Adams, Sede Vacante 1605](https://www.csun.edu/~hcfll004/SV1605-B.html) · [Agostino Valier](https://www.catholic-hierarchy.org/bishop/bvaliera.html) · [La Embajada de España en Roma durante el siglo XVII](https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/La%20Embajada%20de%20Espa%C3%B1a%20en%20Roma%20durante%20el%20siglo%20XVII.pdf)
 - **1610:** [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) · [Pedro Henriquez de Acevedo, Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes) · [Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)
 - **1620:** [Frederick V of the Palatinate](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate) · [Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola) · [Diego Sarmiento de Acuña, 1st Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)
 - **1624:** [Commons Journal, 25 March 1624](https://www.british-history.ac.uk/commons-jrnl/vol1/25-march-1624) · [Spanish match](https://en.wikipedia.org/wiki/Spanish_match) · [Carlos Coloma](https://en.wikipedia.org/wiki/Carlos_Coloma)
 - **1629:** [Siege of 's-Hertogenbosch (1629)](https://en.wikipedia.org/wiki/Siege_of_%27s-Hertogenbosch_(1629)) · [Francisco de Moncada, 3rd Marquis of Aitona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona) · [Electoral Palatinate](https://en.wikipedia.org/wiki/Electoral_Palatinate)
 - **1632:** [Gaspar de Borja y Velasco](https://en.wikipedia.org/wiki/Gaspar_de_Borja_y_Velasco) · [J. Szabados, 2023](https://hunghist.org/archive/83-articles/856-2023-2-szabados)
+- **1633, Turin:** [Cardinal-Infante Ferdinand of Austria](https://en.wikipedia.org/wiki/Cardinal-Infante_Ferdinand_of_Austria) · [Christine of France](https://en.wikipedia.org/wiki/Christine_of_France)
 - **1645:** [Pope Innocent X](https://en.wikipedia.org/wiki/Pope_Innocent_X) · [Peace of Westphalia](https://en.wikipedia.org/wiki/Peace_of_Westphalia) · [Franco-Spanish War (1635-1659)](https://en.wikipedia.org/wiki/Franco-Spanish_War_(1635%E2%80%931659))
+- **1650, Porto Longone:** [John Joseph of Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)
 - **1650-1653:** [Commonwealth of England](https://en.wikipedia.org/wiki/Commonwealth_of_England) · [Alonso de Cárdenas (ambassador)](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador)) · [Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham) · [Battle of Dunbar (1650)](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)) · [First Anglo-Dutch War](https://en.wikipedia.org/wiki/First_Anglo-Dutch_War)
+- **1652-1653, Madrid:** [Luis Méndez de Haro](https://en.wikipedia.org/wiki/Luis_M%C3%A9ndez_de_Haro)
+- **1675-1678, Madrid:** [Treaties of Nijmegen](https://en.wikipedia.org/wiki/Treaties_of_Nijmegen) · [Juan Domingo de Haro](https://es.wikipedia.org/wiki/Juan_Domingo_de_Haro)
+- **1675, May and July:** [Franco-Dutch War](https://en.wikipedia.org/wiki/Franco-Dutch_War)
 - **1675:** [L. Oliván Santaliestra, 2006](https://digital.csic.es/bitstream/10261/229666/1/IX%20R.Cient%c3%adfica_M%c3%a1laga_2006_pp.979-994_Olivi%c3%a1n_Santaliestra.pdf) · [Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)
+- **1676, April:** [Franco-Dutch War](https://en.wikipedia.org/wiki/Franco-Dutch_War)
+- **1676, Madrid:** [Jan Baptist van Brouchoven](https://nl.wikipedia.org/wiki/Jan_Baptist_van_Brouchoven)
+- **1677, El Escorial:** [Charles Henri, Prince of Commercy](https://en.wikipedia.org/wiki/Charles_Henri,_Prince_of_Commercy) · [Charles V of Lorraine](https://en.wikipedia.org/wiki/Charles_V_of_Lorraine)
+- **1680-1681, La Laguna:** [Félix Nieto de Silva](https://es.wikipedia.org/wiki/F%C3%A9lix_Nieto_de_Silva)
+- **1685, Brussels:** [Francisco Antonio de Agurto, Historia Hispánica](https://historia-hispanica.rah.es/biografias/1494-francisco-antonio-agurto-y-salcedo) · [Ottone Enrico del Caretto, Marquis of Savona](https://en.wikipedia.org/wiki/Ottone_Enrico_del_Caretto,_Marquis_of_Savona)
 - **1687:** [C. Bravo Lozano, Culture & History, 2017](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/115) · [Mary of Modena](https://en.wikipedia.org/wiki/Mary_of_Modena) · [Conde de Oropesa](https://dbe.rah.es/biografias/13723/manuel-joaquin-alvarez-de-toledo-y-portugal) · [Pope Innocent XI](https://www.newadvent.org/cathen/08021a.htm)
 - **1690:** [Nine Years' War](https://en.wikipedia.org/wiki/Nine_Years%27_War) · [Battle of Staffarda](https://en.wikipedia.org/wiki/Battle_of_Staffarda) · [Victor Amadeus II](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)
+- **1818, Mexico City:** [Champ d'Asile](https://en.wikipedia.org/wiki/Champ_d%27Asile) · [Juan Ruiz de Apodaca, 1st Count of Venadito](https://en.wikipedia.org/wiki/Juan_Ruiz_de_Apodaca,_1st_Count_of_Venadito)
 - **1837:** [First Carlist War](https://en.wikipedia.org/wiki/First_Carlist_War) · [Expedición Real](https://es.wikipedia.org/wiki/Expedici%C3%B3n_Real) · [J. R. Urquijo Goitia, Spagna contemporanea, 1993, n.º 3](https://spagnacontemporanea.it/index.php/spacon/article/download/859/796/1658)
 - **1841:** [Pronunciamiento de 1841](https://es.wikipedia.org/wiki/Pronunciamiento_de_1841_en_Espa%C3%B1a) · [F. Mikelarena, Historia Contemporánea, n.º 38](https://ojs.ehu.eus/index.php/HC/article/download/2740/2328/8936)
 
@@ -1284,7 +2423,7 @@ People without a portrait here are those for whom we have not found one with a c
 
 ## Credits and licence
 
-- **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; the Cárdenas letters, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); the Briceño letter, OSUNA,CT.7,D.17(1-3), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); the Fuensalida letters, FRIAS,C.61,D.137-162, on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); all free to reproduce citing the source. No photograph is reproduced of Farnese's, from the Archivo General de Simancas, or of those of 1837 and 1841, from the Archivo Histórico Nacional: their figures are our own drawings.
+- **The manuscripts and their photographs:** [Biblioteca Nacional de España](https://bnedigital.bne.es/), CC BY 4.0; the Cárdenas letters, Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367); the Briceño letter, OSUNA,CT.7,D.17(1-3), on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939447); the Fuensalida letters, FRIAS,C.61,D.137-162, on [PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962173); all free to reproduce citing the source. No photograph is reproduced of the others: their figures are our own drawings, and the caption says so.
 - **The portraits:** Wikimedia Commons, each under the licence given above.
 - **The text and the other figures on this page:** Carlos Ortega, [CC BY 4.0](LICENSE-CC-BY-4.0.md). The code, [MIT](LICENSE).
-- This page is generated with `python3 -I analisis/generar.py .` from [`analisis/cartas.py`](analisis/cartas.py). Letters will be added as they are read.
+- This page is generated with `python3 -I analisis/generar.py .` from [`analisis/cartas.py`](analisis/cartas.py) and [`analisis/resenas.py`](analisis/resenas.py). Letters will be added as they are read.

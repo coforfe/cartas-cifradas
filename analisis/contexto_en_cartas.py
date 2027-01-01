@@ -22,6 +22,8 @@ ANTES = {"1605": {
 
 # Páginas con su propio apartado de contexto: este programa no las toca.
 CON_SU_CONTEXTO = {"1580-farnesio", "1837-alcudia", "1837-burdeos", "1841"}
+# Las de resenas.py tampoco: su contexto está solo en el índice o en su propia página.
+CON_SU_CONTEXTO |= set(G.rs.ORDEN) - set(G.rs.DE_ANTES) - {"1837-burdeos"}
 
 # Cartas sin página propia: van en la página de otra, dentro de su mismo apartado.
 OTRA = {"1573": "1572"}

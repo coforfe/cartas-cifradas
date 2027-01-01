@@ -1,5 +1,5 @@
-"""Cartas publicadas que aún no tienen entrada propia en «Una a una»: una fila por carta o grupo, por orden de fecha.
-Campos: fecha, repositorio, avisos de Cyphersolver y, por idioma, (título, de quién a quién, asunto, qué se lee). Los hechos salen del README de cada repositorio."""
+"""Título, de quién a quién, asunto y qué se lee, para la tabla y la cabecera de las reseñas de resenas_a.py y resenas_b.py.
+Cada fila: (fecha, repositorio, [avisos en Cyphersolver], (título, de → a, asunto, qué se lee) en español, lo mismo en inglés)."""
 MAS = [
  ("1521", "carta-munoz-cordoba-1521", [5737], ("La guerra de las Comunidades, desde Tordesillas", "Pedro Muñoz de Córdoba → el duque de Arcos", "Ocho días antes de Villalar, los gobernadores del reino no se ponen de acuerdo", "Entera"),
   ("The revolt of the Comunidades, from Tordesillas", "Pedro Muñoz de Córdoba → the Duke of Arcos", "Eight days before Villalar, the governors of the realm cannot agree", "All")),
@@ -23,12 +23,16 @@ MAS = [
   ("Paying a Huguenot leader", "Baron Sfondrato ↔ Sancho de Padilla, governor of Milan", "60,000 escudos to Lesdiguières to keep the war going in France", "All; key by Brice Dudout, with words added")),
  ("1581", "carta-doria-1581", [5936], ("Veinte mil ducados al mes", "Juan Andrea Doria → Felipe II", "Los hugonotes ofrecen hacer la guerra al rey de Francia a cambio de dinero", "Entera; comprobada con el descifrado de la época, 96 % de palabras iguales; clave de Brice Dudout, con tres palabras añadidas"),
   ("Twenty thousand ducats a month", "Juan Andrea Doria → Philip II", "The Huguenots offer to make war on the King of France in exchange for money", "All; checked against the decipherment of the time, 96 % of words equal; key by Brice Dudout, with three words added")),
+ ("1585", "carta-olivares-1585", [5948], ("El humor de los dos hermanos", "El conde de Olivares, embajador en Roma → Juan de Idiáquez y un príncipe, seguramente el gran duque de Toscana", "Explicaciones delicadas tras el cónclave que eligió a Sixto V", "El 83 % de las palabras, seguras; clave de tttzqw y Brice Dudout"),
+  ("The humour of the two brothers", "The Count of Olivares, ambassador in Rome → Juan de Idiáquez and a prince, probably the Grand Duke of Tuscany", "Delicate explanations after the conclave that elected Sixtus V", "83 % of the words, safe; key by tttzqw and Brice Dudout")),
  ("1585", "carta-doria-1585", [5498], ("Sería la perdición de la República", "Juan Andrea Doria → Felipe II", "El Papa quiere mandar un prelado a Génova, y el Turco arma una flota", "Entera, salvo una palabra; clave de tttzqw, con palabras añadidas"),
   ("It would be the ruin of the Republic", "Juan Andrea Doria → Philip II", "The Pope wants to send a prelate to Genoa, and the Turk is arming a fleet", "All but one word; key by tttzqw, with words added")),
  ("1587", "carta-mendoza-1587", [5944], ("Entreteniendo con palabras", "Pedro de Mendoza, embajador en Génova → Felipe II", "Noticias de Londres un año antes de la Armada: la reina negocia la paz solo para ganar tiempo", "Entera, en sus dos ejemplares, 96-97 % de palabras seguras; clave de tttzqw, con palabras añadidas"),
   ("Entertaining us with words", "Pedro de Mendoza, ambassador in Genoa → Philip II", "News from London a year before the Armada: the queen talks peace only to gain time", "All, in its two exemplars, 96-97 % of words safe; key by tttzqw, with words added")),
  ("1588", "carta-doria-1588", [5938], ("Tomar Bugía antes que Argel", "Juan Andrea Doria → Francisco de Idiáquez", "Un corsario se ofrece a tomar Bugía; Doria avisa de que sola no se podría defender", "34 de 47 palabras con la tabla Cg.13 publicada en Cyphersolver; las otras 13, inferidas; 24 palabras en clave nuevas"),
   ("Take Bugia before Algiers", "Juan Andrea Doria → Francisco de Idiáquez", "A corsair offers to take Bugia; Doria warns that on its own it could not be defended", "34 of 47 words with the Cg.13 table published in Cyphersolver; the other 13, inferred; 24 new code words")),
+ ("1633", "carta-turin-1633", [5956], ("El rey de Francia piensa ir a Lyon", "Autor desconocido, desde Turín → la embajada de España en Génova (por el archivo)", "Ruido francés para sostener a los aliados de Italia", "31 de 59 palabras con la clave de Craig Vander Galien; las demás, con la copia de la época"),
+  ("The King of France means to go to Lyon", "Unknown writer, from Turin → the Spanish embassy in Genoa (from the archive)", "French noise to hold on to the allies in Italy", "31 of 59 words with Craig Vander Galien's key; the rest from the copy made at the time")),
  ("1650", "carta-juan-jose-austria-1650", [5629], ("El sitio de Porto Longone", "Don Juan José de Austria → destinatario desconocido", "Faltan infantería, marineros y dinero al empezar el sitio", "Entera; descifrada en la época"),
   ("The siege of Porto Longone", "Don Juan José de Austria → unknown recipient", "Infantry, sailors and money are lacking as the siege begins", "All; deciphered at the time")),
  ("1652-1653", "cartas-haro-1652", [5654], ("El ministro escribe al virrey de Sicilia", "Luis Méndez de Haro → el duque del Infantado", "La guerra con Francia, con la misma clave que la carta de 1650", "Casi todo; descifradas en la época"),
@@ -50,9 +54,3 @@ MAS = [
  ("1818", "carta-apodaca-1818", [5663], ("Tomar Nueva Orleans y la Luisiana", "Juan Ruiz de Apodaca, virrey de Nueva España → el ministro de Estado", "Qué hacer con los generales de Napoleón refugiados en Estados Unidos", "Entera; descifrada en la época"),
   ("Taking New Orleans and Louisiana", "Juan Ruiz de Apodaca, viceroy of New Spain → the minister of State", "What to do about Napoleon's generals who had taken refuge in the United States", "All; deciphered at the time")),
 ]
-TEXTO = {
- "es": dict(titulo="## Más cartas leídas", cab=["Fecha", "Carta", "De quién a quién", "Asunto", "Qué se lee", "Cyphersolver"], aviso="aviso", leer="README.es.md",
-  intro="Estas son más recientes en la serie y todavía no tienen su apartado en [Una a una](#una-a-una). La página de cada una trae la lectura, la clave y las pruebas."),
- "en": dict(titulo="## More letters read", cab=["Date", "Letter", "From and to", "Subject", "How much can be read", "Cyphersolver"], aviso="report", leer="README.md",
-  intro="These joined the series more recently and do not yet have a section of their own in [One by one](#one-by-one). Each letter's page gives the reading, the key and the tests."),
-}

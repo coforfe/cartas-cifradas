@@ -15,7 +15,7 @@ G1577 = {"_": "raya", "^": "angulo", "'": "agudo", "`": "grave", ":": "dos"}
 CG12 = {"'": "agudo", "^": "angulo", "*": "cruz", ":": "dos", "=": "raya", "!": "cruz", ",": "_coma", ";": "_tilde"}
 SIMB = ImageFont.truetype("/System/Library/Fonts/Apple Symbols.ttf", 46)
 def fuente(t): return SIMB if any(ord(c) > 0x2100 or c == "§" for c in t) else SIG      # los signos de planetas, flechas y cuadrados no están en la letra corriente
-FAM = {"llano": {}, "simbolos": {}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
+FAM = {"llano": {}, "simbolos": {}, "curiel": {"~": "_onda", "^": "angulo", ",": "_aspa", ".": "punto"}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
        "1571": {";": "_agudo", "*": "punto", "'": "agudo", "=": "raya"}, "1572": {"*": "punto", ",": "_punto", "'": "agudo", ";": "_agudo", "_": "_raya"},
        "1576": {"~": "breve", "*": "punto"}, "paris": {"'": "agudo", ".": "punto"}, "1577": G1577, "cg12": CG12, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
 
@@ -29,7 +29,7 @@ def marca(g, c, y, m, an):
     if m == "tacha": g.line((c - an / 2 - 3, y + 30, c + an / 2 + 3, y + 22), fill=TINTA, width=3); return
     if m[0] == "_": y += 52; m = m[1:]
     R = {"raya": [(-12, 2, 12, 2)], "angulo": [(-9, 8, 0, -3), (0, -3, 9, 8)], "agudo": [(-5, 8, 7, -4)], "grave": [(-7, -4, 5, 8)], "cruz": [(-8, 2, 8, 2), (0, -6, 0, 10)],
-         "coma": [(3, 0, -3, 9)], "tilde": [(-3, 0, 4, 4), (4, 4, -4, 10)]}
+         "coma": [(3, 0, -3, 9)], "tilde": [(-3, 0, 4, 4), (4, 4, -4, 10)], "onda": [(-11, 5, -5, 1), (-5, 1, 4, 6), (4, 6, 11, 2)], "aspa": [(-7, -2, 7, 10), (-7, 10, 7, -2)]}
     if m == "punto": g.ellipse((c - 4, y - 2, c + 4, y + 6), fill=TINTA)
     elif m == "dos":
         for d in (-7, 7): g.ellipse((c + d - 3, y - 1, c + d + 3, y + 5), fill=TINTA)
@@ -79,6 +79,9 @@ F = {
  "1576": ("1576", [("d6 h6 f / 8. oe 8e 3 h / ht 9+ e. ze 7 f / g+ h / ee a~6 h 9t / bt e", "ha ra n / qu al qui e r / re so lu ci o n / po r / li bra r se / de l")], ("g+ h / ee a~6 h 9t / bt e", "po r / li bra r se / de l")),
  "1578": ("1577", [("Zum / 23. 10^ / 7+_ 24i 11+ 6o_ / 15o_ / 7u' 20+ 6o_", "para_que / se an / cas ti ga dos / los / cul pa dos"),
                    ("7o^ 25i 17i 4 22.^ / 7o^ / 15o_ / 6. 23:+ / 22. 20u 30i= 7+", "con vi ni e ren / con / los / de ssa / re pu bli ca")], ("7+_ 24i 11+ 6o_ / 15o_ / 7u' 20+ 6o_", "cas ti ga dos / los / cul pa dos")),
+ "1578-curiel": ("curiel", [("⊢~ / ▽^ / ○^ e~ $^ / ρ~ / σ7 ∠·⊢ 9 / ſ^ 6, / 3 e", "de / la / ma ne ra / que / po dri a / ha ver / e n"), ("⊢~ / ▽^ / σ·^ ⊣^ / ρ~ / ∞^ ⊕~ ⅃ ∞", "de / la / pla ca / que / sa be y s")],
+                 ("▽^ / σ, ∞7 e^ / ⊢~ / ○7 ∞ / ⊢~ / ▽^ / ○7 Λ^", "la / per so na / de / mo s / de / la / mo ta")),
+ "1578-mendoza": ("simbolos", [("g ○ / 4 m Ɔ 4 / q 10 ⊙ / 1 3 10 ⊙", "u m / a b r a / l o s / o i o s"), ("q ♁ / ⊙ ∝ ⊙ ſ 7 △ × 4", "l a / s o s p e c h a")], ("g ○ / 4 m Ɔ 4 / q 10 ⊙ / 1 3 10 ⊙", "u m / a b r a / l o s / o i o s")),
  "1581-sfondrato": ("1577", [("60 16i' / 4_ 7u do_ / 24.^ 32i 10 / Vi V+ / 15+ / 11.u 22:+ / 4^ / pel", "60 mil / es cu dos / ten dri a / vi va / la / geu rra / en / Francia"), ("10 m. 23._", "10 me ses")][:1],
                     ("Vi V+ / 15+ / 11.u 22:+ / 4^ / pel", "vi va / la / geu rra / en / Francia")),
  "1581-doria": ("1577", [("20+ g+v / 20 mi' / 6u 7+ 6o_ / 10' / m._ / 28 / 6. / 4 / 4^ / 4 / m. 23._", "pa gar / 20 mil / du ca dos / al / mes / y / de / 4 / en / 4 / me ses"),

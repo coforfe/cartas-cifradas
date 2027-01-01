@@ -451,6 +451,27 @@ N("1677", "carta-juan-jose-austria-1677", B + "b3e43518-b2b7-46ed-8731-eb9fb1fcf
   tec=("The last figure gives the vowel", "From 60 to 175 come the syllables, and the final figure tells the vowel: 0 and 5 are *a*; 1 and 6, *e*; 2 and 7, *i*; 3 and 8, *o*; 4 and 9, *u*. From 10 to 59 there are single letters, with several numbers for each, and from 176 on, words in alphabetical order."),
   pie_ej="“Quarteles desta parte del rhin” (quarters on this side of the Rhine): 131 ends in 1 and is “le”; 81, “de”; 455 is the word “parte”."))
 
+N("1679", "carta-desmottes-1679", B + "c8c4fef0-4231-43f0-9270-c8a6f84a4215&page=521", ("README.es.md#lectura", "README.md#reading"),
+ es=dict(mss="Mss/2408, ff. 516r-521r", fecha="1679, abril, Madrid", datos="Madrid, 19 de abril de 1679. En francés",
+  frase="conseil ne sera que de deux personnes … le maistre", ej="le maistre",
+  pie="El miedo de quien escribe: si uno se marcha, el consejo «ne sera que de deux personnes» (se quedará en dos personas), y una de ellas será siempre «le maistre», el amo.",
+  intro="Un agente en Madrid le propone al gobernador de Flandes una jugada para mandar en su propio consejo. Consiste en pedir un obispado para el abad que sobra: así el abad se va contento, se ahorran nueve mil florines al año y queda un asiento libre para alguien de confianza.",
+  contexto="Marmol iba a dejar el consejo de Flandes en Madrid. Quedarían el barón de Bergeyck y el abad de Bellevaux, dócil y sin conocimiento del país. Solo conocía el Franco Condado, que España acababa de ceder a Francia en la paz de Nimega. El obispado de Namur estaba vacante.",
+  problema="Que Bergeyck se quedara con todo el poder. Por eso conviene callarse: la propuesta no debe pasar por el Consejo de Estado, donde Bergeyck apoya para ese obispado a otro, el consejero Pochet.",
+  nota="**Ya se leyó en su época.** Con la carta se conserva una traducción entera del siglo XVII. Lo nuevo es la tabla de la cifra, que no es ninguna de las que conocíamos del mismo duque. Un trozo apartado de antemano salió igual que la traducción en 403 de 429 letras.",
+  personas=[("Escribe", "**El barón Des Mottes y de La Berlière**, agente del duque en Madrid."), ("Recibe", "**El duque de Villahermosa**@villahermosa, gobernador de los Países Bajos españoles."), ("De quién se habla", "De **Jan Baptist van Brouchoven**@bergeyck, barón de Bergeyck, el mismo que pedía ayuda en 1676; del abad de Bellevaux; de Marmol, y de don Balthasar de Molinet, de quien es la idea.")],
+  tec=("Números que cambian con una raya", "Cada número vale una letra o una sílaba francesa. Una raya encima lo convierte en otro: 57 es «ni», y 57 con raya, «re». Subrayado cambia otra vez: 14 es «l», y 14 subrayado, «p». Entre los números se cuelan letras que tampoco valen lo que parecen: la *y* es «s»."),
+  pie_ej="«Le maistre», el amo: la *y* es una «s», y el 57 con raya, «re»."),
+ en=dict(mss="Mss/2408, ff. 516r-521r", fecha="1679, April, Madrid", datos="Madrid, 19 April 1679. In French",
+  pie="What the writer fears: if one man leaves, the council “ne sera que de deux personnes” (will be down to two people), and one of them will always be “le maistre”, the master.",
+  intro="An agent in Madrid suggests to the governor of Flanders a move to get control of his own council. It is to ask for a bishopric for the abbot who is in the way: the abbot leaves happy, nine thousand florins a year are saved, and a seat is free for someone he trusts.",
+  contexto="Marmol was about to leave the council for Flanders in Madrid. That would leave the baron of Bergeyck and the abbot of Bellevaux, who was docile and did not know the country. He knew only Franche-Comté, which Spain had just ceded to France in the peace of Nijmegen. The bishopric of Namur was vacant.",
+  problema="That Bergeyck would hold all the power. So it is best to keep quiet: the proposal should not go through the Council of State, where Bergeyck is backing another man for that bishopric, the councillor Pochet.",
+  nota="**It was already read in its own day.** A full translation of the seventeenth century is kept with the letter. What is new is the table of the cipher, which is none of those we knew from the same duke. A piece set aside beforehand came out like the translation in 403 of 429 letters.",
+  personas=[("Writer", "**The baron Des Mottes and de La Berlière**, the Duke's agent in Madrid."), ("Recipient", "**The Duke of Villahermosa**@villahermosa, governor of the Spanish Netherlands."), ("Who it is about", "**Jan Baptist van Brouchoven**@bergeyck, Baron of Bergeyck, the same man who asked for help in 1676; the abbot of Bellevaux; Marmol; and don Balthasar de Molinet, whose idea it is.")],
+  tec=("Numbers that change with a stroke", "Each number stands for a French letter or syllable. A stroke above turns it into another: 57 is “ni”, and 57 with a stroke, “re”. Underlining changes it again: 14 is “l”, and 14 underlined, “p”. Among the numbers there are letters that are not what they seem either: *y* is “s”."),
+  pie_ej="“Le maistre”, the master: *y* is an “s”, and 57 with a stroke, “re”."))
+
 N("1681", "carta-trolope-1681", B + "8b0f5fc5-5240-4104-8392-76cf341135c4", ("LECTURA.es.md", "LECTURA.md"), ancla=False,
  es=dict(mss="MSS/20210/46", fecha="1680-1681, La Laguna", datos="La Laguna de Tenerife, 27 de diciembre de 1680 y 9 de enero de 1681",
   frase="gironimo peres trigo es diego trolope en madrid", ej="diego trolope",

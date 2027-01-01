@@ -19,7 +19,7 @@ SIMB = ImageFont.truetype("/System/Library/Fonts/Apple Symbols.ttf", 46)
 def fuente(t): return SIMB if any(ord(c) > 0x2100 or c in "§※" for c in t) else SIG      # los signos de planetas, flechas y cuadrados no están en la letra corriente
 FAM = {"volado": {}, "llano": {}, "simbolos": {}, "mendoza": {"=": "raya", "-": "tacha", ",": "_cruz"}, "curiel": {"~": "_onda", "^": "angulo", ",": "_aspa", ".": "punto"}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
        "1571": {";": "_agudo", "*": "punto", "'": "agudo", "=": "raya"}, "1572": {"*": "punto", ",": "_punto", "'": "agudo", ";": "_agudo", "_": "_raya"},
-       "1576": {"~": "breve", "*": "punto"}, "paris": {"'": "agudo", ".": "punto"}, "1577": G1577, "cg12": CG12, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
+       "1576": {"~": "breve", "*": "punto"}, "paris": {"'": "agudo", ".": "punto"}, "1577": G1577, "cg12": CG12, "1679": {"~": "raya", "_": "_raya"}, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
 
 
 def partir(s, fam):
@@ -133,6 +133,8 @@ F = {
  "1676-monterrey": ("llano", [("60 / 111 / gur λ 1 133", "la / Francia / princip a l mente"), ("em 61 / bez / z / 90 / 48 30 / man 76", "se le / continua / que / por / do s / razon es")],
                     ("60 / 111 / gur λ 1 133", "la / Francia / princip a l mente")),
  "1676-bergeyck": ("llano", [("6 80 10 95 41 / 96 fi / 72 113 76 n", "i pa s sa de / se is / mi llo ne s"), ("2 n 100 / 35 16 80 ta / 83 11 / 45 17 100", "e s ta / ca m pa ña / po r / fa l ta")], ("2 n 100 / 35 16 80 ta / 83 11 / 45 17 100", "e s ta / ca m pa ña / po r / fa l ta")),
+ "1679": ("1679", [("44 21 f 73 / 54 / f 54~ / 42~ / 53 / 53 20 8 / 69~ n~ 0 21 54 y", "co n se il / ne / se ra / que / de / de u x / pe r so n ne s"), ("64 / 76 17 y 4 57~", "le / ma i s t re")],
+          ("64 / 76 17 y 4 57~", "le / ma i s t re")),
  "1677": ("llano", [("153 96 160 / 68 121 33 / 7 18 76 131 52 / 81 42 115 / 455 / 81 37 / 18 41 77", "lo re na / to me n / qua r te le s / de s ta / parte / de l / r h in"), ("314 / 100 161 142 136 42 / 73 18 / 140 / 74 10 160", "general / ca pe li er s / po r / la / bu e na")],
           ("7 18 76 131 52 / 81 42 115 / 455 / 81 37 / 18 41 77", "qua r te le s / de s ta / parte / de l / r h in")),
  "1681": ("llano", [letras("lusomuno qasar xsulo", "gironimo peres trigo"), letras("ar fualo xsogoqa am nefsuf", "es diego trolope en madrid")], letras("fualo xsogoqa", "diego trolope")),

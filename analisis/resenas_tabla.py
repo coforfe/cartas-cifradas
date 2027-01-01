@@ -1,6 +1,8 @@
 """Título, de quién a quién, asunto y qué se lee, para la tabla y la cabecera de las reseñas de resenas_a.py y resenas_b.py.
 Cada fila: (fecha, repositorio, [avisos en Cyphersolver], (título, de → a, asunto, qué se lee) en español, lo mismo en inglés)."""
 MAS = [
+ ("1517", "cartas-cardona-1517", [6046], ("La carcoma del papa", "Ramón de Cardona, virrey de Nápoles → Carlos I", "Una tropa sin paga, la armada de Pedro Navarro, un señor expulsado de Siena y el hijo de un ajusticiado", "Entera: 772 de 827 palabras seguras (93,3 %), con la clave corregida"),
+  ("The pope's woodworm", "Ramón de Cardona, viceroy of Naples → Charles I", "Unpaid troops, Pedro Navarro's fleet, a lord driven out of Siena and the son of an executed man", "All: 772 of 827 words certain (93.3%), with the key corrected")),
  ("1521", "carta-munoz-cordoba-1521", [5737], ("La guerra de las Comunidades, desde Tordesillas", "Pedro Muñoz de Córdoba → el duque de Arcos", "Ocho días antes de Villalar, los gobernadores del reino no se ponen de acuerdo", "Entera"),
   ("The revolt of the Comunidades, from Tordesillas", "Pedro Muñoz de Córdoba → the Duke of Arcos", "Eight days before Villalar, the governors of the realm cannot agree", "All")),
  ("1522", "carta-colonna-1522", [6042], ("Sin dinero y con los franceses al acecho", "Próspero Colonna → Carlos V", "El ejército de Lombardía no cobra, y el papa no acaba de entrar en la liga", "Entera: 1.328 de 1.418 palabras seguras (93,7 %), con la clave sacada solo de los signos"),

@@ -16,7 +16,7 @@ VOL = ImageFont.truetype(D + "Times New Roman Italic.ttf", 25)
 G1577 = {"_": "raya", "^": "angulo", "'": "agudo", "`": "grave", ":": "dos"}
 CG12 = {"'": "agudo", "^": "angulo", "*": "cruz", ":": "dos", "=": "raya", "!": "cruz", ",": "_coma", ";": "_tilde"}
 SIMB = ImageFont.truetype("/System/Library/Fonts/Apple Symbols.ttf", 46)
-def fuente(t): return SIMB if any(ord(c) > 0x2100 or c == "§" for c in t) else SIG      # los signos de planetas, flechas y cuadrados no están en la letra corriente
+def fuente(t): return SIMB if any(ord(c) > 0x2100 or c in "§※" for c in t) else SIG      # los signos de planetas, flechas y cuadrados no están en la letra corriente
 FAM = {"volado": {}, "llano": {}, "simbolos": {}, "mendoza": {"=": "raya", "-": "tacha", ",": "_cruz"}, "curiel": {"~": "_onda", "^": "angulo", ",": "_aspa", ".": "punto"}, "1551": {"^": "punto", "_": "_punto"}, "flota": {"'": "punto", ",": "_punto"}, "breve": {"~": "breve"},
        "1571": {";": "_agudo", "*": "punto", "'": "agudo", "=": "raya"}, "1572": {"*": "punto", ",": "_punto", "'": "agudo", ";": "_agudo", "_": "_raya"},
        "1576": {"~": "breve", "*": "punto"}, "paris": {"'": "agudo", ".": "punto"}, "1577": G1577, "cg12": CG12, "1685": {"=": "raya", "-": "tacha", "^": "angulo"}}
@@ -71,6 +71,8 @@ def letras(s, v):
 F = {
  "1522": ("volado", [("f^7 / h^~ t^o m^o 6 / f^8 L^x d^x / gloria / d^D g^e L^y d^y / s^a", "de / h a ve r / di na ri / per / su ste ne re / lo"), ("ƻ– / m^k o– L^a / i t^~ u / delectatio", "et / te n go / c h e / el_Papa")],
           ("f^7 / h^~ t^o m^o 6 / f^8 L^x d^x", "de / h a ve r / di na ri")),
+ "1517": ("llano", [("fid / g‡ m‡ ※ ff ø pp‡ m‡ / tue / tun g‡ ɔ ‡o ‡ / tef / gao", "la / c a r c o m a / de / en c i m a / del / papa"), ("χ‡ / ⊙ g‡ pul 5‡ ø fid / nag / tep / miq", "y / e c ha d o la / sobre / este / reyno")],
+          ("nag / tep / miq", "sobre / este / reyno")),
  "1521": ("llano", [letras('p+s#Fo" 0Is 7f" "8o#f#F #0"sW"6+DI8 0#s#', "mirante por que estauan apercebidos para"), letras('+s 8I6s" oIss" TI6#oIF', "ir sobre torre lobaton")],
           letras('oIss" TI6#oIF', "torre lobaton")),
  "1546": ("llano", [(".. 8 # ^ 8 |- 8^ .. / o- T' 8 x // .. # ^ / .. 8 / o- : 8, +2 .. o- o- ^", "e n t e n d r e / l a n x i e t e / e n / l a q u e l l e"),

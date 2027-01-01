@@ -7,7 +7,7 @@ def cargar(n):
     s = importlib.util.spec_from_file_location(n, AQUI / f"{n}.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 
 ORDEN = ["1521", "1525", "1524", "1530", "1536", "1546", "1551", "1555-savoya", "1555-flota", "1571", "1572-doria", "1572", "1573", "1575-idiaquez", "1575-paris", "1575-genova", "1576", "1578", "1580-farnesio", "1580", "1581-sfondrato", "1581-doria",
-         "1585-olivares", "1585-doria", "1587", "1588", "1605", "1610", "1620", "1624", "1629", "1632", "1633", "1645", "1647", "1650-laura", "1650-longone", "1650", "1650-caracena", "1652", "1675-borja", "1675-mendieta", "1675", "1676-monterrey", "1676-mendieta", "1676-bergeyck", "1677", "1681", "1685", "1687", "1690",
+         "1585-olivares", "1585-doria", "1587", "1588", "1595", "1605", "1610", "1620", "1624", "1629", "1632", "1633", "1645", "1647", "1650-laura", "1650-longone", "1650", "1650-caracena", "1652", "1675-borja", "1675-mendieta", "1675", "1676-monterrey", "1676-mendieta", "1676-bergeyck", "1677", "1681", "1685", "1687", "1690",
          "1818", "1837-alcudia", "1837-burdeos", "1841"]
 
 # Biografías que ya estaban, con el nombre corto que usan las reseñas.
@@ -90,6 +90,7 @@ CARAS = {
     "1585-doria": [("Juan Andrea Doria", *ESC), ("Felipe II", *REC), ("Conde de Olivares", "embajador en Roma", "ambassador in Rome"), ("Primer duque de Osuna", "virrey de Nápoles", "viceroy of Naples")],
     "1587": [("Felipe II", *REC), ("Bromley", "el canciller que acababa de morir", "the chancellor who had just died"), ("Épernon", "gobernador de Provenza", "governor of Provence")],
     "1588": [("Juan Andrea Doria", *ESC), ("Felipe II", "el rey que tendría que decidir", "the king who would have to decide")],
+    "1595": [("Felipe II", *ESC), ("Mayenne", "«Umena» (inferido)", "“Umena” (inferred)"), ("Enrique IV", "«el de Bearne»", "“el de Bearne”")],
     "1633": [("Francisco de Melo", "guardaba el papel", "kept the paper"), ("Luis XIII", "el rey de Francia", "the King of France"), ("Cristina de Francia", "«Madama» (inferido)", "“Madama” (inferred)"), ("Felipe IV", "el rey cuya clave se usa", "the King whose key is used")],
     "1647": [("Felipe IV", *REC)],
     "1650-laura": [],
@@ -139,10 +140,10 @@ USA = dict(
     simple="1521 1536 1632 1681 1818",
     homofonos="1525 1530 1546 1555-savoya 1605 1620 1624 1629 1675-borja 1676-bergeyck 1677 1685 1687 1690 1837-burdeos 1841",
     nulos="1525 1524 1530 1555-savoya 1555-flota 1575-idiaquez 1575-paris 1575-genova 1576 1580-farnesio 1581-sfondrato 1629 1633 1645 1647 1650 1650-caracena 1675 1690 1837-burdeos",
-    marca="1551 1555-flota 1571 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587",
+    marca="1551 1555-flota 1571 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1595",
     cambiadas="1610 1620 1624 1629 1633 1645 1647 1650-laura 1650-longone 1650 1650-caracena 1652 1675-borja 1675-mendieta 1675 1676-monterrey 1676-mendieta 1676-bergeyck 1687",
-    filas="1588 1647 1650-laura 1650-longone 1650-caracena 1652 1675-borja 1676-bergeyck 1677 1685 1687",
-    nomenclator="1525 1524 1551 1555-savoya 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1588 1610 1620 1624 1629 1633 1645 1647 1650-laura 1650 1650-caracena 1652 1675-borja 1675-mendieta 1676-monterrey 1676-mendieta 1676-bergeyck 1677 1687 1690 1837-burdeos")
+    filas="1588 1595 1647 1650-laura 1650-longone 1650-caracena 1652 1675-borja 1676-bergeyck 1677 1685 1687",
+    nomenclator="1525 1524 1551 1555-savoya 1572-doria 1572 1573 1575-idiaquez 1575-paris 1575-genova 1576 1578 1580-farnesio 1580 1581-sfondrato 1581-doria 1585-olivares 1585-doria 1587 1588 1595 1610 1620 1624 1629 1633 1645 1647 1650-laura 1650 1650-caracena 1652 1675-borja 1675-mendieta 1676-monterrey 1676-mendieta 1676-bergeyck 1677 1687 1690 1837-burdeos")
 
 def tecnicas(texto, L):
     """Pone en la tabla de técnicas los enlaces de USA, por orden de fecha."""
@@ -155,7 +156,7 @@ def tecnicas(texto, L):
 
 # Temas: lo que se añade a los de cartas.py, y los nuevos.
 TEMAS = {"Espías y correos secretos": "1555-savoya 1681 1685", "Intrigas en la corte española": "1675-borja 1676-monterrey", "Roma y los papas": "1585-olivares 1585-doria",
-         "La rivalidad con Francia": "1551 1571 1572-doria 1575-idiaquez 1581-sfondrato 1581-doria 1633 1647 1650-longone 1652", "La guerra en los Países Bajos": "1675-borja 1675-mendieta 1676-monterrey 1676-mendieta 1676-bergeyck 1677 1685", "Inglaterra vista desde la embajada": "1587"}
+         "La rivalidad con Francia": "1551 1571 1572-doria 1575-idiaquez 1581-sfondrato 1581-doria 1595 1633 1647 1650-longone 1652", "La guerra en los Países Bajos": "1595 1675-borja 1675-mendieta 1676-monterrey 1676-mendieta 1676-bergeyck 1677 1685", "Inglaterra vista desde la embajada": "1587"}
 TEMAS_NUEVOS = [(0, "Carlos V, sus guerras y sus hijos", "Charles V, his wars and his children", "1521 1525 1524 1530 1546 1551"), (5, "Génova, la república amiga", "Genoa, the friendly republic", "1571 1572-doria 1575-idiaquez 1576 1578 1585-doria 1587 1647 1650-laura 1650-caracena"),
                 (6, "El mar, el Turco y Argel", "The sea, the Turk and Algiers", "1585-doria 1588 1647"), (7, "La plata y las deudas", "Silver and debts", "1555-flota 1581-doria 1675-mendieta 1676-mendieta 1681"), (8, "América", "America", "1555-flota 1818")]
 # Páginas consultadas para el contexto: (idioma, título en Wikipedia) o (nombre, dirección).
@@ -165,7 +166,7 @@ FUENTES = {"1521": [("en", "Revolt of the Comuneros"), ("en", "Battle of Villala
     "1576": [("en", "Marquisate of Finale"), ("it", "Del Carretto"), ("Alfonso Del Carretto, Treccani", "https://www.treccani.it/enciclopedia/del-carretto-alfonso-marchese-del-finale_(Dizionario-Biografico)/")],
     "1578": [("Bartolomeo Coronata, Treccani", "https://www.treccani.it/enciclopedia/bartolomeo-coronata_(Dizionario-Biografico)/"), ("en", "Giovanni Battista Gentile Pignolo")], "1581-sfondrato": [("en", "François de Bonne, Duke of Lesdiguières"), ("en", "Charles, Duke of Mayenne")],
     "1581-doria": [("en", "Henri de La Tour d'Auvergne, Duke of Bouillon"), ("en", "Ingelmunster")], "1585-olivares": [("en", "1585 conclave"), ("en", "Ferdinando I de' Medici")], "1585-doria": [("en", "Pope Sixtus V"), ("it", "Cipriano Pallavicino")],
-    "1587": [("en", "Thomas Bromley"), ("en", "Spanish Armada")], "1588": [("en", "Capture of Béjaïa (1555)")], "1633": [("en", "Cardinal-Infante Ferdinand of Austria"), ("en", "Christine of France")], "1647": [("en", "Cretan War (1645–1669)"), ("en", "Sala Regia (Vatican)"), ("en", "Louis, Grand Condé")], "1650-longone": [("en", "John Joseph of Austria")],
+    "1587": [("en", "Thomas Bromley"), ("en", "Spanish Armada")], "1588": [("en", "Capture of Béjaïa (1555)")], "1595": [("en", "Franco-Spanish War (1595–1598)"), ("Besançon, traité de neutralité, 22-9-1595", "https://memoirevive.besancon.fr/ark:/48565/m1pw596k7vsb")], "1633": [("en", "Cardinal-Infante Ferdinand of Austria"), ("en", "Christine of France")], "1647": [("en", "Cretan War (1645–1669)"), ("en", "Sala Regia (Vatican)"), ("en", "Louis, Grand Condé")], "1650-longone": [("en", "John Joseph of Austria")],
     "1652": [("en", "Luis Méndez de Haro")], "1675-borja": [("en", "Treaties of Nijmegen"), ("es", "Juan Domingo de Haro")], "1675-mendieta": [("en", "Franco-Dutch War")], "1676-monterrey": [("en", "Franco-Dutch War"), ("en", "Treaties of Nijmegen")], "1676-mendieta": [("en", "Franco-Dutch War")], "1676-bergeyck": [("nl", "Jan Baptist van Brouchoven")],
     "1677": [("en", "Charles Henri, Prince of Commercy"), ("en", "Charles V of Lorraine")], "1681": [("es", "Félix Nieto de Silva")], "1685": [("Francisco Antonio de Agurto, Historia Hispánica", "https://historia-hispanica.rah.es/biografias/1494-francisco-antonio-agurto-y-salcedo"), ("en", "Ottone Enrico del Caretto, Marquis of Savona")],
     "1818": [("en", "Champ d'Asile"), ("en", "Juan Ruiz de Apodaca, 1st Count of Venadito")]}

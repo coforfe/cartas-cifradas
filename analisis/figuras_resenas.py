@@ -112,6 +112,8 @@ F = {
                    ("θ / 66 / od 43 on", "para / el / so co ro")),
  "1595": ("llano", [("n. 81r / nh / tue 21 / p / pale 21 / 23 / 13: 31 64", "en tre / el / conda do / y / duca do / de / Bor go ña"), ("92 / 91 / 27e / 23 / 11e: 63", "si / se / fia / de / Bear ne")],
                     ("92 / 91 / 27e / 23 / 11e: 63", "si / se / fia / de / Bear ne")),
+ "1615": ("llano", [("50 20 / no / fer / 45 xa ra / 80 / li / bo / 26 80 88 34 80 / 57 73 42", "po r / lo / que / to ca va / a / mi / no / h a u ri a / fa l ta"), ("83 71 14 32 34 80 / pu / 82 71 / 83 73 / x", "e n t ra ri a / yo / e n / e l / Piamonte")],
+          ("68 48 32 lo 13 / Je / yel", "es pe ra mo s / de / Nápoles")),
  "1595-champagney": ("simbolos", [("♄ / w— → ⊡ / ♓ □ / w ♡ / 4+ ♀ w β / ← ♡+ / .33.", "y / a u n / e n / l a / v i l a / d e / ?"), ("♁ ⊠ o+o ← ♓ / ⇸ ♉ ⊡ ♡+ § / .79. / ♉ ⊡ / ♓ ⇷ ⇸ o+o", "p u e d e / t e n e r / ? / e n / e s t e")],
                      ("♁ △ § / ♁ v— § ⇸ o+o / ← ♉ w / .0.", "p o r / p a r t e / d e l / ?")),
  "1676-monterrey": ("llano", [("60 / 111 / gur λ 1 133", "la / Francia / princip a l mente"), ("em 61 / bez / z / 90 / 48 30 / man 76", "se le / continua / que / por / do s / razon es")],
